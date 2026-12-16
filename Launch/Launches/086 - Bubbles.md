@@ -59,7 +59,3 @@ from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-
----
-
-![](https://x.com/RocketLab/status/2047126062971380131)
