@@ -1,0 +1,26 @@
+# RKLB Wiki site
+
+This folder turns the Obsidian vault into the website. Obsidian hides folders that start with a dot, so it won't clutter the vault.
+
+**You don't need to open this folder to add content.** Edit notes in Obsidian, push to GitHub, and the site rebuilds.
+
+- `scripts/prepare.ts` copies the vault, builds the home page and the Launches, Interviews and News lists from each note's properties, and shrinks images. It never changes the vault.
+- `quartz/styles/custom.scss` holds the colours and layout.
+- `quartz.config.yaml` holds the site settings.
+- `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
+
+## Cloudflare settings (Workers)
+
+| Setting | Value |
+| --- | --- |
+| Build command | `npm run site` |
+| Deploy command | `npx wrangler deploy` |
+| Path | `.site` |
+
+`wrangler.jsonc` tells Cloudflare which folder to publish. Its `name` must match the project name in Cloudflare.
+
+## Build it on your own computer
+
+Needs Node 22.22 or later: `npm ci`, then `npm run site`. The result is in `public`.
+
+Built with [Quartz](https://quartz.jzhao.xyz) (MIT, see `LICENSE.txt`). The typeface is Archivo (SIL Open Font License).
