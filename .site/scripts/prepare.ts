@@ -9,6 +9,7 @@ import path from "node:path"
 import sharp from "sharp"
 import YAML from "yaml"
 import { slugifyFilePath, type FilePath } from "../quartz/util/path"
+import { createTables } from "./dataview"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -56,7 +57,7 @@ const pages: Page[] = files
     let data: Record<string, any> = {}
     if (m) {
       try {
-        data = YAML.parse(m[1]) ?? {}
+        data = YAML.parse(m[1], { uniqueKeys: false }) ?? {} // like Obsidian, allow a repeated property
       } catch {
         console.warn("could not read metadata:", src)
       }
@@ -110,14 +111,41 @@ function fixLinks(text: string) {
     .join("\n")
 }
 
+// ---------- Dataview tables, built fresh from each page's metadata ----------
+const table = createTables(pages)
+const tables = { built: 0, failed: 0 }
+function buildTable(p: Page, query: string, saved: string) {
+  try {
+    const t = table(query.replace(/^\s*```\w*\s*\n|\n?\s*```\s*$/g, ""), p)
+    tables.built++
+    return `\n${t}\n`
+  } catch (e) {
+    tables.failed++
+    console.warn(`WARNING: could not build a table in "${p.src}": ${(e as Error).message}`)
+    return saved
+  }
+}
+const withTables = (p: Page) =>
+  p.body
+    // Dataview Publisher block: the query, then a saved table that is only used if the query fails
+    .replace(/%%\s*DATAVIEW_PUBLISHER: start([\s\S]*?)%%([\s\S]*?)%%\s*DATAVIEW_PUBLISHER: end\s*%%/g, (_, query, saved) => buildTable(p, query, saved))
+    // ordinary Dataview block
+    .replace(/^```dataview[ \t]*\n([\s\S]*?)^```[ \t]*$/gm, (_, query) => buildTable(p, query, "\n*This table could not be built.*\n"))
+    // totals typed above a launch table, counted again from the table itself
+    .replace(/(\*\*Total Launches\*\*: ).*\n(\*\*Success Rate\*\*: ).*(\s*\n)((?:\|.*\n)+)/g, (all, total, rate, gap, rows: string) => {
+      const won = rows.split("✅").length - 1
+      const n = won + rows.split("❌").length - 1
+      return n ? `${total}${n}\n${rate}${Math.round((won / n) * 100)}%${gap}${rows}` : all
+    })
+
 function clean(p: Page) {
   return (
-    p.body
+    withTables(p)
       // livestream links embed like any other video
       .replace(/youtube\.com\/live\/([\w-]{11})[^)\s]*/g, "youtube.com/watch?v=$1")
       // hand-made breadcrumb line; Quartz draws its own
       .replace(/^\s*(\[\[Home\|🏠\]\]|🏠).*\n/, "")
-      // Dataview Publisher markers (the saved table between them stays)
+      // leftover Dataview Publisher markers
       .replace(/%%\s*DATAVIEW_PUBLISHER: start[\s\S]*?%%/g, "")
       .replace(/%%\s*DATAVIEW_PUBLISHER: end\s*%%/g, "")
       // emoji in front of headings
@@ -473,3 +501,4 @@ redirects.splice(MAX_REDIRECTS)
 fs.writeFileSync("redirects.txt", redirects.join("\n") + "\n")
 const mb = (x: number) => (x / 2 ** 20).toFixed(0) + " MB"
 console.log(`${pages.length} pages, ${flown.length} flights, ${images.length} images (${mb(before)} -> ${mb(after)}), ${redirects.length} redirects`)
+console.log(`${tables.built} Dataview tables built${tables.failed ? `, ${tables.failed} FAILED (see the warnings above)` : ""}`)
