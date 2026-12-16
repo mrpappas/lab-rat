@@ -67,7 +67,7 @@ sort published desc
 
 | File                                                                                                                                                                                                     | Published         |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Succes.md\|Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Succes]] | December 21, 2025 |
+| [[News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success.md\|Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success]] | December 21, 2025 |
 
 %%DATAVIEW_PUBLISHER: end %%
 

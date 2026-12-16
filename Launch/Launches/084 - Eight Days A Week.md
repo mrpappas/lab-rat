@@ -3,7 +3,7 @@ tags:
   - launch
   - electron
 mission_name: Eight Days A Week
-launch_date: 2026-03-21
+launch_date: 2026-03-20 18:10
 outcome: ✅
 customer:
   - "[[Synspective]]"
@@ -27,7 +27,7 @@ Rocket Lab has been the sole launch provider for Synspective's constellation sin
 
 | **Mission Name** | Eight Days A Week                                              |
 | ---------------- | -------------------------------------------------------------- |
-| **Launch Date**  | 2026-03-21 07:10 NZDT                                          |
+| **Launch Date**  | 2026-03-20 18:10 UTC                                           |
 | **Outcome**      | ✅ Success                                                      |
 | **Customer**     | [[Synspective]]                                                |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                              |

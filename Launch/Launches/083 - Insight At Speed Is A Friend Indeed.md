@@ -3,7 +3,7 @@ tags:
  - launch
  - electron
 mission_name: Insight At Speed Is A Friend Indeed
-launch_date: 2026-03-06 12:53
+launch_date: 2026-03-05 23:53
 outcome: "✅"
 customer: "Confidential Customer"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
@@ -22,7 +22,7 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 
 | **Mission Name** | Insight At Speed Is A Friend Indeed                  |
 | ---------------- | ---------------------------------------------------- |
-| **Launch Date**  | 2026-03-06 12:53 NZDT                                |
+| **Launch Date**  | 2026-03-05 23:53 UTC                                 |
 | **Outcome**      | ✅ Success                                            |
 | **Customer**     | Confidential Customer                                |
 | **Location**     | [[Launch Complex 1#Launch Pad A\|LC1-A]]             |
@@ -31,7 +31,7 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 | **Target Orbit** | 470 km \| 42°                                        |
 | **Payload Mass** | Unknown                                              |
 | **Recovery**     | No Attempt                                           |
-| **Mission Link** | [Insight At Speed Is A Friend Indeed](470 km \| 42°) |
+| **Mission Link** | [Insight At Speed Is A Friend Indeed](https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-friend-indeed/) |
 | **Press Kit**    | 🚫 No Press Kit Issued for this mission              |
 
 
