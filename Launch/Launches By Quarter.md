@@ -3,6 +3,25 @@
 
 ## 2026
 
+### Q4 2026
+
+```dataview
+TABLE WITHOUT ID
+  file.link as "Launch",
+  customer as "Customer",
+  regexreplace(launch_date, " .*", "") as "Date (UTC)",
+  vehicle as "Vehicle",
+  (target_orbit + " | " + payload_mass) as "Orbit & Mass",
+  outcome as "Outcome"
+FROM "Launch/Launches"
+WHERE launch_date AND (
+  startswith(launch_date, "2026-10") OR
+  startswith(launch_date, "2026-11") OR
+  startswith(launch_date, "2026-12")
+)
+SORT launch_date DESC
+```
+
 ### Q3 2026
 
 ```dataview

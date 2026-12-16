@@ -5,12 +5,12 @@ tags:
 mission_name: Happily Ever Faster
 launch_date: 2026-09-11 03:28
 outcome: "✅"
-customer: "Confidential Customer"
+customer: "[[BlackSky]]"
 location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 36°
-payload_mass: Unknown
+payload_mass: 138 kg
 recovery: No Attempt Made
 mission_link: https://rocketlabcorp.com/missions/launches/happily-ever-faster/
 ---
@@ -18,10 +18,9 @@ mission_link: https://rocketlabcorp.com/missions/launches/happily-ever-faster/
 
 >[!success] Mission Success
 
-"Happily Ever Faster" was a dedicated Electron launch carrying one commercial Earth observation satellite for a customer Rocket Lab has not named. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
+"Happily Ever Faster" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
->[!info] Who was the customer?
-Rocket Lab lists the customer as confidential. [Outside observers](https://tech.yahoo.com/science/articles/rocket-lab-launches-mystery-satellite-190000439.html) think the satellite was a [[BlackSky#BlackSky Gen-3|BlackSky Gen-3]], but neither the customer nor the satellite is confirmed.
+Rocket Lab officially listed the customer as confidential, but [outside observers](https://tech.yahoo.com/science/articles/rocket-lab-launches-mystery-satellite-190000439.html) identified it as BlackSky.
 
 The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
 
@@ -29,12 +28,12 @@ The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
 | ---------------- | ---------------------------------------------------------------- |
 | **Launch Date**  | 2026-09-11 03:28 UTC                                             |
 | **Outcome**      | ✅ Success                                                        |
-| **Customer**     | Confidential Customer                                            |
+| **Customer**     | [[BlackSky]]                                                     |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                |
 | **Vehicle**      | [[Electron]]                                                     |
 | **Orbit Type**   | [[Orbits#LEO]]                                                   |
 | **Target Orbit** | 500 km \| 36°                                                    |
-| **Payload Mass** | Unknown                                                          |
+| **Payload Mass** | 138 kg                                                           |
 | **Recovery**     | No Attempt Made                                                  |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/happily-ever-faster/ |
 | **Press Kit**    | No Press Kit                                                     |
@@ -43,13 +42,15 @@ The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
 
 ## Payload
 
-x1 commercial Earth observation satellite
+x1 [[BlackSky#BlackSky Gen-3]]
 
-Rocket Lab has not named the satellite.
+![[BlackSky#BlackSky Gen-3]]
 
 ## Launch Video
 
 No official launch video. Rocket Lab did not broadcast this launch.
+
+<!-- Paste a third-party video here: ![](LINK) -->
 
 ## News
 

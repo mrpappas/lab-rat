@@ -53,6 +53,8 @@ Rocket Lab has not said what was on board.
 
 No official launch video.
 
+<!-- Paste a third-party video here: ![](LINK) -->
+
 ## News
 
 ```dataview
