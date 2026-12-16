@@ -8,7 +8,7 @@ date: 2026-01-02
 
 **Insider**: [[Peter Beck]]
 **Source**: [Miles O'Brien](https://www.youtube.com/watch?v=nl8Sp6y85wY)
-**Date**: January 2 2025
+**Date**: January 2 2026
 
 ![](https://www.youtube.com/watch?v=nl8Sp6y85wY)
 

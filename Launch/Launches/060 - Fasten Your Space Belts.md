@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Fasten Your Space Belts
-launch_date: 2025-02-19 12:17
+launch_date: 2025-02-18 23:17
 outcome: ✅
 customer: "[[BlackSky]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -30,7 +30,7 @@ Like earlier Black Sky launches on [[Electron]], this mission was supported by a
 
 | **Mission Name**   | Fasten Your Space Belts                                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2025-02-19 12:17 NZDT                                                                                       |
+| **Launch Date**    | 2025-02-18 23:17 UTC                                                                                        |
 | **Outcome**        | ✅ Success                                                                                                   |
 | **Customer**       | [[BlackSky]]                                                                                                |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                           |

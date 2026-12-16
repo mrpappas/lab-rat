@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: IOT 4 You and Me
-launch_date: 2025-02-04 20:43
+launch_date: 2025-02-08 20:43
 outcome: ✅
 customer: "[[Kinéis]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
@@ -40,7 +40,7 @@ Kinéis' satellite-based AIS (S-AIS) is a high-performance system (requiring no 
 
 | **Mission Name**    | IOT 4 You and Me                                                                                                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2025-02-09 09:43 NZDT / 2025-02-03 20:43 UTC                                                                                                                                                              |
+| **Launch Date**     | 2025-02-08 20:43 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                                                                                                                         |

@@ -9,7 +9,8 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Repo: https://github.com/mrpappas/lab-rat (public). It is an Obsidian vault, edited in Obsidian with the Obsidian Git plugin.
 - The website is in the `.site` folder (Quartz 5, customised). Cloudflare Workers rebuilds it whenever `main` changes.
 - Test site: https://rklb-wiki.mrbenpappas.workers.dev/
-- Live address: https://rklb.wiki. It is registered at Namecheap and uses Cloudflare's nameservers. As of 2026-12-16 it still showed the old Obsidian Publish site. Check which site it shows before relying on it.
+- Live site: https://rklb.wiki, moved here from Obsidian Publish on 2026-12-16. Anything merged into `main` goes live after a few minutes. The domain is registered at Namecheap and managed in Cloudflare.
+- Keep the `www` record in Cloudflare. It sends www.rklb.wiki to rklb.wiki, even though it still names Obsidian.
 - This file is left out of the website by `SKIP_FILES` in `.site/scripts/prepare.ts`.
 
 ## How we work
@@ -35,10 +36,10 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 
 ## Plan (one section per chat)
 
-1. Move rklb.wiki to the new site. Keep Obsidian Publish running until the owner confirms it works.
+1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Launches 086-102 and their news releases. 086 is an unfinished placeholder called "HASTE 8".
 3. Earnings: 2025 Q4, then 2026 Q1, Q2 and Q3.
-4. 2026 SEC filings, then insider sales.
+4. SEC filings since May 23, 2025 (the last ones saved), then insider sales.
 5. People and partners.
 6. Interviews since January 2, 2026.
 7. Later: a scheduled task that drafts updates for the owner to review.
