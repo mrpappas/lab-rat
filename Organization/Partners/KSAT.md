@@ -11,16 +11,9 @@ Kongsberg Satellite Services AS (KSAT) is a Norwegian-based company. KSAT has th
 ![[Pasted image 20251211022551.jpg]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%

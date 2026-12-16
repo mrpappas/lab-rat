@@ -58,17 +58,9 @@ The HASTE suborbital launch vehicle is derived from the Company’s Electron roc
 </div>
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[038 - Scout's Arrow]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                   | Published     |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [[News/Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia.md\|Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia]] | June 17, 2023 |
-
-%%DATAVIEW_PUBLISHER: end %%

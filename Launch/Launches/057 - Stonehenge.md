@@ -49,17 +49,9 @@ This mission provided hypersonic test launch capabilities under the Multi-Servic
 ![Video](https://x.com/joshlikesrocket/status/1867745406341591451)
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[057 - Stonehenge]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                       | Published       |
-| ------------------------------------------------------------------------------------------------------------------------------------------ | --------------- |
-| [[News/Rocket Lab Inks New Deal to Launch HASTE Mission from Virginia.md\|Rocket Lab Inks New Deal to Launch HASTE Mission from Virginia]] | August 08, 2023 |
-
-%%DATAVIEW_PUBLISHER: end %%

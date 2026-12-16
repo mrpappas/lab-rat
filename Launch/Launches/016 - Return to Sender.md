@@ -60,20 +60,9 @@ This mission also included Rocket Lab's first attempt to bring Electron’s firs
 </div>
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[016 - Return to Sender]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                   | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/How to bring a rocket back from space.md\|How to bring a rocket back from space]]                                               | November 30, 2020 |
-| [[News/Rocket Lab Launches 16th Mission, Completes Booster Recovery.md\|Rocket Lab Launches 16th Mission, Completes Booster Recovery]] | November 22, 2020 |
-| [[News/Rocket Lab to Attempt First Stage Recovery on Next Mission.md\|Rocket Lab to Attempt First Stage Recovery on Next Mission]]     | November 05, 2020 |
-| [[News/Rocket Lab to Launch Most Diverse Mission Yet.md\|Rocket Lab to Launch Most Diverse Mission Yet]]                               | November 02, 2020 |
-
-%%DATAVIEW_PUBLISHER: end %%

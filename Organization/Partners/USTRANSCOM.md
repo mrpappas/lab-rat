@@ -11,17 +11,9 @@ The United States Transportation Command (USTRANSCOM) is a unified combatant com
 
 ![[Pasted image 20251211014016.jpg|300]]
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                               | Published          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| [[News/Rocket Lab Signs Agreement with USTRANSCOM to Explore Using Neutron and Electron Rockets to Deliver Cargo Around the World.md\|Rocket Lab Signs Agreement with USTRANSCOM to Explore Using Neutron and Electron Rockets to Deliver Cargo Around the World]] | September 06, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

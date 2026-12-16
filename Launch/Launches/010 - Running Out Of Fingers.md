@@ -50,19 +50,9 @@ Onboard this rideshare mission were six spacecraft comprised of 5cm PocketQube m
 </div>
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[010 - Running Out Of Fingers]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                           | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Debuts Fully Autonomous Flight Termination System.md\|Rocket Lab Debuts Fully Autonomous Flight Termination System]]                                                                         | December 09, 2019 |
-| [[News/Rocket Lab launches milestone tenth mission, completes major success for reusable rocket program.md\|Rocket Lab launches milestone tenth mission, completes major success for reusable rocket program]] | December 06, 2019 |
-| [[News/Next Generation Electron Booster on the Pad  for Rocket Lab’s 10th Mission.md\|Next Generation Electron Booster on the Pad  for Rocket Lab’s 10th Mission]]                                             | November 05, 2019 |
-
-%%DATAVIEW_PUBLISHER: end %%

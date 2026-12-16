@@ -22,17 +22,9 @@ Rocket Lab was selected by Airbus to provide space grade solar panels as part of
 
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                     | Published      |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[News/Airbus Awards Rocket Lab Contract to Power Next-Gen OneWeb Constellation for Eutelsat.md\|Airbus Awards Rocket Lab Contract to Power Next-Gen OneWeb Constellation for Eutelsat]] | March 12, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%

@@ -66,20 +66,12 @@ x1 [[KAIST#NEONSAT]]
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                       | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow]] | December 09, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ---
 

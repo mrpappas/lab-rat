@@ -24,36 +24,19 @@ tags:
 [Source](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Matthew Ocko]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File                                                                                      | Filing Type                                      | Date               |
-| ----------------------------------------------------------------------------------------- | ------------------------------------------------ | ------------------ |
-| [[Filings/2024/Form 4/11-18-24 Form 4 - Matthew Ocko.md\|11-18-24 Form 4 - Matthew Ocko]] | [[Filings/Filing Definitions.md#Form 4\|Form 4]] | November 18, 2024  |
-| [[Filings/2021/Form 3/9-07-21 Form 3 -Matthew Ocko.md\|9-07-21 Form 3 -Matthew Ocko]]     | [[Filings/Filing Definitions.md#Form 3\|Form 3]] | September 07, 2021 |
-
-%%DATAVIEW_PUBLISHER: end %%
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Matthew Ocko]])
 sort published desc
 ```
-%%
-
-| File | Title | Published |
-| ---- | ----- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Former Organizations
 

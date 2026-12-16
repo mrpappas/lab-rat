@@ -45,20 +45,12 @@ The mission was Rocket Lab’s sixth launch of its HASTE rocket since the launch
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                               | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Successfully Launches HASTE Mission for Defense Innovation Unit, Missile Defense Agency.md\|Rocket Lab Successfully Launches HASTE Mission for Defense Innovation Unit, Missile Defense Agency]] | November 18, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 SatNews Article - https://news.satnews.com/2025/11/18/rocket-labs-successful-launch-of-haste-mission-for-defense-innovation-unit-missile-defense-agency/
 https://www.newsleader.com./story/news/local/2025/11/14/rocket-lab-launch-today-virginia/87227940007/

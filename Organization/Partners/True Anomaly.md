@@ -45,17 +45,9 @@ deployed and tasked on short notice.
 Jackal’s maneuverability is enabled by an advanced propulsion suite developed with [[Agile Space Industries]].  Likely [[Agile Space Industries#LE144 Bipropellant Thruster|LE144]] dual-mode thrusters as the Jackal’s main engines, with [[Agile Space Industries#M4 Monopropellant Thruster|M4]] thrusters handling ACS, [[Agile Space Industries#Zero-Slosh Piston Tanks|Zero-Slosh Piston Tanks]], and possible either their MOAB or YOSEMITE propulsion systems. 
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(partner, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                 | Published      |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[News/Rocket Lab Selected by Space Systems Command to Build and Launch Spacecraft for Tactically Responsive Space (TacRS) Mission.md\|Rocket Lab Selected by Space Systems Command to Build and Launch Spacecraft for Tactically Responsive Space (TacRS) Mission]] | April 11, 2024 |
-
-%%DATAVIEW_PUBLISHER: end %%

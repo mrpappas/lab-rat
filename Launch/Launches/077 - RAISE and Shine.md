@@ -68,22 +68,12 @@ x1 [[JAXA#RAISE-4]]
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                         | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Mission Success Rocket Lab Deploys First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA).md\|Mission Success Rocket Lab Deploys First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA)]] | December 14, 2025 |
-| [[News/Rocket Lab Schedules First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA).md\|Rocket Lab Schedules First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA)]]                             | November 24, 2025 |
-| [[News/Rocket Lab Secures Multiple Launches with Japan Aerospace Exploration Agency (JAXA).md\|Rocket Lab Secures Multiple Launches with Japan Aerospace Exploration Agency (JAXA)]]                                         | October 10, 2025  |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ---
 

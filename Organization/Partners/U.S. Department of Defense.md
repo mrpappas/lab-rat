@@ -10,35 +10,17 @@ The U.S. Department of Defense (DoD) is the federal agency responsible for coord
 
 ## Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                  | Date             | Location                                               | Vehicle                                      | Orbit & Mass          | Outcome |
-| --------------------------------------------------------------------- | ---------------- | ------------------------------------------------------ | -------------------------------------------- | --------------------- | ------- |
-| [[Launch/Launches/055 - HASTE A La Vista.md\|055 - HASTE A La Vista]] | 2024-11-24 06:00 | [[Locations/Launch Complex 2.md#Launch Pad 0C\|LC2-0]] | [[Hardware/Launch Vehicles/HASTE.md\|HASTE]] | Suborbital \| unknown | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                       | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch.md\|Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch]]                                                                     | December 09, 2024 |
-| [[News/Rocket Lab Successfully Launches Two Missions in Less Than 24 Hours.md\|Rocket Lab Successfully Launches Two Missions in Less Than 24 Hours]]                                                                       | November 25, 2024 |
-| [[News/Rocket Lab Adds New HASTE Launch from Virginia for the Department of Defense’s Defense Innovation Unit.md\|Rocket Lab Adds New HASTE Launch from Virginia for the Department of Defense’s Defense Innovation Unit]] | November 08, 2023 |
-
-%%DATAVIEW_PUBLISHER: end %%

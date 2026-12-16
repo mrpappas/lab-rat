@@ -50,18 +50,9 @@ Rocket Lab **announced** it had entered into a definitive agreement to acquire t
 
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(partner, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                               | Title                                                                                                                              | Published       |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| [[News/Rocket Lab Closes Acquisition of Geost, Expanding Its National Security Capabilities with Launch, Spacecraft, and Now Payloads.md\|Rocket Lab Closes Acquisition of Geost, Expanding Its National Security Capabilities with Launch, Spacecraft, and Now Payloads]]         | Rocket Lab Closes Acquisition of Geost, Expanding Its National Security Capabilities with Launch, Spacecraft, and Now Payloads     | August 12, 2025 |
-| [[News/Rocket Lab Enters Payload Market with Agreement to Acquire Geost, Positioning Itself as Disruptive Prime to U.S. National Security.md\|Rocket Lab Enters Payload Market with Agreement to Acquire Geost, Positioning Itself as Disruptive Prime to U.S. National Security]] | Rocket Lab Enters Payload Market with Agreement to Acquire Geost, Positioning Itself as Disruptive Prime to U.S. National Security | May 27, 2025    |
-
-%%DATAVIEW_PUBLISHER: end%%

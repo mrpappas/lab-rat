@@ -78,22 +78,12 @@ After proving key CFM technologies on LOXSAT, [[Eta Space]] engineers will use t
 
 🔗 [Backup Link](https://www.youtube.com/watch?v=Xcm7Q797jPI&ab_channel=EtaSpace)
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[LOXSAT]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                             | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Completes Spacecraft for Cryogenic Fueling Mission with Eta Space and NASA.md\|Rocket Lab Completes Spacecraft for Cryogenic Fueling Mission with Eta Space and NASA]]                                         | October 22, 2025  |
-| [[News/Rocket Lab Announces Third Quarter 2021 Financial Results and Issues Guidance for the Fourth Quarter 2021.md\|Rocket Lab Announces Third Quarter 2021 Financial Results and Issues Guidance for the Fourth Quarter 2021]] | November 15, 2021 |
-
-%% DATAVIEW_PUBLISHER: end %%
 
 ## Media
 

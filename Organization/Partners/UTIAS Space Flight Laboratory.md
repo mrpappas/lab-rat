@@ -12,20 +12,12 @@ UTIAS Flight Lab, part of the University of Toronto Institute for Aerospace Stud
 ![[Space-Flight-Laboratory.webp|300]]
 ## Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                              | Date             | Location                                              | Vehicle                                            | Orbit & Mass               | Outcome |
-| ----------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | -------------------------- | ------- |
-| [[Launch/Launches/039 - Baby Come Back.md\|039 - Baby Come Back]] | 2023-07-18 01:27 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 1000 km \| 99.45° \| 86 kg | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ## Space Systems
@@ -88,20 +80,9 @@ Standardized 6U CubeSat platform.
 ### DAUNTLESS
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                       | Published     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [[News/Rocket Lab Deploys Satellites for NASA and Commercial Constellation Operators,  Successfully Recovers Booster.md\|Rocket Lab Deploys Satellites for NASA and Commercial Constellation Operators,  Successfully Recovers Booster]]                   | July 17, 2023 |
-| [[News/Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program.md\|Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program]] | July 17, 2023 |
-| [[News/Rocket Lab to Launch Multiple Satellites as Part of Upcoming Recovery Mission.md\|Rocket Lab to Launch Multiple Satellites as Part of Upcoming Recovery Mission]]                                                                                   | June 22, 2023 |
-| [[News/Space Flight Laboratory Selects Rocket Lab to Launch Telesat Broadband Satellite.md\|Space Flight Laboratory Selects Rocket Lab to Launch Telesat Broadband Satellite]]                                                                             | May 31, 2023  |
-
-%%DATAVIEW_PUBLISHER: end %%

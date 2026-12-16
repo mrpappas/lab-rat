@@ -56,20 +56,12 @@ x1 [[iQPS#QPS-SAR]]
 
 ## 📰 News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                     | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success.md\|Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success]] | December 21, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 https://spacenews.com/rocket-lab-wraps-up-record-launch-year/
 

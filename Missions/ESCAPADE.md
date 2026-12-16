@@ -44,28 +44,12 @@ New Glenn deployed two spacecraft on a modified interplanetary trajectory due to
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[ESCAPADE]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                   | Published          |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/So you’re in space and on the way to Mars, what next.md\|So you’re in space and on the way to Mars, what next]]                                                                                                                 | December 01, 2025  |
-| [[News/Rocket Lab-Built Twin Spacecraft Begin Mars Journey for NASA and UC Berkeley’s ESCAPADE Mission.md\|Rocket Lab-Built Twin Spacecraft Begin Mars Journey for NASA and UC Berkeley’s ESCAPADE Mission]]                           | November 13, 2025  |
-| [[News/Rocket Lab’s Two Mars-Bound Spacecraft Arrive in Florida Ahead of Launch.md\|Rocket Lab’s Two Mars-Bound Spacecraft Arrive in Florida Ahead of Launch]]                                                                         | September 22, 2025 |
-| [[News/Rocket Lab Ships Twin Satellites to Launch Site for NASA Mars Mission  Rocket Lab.md\|Rocket Lab Ships Twin Satellites to Launch Site for NASA Mars Mission  Rocket Lab]]                                                       | August 16, 2024    |
-| [[News/Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission.md\|Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission]]                                               | July 29, 2024      |
-| [[News/Rocket Lab Integrating Twin Spacecraft for Mission to Mars for NASA.md\|Rocket Lab Integrating Twin Spacecraft for Mission to Mars for NASA]]                                                                                   | October 18, 2023   |
-| [[News/Rocket Lab Spacecraft Confirmed for Mars as NASA Greenlights ESCAPADE Small Satellite Interplanetary Mission.md\|Rocket Lab Spacecraft Confirmed for Mars as NASA Greenlights ESCAPADE Small Satellite Interplanetary Mission]] | August 23, 2021    |
-| [[News/Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars.md\|Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars]]                                                                                             | June 15, 2021      |
-
-%% DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1996070388267450841)
 

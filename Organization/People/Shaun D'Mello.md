@@ -24,35 +24,20 @@ While at Rocket Lab, Shaun has lead the site selection, design, development and 
 [Source](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Shaun D'Mello]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File | Filing Type | Date |
-| ---- | ----------- | ---- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Shaun D'Mello]])
 sort published desc
 ```
-%%
-
-| File | Title | Published |
-| ---- | ----- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Other Organizations
 n/a

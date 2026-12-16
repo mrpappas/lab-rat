@@ -61,21 +61,12 @@ X1 [[BlackSky#BlackSky Gen-3]]
 🔗 Backup Link: https://www.youtube.com/watch?v=pv_Zw8UK3H0
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[060 - Fasten Your Space Belts]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                 | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Launches 60th Electron, First of Multiple New Missions for BlackSky.md\|Rocket Lab Successfully Launches 60th Electron, First of Multiple New Missions for BlackSky]] | February 18, 2025 |
-| [[News/Rocket Lab Schedules Launch for First of Multiple Missions for BlackSky.md\|Rocket Lab Schedules Launch for First of Multiple Missions for BlackSky]]                                         | February 10, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1891990705662459986)
 

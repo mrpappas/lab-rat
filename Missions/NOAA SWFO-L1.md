@@ -20,17 +20,9 @@ https://www.rocketlabusa.com/missions/upcoming-missions/noaa-swfo-l1/
 ![[Pasted image 20250112142552.jpg]]
 
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[NOAA SWFO-L1]])
 sort published desc
-
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%% DATAVIEW_PUBLISHER: end %%

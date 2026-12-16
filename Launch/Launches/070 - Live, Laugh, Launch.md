@@ -57,21 +57,12 @@ x4 [Helios-Wire](https://www.newspace.im/constellations/helios-wire) satellites 
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                         | Published       |
-| ---------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| [[News/Rocket Lab Successfully Launches 70th Electron Mission.md\|Rocket Lab Successfully Launches 70th Electron Mission]]   | August 24, 2025 |
-| [[News/Rocket Lab Sets Launch Window for 70th Electron Mission.md\|Rocket Lab Sets Launch Window for 70th Electron Mission]] | August 18, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1959400252261425526)
 

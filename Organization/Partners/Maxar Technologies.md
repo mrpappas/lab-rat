@@ -11,17 +11,9 @@ Maxar Technologies Inc. is an American space technology company headquartered in
 ![[Pasted image 20251211022302.png|300]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                       | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Delivers Final Solar Panels for NASA Gateway’s Power and Propulsion Element.md\|Rocket Lab Delivers Final Solar Panels for NASA Gateway’s Power and Propulsion Element]] | November 03, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

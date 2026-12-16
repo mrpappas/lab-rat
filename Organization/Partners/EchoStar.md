@@ -16,21 +16,12 @@ Originally establishing the Dish Network brand name in 1996, EchoStar later acqu
 
 ## **Launches**
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                            | Date             | Location                                              | Vehicle                                            | Orbit & Mass             | Outcome |
-| ------------------------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | ------------------------ | ------- |
-| [[Launch/Launches/070 - Live, Laugh, Launch.md\|070 - Live, Laugh, Launch]]     | 2025-08-23 22:30 | [[Locations/Launch Complex 1.md\|Launch Complex 1]]   | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 650 km \| 96° \| Unknown | ✅       |
-| [[Launch/Launches/068 - Symphony In The Stars.md\|068 - Symphony In The Stars]] | 2025-06-28 06:45 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC-1B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 650 km \| 96° \| 74 kg   | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Space Systems
 
@@ -108,20 +99,10 @@ https://echostarsatelliteservices.com/satellites
 
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                         | Published       |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| [[News/Rocket Lab Successfully Launches 70th Electron Mission.md\|Rocket Lab Successfully Launches 70th Electron Mission]]                                                                                                                   | August 24, 2025 |
-| [[News/Rocket Lab Completes Record Launch Turnaround From Launch Complex 1, Successfully Deploys 68th Electron Mission.md\|Rocket Lab Completes Record Launch Turnaround From Launch Complex 1, Successfully Deploys 68th Electron Mission]] | June 28, 2025   |
-| [[News/Rocket Lab Adds Two New Missions to 2025 Electron Launch Manifest, Schedules First Launch in Four Days’ Time.md\|Rocket Lab Adds Two New Missions to 2025 Electron Launch Manifest, Schedules First Launch in Four Days’ Time]]       | June 16, 2025   |
-
-%%DATAVIEW_PUBLISHER: end %%
 

@@ -61,21 +61,12 @@ x5 [[Kinéis#Kinéis IoT]]
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[062 - High Five]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                         | Published      |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
-| [[News/Successful Rocket Lab Launch Completes Deployment of Full Kinéis Constellation in Less Than a Year.md\|Successful Rocket Lab Launch Completes Deployment of Full Kinéis Constellation in Less Than a Year]]                                           | March 18, 2025 |
-| [[News/Rocket Lab Schedules Two Launches Three Days Apart, Upcoming Mission to Deploy Final Satellites in Kinéis Constellation.md\|Rocket Lab Schedules Two Launches Three Days Apart, Upcoming Mission to Deploy Final Satellites in Kinéis Constellation]] | March 10, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1901808845485457494)
 

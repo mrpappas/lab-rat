@@ -12,21 +12,9 @@ The Space Sciences Laboratory (SSL) at UC Berkeley is a multidisciplinary resear
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                     | Published        |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
-| [[News/Rocket Lab Ships Twin Satellites to Launch Site for NASA Mars Mission  Rocket Lab.md\|Rocket Lab Ships Twin Satellites to Launch Site for NASA Mars Mission  Rocket Lab]]         | August 16, 2024  |
-| [[News/Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission.md\|Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission]] | July 29, 2024    |
-| [[News/Rocket Lab Integrating Twin Spacecraft for Mission to Mars for NASA.md\|Rocket Lab Integrating Twin Spacecraft for Mission to Mars for NASA]]                                     | October 18, 2023 |
-| [[News/Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars.md\|Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars]]                                               | June 15, 2021    |
-
-%% DATAVIEW_PUBLISHER: end %%

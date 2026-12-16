@@ -18,20 +18,12 @@ Aerospace's core purpose is to deliver objective technical analysis, systems eng
 
 ## Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                              | Date             | Location                                               | Vehicle                                            | Orbit & Mass             | Outcome |
-| --------------------------------------------------------------------------------- | ---------------- | ------------------------------------------------------ | -------------------------------------------------- | ------------------------ | ------- |
-| [[Launch/Launches/078 - Don't Be Such A Square.md\|078 - Don't Be Such A Square]] | 2025-12-18 05:00 | [[Locations/Launch Complex 2.md#Launch Pad 0C\|LC2-0]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 550 km \| 45° \| Unknown | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Space Systems
 ### DiskSat
@@ -77,19 +69,9 @@ White Papers:
 🔗 Backup Link: https://www.youtube.com/watch?v=wz4urbxb8fQ
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                 | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Executes Successful Launch of STP-S30 Mission for the Department of War.md\|Rocket Lab Executes Successful Launch of STP-S30 Mission for the Department of War]]                                                   | December 18, 2025 |
-| [[News/Rocket Lab Schedules Launch for U.S. Space Force’s STP-S30 Mission, Brings Launch Forward By Several Months.md\|Rocket Lab Schedules Launch for U.S. Space Force’s STP-S30 Mission, Brings Launch Forward By Several Months]] | December 16, 2025 |
-| [[News/U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30.md\|U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30]]                                                 | April 08, 2024    |
-
-%%DATAVIEW_PUBLISHER: end %%

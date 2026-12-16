@@ -52,17 +52,10 @@ x1 <!-- Payload -->
 🔗 Backup Link: 
 ## 📰 News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 

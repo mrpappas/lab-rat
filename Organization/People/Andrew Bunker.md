@@ -21,35 +21,20 @@ As Vice President of Government Operations and Business Strategy, Andrew Bunker 
 [Source](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Andrew Bunker]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File | Filing Type | Date |
-| ---- | ----------- | ---- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Andrew Bunker]])
 sort published desc
 ```
-%%
-
-| File | Title | Published |
-| ---- | ----- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Former Organizations
 

@@ -67,12 +67,9 @@ tags: [MACH-TB, Hypersonics, HASTE, Talon-A]
 
 ## News
 
-| File                                                                                                                                                                                                 | Published          |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos.md\|Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos]]                                                   | April 23, 2025     |
-| [[News/Rocket Lab Selected by Kratos to Deliver Hypersonic Test Launches for DoD with HASTE Rocket.md\|Rocket Lab Selected by Kratos to Deliver Hypersonic Test Launches for DoD with HASTE Rocket]] | January 07, 2025   |
-| [[News/Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch.md\|Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch]]                                               | December 09, 2024  |
-| [[News/Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions.md\|Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions]]                                                         | September 12, 2023 |
-| [[News/Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights.md\|Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights]]             | April 17, 2023     |
-
-%% DATAVIEW_PUBLISHER: end %%
+```dataview
+table published as "Published"
+from "News"
+where contains(contract, [[]])
+sort published desc
+```

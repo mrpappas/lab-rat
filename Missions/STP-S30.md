@@ -39,19 +39,10 @@ x4 [[Organization/Partners/The Aerospace Corporation#DiskSat|DiskSat]] Satellite
 
 [🔗 SSC Press Release](https://www.ssc.spaceforce.mil/LinkClick.aspx?fileticket=51Pgc9-d-DY%3D)
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                 | Published      |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
-| [[News/U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30.md\|U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30]] | April 08, 2024 |
-
-%% DATAVIEW_PUBLISHER: end %%
 

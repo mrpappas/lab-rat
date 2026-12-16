@@ -13,20 +13,12 @@ JAXA is the Japan Aerospace Exploration Agency, Japan's national space agency re
 
 JAXA Launches w/ Rocket Lab
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                | Date             | Location                                              | Vehicle                                            | Orbit & Mass               | Outcome |
-| ------------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | -------------------------- | ------- |
-| [[Launch/Launches/077 - RAISE and Shine.md\|077 - RAISE and Shine]] | 2025-12-14 03:09 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 540 km \| 97.5° \| ~110 kg | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Space Systems
 
@@ -90,19 +82,9 @@ This mission is a critical part of JAXA's [Innovative Satellite Technology Demon
 ![[Pasted image 20251125013402.png]]
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                         | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Mission Success Rocket Lab Deploys First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA).md\|Mission Success Rocket Lab Deploys First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA)]] | December 14, 2025 |
-| [[News/Rocket Lab Schedules First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA).md\|Rocket Lab Schedules First Dedicated Launch for Japan Aerospace Exploration Agency (JAXA)]]                             | November 24, 2025 |
-| [[News/Rocket Lab Secures Multiple Launches with Japan Aerospace Exploration Agency (JAXA).md\|Rocket Lab Secures Multiple Launches with Japan Aerospace Exploration Agency (JAXA)]]                                         | October 10, 2025  |
-
-%%DATAVIEW_PUBLISHER: end %%

@@ -32,7 +32,8 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 
 - The home page and the Launches, Interviews and News lists build themselves from each page's properties.
 - Every other table (SEC Filings, Insider Sales, Partners, People, Launches By Year/Quarter, the News table on each launch page and so on) is a Dataview query that the website runs itself on every build (`.site/scripts/dataview.ts`). Nobody needs to refresh tables for the website. The totals on Launches By Year are counted from its tables too.
-- In the vault, those queries still sit inside Dataview Publisher markers with a saved table below. The website ignores the saved table, so don't edit it by hand. A new table can be an ordinary `dataview` code block instead. Planned next: convert all the old blocks to ordinary ones, when no other pull request is open.
+- In the vault, each table is an ordinary `dataview` code block, which Obsidian shows as a live table. Write new tables the same way, and never paste in a finished copy of the results. The old Dataview Publisher markers (`%% DATAVIEW_PUBLISHER ... %%`) are no longer used.
+- `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
 - After a build, look for "could not build a table" warnings. They name the page and the problem.
 - If you rename or delete a page that was on the old Obsidian Publish site, add it to `MOVED` in `.site/scripts/prepare.ts` so old links keep working.
 

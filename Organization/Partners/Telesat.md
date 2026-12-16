@@ -11,17 +11,9 @@ Telesat, formerly known as Telesat Canada, is a pioneering Canadian satellite co
 ![[Pasted image 20251211020057.png|300]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                           | Published    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [[News/Space Flight Laboratory Selects Rocket Lab to Launch Telesat Broadband Satellite.md\|Space Flight Laboratory Selects Rocket Lab to Launch Telesat Broadband Satellite]] | May 31, 2023 |
-
-%%DATAVIEW_PUBLISHER: end %%

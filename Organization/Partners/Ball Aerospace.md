@@ -13,17 +13,9 @@ Until 2024, the firm was a wholly owned subsidiary of Ball Corporation, with pri
 ![[Pasted image 20251211030916.png|300]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                       | Published     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [[News/Rocket Lab selected by Ball Aerospace to Power NASA’s GLIDE Spacecraft.md\|Rocket Lab selected by Ball Aerospace to Power NASA’s GLIDE Spacecraft]] | June 09, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

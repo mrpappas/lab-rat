@@ -25,21 +25,12 @@ Rocket Lab was selected as a subcontractor to provide [[MAX Flight Software]], [
 </div>
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[Firefly Aerospace]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                         | Published        |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------- |
-| [[News/Rocket Lab Space Software Supports Lunar Landing for Firefly’s Blue Ghost 1 Mission.md\|Rocket Lab Space Software Supports Lunar Landing for Firefly’s Blue Ghost 1 Mission]]                                         | March 03, 2025   |
-| [[News/Firefly’s Blue Ghost Spacecraft Begins Journey to Moon, Supported by Rocket Lab Software and Components.md\|Firefly’s Blue Ghost Spacecraft Begins Journey to Moon, Supported by Rocket Lab Software and Components]] | January 23, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 💰 Investors
 

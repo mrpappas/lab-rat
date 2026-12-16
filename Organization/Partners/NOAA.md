@@ -12,18 +12,9 @@ The National Oceanic and Atmospheric Administration (NOAA) is a U.S. government 
 ![[NOAA_logo_mobile.svg|300]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                             | Published          |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab to Launch 31st Mission, Deploying Environmental Monitoring Satellite for General Atomics.md\|Rocket Lab to Launch 31st Mission, Deploying Environmental Monitoring Satellite for General Atomics]]                                             | October 04, 2022   |
-| [[News/Rocket Lab to Launch NOAA-Supported Argos-4 Spacecraft for General Atomics to Support Environmental Monitoring from Space.md\|Rocket Lab to Launch NOAA-Supported Argos-4 Spacecraft for General Atomics to Support Environmental Monitoring from Space]] | September 19, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

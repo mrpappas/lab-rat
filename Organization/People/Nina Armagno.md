@@ -22,43 +22,20 @@ tags:
 [Source](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Nina Armagno]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File                                                                                                                               | Filing Type                                          | Date               |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------- | ------------------ |
-| [[Filings/2025/Form 4/02-06-25 Form 4 - Nina Armagno.md\|02-06-25 Form 4 - Nina Armagno]]                                          | [[Filings/Filing Definitions.md#Form 4\|Form 4]]     | February 06, 2025  |
-| [[Filings/2024/Form 144/12-11-24 Form 144- Nina Armagno.md\|12-11-24 Form 144- Nina Armagno]]                                      | [[Filings/Filing Definitions.md#Form 144\|Form 144]] | December 11, 2024  |
-| [[Filings/2024/Form 4/9-23-24 Form 4 - Nina Armagno.md\|9-23-24 Form 4 - Nina Armagno]]                                            | [[Filings/Filing Definitions.md#Form 4\|Form 4]]     | September 23, 2024 |
-| [[Filings/2024/Form 4/6-14-24 Form 4 - Nina Armagno.md\|6-14-24 Form 4 - Nina Armagno]]                                            | [[Filings/Filing Definitions.md#Form 4\|Form 4]]     | June 14, 2024      |
-| [[Filings/2023/8-K/11-01-23 8-K - Addition of Nina Armagno to the Board.md\|11-01-23 8-K - Addition of Nina Armagno to the Board]] | [[Filings/Filing Definitions.md#8-K\|8-K]]           | November 01, 2023  |
-| [[Filings/2023/Form 3/11-02-23 Form 3 - Nina Armagno.md\|11-02-23 Form 3 - Nina Armagno]]                                          | [[Filings/Filing Definitions.md#Form 3\|Form 3]]     | November 01, 2023  |
-| [[Filings/2023/Form 4/11-02-23 Form 4 - Nina Armagno.md\|11-02-23 Form 4 - Nina Armagno]]                                          | [[Filings/Filing Definitions.md#Form 4\|Form 4]]     | November 01, 2023  |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Nina Armagno]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                         | Title                                                            | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Welcomes Lt. Gen. Nina Armagno to Board of Directors.md\|Rocket Lab Welcomes Lt. Gen. Nina Armagno to Board of Directors]] | Rocket Lab Welcomes Lt. Gen. Nina Armagno to Board of Directors  | November 01, 2023 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Other Organizations
 

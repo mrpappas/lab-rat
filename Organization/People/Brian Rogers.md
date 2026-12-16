@@ -24,20 +24,12 @@ Mr. Rogers holds a Bachelor of Science in Mechanical Engineering from the Unive
 
 
 ## 🎙️ Interviews
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table date as "Date", source as "Source"
 from "Interviews"
 where contains(insider, [[]])
 sort date desc
 ```
-%%
-
-| File                                                                                                                               | Date              | Source  |
-| ---------------------------------------------------------------------------------------------------------------------------------- | ----------------- | ------- |
-| [[Interviews/Reuters - Launch Velocity Scale Up Without Slowing Down.md\|Reuters - Launch Velocity Scale Up Without Slowing Down]] | December 10, 2025 | Reuters |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Former Organizations
 
