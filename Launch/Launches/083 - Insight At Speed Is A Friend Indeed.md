@@ -18,7 +18,9 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 
 >[!success] Mission Success
 
-“Insight At Speed Is A Friend Indeed” was a dedicated Electron mission to deploy a single commercial satellite to a 470 km low Earth orbit. The satellite was deployed from a Rocket Lab Motorized Lightband, a separation system for satellites with 100% mission success that showcases the streamlined service Rocket Lab delivers customers from across its vertically-integrated launch and space systems products.  
+“Insight At Speed Is A Friend Indeed” was a dedicated Electron mission to deploy a single commercial satellite to a 470 km low Earth orbit. The satellite was deployed from a Rocket Lab Motorized Lightband, a separation system for satellites with 100% mission success that showcases the streamlined service Rocket Lab delivers customers from across its vertically-integrated launch and space systems products.
+
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332394294/)
 
 | **Mission Name** | Insight At Speed Is A Friend Indeed                  |
 | ---------------- | ---------------------------------------------------- |

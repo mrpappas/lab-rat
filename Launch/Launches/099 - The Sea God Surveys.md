@@ -24,6 +24,8 @@ It was Rocket Lab's tenth launch for iQPS, and all ten succeeded. The orbit was 
 
 The mission was Rocket Lab's 20th launch of 2026 and 99th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720336450946/)
+
 | **Mission Name** | The Sea God Surveys                                                   |
 | ---------------- | --------------------------------------------------------------------- |
 | **Launch Date**  | 2026-11-02 16:41 UTC                                                  |

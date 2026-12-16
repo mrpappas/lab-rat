@@ -24,6 +24,8 @@ The three satellites fly in formation. Comparing the signal each one picks up sh
 
 It was the third Electron launch for HawkEye 360, after [[033 - Virginia is for Launch Lovers]] and [[067 - Get The Hawk Outta Here]]. The mission was Rocket Lab's 19th launch of 2026 and 98th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720336312879/)
+
 | **Mission Name** | We're Not Hawking Around                                 |
 | ---------------- | -------------------------------------------------------- |
 | **Launch Date**  | 2026-10-23 07:11 UTC                                     |

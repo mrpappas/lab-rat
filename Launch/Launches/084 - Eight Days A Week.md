@@ -25,6 +25,8 @@ The mission was the eighth Synspective launch on Electron to build out the compa
 
 Rocket Lab has been the sole launch provider for Synspective's constellation since 2020, with another 19 missions booked to deliver the rest of their constellation to orbit before 2030.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332624200/)
+
 | **Mission Name** | Eight Days A Week                                              |
 | ---------------- | -------------------------------------------------------------- |
 | **Launch Date**  | 2026-03-20 18:10 UTC                                           |

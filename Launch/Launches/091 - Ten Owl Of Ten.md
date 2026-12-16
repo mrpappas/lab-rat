@@ -24,6 +24,8 @@ It was Rocket Lab's tenth launch for Synspective, and all ten succeeded. Electro
 
 The mission was Rocket Lab's 12th launch of 2026 and 91st launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720334425049/)
+
 | **Mission Name** | Ten Owl Of Ten                                           |
 | ---------------- | -------------------------------------------------------- |
 | **Launch Date**  | 2026-06-26 17:43 UTC                                     |

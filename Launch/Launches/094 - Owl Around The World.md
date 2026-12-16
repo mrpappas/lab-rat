@@ -24,6 +24,8 @@ It was Rocket Lab's 11th launch for Synspective, and all 11 succeeded. Electron 
 
 The mission was Rocket Lab's 15th launch of 2026 and 94th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720335419731/)
+
 | **Mission Name** | Owl Around The World                                              |
 | ---------------- | ----------------------------------------------------------------- |
 | **Launch Date**  | 2026-09-02 12:01 UTC                                              |

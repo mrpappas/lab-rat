@@ -24,6 +24,8 @@ It was Rocket Lab's ninth launch for Synspective, whose synthetic aperture radar
 
 Rocket Lab has launched every StriX satellite so far, and had another 18 Synspective missions booked after this one. This was its 88th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720333790241/)
+
 | **Mission Name** | Viva La StriX                                                |
 | ---------------- | ------------------------------------------------------------ |
 | **Launch Date**  | 2026-05-22 09:33 UTC                                         |
