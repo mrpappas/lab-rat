@@ -60,13 +60,13 @@ BlackSky's latest generation Earth Observation satellite featuring 35 cm resolut
 | Spatial resolution (at nadir), cm      | 35 cm                                                                     |
 | Radiometric resolution, bit/pixel      | 12 bit                                                                    |
 | Placement in orbit                     | March 2025                                                                |
-| Masа                                   | 56 kg                                                                     |
-| Orbit type                             | solar-synchronous                                                         |
+| Mass                                   | 138 kg fueled, 134 kg empty ([source](https://forum.nasaspaceflight.com/index.php?topic=62279.0)) |
+| Orbit type                             | Mid-inclination (can also fly sun-synchronous)                            |
 | Orbital altitude                       | 470                                                                       |
 | Orbital inclination                    | 59 °                                                                      |
 | Spectral range, panchromatic, in nm    | 450–700                                                                   |
 | Spectral resolution, multispectral, nm | Blue: 440 - 540 nm; Green: 450-650nm; Red: 570-700 nm; SWIR: 910-1700 nm. |
-| Geolocation accuracy, m                | <10m CE90                                                                 |
+| Geolocation accuracy, m                | <10 m CE90 in the US and Australia, <20 m elsewhere                       |
 | Nadir scene image surface              | 18 km²                                                                    |
 
 

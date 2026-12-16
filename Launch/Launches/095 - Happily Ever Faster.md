@@ -20,9 +20,12 @@ mission_link: https://rocketlabcorp.com/missions/launches/happily-ever-faster/
 
 "Happily Ever Faster" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
-Rocket Lab officially listed the customer as confidential, but [outside observers](https://tech.yahoo.com/science/articles/rocket-lab-launches-mystery-satellite-190000439.html) identified it as BlackSky.
+>[!info] Customer confirmed by BlackSky
+Rocket Lab listed the customer as confidential. BlackSky [announced three days later](https://spacenews.com/blacksky-shares-first-light-imagery-from-fifth-gen3-satellite/) that its fifth Gen-3 satellite had taken its first image less than 20 hours after launching on Electron.
 
 The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
+
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720335599342/)
 
 | **Mission Name** | Happily Ever Faster                                              |
 | ---------------- | ---------------------------------------------------------------- |

@@ -24,6 +24,8 @@ All 13 StriX satellites have been launched by Electron without a failure. Synspe
 
 The mission was Rocket Lab's 18th launch of 2026 and 97th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720335828078/)
+
 | **Mission Name** | Owlright, Owlright, Owlright                                            |
 | ---------------- | ----------------------------------------------------------------------- |
 | **Launch Date**  | 2026-09-26 00:39 UTC                                                    |

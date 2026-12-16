@@ -24,6 +24,8 @@ It was Rocket Lab's ninth launch for iQPS, and all nine succeeded. iQPS had anot
 
 The mission was Rocket Lab's 14th launch of 2026 and 93rd launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720335212406/)
+
 | **Mission Name** | The Lightning God Defends                                              |
 | ---------------- | ---------------------------------------------------------------------- |
 | **Launch Date**  | 2026-08-20 13:04 UTC                                                   |

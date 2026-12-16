@@ -24,6 +24,8 @@ The rocket carried the QPS-SAR-19 radar satellite for [[iQPS]], a Japanese Earth
 
 It was Rocket Lab's 11th launch for iQPS, and all 11 succeeded. iQPS had another seven Electron launches booked after this one. The mission was Rocket Lab's 21st launch of 2026.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720336710031/)
+
 | **Mission Name** | The Mountain God Rises                                                   |
 | ---------------- | ------------------------------------------------------------------------ |
 | **Launch Date**  | 2026-11-14 05:30 UTC                                                     |

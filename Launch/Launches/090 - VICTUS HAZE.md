@@ -26,6 +26,8 @@ Pioneer then tracked down, approached and photographed another satellite in unde
 
 The mission was run by Space Systems Command's Space Safari office with the Defense Innovation Unit. Rocket Lab supplied the rocket, the spacecraft and the operations team, which it says is a first for a single company in this program.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720334334467/)
+
 | **Mission Name** | VICTUS HAZE                                              |
 | ---------------- | -------------------------------------------------------- |
 | **Launch Date**  | 2026-06-19 10:19 UTC                                     |

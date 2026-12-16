@@ -24,6 +24,8 @@ Rocket Lab has launched every StriX satellite so far. Synspective had another 15
 
 The mission was Rocket Lab's 17th launch of 2026 and 96th launch overall.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720335684430/)
+
 | **Mission Name** | Owl By The Dozen                                              |
 | ---------------- | ------------------------------------------------------------- |
 | **Launch Date**  | 2026-09-19 03:22 UTC                                          |

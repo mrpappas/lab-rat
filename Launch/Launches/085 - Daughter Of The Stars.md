@@ -24,6 +24,7 @@ Rocket Lab launched two 'Celeste' IOD spacecraft for ESA, provided by European s
 
 The spacecraft were deployed to a 510km low Earth orbit as part of a mission to test a new approach of providing location, direction, and timing services from satellites in low orbit – otherwise called LEO-PNT (Low Earth Orbit Positioning, Navigation, and Timing). ESA’s Celeste demonstration mission will assess how a low Earth orbit fleet of satellites can work in combination with the Galileo and EGNOS constellations in higher orbits that provide Europe’s own global navigation system.
 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332709131/)
 
 | **Mission Name** | Daughter Of The Stars                                              |
 | ---------------- | ------------------------------------------------------------------ |
