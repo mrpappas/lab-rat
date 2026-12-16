@@ -6,3 +6,4 @@ redirects.txt
 .quartz*
 quartz/.quartz-cache
 tsconfig.tsbuildinfo
+.wrangler
