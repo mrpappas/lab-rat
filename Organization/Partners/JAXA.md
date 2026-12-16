@@ -25,9 +25,9 @@ sort launch_date desc
 ### RAISE-4
 
 #### Summary
-RAISE-4 (Rapid Innovative payload demonstration Satellite-4) is a dedicated technology demonstration satellite developed by the Japan Aerospace Exploration Agency (JAXA). It is the primary payload for the Rocket Lab Electron mission, [[077 - RAISE and Shine]], scheduled to launch from [[Launch Complex 1]] in Mahia, New Zealand.
+RAISE-4 (Rapid Innovative payload demonstration Satellite-4) is a dedicated technology demonstration satellite developed by the Japan Aerospace Exploration Agency (JAXA). It is the primary payload for the Rocket Lab Electron mission, [[077 - RAISE and Shine]], which launched from [[Launch Complex 1]] in Mahia, New Zealand.
 
-This mission is a critical part of JAXA's [Innovative Satellite Technology Demonstration Program](https://www.kenkai.jaxa.jp/eng/research/innovative/innovative.html), which provides on-orbit demonstration opportunities for private companies, universities, and research institutions to test new space components and subsystems. RAISE-4 carries eight distinct technology themes, six of which are re-flights of payloads originally onboard [RAISE-3](https://space.skyrocket.de/doc_sdat/raise-3.htm) (which was lost in an Epsilon launch failure in 2022). The mission marks the first of two dedicated [[Electron]] launches contracted directly by JAXA, with the second scheduled for Q1 2026.
+This mission is a critical part of JAXA's [Innovative Satellite Technology Demonstration Program](https://www.kenkai.jaxa.jp/eng/research/innovative/innovative.html), which provides on-orbit demonstration opportunities for private companies, universities, and research institutions to test new space components and subsystems. RAISE-4 carries eight distinct technology themes, six of which are re-flights of payloads originally onboard [RAISE-3](https://space.skyrocket.de/doc_sdat/raise-3.htm) (which was lost in an Epsilon launch failure in 2022). The mission marks the first of two dedicated [[Electron]] launches contracted directly by JAXA, with the second, [[087 - Kakushin Rising]], following in April 2026.
 
 📰 Press Release: https://www.kenkai.jaxa.jp/kakushin/kakushin04.html
 #### Specifications
@@ -80,6 +80,24 @@ This mission is a critical part of JAXA's [Innovative Satellite Technology Demon
 **Produced By:** [Mitsubishi Heavy Industries](https://www.mhi.com/)
 **Description**: On-orbit demonstration of onboard AI object detection and improved detection accuracy using next-generation space MPU
 ![[Pasted image 20251125013402.png]]
+### Innovative Satellite Technology Demonstration-4 CubeSats
+
+#### Summary
+Eight CubeSats launched on [[087 - Kakushin Rising]] on April 23, 2026. They are the small satellite half of JAXA's fourth Innovative Satellite Technology Demonstration, alongside [[JAXA#RAISE-4|RAISE-4]], which launched on [[077 - RAISE and Shine]].
+
+🔗 [JAXA mission page (Japanese)](https://www.kenkai.jaxa.jp/kakushin/kakushin04.html)
+
+| Satellite         | Built by                                  | Size  | Mass   | Purpose                                                                        |
+| ----------------- | ----------------------------------------- | ----- | ------ | ------------------------------------------------------------------------------ |
+| MAGNARO-II        | Nagoya University                         | 3U    | 4.2 kg | Splits into two linked satellites to test flying in formation                  |
+| KOSEN-2R          | Yonago National College of Technology     | 2U    | 2.6 kg | Collects data from seafloor sensors and tests precise pointing                 |
+| WASEDA-SAT-ZERO-II | Waseda University                        | 1U    | 1.0 kg | Tests a 3D-printed, one-piece body with no screws                              |
+| FSI-SAT2          | Future Science Institute                  | 1U    | 1.3 kg | Tests a low-cost multispectral camera that processes its images on board       |
+| OrigamiSat-2      | Institute of Science Tokyo                | 3U    | 4.4 kg | Tests an origami-folded antenna that opens to about 25 times its packed area   |
+| Mono-Nikko        | Dainikko Engineering                      | 3U    | 3.8 kg | Tests a power unit that spots battery problems early                           |
+| ARICA-2           | Aoyama Gakuin University                  | 2U    | 2.3 kg | Tests fast alerts for sudden events in space using commercial satellite links  |
+| PRELUDE           | Nihon University                          | 6U    | 9.8 kg | Looks for changes in the upper atmosphere that may come before earthquakes     |
+
 ## News
 
 ```dataview

@@ -40,7 +40,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Launches 086-102 and their news releases. 086 is an unfinished placeholder called "HASTE 8".
+2. Launches 086-102 and their news releases. Done: 086-090. Next: 091-095.
 3. Earnings: 2025 Q4, then 2026 Q1, Q2 and Q3.
 4. SEC filings since May 23, 2025 (the last ones saved), then insider sales.
 5. People and partners.
