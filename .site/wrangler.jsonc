@@ -1,0 +1,10 @@
+{
+  // Tells Cloudflare to publish the finished site in ./public
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "rklb-wiki",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "404-page"
+  }
+}

@@ -9,13 +9,15 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `quartz.config.yaml` holds the site settings.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
-## Cloudflare Pages settings
+## Cloudflare settings (Workers)
 
 | Setting | Value |
 | --- | --- |
-| Root directory | `.site` |
 | Build command | `npm run site` |
-| Build output directory | `public` |
+| Deploy command | `npx wrangler deploy` |
+| Path | `.site` |
+
+`wrangler.jsonc` tells Cloudflare which folder to publish. Its `name` must match the project name in Cloudflare.
 
 ## Build it on your own computer
 
