@@ -51,6 +51,8 @@ Rocket Lab has not said what was on board. Next Spaceflight lists it as a [[MACH
 
 No official launch video.
 
+<!-- Paste a third-party video here: ![](LINK) -->
+
 ## News
 
 ```dataview

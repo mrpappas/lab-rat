@@ -2,7 +2,7 @@
 
 ## 2026
 
-**Total Launches**: 16
+**Total Launches**: 21
 **Success Rate**: 100%
 
 ```dataview
