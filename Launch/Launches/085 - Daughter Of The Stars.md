@@ -3,7 +3,7 @@ tags:
  - launch
  - electron
 mission_name: Daughter of the Stars
-launch_date: 2026-03-28
+launch_date: 2026-03-28 09:14
 outcome: "✅"
 customer: "[[ESA]]"
 location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
@@ -27,7 +27,7 @@ The spacecraft were deployed to a 510km low Earth orbit as part of a mission to 
 
 | **Mission Name** | Daughter Of The Stars                                              |
 | ---------------- | ------------------------------------------------------------------ |
-| **Launch Date**  | 2026-03-28 22:14 NZT                                               |
+| **Launch Date**  | 2026-03-28 09:14 UTC                                               |
 | **Outcome**      | ✅ Success                                                          |
 | **Customer**     | [[ESA]]                                                            |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                  |

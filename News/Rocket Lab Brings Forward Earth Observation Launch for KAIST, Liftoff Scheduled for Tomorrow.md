@@ -4,7 +4,7 @@ source: https://rocketlabcorp.com/updates/rocket-lab-brings-forward-earth-observ
 author: "[[Rocket Lab]]"
 published: 2025-12-09
 customer: "[[KAIST]]"
-mission: "[[Test]]"
+mission: "[[081 - Bridging The Swarm]]"
 tags:
   - launch
   - electron

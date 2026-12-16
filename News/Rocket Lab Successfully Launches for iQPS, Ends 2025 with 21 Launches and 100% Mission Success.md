@@ -1,5 +1,5 @@
 ---
-title: "Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Succes"
+title: "Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success"
 source: "https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-for-iqps-ends-2025-with-21-launches-and-100-mission-succes/"
 author: "[[Rocket Lab]]"
 published: 2025-12-21

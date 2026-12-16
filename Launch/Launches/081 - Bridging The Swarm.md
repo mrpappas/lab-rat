@@ -77,7 +77,7 @@ sort published desc
 
 | File                                                                                                                                                                                                       | Published         |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1]] | December 09, 2025 |
+| [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow]] | December 09, 2025 |
 
 %%DATAVIEW_PUBLISHER: end %%
 

@@ -3,7 +3,7 @@ tags:
  - launch
  - HASTE
 mission_name: That's Not a Knife
-launch_date: 2026-02-27 19:00
+launch_date: 2026-02-28 00:00
 outcome: "✅"
 customer: "[[Hypersonix]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC-2]]"
@@ -30,7 +30,7 @@ This HASTE launch reflects Rocket Lab’s investment in restoring the nation’s
 
 | **Mission Name** | That's Not A Knife                                             |
 | ---------------- | -------------------------------------------------------------- |
-| **Launch Date**  | 2026-02-27 19:00                                               |
+| **Launch Date**  | 2026-02-28 00:00 UTC                                           |
 | **Outcome**      | ✅                                                              |
 | **Customer**     | [[Hypersonix]]                                                 |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                             |
