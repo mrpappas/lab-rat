@@ -63,21 +63,12 @@ Cluster 12 - "a trio of microsats called Cluster 12 to collect and geolocate rad
 🔗 Backup Link: https://www.youtube.com/watch?v=sincLVbpw4w
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                         | Published     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [[News/Rocket Lab Successfully Launches 67th Electron Mission, Schedules Next Launch in Less Than 48 Hours.md\|Rocket Lab Successfully Launches 67th Electron Mission, Schedules Next Launch in Less Than 48 Hours]]         | June 26, 2025 |
-| [[News/Rocket Lab Executes Responsive Reschedule of Electron Manifest to Launch Next Mission in Two Days’ Time.md\|Rocket Lab Executes Responsive Reschedule of Electron Manifest to Launch Next Mission in Two Days’ Time]] | June 24, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1938632366236594342)
 

@@ -34,18 +34,9 @@ tags:
 - Supports national security launch readiness via standardized architecture  
 
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                             | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Granted Air Force Research Lab Award to Showcase Digital Engineering with New Archimedes Rocket Engine.md\|Rocket Lab Granted Air Force Research Lab Award to Showcase Digital Engineering with New Archimedes Rocket Engine]] | November 12, 2024 |
-
-%% DATAVIEW_PUBLISHER: end %%

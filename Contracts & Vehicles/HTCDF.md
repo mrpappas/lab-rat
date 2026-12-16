@@ -44,18 +44,9 @@ HTCDF’s vendor pool consists of **90 suppliers**, ranging from primes such as 
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                               | Published      |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[News/Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE.md\|Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE]] | April 14, 2025 |
-
-%% DATAVIEW_PUBLISHER: end %%

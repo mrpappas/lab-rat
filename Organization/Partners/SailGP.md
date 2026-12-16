@@ -12,16 +12,9 @@ SailGP Technologies is a leading provider of high-performance design and enginee
 ![[Pasted image 20251211020650.png|300]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%

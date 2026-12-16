@@ -60,21 +60,12 @@ This is the **fourth** and **final** launch in a [[iQPS Four Launch Contract 202
 🔗 Backup Link: https://www.youtube.com/watch?v=_LAy4XiKNvQ
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                           | Published       |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | --------------- |
-| [[News/Mission Success for Rocket Lab’s Latest Constellation Deployment Launch for iQPS.md\|Mission Success for Rocket Lab’s Latest Constellation Deployment Launch for iQPS]] | August 05, 2025 |
-| [[News/Rocket Lab Schedules Fifth Electron Mission for Constellation Operator iQPS.md\|Rocket Lab Schedules Fifth Electron Mission for Constellation Operator iQPS]]           | July 31, 2025   |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 🔗 [SatNews.com - Rocket Lab’s successful launch from New Zealand of iQPS’ ‘The Harvest Goddess Thrives’](https://news.satnews.com/2025/08/05/rocket-labs-successful-launch-from-new-zealand-of-iqps-the-harvest-goddess-thrives/) 
 🔗 [Space.com - Rocket Lab launches private Japanese radar satellite to orbit from New Zealand (video)](https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-launch-private-japanese-radar-satellite-iqps-harvest-god-thrives)

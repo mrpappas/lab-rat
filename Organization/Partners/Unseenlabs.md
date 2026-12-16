@@ -13,45 +13,20 @@ The company's technology is particularly valuable for **tracking illegal activit
 ![[Pasted image 20251211014239.jpg]]
 ##  Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                          | Date             | Location                                              | Vehicle                                            | Orbit & Mass              | Outcome |
-| ----------------------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | ------------------------- | ------- |
-| [[Launch/Launches/026 - There And Back Again.md\|026 - There And Back Again]] | 2022-05-02 22:49 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 520 km \| 94° \| Unknown  | ✅       |
-| [[Launch/Launches/016 - Return to Sender.md\|016 - Return to Sender]]         | 2020-11-20 02:20 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 500 km \| 97.3° \| 200 kg | ✅       |
-| [[Launch/Launches/008 - Look Ma, No Hands.md\|008 - Look Ma, No Hands]]       | 2019-08-19 12:12 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 510 km \| 94.8° \| 80 kg  | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                 | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Deploys 34 Satellites and Catches Rocket Booster Returning from Space with Helicopter.md\|Rocket Lab Successfully Deploys 34 Satellites and Catches Rocket Booster Returning from Space with Helicopter]]             | May 02, 2022      |
-| [[News/Rocket Lab to Attempt First Mid-Air Helicopter Capture of the Electron Rocket During Next Mission.md\|Rocket Lab to Attempt First Mid-Air Helicopter Capture of the Electron Rocket During Next Mission]]                                     | April 06, 2022    |
-| [[News/How to bring a rocket back from space.md\|How to bring a rocket back from space]]                                                                                                                                                             | November 30, 2020 |
-| [[News/Rocket Lab Launches 16th Mission, Completes Booster Recovery.md\|Rocket Lab Launches 16th Mission, Completes Booster Recovery]]                                                                                                               | November 22, 2020 |
-| [[News/Rocket Lab to Attempt First Stage Recovery on Next Mission.md\|Rocket Lab to Attempt First Stage Recovery on Next Mission]]                                                                                                                   | November 05, 2020 |
-| [[News/Rocket Lab to Launch Most Diverse Mission Yet.md\|Rocket Lab to Launch Most Diverse Mission Yet]]                                                                                                                                             | November 02, 2020 |
-| [[News/Rocket Lab successfully launches eighth Electron mission,  takes next step in recovery and reuse for future flights.md\|Rocket Lab successfully launches eighth Electron mission,  takes next step in recovery and reuse for future flights]] | August 20, 2019   |
-| [[News/Rocket Lab’s Next Mission Focused On Building Constellations And Enabling R&D.md\|Rocket Lab’s Next Mission Focused On Building Constellations And Enabling R&D]]                                                                             | July 22, 2019     |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Notes
 

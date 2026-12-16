@@ -33,18 +33,9 @@ The Globalstar global mobile communications network offers global, digital real 
 | Data Transfer | Up to 9600 bps                           |
 | Propulsion    | [[Curie]]                                |
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                       | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Selected by MDA to Deliver Satellite Operations Control Center for Globalstar Constellation.md\|Rocket Lab Selected by MDA to Deliver Satellite Operations Control Center for Globalstar Constellation]] | November 09, 2022 |
-| [[News/Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar.md\|Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar]]                                                             | February 24, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

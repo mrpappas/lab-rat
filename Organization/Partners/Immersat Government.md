@@ -11,17 +11,9 @@ Inmarsat Government is the U.S. subsidiary of Inmarsat, providing secure satelli
 
 ![[Pasted image 20251211023237.jpg|300]]
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                             | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio.md\|NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio]] | November 03, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

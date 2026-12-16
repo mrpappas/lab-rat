@@ -55,19 +55,12 @@ The mission was Rocket Lab's first launch of 2026 and 80th launch overall.
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ---

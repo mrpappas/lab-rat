@@ -14,17 +14,9 @@ LinkedIn: https://www.linkedin.com/in/cmandy/
 ![[Pasted image 20251228015755.jpg|300]]
 
 ## 🎙️ Interviews
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table date as "Date", source as "Source"
 from "Interviews"
 where contains(insider, [[]])
 sort date desc
 ```
-%%
-
-| File                                                                                                       | Date              | Source                             |
-| ---------------------------------------------------------------------------------------------------------- | ----------------- | ---------------------------------- |
-| [[Interviews/Jeff Edmondson - Christophe Mandy Interview.md\|Jeff Edmondson - Christophe Mandy Interview]] | December 25, 2025 | Jeff Edmondson Beyond the Forecast |
-
-%%DATAVIEW_PUBLISHER: end %%

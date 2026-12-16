@@ -45,18 +45,9 @@ tags:
 - [SpaceNews Article](https://spacenews.com/rocket-lab-wins-24m-us-space-force-contract-to-develop-neutron-upper-stage/)
 
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                     | Published          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| [[News/Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage.md\|Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage]] | September 27, 2021 |
-
-%% DATAVIEW_PUBLISHER: end %%

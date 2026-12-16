@@ -25,39 +25,20 @@ Richard holds a Masters degree in Space Systems Engineering and a Bachelors degr
 
 
 ## 🎙️ Interviews
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table date as "Date", source as "Source"
 from "Interviews"
 where contains(insider, [[Richard French]])
 sort date desc
 ```
-%%
-
-| File                                                                                                           | Date               | Source                       |
-| -------------------------------------------------------------------------------------------------------------- | ------------------ | ---------------------------- |
-| [[Interviews/Off-Nominal Episode 191.md\|Off-Nominal Episode 191]]                                             | April 03, 2025     | Off-Nominal                  |
-| [[Interviews/Space Policy Edition - Planetary Radio.md\|Space Policy Edition - Planetary Radio]]               | February 07, 2025  | The Planetary Society        |
-| [[Interviews/Rocket Lab 2022 Investor Day & Neutron Update.md\|Rocket Lab 2022 Investor Day & Neutron Update]] | September 22, 2022 | Rocket Lab 2022 Investor Day |
-| [[Interviews/Total Space - Richard French.md\|Total Space - Richard French]]                                   | August 10, 2021    | Total Space                  |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Richard French]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                               | Title                                                                               | Published          |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab Appoints Richard French as Director – Global Government Launch Services.md\|Rocket Lab Appoints Richard French as Director – Global Government Launch Services]] | Rocket Lab Appoints Richard French as Director – Global Government Launch Services  | September 05, 2019 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Other Organizations
 

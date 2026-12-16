@@ -23,20 +23,12 @@ Part of of [NASA's Starling](https://www.nasa.gov/smallspacecraft/what-is-starli
 
 ## Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                              | Date             | Location                                              | Vehicle                                            | Orbit & Mass               | Outcome |
-| ----------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | -------------------------- | ------- |
-| [[Launch/Launches/039 - Baby Come Back.md\|039 - Baby Come Back]] | 2023-07-18 01:27 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 1000 km \| 99.45° \| 86 kg | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 🛰️ Space Systems
 
@@ -105,17 +97,9 @@ A high-performance, compact, software-defined radio designed to operate in LEO a
 
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(partner, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                   | Published    |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| [[News/Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development.md\|Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development]] | May 06, 2024 |
-
-%%DATAVIEW_PUBLISHER: end %%

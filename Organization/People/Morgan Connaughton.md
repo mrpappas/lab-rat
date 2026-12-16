@@ -27,35 +27,20 @@ Ms. Bailey earned her bachelor’s degree in Communication Studies from th
 
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Morgan Connaughton]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File | Filing Type | Date |
-| ---- | ----------- | ---- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Morgan Connaughton]])
 sort published desc
 ```
-%%
-
-| File | Title | Published |
-| ---- | ----- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Former Organizations
 

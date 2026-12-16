@@ -12,17 +12,9 @@ Alaska Aerospace Corporation (AAC) is a state-owned Alaska company established t
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(partner, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                           | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Selects Alaska Aerospace Corporation For Electron Launch Range Safety.md\|Rocket Lab Selects Alaska Aerospace Corporation For Electron Launch Range Safety]] | November 30, 2015 |
-
-%%DATAVIEW_PUBLISHER: end %%

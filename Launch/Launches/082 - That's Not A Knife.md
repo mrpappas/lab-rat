@@ -59,20 +59,12 @@ x1 [[Hypersonix#DART AE]]
 
 ## 📰 News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                 | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Mission Success Rocket Lab Launches 2nd Hypersonic Test Mission in Three Months for Defense Innovation Unit.md\|Mission Success Rocket Lab Launches 2nd Hypersonic Test Mission in Three Months for Defense Innovation Unit]] | February 27, 2026 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ---
 

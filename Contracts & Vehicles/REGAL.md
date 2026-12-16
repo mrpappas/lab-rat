@@ -84,19 +84,9 @@ Rocket Lab was awarded a task order under REGAL Call 002 to conduct a full **ret
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                                               | Published          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| [[News/Rocket Lab Partners With U.S. Air Force for Neutron Launch for Re-Entry Mission.md\|Rocket Lab Partners With U.S. Air Force for Neutron Launch for Re-Entry Mission]]                                                                                       | May 08, 2025       |
-| [[News/Rocket Lab Signs Agreement with USTRANSCOM to Explore Using Neutron and Electron Rockets to Deliver Cargo Around the World.md\|Rocket Lab Signs Agreement with USTRANSCOM to Explore Using Neutron and Electron Rockets to Deliver Cargo Around the World]] | September 06, 2022 |
-
-%% DATAVIEW_PUBLISHER: end %%

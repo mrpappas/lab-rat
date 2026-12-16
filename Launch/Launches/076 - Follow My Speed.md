@@ -54,20 +54,12 @@ x1 [[BlackSky#BlackSky Gen-3]]
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                         | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Two Launches in Two Days from Two Hemispheres Rocket Lab Beats Annual Launch Record with Back-To-Back Electron Missions.md\|Two Launches in Two Days from Two Hemispheres Rocket Lab Beats Annual Launch Record with Back-To-Back Electron Missions]] | November 20, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1991503806174228539)
 

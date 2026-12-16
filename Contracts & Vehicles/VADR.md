@@ -71,22 +71,10 @@ customer: "[[NASA]]"
 🔗 [[Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution]]
 
 ## 📰 News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                   | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution.md\|Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution]] | May 14, 2025      |
-| [[News/Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract.md\|Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract]]       | January 09, 2025  |
-| [[News/NASA Selects Rocket Lab to Launch TROPICS Mission.md\|NASA Selects Rocket Lab to Launch TROPICS Mission]]                                                                                       | November 23, 2022 |
-| [[News/Rocket Lab Selected to Provide Venture Class Launch Services for NASA.md\|Rocket Lab Selected to Provide Venture Class Launch Services for NASA]]                                               | January 27, 2022  |
-
-%% DATAVIEW_PUBLISHER: end %%
 

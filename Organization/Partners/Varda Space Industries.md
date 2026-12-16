@@ -47,28 +47,9 @@ Varda’s W-Series capsule is an autonomous free-flying microgravity formulation
 | Comms               | S-Band TT&C link w/ 90% spherical coverage in safe mode, 64 kbps - 4Mbps DL data rate, 32 kbps UL data rate                      |
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                                                                                   | Published          |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Two Earth Return Missions in Two Months Rocket Lab Demonstrates Rapid Re-entry Capability with Third Pioneer Spacecraft for Varda Space Industries.md\|Two Earth Return Missions in Two Months Rocket Lab Demonstrates Rapid Re-entry Capability with Third Pioneer Spacecraft for Varda Space Industries]]                     | May 14, 2025       |
-| [[News/Rocket Lab’s Pioneer Spacecraft Successfully Deployed to Orbit, Powering Varda Space Industries' Third In-Space Manufacturing Mission.md\|Rocket Lab’s Pioneer Spacecraft Successfully Deployed to Orbit, Powering Varda Space Industries' Third In-Space Manufacturing Mission]]                                               | March 15, 2025     |
-| [[News/Touchdown For In-Space Manufacturing Mission Rocket Lab’s Pioneer Spacecraft Delivers Re-Entry for Varda’s In-Space Manufacturing Capsule in South Australia.md\|Touchdown For In-Space Manufacturing Mission Rocket Lab’s Pioneer Spacecraft Delivers Re-Entry for Varda’s In-Space Manufacturing Capsule in South Australia]] | February 28, 2025  |
-| [[News/Rocket Lab Delivers Third In-Orbit Manufacturing Spacecraft for Varda Space Industries.md\|Rocket Lab Delivers Third In-Orbit Manufacturing Spacecraft for Varda Space Industries]]                                                                                                                                             | February 12, 2025  |
-| [[News/Rocket Lab’s Second Reentry Class Spacecraft for Varda Operating on Orbit Supporting Payloads for Air Force Research Lab and NASA.md\|Rocket Lab’s Second Reentry Class Spacecraft for Varda Operating on Orbit Supporting Payloads for Air Force Research Lab and NASA]]                                                       | January 15, 2025   |
-| [[News/Rocket Lab Delivers Second Spacecraft, Completes Third for Varda Space Industries.md\|Rocket Lab Delivers Second Spacecraft, Completes Third for Varda Space Industries]]                                                                                                                                                       | December 17, 2024  |
-| [[News/Rocket Lab Completes Second Spacecraft for Varda Space Industries, Advancing In-Space Manufacturing.md\|Rocket Lab Completes Second Spacecraft for Varda Space Industries, Advancing In-Space Manufacturing]]                                                                                                                   | September 26, 2024 |
-| [[News/Rocket Lab Successfully Returns Spacecraft Capsule to Earth, Brings Back Pharmaceuticals Made in Space.md\|Rocket Lab Successfully Returns Spacecraft Capsule to Earth, Brings Back Pharmaceuticals Made in Space]]                                                                                                             | February 21, 2024  |
-| [[News/Rocket Lab Spacecraft Built for Varda Successfully Operating on Orbit.md\|Rocket Lab Spacecraft Built for Varda Successfully Operating on Orbit]]                                                                                                                                                                               | June 12, 2023      |
-| [[News/Rocket Lab Completes Custom-Built Photon Spacecraft for Varda Space Industries.md\|Rocket Lab Completes Custom-Built Photon Spacecraft for Varda Space Industries]]                                                                                                                                                             | May 09, 2023       |
-| [[News/Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing.md\|Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing]]                                                                                                           | May 24, 2022       |
-| [[News/Rocket Lab Inks Deal with Varda Space Industries to Supply Multiple Photon Spacecraft for Space Manufacturing Missions.md\|Rocket Lab Inks Deal with Varda Space Industries to Supply Multiple Photon Spacecraft for Space Manufacturing Missions]]                                                                             | August 11, 2021    |
-
-%%DATAVIEW_PUBLISHER: end %%

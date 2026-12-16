@@ -12,16 +12,9 @@ The Indian Space Research Organisation is India's national space agency. It serv
 ![[ISRO_logo.webp]]
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File | Published |
-| ---- | --------- |
-
-%%DATAVIEW_PUBLISHER: end %%

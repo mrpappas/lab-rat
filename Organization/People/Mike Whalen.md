@@ -24,36 +24,20 @@ Mr. Whalen previously served as a US Naval Aviator accruing more than 500 combat
 [Source](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"
 from "Filings"
 where Insider = [[Mike Whalen]]
 sort Filing_Date desc
-
 ```
-%%
-
-| File | Filing Type | Date |
-| ---- | ----------- | ---- |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table title as "Title", published as "Published"
 from "News"
 where contains(insider, [[Mike Whalen]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                     | Title                                                                                  | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation.md\|Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation]] | Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation  | December 01, 2021 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Former Organizations
 

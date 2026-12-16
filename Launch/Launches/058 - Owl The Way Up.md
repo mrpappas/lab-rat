@@ -59,21 +59,12 @@ x1 [[Synspective#StriX]]
 🔗 Backup Link: https://www.youtube.com/watch?v=-7VZB4pHJrQ
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[058 - Owl The Way Up]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                               | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Deploys Satellite for Synspective, Caps Off Year with 60% Increase in Launches YoY.md\|Rocket Lab Successfully Deploys Satellite for Synspective, Caps Off Year with 60% Increase in Launches YoY]] | December 22, 2024 |
-| [[News/Rocket Lab Sets Launch Window to Deploy Synspective Satellites.md\|Rocket Lab Sets Launch Window to Deploy Synspective Satellites]]                                                                                         | December 05, 2024 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1870488181436829698)
 

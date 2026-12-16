@@ -11,35 +11,17 @@ Leidos is a U.S.-based technology and defense company specializing in advanced s
 ![[Pasted image 20251211022437.png]]
 ## 🚀 Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[Leidos]])
 sort launch_date desc
 ```
-%%
-
-| File                                                            | Date             | Location                                               | Vehicle                                      | Orbit & Mass          | Outcome |
-| --------------------------------------------------------------- | ---------------- | ------------------------------------------------------ | -------------------------------------------- | --------------------- | ------- |
-| [[Launch/Launches/038 - Scout's Arrow.md\|038 - Scout's Arrow]] | 2023-06-18 01:24 | [[Locations/Launch Complex 2.md#Launch Pad 0C\|LC2-0]] | [[Hardware/Launch Vehicles/HASTE.md\|HASTE]] | Suborbital \| unknown | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                     | Published          |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions.md\|Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions]]                                             | September 12, 2023 |
-| [[News/Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia.md\|Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia]]   | June 17, 2023      |
-| [[News/Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights.md\|Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights]] | April 17, 2023     |
-
-%%DATAVIEW_PUBLISHER: end %%

@@ -57,21 +57,12 @@ The mission will launch the next of BlackSky’s Gen-3 satellites to a mid-incli
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[065 - Full Stream Ahead]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                             | Published     |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------- |
-| [[News/Rocket Lab Successfully Launches 10th Electron Mission for Multi-Launch Customer BlackSky.md\|Rocket Lab Successfully Launches 10th Electron Mission for Multi-Launch Customer BlackSky]] | June 03, 2025 |
-| [[News/Rocket Lab Schedules Next Launch in Series of Multiple Missions for BlackSky.md\|Rocket Lab Schedules Next Launch in Series of Multiple Missions for BlackSky]]                           | May 22, 2025  |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ![](https://x.com/RocketLab/status/1929688988564312262)

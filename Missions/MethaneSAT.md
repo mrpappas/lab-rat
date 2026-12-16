@@ -12,17 +12,9 @@ The mission is jointly funded and operated by the Environmental Defense Fund (ED
 https://en.wikipedia.org/wiki/MethaneSAT
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[MethaneSAT]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                 | Published      |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[News/Rocket Lab To Develop Mission Operations Control Center For MethaneSAT Climate Monitoring Satellite.md\|Rocket Lab To Develop Mission Operations Control Center For MethaneSAT Climate Monitoring Satellite]] | April 22, 2021 |
-
-%%DATAVIEW_PUBLISHER: end %%

@@ -66,21 +66,12 @@ This is the **third** launch in a [[iQPS Four Launch Contract 2024|Four Launch C
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                     | Published     |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------- |
-| [[News/Rocket Lab Successfully Launches Second Mission for iQPS in Rapid 25 Day Turnaround.md\|Rocket Lab Successfully Launches Second Mission for iQPS in Rapid 25 Day Turnaround]]     | June 11, 2025 |
-| [[News/Rocket Lab Schedules Third Electron Launch In 24 Days To Deploy Next Mission For iQPS.md\|Rocket Lab Schedules Third Electron Launch In 24 Days To Deploy Next Mission For iQPS]] | June 03, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/Peter_J_Beck/status/1932831265994256507)
 

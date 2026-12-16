@@ -126,23 +126,12 @@ VICTUS NOX was the first full TacRS demonstration, focused on proving the rapid 
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                 | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Clears Integration Milestone for VICTUS HAZE, Delivering End-to-End Capabilities for Responsive Space Operations.md\|Rocket Lab Clears Integration Milestone for VICTUS HAZE, Delivering End-to-End Capabilities for Responsive Space Operations]] | August 06, 2025   |
-| [[News/Rocket Lab Clears Critical Design Review for Space Force VICTUS HAZE Mission.md\|Rocket Lab Clears Critical Design Review for Space Force VICTUS HAZE Mission]]                                                                                               | February 24, 2025 |
-| [[News/Rocket Lab Selected by Space Systems Command to Build and Launch Spacecraft for Tactically Responsive Space (TacRS) Mission.md\|Rocket Lab Selected by Space Systems Command to Build and Launch Spacecraft for Tactically Responsive Space (TacRS) Mission]] | April 11, 2024    |
-
-%% DATAVIEW_PUBLISHER: end %%
 
 ## Links
 

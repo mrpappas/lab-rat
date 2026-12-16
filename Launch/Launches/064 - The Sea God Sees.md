@@ -65,21 +65,12 @@ This is the **second** launch in a [[iQPS Four Launch Contract 2024|Four Launch 
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[064 - The Sea God Sees]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                             | Published    |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------ |
-| [[News/Rocket Lab Successfully Launches Third Mission for iQPS in Multi-Launch Contract, Sets Schedule For the Next iQPS Mission.md\|Rocket Lab Successfully Launches Third Mission for iQPS in Multi-Launch Contract, Sets Schedule For the Next iQPS Mission]] | May 17, 2025 |
-| [[News/Rocket Lab Schedules Next Mission for  Multi-Launch Customer iQPS.md\|Rocket Lab Schedules Next Mission for  Multi-Launch Customer iQPS]]                                                                                                                 | May 05, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ![](https://x.com/RocketLab/status/1923654327727763917)
 

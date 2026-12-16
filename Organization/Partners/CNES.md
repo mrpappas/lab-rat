@@ -22,18 +22,9 @@ Argos-4 is a satellite payload that supports the [Argos Data Collection System](
 ![[GAzelle satellite on Kick Stage.png.webp]]
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                             | Published          |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab to Launch 31st Mission, Deploying Environmental Monitoring Satellite for General Atomics.md\|Rocket Lab to Launch 31st Mission, Deploying Environmental Monitoring Satellite for General Atomics]]                                             | October 04, 2022   |
-| [[News/Rocket Lab to Launch NOAA-Supported Argos-4 Spacecraft for General Atomics to Support Environmental Monitoring from Space.md\|Rocket Lab to Launch NOAA-Supported Argos-4 Spacecraft for General Atomics to Support Environmental Monitoring from Space]] | September 19, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

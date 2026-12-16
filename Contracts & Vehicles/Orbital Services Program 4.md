@@ -51,18 +51,9 @@ OSP-4 task orders require providers to deliver spacecraft **within 12-24 months*
 
 ## News
 
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                 | Published      |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
-| [[News/U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30.md\|U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30]] | April 08, 2024 |
-
-%% DATAVIEW_PUBLISHER: end %%

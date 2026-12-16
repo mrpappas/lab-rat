@@ -52,21 +52,12 @@ x1 [[iQPS#QPS-SAR]]
 🔗 Backup Link: https://www.youtube.com/live/BM8OCzwJtMg
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                           | Published         |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Successfully Deploys Sixth Earth-Imaging Satellite for iQPS.md\|Rocket Lab Successfully Deploys Sixth Earth-Imaging Satellite for iQPS]]                                     | November 05, 2025 |
-| [[News/Rocket Lab Schedules Next Electron Launch, Sixth Mission for Constellation Operator iQPS.md\|Rocket Lab Schedules Next Electron Launch, Sixth Mission for Constellation Operator iQPS]] | October 20, 2025  |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ![](https://x.com/QPS_Inc/status/1986299104369189035)

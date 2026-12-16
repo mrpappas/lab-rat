@@ -65,18 +65,9 @@ x5 [[Kinéis#Kinéis IoT]]
 - Second of Five dedicated launches for [[Kinéis]]' IoT Constellation
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[053 - Kinéis Killed the RadIOT Star]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                               | Published          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| [[News/Rocket Lab Successfully Launches 53rd Electron Mission, Deploys Another Five Satellites for Kinéis.md\|Rocket Lab Successfully Launches 53rd Electron Mission, Deploys Another Five Satellites for Kinéis]] | September 21, 2024 |
-| [[News/Rocket Lab Sets Launch Date for Second Dedicated Kinéis Mission to Deploy IoT Constellation.md\|Rocket Lab Sets Launch Date for Second Dedicated Kinéis Mission to Deploy IoT Constellation]]               | September 03, 2024 |
-
-%%DATAVIEW_PUBLISHER: end %%

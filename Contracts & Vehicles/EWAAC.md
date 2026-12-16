@@ -67,19 +67,10 @@ The largest single award being for [$1,414,668,201.96 to Raytheon](https://www.h
 >Note that although many of the awards are for hypersonic tech, EWAAC is a general Armaments / Digital Trinity contract and the program is not limited to just Hypersonic tech. 
 
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[EWAAC]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                               | Published      |
-| ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------- |
-| [[News/Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE.md\|Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE]] | April 14, 2025 |
-
-%% DATAVIEW_PUBLISHER: end %%
 

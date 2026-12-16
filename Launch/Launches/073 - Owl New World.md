@@ -58,22 +58,12 @@ x1 [[Synspective#StriX|StriX]] SAR Satellite
 🔗 Backup Link: https://www.youtube.com/watch?v=gkvby1Prnjs
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                       | Published          |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------------ |
-| [[News/Mission Success Rocket Lab Launches Latest Satellite for Synspective.md\|Mission Success Rocket Lab Launches Latest Satellite for Synspective]]                                                                                     | October 15, 2025   |
-| [[News/Rocket Lab Sets Launch Schedule for 1st of 21 New Missions with Synspective.md\|Rocket Lab Sets Launch Schedule for 1st of 21 New Missions with Synspective]]                                                                       | October 01, 2025   |
-| [[News/Rocket Lab and Synspective Strike Another 10-Launch Deal, Boosting Contracted Missions to 21 Electron Launches.md\|Rocket Lab and Synspective Strike Another 10-Launch Deal, Boosting Contracted Missions to 21 Electron Launches]] | September 29, 2025 |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ![](https://x.com/RocketLab/status/1978152137994666196)

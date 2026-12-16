@@ -23,18 +23,9 @@ Initiated in 2020, the NASA Astrophysics Pioneers Program seeks to develop small
 ![[Pasted image 20250517153101.jpg]]
 
 ## News
-%% DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[Aspera]])
 sort published desc
-
 ```
-%%
-
-| File                                                                                                                                                                                                   | Published    |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ------------ |
-| [[News/Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution.md\|Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution]] | May 14, 2025 |
-
-%% DATAVIEW_PUBLISHER: end %%

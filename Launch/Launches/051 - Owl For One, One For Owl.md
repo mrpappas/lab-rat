@@ -59,18 +59,9 @@ x1 [[Synspective#StriX]] 'StriX-4'
 </div>
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[051 - Owl For One, One For Owl]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                                   | Published       |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| [[News/Rocket Lab Successfully Completes Latest Launch for Synspective.md\|Rocket Lab Successfully Completes Latest Launch for Synspective]]                                                                                                                                           | August 03, 2024 |
-| [[News/Rocket Lab Sets Launch Date for 51st Electron Mission, Prepares to Deploy Latest Satellites in Multi-Launch Contract for Synspective.md\|Rocket Lab Sets Launch Date for 51st Electron Mission, Prepares to Deploy Latest Satellites in Multi-Launch Contract for Synspective]] | July 24, 2024   |
-
-%%DATAVIEW_PUBLISHER: end %%

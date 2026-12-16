@@ -68,19 +68,9 @@ CONDOR Mk3 is an [Optical Communications](https://www.nasa.gov/technology/space-
 - Mynaric reported a **backlog of 787 laser terminals** in their latest guidance [Source](https://mynaric.com/news/mynaric-updates-guidance-on-2024-key-performance-indicators-lowering-revenue-and-optical-communications-terminal-backlog-guidance/)
 
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(partner, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                                                                                                                       | Published      |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | -------------- |
-| [[News/Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company.md\|Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company]] | March 11, 2025 |
-| [[News/Rocket Lab Announces “At The Market” (ATM) Equity Offering Program.md\|Rocket Lab Announces “At The Market” (ATM) Equity Offering Program]]                                                                                                                                                                                         | March 11, 2025 |
-| [[News/Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development.md\|Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development]]                                                                                                                                                     | May 06, 2024   |
-
-%%DATAVIEW_PUBLISHER: end %%

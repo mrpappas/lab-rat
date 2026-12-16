@@ -12,20 +12,12 @@ Astro Digital is a satellite manufacturer and operator specializing in deliverin
 
 ## Launches
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"
 where contains(customer, [[]])
 sort launch_date desc
 ```
-%%
-
-| File                                                                    | Date             | Location                                              | Vehicle                                            | Orbit & Mass              | Outcome |
-| ----------------------------------------------------------------------- | ---------------- | ----------------------------------------------------- | -------------------------------------------------- | ------------------------- | ------- |
-| [[Launch/Launches/009 - As The Crow Flies.md\|009 - As The Crow Flies]] | 2019-10-17 01:22 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 1200 km \| 87.9° \| 20 kg | ✅       |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 ## Astro Digital Bus Platform
 
@@ -146,18 +138,9 @@ The Raven bus has been developed in response to customer demand to provide more 
 \* Specs listed based on most common configuration. Bus can be configured with additional battery / solar options
 
 ## 📰 News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                     | Published          |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
-| [[News/Rocket Lab successfully launches ninth Electron mission, deploys payload to highest orbit yet.md\|Rocket Lab successfully launches ninth Electron mission, deploys payload to highest orbit yet]] | October 17, 2019   |
-| [[News/Rocket Lab to launch dedicated mission for Astro Digital.md\|Rocket Lab to launch dedicated mission for Astro Digital]]                                                                           | September 30, 2019 |
-
-%%DATAVIEW_PUBLISHER: end %%

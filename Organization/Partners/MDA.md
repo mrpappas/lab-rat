@@ -14,18 +14,9 @@ MDA Space is a Canadian-based company specializing in advanced space-based solut
 
 - [[Globalstar (MDA) Satellite Buses]]
 ## News
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(customer, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                       | Published         |
-| -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Selected by MDA to Deliver Satellite Operations Control Center for Globalstar Constellation.md\|Rocket Lab Selected by MDA to Deliver Satellite Operations Control Center for Globalstar Constellation]] | November 09, 2022 |
-| [[News/Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar.md\|Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar]]                                                             | February 24, 2022 |
-
-%%DATAVIEW_PUBLISHER: end %%

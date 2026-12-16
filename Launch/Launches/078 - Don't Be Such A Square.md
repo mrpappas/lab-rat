@@ -63,22 +63,12 @@ x4 [[The Aerospace Corporation#DiskSat]]
 
 ## News
 
-%%DATAVIEW_PUBLISHER: start
-```
+```dataview
 table published as "Published"
 from "News"
 where contains(mission, [[]])
 sort published desc
 ```
-%%
-
-| File                                                                                                                                                                                                                                 | Published         |
-| ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ | ----------------- |
-| [[News/Rocket Lab Executes Successful Launch of STP-S30 Mission for the Department of War.md\|Rocket Lab Executes Successful Launch of STP-S30 Mission for the Department of War]]                                                   | December 18, 2025 |
-| [[News/Rocket Lab Schedules Launch for U.S. Space Force’s STP-S30 Mission, Brings Launch Forward By Several Months.md\|Rocket Lab Schedules Launch for U.S. Space Force’s STP-S30 Mission, Brings Launch Forward By Several Months]] | December 16, 2025 |
-| [[News/U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30.md\|U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30]]                                                 | April 08, 2024    |
-
-%%DATAVIEW_PUBLISHER: end %%
 
 
 ![](https://www.youtube.com/watch?v=3O_fOBDGG0E)
