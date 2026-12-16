@@ -15,7 +15,7 @@ const out = path.resolve("content")
 const cache = path.resolve(".image-cache")
 
 const SKIP_DIRS = new Set([".git", ".obsidian", ".site", ".github", "Templates"])
-const SKIP_FILES = new Set(["README.md", "To Do List.md", "LICENSE", "publish.css", "favicon.ico"])
+const SKIP_FILES = new Set(["README.md", "CLAUDE.md", "To Do List.md", "LICENSE", "publish.css", "favicon.ico"])
 const IMAGE = /\.(png|jpe?g|webp|avif|gif)$/i
 const MAX_IMAGE_WIDTH = 1600
 
@@ -348,9 +348,33 @@ fs.rmSync(out, { recursive: true, force: true })
 fs.mkdirSync(path.join(out, "assets/patches"), { recursive: true })
 fs.mkdirSync(cache, { recursive: true })
 
+// ---------- redirects from the old Obsidian Publish addresses ----------
+/** Pages renamed or removed since the move: old vault path -> the page that replaced it. */
+const MOVED: Record<string, string> = {
+  "Interviews/Miles 0'Brien - Peter Beck Interview.md": "Interviews/Miles O'Brien - Peter Beck Interview.md",
+  "News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1.md":
+    "News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md",
+  "News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Succes.md":
+    "News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success.md",
+}
+/** The address Obsidian Publish used: spaces become +, and "&" and "," become %26 and %2C. */
 const oldUrl = (src: string) =>
-  "/" + src.replace(/\.md$/, "").split("/").map((s) => encodeURIComponent(s).replace(/%20/g, "+").replace(/%2C/g, ",").replace(/%26/g, "&")).join("/")
+  "/" + src.replace(/\.md$/, "").split("/").map((s) => encodeURIComponent(s).replace(/%20/g, "+")).join("/")
+const newUrl = (dest: string) => "/" + encodeURI(slug(dest).replace(/(^|\/)index$/, "$1"))
 const redirects: string[] = []
+const looseRedirects: string[] = [] // the same addresses with a plain "&" or ",", as some apps rewrite them
+const redirect = (src: string, to: string) => {
+  const from = oldUrl(src)
+  if (from === to) return
+  redirects.push(`${from} ${to} 301`)
+  const loose = from.replace(/%2C/g, ",").replace(/%26/g, "&")
+  if (loose !== from) looseRedirects.push(`${loose} ${to} 301`)
+}
+for (const [from, to] of Object.entries(MOVED)) {
+  const page = pages.find((p) => p.src === to)
+  if (page) redirect(from, newUrl(page.dest))
+  else console.warn("MOVED points to a page that does not exist:", to)
+}
 
 for (const p of pages) {
   const dest = path.join(out, p.dest)
@@ -379,8 +403,7 @@ for (const p of pages) {
   // keep dates in tables on one line
   body = body.replace(/^\|.*$/gm, (row) => row.replace(/(?<=\| *)(\d{4}-\d\d-\d\d(?: \d\d:\d\d)?|[A-Z][a-z]+ \d{1,2}, \d{4})(?= *\|)/g, '<span class="nw">$1</span>'))
   fs.writeFileSync(dest, `---\n${YAML.stringify(data)}---\n${fixLinks(body)}`)
-  const to = "/" + encodeURI(slug(p.dest).replace(/(^|\/)index$/, "$1"))
-  if (oldUrl(p.src) !== to) redirects.push(`${oldUrl(p.src)} ${to} 301`)
+  redirect(p.src, newUrl(p.dest))
 }
 
 for (const f of files.filter((f) => !f.endsWith(".md") && !IMAGE.test(f))) {
@@ -441,6 +464,12 @@ for (const [name, file] of portraits) {
       .toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
 }
+// Cloudflare reads at most 2,000 redirects. The exact old addresses go first, so any overflow drops the loose ones.
+const MAX_REDIRECTS = 2000
+if (redirects.length > MAX_REDIRECTS)
+  console.warn(`WARNING: ${redirects.length} redirects, but Cloudflare allows ${MAX_REDIRECTS}; some old links will stop working`)
+redirects.push(...looseRedirects)
+redirects.splice(MAX_REDIRECTS)
 fs.writeFileSync("redirects.txt", redirects.join("\n") + "\n")
 const mb = (x: number) => (x / 2 ** 20).toFixed(0) + " MB"
 console.log(`${pages.length} pages, ${flown.length} flights, ${images.length} images (${mb(before)} -> ${mb(after)}), ${redirects.length} redirects`)
