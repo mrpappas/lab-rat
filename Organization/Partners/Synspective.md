@@ -31,6 +31,7 @@ sort launch_date desc
 | [[Launch/Launches/030 - The Owl Spreads Its Wings.md\|030 - The Owl Spreads Its Wings]] | 2022-09-15 20:30 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 563 km \| 97° \| 100 kg   | ✅       |
 | [[Launch/Launches/024 - The Owl's Night Continues.md\|024 - The Owl's Night Continues]] | 2022-02-28 20:37 | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 561 km \| 97° \| 150 kg   | ✅       |
 | [[Launch/Launches/017 - The Owl's Night Begins.md\|017 - The Owl's Night Begins]]       | 2020-12-15 10:09 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 500 km \| 97.3° \| 150 kg | ✅       |
+| [[Launch/Launches/084 - Eight Days A Week.md\|084 - Eight Days A Week]]                 | March 21, 2026   | [[Locations/Launch Complex 1.md#Launch Pad A\|LC-1A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 573 km \| 50.2° \| 100 kg | ✅       |
 
 %%DATAVIEW_PUBLISHER: end %%
 

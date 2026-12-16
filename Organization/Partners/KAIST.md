@@ -23,10 +23,10 @@ sort launch_date desc
 ```
 %%
 
-| File                                                                              | Date                | Location                                              | Vehicle                                            | Orbit & Mass                                       | Outcome   |
-| --------------------------------------------------------------------------------- | ------------------- | ----------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | --------- |
-| [[Launch/Launches/047 - Beginning Of The Swarm.md\|047 - Beginning Of The Swarm]] | 2024-04-23 22:00    | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 520 km (Neonsat-1), 1,000 km (ACS3), 97° \| 115 kg | ✅         |
-| [[Launch/Launches/080 - Bridging The Swarm.md\|080 - Bridging The Swarm]]         | 0000-00-00 00:00:00 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 540 km \| 97.4° \| < 100 kg                        | ⌛ (scrub) |
+| File                                                                              | Date                | Location                                              | Vehicle                                            | Orbit & Mass                                       | Outcome |
+| --------------------------------------------------------------------------------- | ------------------- | ----------------------------------------------------- | -------------------------------------------------- | -------------------------------------------------- | ------- |
+| [[Launch/Launches/081 - Bridging The Swarm.md\|081 - Bridging The Swarm]]         | 2026-01-30 01:21:39 | [[Locations/Launch Complex 1.md#Launch Pad A\|LC1-A]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 540 km \| 97.4° \| < 100 kg                        | ✅       |
+| [[Launch/Launches/047 - Beginning Of The Swarm.md\|047 - Beginning Of The Swarm]] | 2024-04-23 22:00    | [[Locations/Launch Complex 1.md#Launch Pad B\|LC1-B]] | [[Hardware/Launch Vehicles/Electron.md\|Electron]] | 520 km (Neonsat-1), 1,000 km (ACS3), 97° \| 115 kg | ✅       |
 
 %%DATAVIEW_PUBLISHER: end %%
 
@@ -67,8 +67,8 @@ sort published desc
 
 | File                                                                                                                                                                                                                               | Published         |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------- |
-| [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow]]                             | December 09, 2025 |
 | [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1]]                         | December 09, 2025 |
+| [[News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md\|Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow]]                             | December 09, 2025 |
 | [[News/Rocket Lab Successfully Deploys Satellites ~500km Apart to Separate Orbits  For KAIST and NASA  Rocket Lab.md\|Rocket Lab Successfully Deploys Satellites ~500km Apart to Separate Orbits  For KAIST and NASA  Rocket Lab]] | April 24, 2024    |
 | [[News/Rocket Lab Prepares to Launch Mission for KAIST and NASA to Deploy Satellites to Two Separate Orbits.md\|Rocket Lab Prepares to Launch Mission for KAIST and NASA to Deploy Satellites to Two Separate Orbits]]             | April 01, 2024    |
 | [[News/Rocket Lab Signs Deal to Launch South Korean Satellite.md\|Rocket Lab Signs Deal to Launch South Korean Satellite]]                                                                                                         | December 07, 2023 |

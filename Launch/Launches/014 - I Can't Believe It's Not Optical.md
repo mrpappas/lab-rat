@@ -39,9 +39,9 @@ The mission name is a nod to Capella’s SAR technology that provides high quali
 | **Customer**     | [[Capella Space]]                                                                                                           |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                                           |
 | **Vehicle**      | [[Electron]]                                                                                                                |
-| **Orbit Type**   | [[Orbits#LEO]]                                                                                                           |
-| **Target Orbit** | 500 km &#124; 45°                                                                                                           |
+| **Orbit Type**   | [[Orbits#LEO]]                                                                                                              |
 | **Payload Mass** | 100 kg                                                                                                                      |
+| **Target Orbit** | 500 km &#124; 45°                                                                                                           |
 | **Recovery**     | No Attempt                                                                                                                  |
 | **Mission Link** | [I Can't Believe It's Not Optical](https://www.rocketlabusa.com/missions/missions-launched/i-cant-believe-its-not-optical/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/I-Cant-Believe-Its-Not-Optical-Press-kit2.pdf)                     |

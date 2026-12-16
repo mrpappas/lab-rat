@@ -39,9 +39,9 @@ The 10th and final payload, Canon Electronics Inc.’s CE-SAT-IIB, was arranged 
 | **Customer**     | [[Planet Labs]], [[Spaceflight]], [[Canon Electronics]]                                    |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                          |
 | **Vehicle**      | [[Electron]]                                                                               |
-| **Orbit Type**   | [[Orbits#SSO]]                                                                          |
-| **Target Orbit** | 500 km &#124; 97.5°                                                                        |
+| **Orbit Type**   | [[Orbits#SSO]]                                                                             |
 | **Payload Mass** | 72 kg                                                                                      |
+| **Target Orbit** | 500 km &#124; 97.5°                                                                        |
 | **Recovery**     | No Attempt                                                                                 |
 | **Mission Link** | [In Focus](https://www.rocketlabusa.com/missions/missions-launched/in-focus/)              |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/final-F15-Press-Kit-In-Focus.pdf) |

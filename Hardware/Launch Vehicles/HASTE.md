@@ -38,14 +38,15 @@ sort launch_date desc
 ```
 %%
 
-| File                                                                  | launch_date      | outcome |
-| --------------------------------------------------------------------- | ---------------- | ------- |
-| [[Launch/Launches/075 - Prometheus Run.md\|075 - Prometheus Run]]     | 2025-11-18 13:00 | ✅       |
-| [[Launch/Launches/072 - JUSTIN.md\|072 - JUSTIN]]                     | 2025-09-30 20:28 | ✅       |
-| [[Launch/Launches/071 - JENNA.md\|071 - JENNA]]                       | 2025-09-22 07:45 | ✅       |
-| [[Launch/Launches/057 - Stonehenge.md\|057 - Stonehenge]]             | 2024-12-13 00:00 | ✅       |
-| [[Launch/Launches/055 - HASTE A La Vista.md\|055 - HASTE A La Vista]] | 2024-11-24 06:00 | ✅       |
-| [[Launch/Launches/038 - Scout's Arrow.md\|038 - Scout's Arrow]]       | 2023-06-18 01:24 | ✅       |
+| File                                                                      | launch_date      | outcome |
+| ------------------------------------------------------------------------- | ---------------- | ------- |
+| [[Launch/Launches/082 - That's Not A Knife.md\|082 - That's Not A Knife]] | 2026-02-27 19:00 | ✅       |
+| [[Launch/Launches/075 - Prometheus Run.md\|075 - Prometheus Run]]         | 2025-11-18 13:00 | ✅       |
+| [[Launch/Launches/072 - JUSTIN.md\|072 - JUSTIN]]                         | 2025-09-30 20:28 | ✅       |
+| [[Launch/Launches/071 - JENNA.md\|071 - JENNA]]                           | 2025-09-22 07:45 | ✅       |
+| [[Launch/Launches/057 - Stonehenge.md\|057 - Stonehenge]]                 | 2024-12-13 00:00 | ✅       |
+| [[Launch/Launches/055 - HASTE A La Vista.md\|055 - HASTE A La Vista]]     | 2024-11-24 06:00 | ✅       |
+| [[Launch/Launches/038 - Scout's Arrow.md\|038 - Scout's Arrow]]           | 2023-06-18 01:24 | ✅       |
 
 %%DATAVIEW_PUBLISHER: end%%
 
@@ -61,6 +62,7 @@ sort published desc
 
 | File                                                                                                                                                                                                                                                                               | Title                                                                                                                              | Published          |
 | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------- | ------------------ |
+| [[News/Mission Success Rocket Lab Launches 2nd Hypersonic Test Mission in Three Months for Defense Innovation Unit.md\|Mission Success Rocket Lab Launches 2nd Hypersonic Test Mission in Three Months for Defense Innovation Unit]]                                               | Mission Success: Rocket Lab Launches 2nd Hypersonic Test Mission in Three Months for Defense Innovation Unit                       | February 27, 2026  |
 | [[News/Rocket Lab Successfully Launches HASTE Mission for Defense Innovation Unit, Missile Defense Agency.md\|Rocket Lab Successfully Launches HASTE Mission for Defense Innovation Unit, Missile Defense Agency]]                                                                 | Rocket Lab Successfully Launches HASTE Mission for Defense Innovation Unit, Missile Defense Agency                                 | November 18, 2025  |
 | [[News/Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos.md\|Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos]]                                                                                                                                 | Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos                                                                 | April 23, 2025     |
 | [[News/Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE.md\|Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE]] | Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE | April 14, 2025     |
