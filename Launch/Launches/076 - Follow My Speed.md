@@ -18,7 +18,10 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/follow-my-spe
 
 >[!success] Mission Success
 
-‘Follow My Speed’ lifted off at 12:43 UTC on November 20, 2025 to deploy a single satellite for [[BlackSky]]. Rocket Lab listed the customer as confidential, but BlackSky [confirmed it was theirs](https://spaceflightnow.com/2025/11/27/blacksky-confirms-it-was-the-confidential-customer-on-recent-rocket-lab-electron-rocket-launch/) the following week. The mission was Electron's 76th launch to date and 18th this year. 
+‘Follow My Speed’ lifted off at 12:43 UTC on November 20, 2025 to deploy a single satellite for [[BlackSky]]. The mission was Electron's 76th launch to date and 18th this year. 
+
+>[!info] Customer confirmed by BlackSky
+Rocket Lab listed the customer as confidential. BlackSky [confirmed to Spaceflight Now](https://spaceflightnow.com/2025/11/27/blacksky-confirms-it-was-the-confidential-customer-on-recent-rocket-lab-electron-rocket-launch/) that its Gen-3 satellite was on board.
 
 [📸 Mission Photo Album](https://flickr.com/photos/rocketlab/albums/72177720330444407/)
 

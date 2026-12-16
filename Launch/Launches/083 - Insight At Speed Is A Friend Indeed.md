@@ -20,7 +20,8 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 
 “Insight At Speed Is A Friend Indeed” was a dedicated Electron mission to deploy a single commercial satellite to a 470 km low Earth orbit. The satellite was deployed from a Rocket Lab Motorized Lightband, a separation system for satellites with 100% mission success that showcases the streamlined service Rocket Lab delivers customers from across its vertically-integrated launch and space systems products.
 
-Rocket Lab did not name the customer, but BlackSky [announced days later](https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSky-Fourth-Gen-3-Satellite-Achieves-On-Orbit-First-Light-Operations-Within-Hours/) that its fourth Gen-3 satellite had taken its first image on March 8, 2026.
+>[!info] Customer identified from BlackSky's own news
+Rocket Lab listed the customer as confidential. BlackSky [announced days later](https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSky-Fourth-Gen-3-Satellite-Achieves-On-Orbit-First-Light-Operations-Within-Hours/) that its fourth Gen-3 satellite had taken its first image on March 8, 2026.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332394294/)
 

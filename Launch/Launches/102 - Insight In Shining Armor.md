@@ -20,7 +20,8 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-in-shining-arm
 
 "Insight In Shining Armor" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The launch was not announced until after it had flown. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
-Rocket Lab officially listed the customer as confidential. Launch trackers such as [Next Spaceflight](https://nextspaceflight.com/launches/details/8174/) identify the satellite as a BlackSky Gen-3.
+>[!info] Customer identified by launch trackers
+Rocket Lab listed the customer as confidential. [Next Spaceflight](https://nextspaceflight.com/launches/details/8174/) and [Space Launch Now](https://spacelaunchnow.app/launch/electron-insight-in-shining-armor-blacksky-gen-3-6/) identify the satellite as a BlackSky Gen-3. BlackSky has not announced it yet.
 
 It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch overall.
 

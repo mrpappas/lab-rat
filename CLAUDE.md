@@ -40,7 +40,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Done (2026-12-16): launches 086-102 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
+2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Earnings: 2025 Q4, then 2026 Q1, Q2 and Q3.
 4. SEC filings since May 23, 2025 (the last ones saved), then insider sales.
 5. People and partners.
