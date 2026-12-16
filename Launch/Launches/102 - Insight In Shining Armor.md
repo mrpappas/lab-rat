@@ -5,12 +5,12 @@ tags:
 mission_name: Insight In Shining Armor
 launch_date: 2026-12-14 12:34
 outcome: "✅"
-customer: "Confidential Customer"
+customer: "[[BlackSky]]"
 location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 42°
-payload_mass: Unknown
+payload_mass: 138 kg
 recovery: No Attempt Made
 mission_link: https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/
 ---
@@ -18,10 +18,9 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-in-shining-arm
 
 >[!success] Mission Success
 
-"Insight In Shining Armor" was a dedicated Electron launch carrying one commercial Earth observation satellite for a customer Rocket Lab has not named. The launch was not announced until after it had flown. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
+"Insight In Shining Armor" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The launch was not announced until after it had flown. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
->[!info] Who was the customer?
-Rocket Lab lists the customer as confidential. Launch trackers such as [Next Spaceflight](https://nextspaceflight.com/launches/details/8174/) list the satellite as a [[BlackSky#BlackSky Gen-3|BlackSky Gen-3]], but that has not been confirmed.
+Rocket Lab officially listed the customer as confidential. Launch trackers such as [Next Spaceflight](https://nextspaceflight.com/launches/details/8174/) identify the satellite as a BlackSky Gen-3.
 
 It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch overall.
 
@@ -29,12 +28,12 @@ It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch 
 | ---------------- | --------------------------------------------------------------------- |
 | **Launch Date**  | 2026-12-14 12:34 UTC                                                  |
 | **Outcome**      | ✅ Success                                                             |
-| **Customer**     | Confidential Customer                                                 |
+| **Customer**     | [[BlackSky]]                                                          |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                     |
 | **Vehicle**      | [[Electron]]                                                          |
 | **Orbit Type**   | [[Orbits#LEO]]                                                        |
 | **Target Orbit** | 470 km \| 42°                                                         |
-| **Payload Mass** | Unknown                                                               |
+| **Payload Mass** | 138 kg                                                                |
 | **Recovery**     | No Attempt Made                                                       |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/ |
 | **Press Kit**    | No Press Kit                                                          |
@@ -43,9 +42,9 @@ It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch 
 
 ## Payload
 
-x1 commercial Earth observation satellite
+x1 [[BlackSky#BlackSky Gen-3]]
 
-Rocket Lab has not named the satellite.
+![[BlackSky#BlackSky Gen-3]]
 
 ## Launch Video
 

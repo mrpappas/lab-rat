@@ -5,12 +5,12 @@ tags:
 mission_name: Insight At Speed Is A Friend Indeed
 launch_date: 2026-03-05 23:53
 outcome: "✅"
-customer: "Confidential Customer"
+customer: "[[BlackSky]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 42°
-payload_mass: Unknown
+payload_mass: 138 kg
 recovery: No Attempt
 mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-friend-indeed/
 ---
@@ -20,18 +20,20 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 
 “Insight At Speed Is A Friend Indeed” was a dedicated Electron mission to deploy a single commercial satellite to a 470 km low Earth orbit. The satellite was deployed from a Rocket Lab Motorized Lightband, a separation system for satellites with 100% mission success that showcases the streamlined service Rocket Lab delivers customers from across its vertically-integrated launch and space systems products.
 
+Rocket Lab did not name the customer, but BlackSky [announced days later](https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSky-Fourth-Gen-3-Satellite-Achieves-On-Orbit-First-Light-Operations-Within-Hours/) that its fourth Gen-3 satellite had taken its first image on March 8, 2026.
+
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332394294/)
 
 | **Mission Name** | Insight At Speed Is A Friend Indeed                  |
 | ---------------- | ---------------------------------------------------- |
 | **Launch Date**  | 2026-03-05 23:53 UTC                                 |
 | **Outcome**      | ✅ Success                                            |
-| **Customer**     | Confidential Customer                                |
+| **Customer**     | [[BlackSky]]                                         |
 | **Location**     | [[Launch Complex 1#Launch Pad A\|LC1-A]]             |
 | **Vehicle**      | [[Electron]]                                         |
 | **Orbit Type**   | [[Orbits#LEO]]                                       |
 | **Target Orbit** | 470 km \| 42°                                        |
-| **Payload Mass** | Unknown                                              |
+| **Payload Mass** | 138 kg                                               |
 | **Recovery**     | No Attempt                                           |
 | **Mission Link** | [Insight At Speed Is A Friend Indeed](https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-friend-indeed/) |
 | **Press Kit**    | 🚫 No Press Kit Issued for this mission              |
@@ -41,7 +43,9 @@ mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-
 
 ## Payload
 
-Unknown
+x1 [[BlackSky#BlackSky Gen-3]]
+
+![[BlackSky#BlackSky Gen-3]]
 
 ## Launch Video
 

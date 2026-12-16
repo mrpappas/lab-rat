@@ -18,7 +18,7 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/follow-my-spe
 
 >[!success] Mission Success
 
-‘Follow My Speed’ lifted off at 12:43 UTC on November 20, 2025 to deploy a single satellite for a confidential commercial customer (likely [[BlackSky]]). The mission was Electron's 76th launch to date and 18th this year. 
+‘Follow My Speed’ lifted off at 12:43 UTC on November 20, 2025 to deploy a single satellite for [[BlackSky]]. Rocket Lab listed the customer as confidential, but BlackSky [confirmed it was theirs](https://spaceflightnow.com/2025/11/27/blacksky-confirms-it-was-the-confidential-customer-on-recent-rocket-lab-electron-rocket-launch/) the following week. The mission was Electron's 76th launch to date and 18th this year. 
 
 [📸 Mission Photo Album](https://flickr.com/photos/rocketlab/albums/72177720330444407/)
 
@@ -26,7 +26,7 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/follow-my-spe
 | ------------------ | ---------------------------------------------------------------------------------------- |
 | **Launch Date**    | 2025-11-20 12:43 UTC                                                                     |
 | **Outcome**        | ✅ Success                                                                                |
-| **Customer**       | Confidential Customer (Likely [[BlackSky]])                                              |
+| **Customer**       | [[BlackSky]]                                                                             |
 | **Location**       | [[Launch Complex 1#Launch Pad A]]                                                        |
 | **Vehicle**        | [[Electron]]                                                                             |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                           |
