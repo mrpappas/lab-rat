@@ -7,7 +7,7 @@ launch_date: 2026-03-20 18:10
 outcome: ✅
 customer:
   - "[[Synspective]]"
-location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
+location: "[[Launch Complex 1#Launch Pad B|LC-1B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 573 km | 50.2°
@@ -30,7 +30,7 @@ Rocket Lab has been the sole launch provider for Synspective's constellation sin
 | **Launch Date**  | 2026-03-20 18:10 UTC                                           |
 | **Outcome**      | ✅ Success                                                      |
 | **Customer**     | [[Synspective]]                                                |
-| **Location**     | [[Launch Complex 1#Launch Pad A]]                              |
+| **Location**     | [[Launch Complex 1#Launch Pad B]]                              |
 | **Vehicle**      | [[Electron]]                                                   |
 | **Orbit Type**   | [[Orbits#LEO]]                                                 |
 | **Target Orbit** | 573 km \| 50.2°                                                |
