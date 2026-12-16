@@ -8,9 +8,9 @@ contract: Tractically Responsive Space (TacRS)
 **Customer**: [[U.S. Space Force]], Space Systems Command
 **Program**: [Tactically Responsive Space (TacRS)](https://www.csis.org/analysis/tactically-responsive-space-emerging-new-deterrence-tool), under SSC’s Space Safari in partnership with the Defense Innovation Unit (DIU) and [SpaceWERX](https://spacewerx.us/)
 
-**VICTUS HAZE** is part of the U.S. Space Force’s Tactically Responsive Space (TacRS) program, designed to test end-to-end rapid response capability. Rocket Lab is providing a customized [[Photon]] bus with rendezvous and proximity operations (RPO) hardware and autonomy stack, launched on [[Electron]]. The mission will simulate a real-world contingency: the spacecraft and ground teams will be placed in hot standby, then given a 24-hour notice to launch, with the expectation of achieving orbit and executing RPO/SDA tasks shortly after. 
+**VICTUS HAZE** is part of the U.S. Space Force’s Tactically Responsive Space (TacRS) program, designed to test end-to-end rapid response capability. Rocket Lab provided a [[Pioneer]] spacecraft equipped for rendezvous and proximity operations (RPO) and launched it on [[Electron]] ([[090 - VICTUS HAZE]]) on June 19, 2026. The mission simulated a real-world contingency: the spacecraft and ground teams were placed on standby, then had 24 hours to launch once the order came. Rocket Lab did it in 16 hours and 42 minutes. 
 
-Rocket Lab’s vehicle is intended to approach and inspect a target spacecraft (operated by [[True Anomaly]], launched by Firefly Alpha), demonstrating cooperative and potentially non-cooperative RPO. The campaign will exercise tasking, launch ops, command uplink, and autonomous decision-making under compressed timelines, feeding into SSC’s efforts to field repeatable TacRS architectures.
+Rocket Lab’s vehicle was designed to approach and inspect a target spacecraft (operated by [[True Anomaly]], launched in May 2026 on a SpaceX Falcon 9 rideshare), demonstrating cooperative and potentially non-cooperative RPO. The campaign will exercise tasking, launch ops, command uplink, and autonomous decision-making under compressed timelines, feeding into SSC’s efforts to field repeatable TacRS architectures.
 
 
 ![[Pasted image 20250816122117.png]]
@@ -18,7 +18,7 @@ Rocket Lab’s vehicle is intended to approach and inspect a target spacecraft (
 ## Spacecraft
 
 1. [[#VICTUS HAZE 1 (True Anomaly Jackal)]]
-2. [[#VICTUS HAZE 2 (Rocket Lab Photon)]]
+2. [[#VICTUS HAZE 2 (Rocket Lab Pioneer)]]
 
 ## VICTUS HAZE 1 (True Anomaly Jackal)
 
@@ -30,9 +30,10 @@ This satellite, built by [[True Anomaly]], provides the target platform in a coo
 
 #### Launch
 
-**Vehicle**: Firefly Alpha
-**Location**: Vandenberg SFB
-**Timeline**: Likely Fall 2025
+**Vehicle**: SpaceX Falcon 9 rideshare
+**Location**: Unknown
+**Date**: May 2026 ([Space.com](https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-launches-us-space-force-mission-with-less-than-17-hours-notice-a-new-record))
+**Spacecraft**: JACKAL-0004 ([Via Satellite](https://www.satellitetoday.com/government-military/2026/06/22/rocket-lab-launches-responsive-victus-haze-mission-for-space-force/))
 
 #### Payload
 
@@ -40,11 +41,11 @@ This satellite, built by [[True Anomaly]], provides the target platform in a coo
 
 While not officially detailed, [[True Anomaly#Jackal|Jackal]] is a multi-mission, payload-agnostic platform with configurable hardpoints. It supports payloads ranging from ~50 kg (LEO baseline) to ~200 kg (GEO/cislunar). Its advertised suite includes multi-spectral RPO sensors (EO/IR, optical, RF), though exact hardware for HAZE isn’t published. Demo Jackal craft have featured a 4 MP camera plus IR sensors, which may reflect the baseline configuration here.
 
-## VICTUS HAZE 2 (Rocket Lab Photon)
+## VICTUS HAZE 2 (Rocket Lab Pioneer)
 
 #### Summary
 
-Built on the [[Photon]] bus, for VICTUS HAZE it will serve as the inspector spacecraft, carrying an LLNL optical SDA payload built around a monolithic fused-silica telescope. The design enables immediate activation after launch, giving the vehicle the ability to rapidly approach and characterize VH1 in orbit. The platform integrates propulsion, precision GNC, low-latency comms, and autonomy features to support rendezvous, proximity ops, and fast decision cycles.
+Built on the [[Pioneer]] bus and also called Puma, it is the inspector spacecraft for VICTUS HAZE, carrying an LLNL optical SDA payload built around a monolithic fused-silica telescope. The design enables immediate activation after launch, giving the vehicle the ability to rapidly approach and characterize VH1 in orbit. The platform integrates propulsion, precision GNC, low-latency comms, and autonomy features to support rendezvous, proximity ops, and fast decision cycles.
 
 
 ![[Pasted image 20250816115225.png]]
@@ -54,7 +55,7 @@ Built on the [[Photon]] bus, for VICTUS HAZE it will serve as the inspector spac
 
 | Specification     | Value                                                                                                  |
 | ----------------- | ------------------------------------------------------------------------------------------------------ |
-| **Bus**           | [[Photon]]                                                                                             |
+| **Bus**           | [[Pioneer]]                                                                                            |
 | Orbit             | LEO up to 600km altitude and SSO inclination w/ propulsion to enable dynamic space operations          |
 | Lifetime          | 3 Years +                                                                                              |
 | Mission Assurance | [[⚖️ NASA Mission and Instrument Risk Classification#Class D\|Class D]] (equivalent)                   |
@@ -68,8 +69,9 @@ Built on the [[Photon]] bus, for VICTUS HAZE it will serve as the inspector spac
 #### Launch
 
 **Vehicle**: Rocket Lab [[Electron]]
-**Location**: [[Launch Complex 1]] or [[Launch Complex 2]]
-**Timeline**: Likely Fall 2025
+**Location**: [[Launch Complex 1]]
+**Date**: 2026-06-19 10:19 UTC
+**Launch page**: [[090 - VICTUS HAZE]]
 
 #### Payload
 
@@ -94,8 +96,10 @@ The system builds on LLNL’s earlier work for the Tactically Responsive Launch-
  ☑️ 1. Contract Award & Design - Rocket Lab secured $32 million contract from SSC via DIU for VICTUS HAZE; True Anomaly received parallel contract for a second performer. [Source](https://www.space.com/space-exploration/satellites/us-space-force-picks-rocket-lab-for-2025-victus-haze-space-domain-awareness-mission)
  ☑️ 2. Critical Design Review (CDR) - Successfully completed in early 2025, clearing the path to production. [Source](https://www.businesswire.com/news/home/20250806787028/en/Rocket-Lab-Clears-Integration-Milestone-for-VICTUS-HAZE-Delivering-End-to-End-Capabilities-for-Responsive-Space-Operations)
  ☑️ 3. Systems Integration Review (SIR) & Integration - In May 2025, all spacecraft components, systems, and software were validated and integration proceeded.
- ⌛ 4. Final Testing - Now entering final testing phase ahead of launch, completed within ~15 months from contract award.
- 🟪 5. Hot Standby, Notice to Launch, Rapid Deployment - Team awaits a go‑order; must achieve launch within 24-hour notice, proceeding through command operating phases and on-orbit RPO/SDA operations alongside True Anomaly’s Jackal vehicle.
+ ☑️ 4. Final Testing - Completed ahead of launch.
+ ☑️ 5. Notice to Launch and Launch - Launched June 19, 2026, 16 hours and 42 minutes after the order. [Source](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-delivers-mission-success-space-force-completes)
+ ☑️ 6. Commissioning and First RPO - Spacecraft ready within 38 hours; target approached and photographed in under 59 hours. [Source](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-delivers-mission-success-space-force-completes)
+ ⌛ 7. Further On-Orbit Tasks - Two more RPO tasks reported complete in December 2026. [Source](https://rocketlabcorp.com/updates/tacrs-at-speed-rocket-lab-executes-back-to-back-on-orbit-challenges-for-u-s-space-forces-victus-haze/)
 
 
 ## VICTUS NOX
@@ -114,13 +118,13 @@ VICTUS NOX was the first full TacRS demonstration, focused on proving the rapid 
 
 ### NOX vs HAZE
 
-| Feature                     | **VICTUS NOX** (2023)                                  | **VICTUS HAZE** (2025)                                                           |
+| Feature                     | **VICTUS NOX** (2023)                                  | **VICTUS HAZE** (2026)                                                           |
 | --------------------------- | ------------------------------------------------------ | -------------------------------------------------------------------------------- |
-| **Awardees**                | Firefly (launch) + Millennium Space Systems (bus)      | Rocket Lab (Photon bus + Electron) + True Anomaly (Jackal + Firefly Alpha)       |
+| **Awardees**                | Firefly (launch) + Millennium Space Systems (bus)      | Rocket Lab (Pioneer bus + Electron) + True Anomaly (Jackal, on Falcon 9)         |
 | **Mission emphasis**        | Rapid call-up, launch within 24 hr, fast commissioning | Rapid call-up **plus** on-orbit ops (RPO & SDA)                                  |
-| **Timeline from call-up**   | Launch within 27 hr; ops within \~37 hr                | Launch within 24 hr; immediate RPO tasking post-commissioning                    |
-| **Spacecraft**              | Millennium-built smallsat (details limited)            | Rocket Lab Photon RPO spacecraft + LLNL SDA payload; True Anomaly Jackal vehicle |
-| **Launch site**             | Vandenberg SFB, Firefly Alpha                          | LC-1 or LC-2 on Electron; VSFB on Firefly Alpha                                  |
+| **Timeline from call-up**   | Launch within 27 hr; ops within \~37 hr                | Launch within 16 hr 42 min; ready within 38 hr; first RPO done in under 59 hr    |
+| **Spacecraft**              | Millennium-built smallsat (details limited)            | Rocket Lab Pioneer RPO spacecraft + LLNL SDA payload; True Anomaly Jackal vehicle |
+| **Launch site**             | Vandenberg SFB, Firefly Alpha                          | LC-1 on Electron; Falcon 9 rideshare for Jackal                                  |
 | **Demonstrated capability** | End-to-end TacRS logistics, launch readiness           | Extension into maneuvering, inspection, and threat-response scenario             |
 | **Program role**            | First proof-of-concept for TacRS end-to-end            | Expansion into repeatable operational architecture (TacRS “phase two”)           |
 
