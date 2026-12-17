@@ -2,6 +2,8 @@
  * Draws a badge for a launch that has no mission patch: the rocket, its name and its own flight number,
  * such as "HASTE 10". prepare.ts saves it where the patch would be, so every page can use it like one.
  */
+import fs from "node:fs"
+
 export type Rocket = "Electron" | "HASTE" | "Neutron"
 export type Flight = { rocket: Rocket | ""; n: number }
 
@@ -59,35 +61,41 @@ function write(text: string, x: number, y: number, size: number, fill: string, s
 }
 
 // ---------- rockets, drawn on a 400 x 400 badge ----------
-const INK = "#16130f"
+/** The site's colors are set in one place, quartz/styles/palette.scss. */
+const palette = fs.readFileSync("quartz/styles/palette.scss", "utf8") // run from .site, like prepare.ts
+const color = (name: string) => palette.match(new RegExp(`--${name}: (#[0-9a-f]{6})`))![1]
+const INK = color("ink")
+const RED = color("c-launch")
+const BRASS = color("c-interviews")
+const BLUE = color("c-news")
 const WHITE = "#f6f3ee"
 const FLAME = (x: number, y: number, w: number, h: number) =>
-  `<path d="M${x - w} ${y}h${2 * w}q0 ${h * 0.5}-${w} ${h}q-${w}-${h * 0.5}-${w}-${h}z" fill="#ffc93f"/>`
+  `<path d="M${x - w} ${y}h${2 * w}q0 ${h * 0.5}-${w} ${h}q-${w}-${h * 0.5}-${w}-${h}z" fill="${BRASS}"/>`
 const SHAPES: Record<Rocket, { colour: string; art: string }> = {
   // tall and thin, with the ring of an orbit around it
   Electron: {
-    colour: "#ff7a59",
+    colour: RED,
     art:
-      `<ellipse cx="200" cy="120" rx="118" ry="30" fill="none" stroke="#ff7a59" stroke-width="7" transform="rotate(-20 200 120)"/>` +
+      `<ellipse cx="200" cy="120" rx="118" ry="30" fill="none" stroke="${RED}" stroke-width="7" transform="rotate(-20 200 120)"/>` +
       FLAME(200, 190, 10, 30) +
       `<path d="M185 190V74q0-30 15-46q15 16 15 46V190z" fill="${WHITE}" stroke="${INK}" stroke-width="6"/><path d="M185 96h30M185 168h30" stroke="${INK}" stroke-width="5"/>` +
-      `<path d="M89 159A118 30-20 0 0 311 80" fill="none" stroke="#ff7a59" stroke-width="7"/>`,
+      `<path d="M89 159A118 30-20 0 0 311 80" fill="none" stroke="${RED}" stroke-width="7"/>`,
   },
   // the same rocket, tipped over on a path that comes back down
   HASTE: {
-    colour: "#ffc93f",
+    colour: BRASS,
     art:
-      `<path d="M78 204Q130 48 218 62Q300 76 326 204" fill="none" stroke="#ffc93f" stroke-width="7" stroke-dasharray="15 11"/>` +
+      `<path d="M78 204Q130 48 218 62Q300 76 326 204" fill="none" stroke="${BRASS}" stroke-width="7" stroke-dasharray="15 11"/>` +
       `<g transform="rotate(52 200 120)">` +
       FLAME(200, 190, 10, 34) +
       `<path d="M185 190V84q0-34 15-58q15 24 15 58V190z" fill="${WHITE}" stroke="${INK}" stroke-width="6"/><path d="M185 100h30M185 168h30" stroke="${INK}" stroke-width="5"/></g>`,
   },
   // short and wide, with landing legs
   Neutron: {
-    colour: "#86c8ff",
+    colour: BLUE,
     art:
       FLAME(200, 186, 20, 34) +
-      `<path d="M166 150L134 196h28l14-26zM234 150l32 46h-28l-14-26z" fill="#86c8ff" stroke="${INK}" stroke-width="5"/>` +
+      `<path d="M166 150L134 196h28l14-26zM234 150l32 46h-28l-14-26z" fill="${BLUE}" stroke="${INK}" stroke-width="5"/>` +
       `<path d="M160 186L170 92q4-42 30-62q26 20 30 62L240 186z" fill="${WHITE}" stroke="${INK}" stroke-width="6"/><path d="M169 100h62" stroke="${INK}" stroke-width="5"/>`,
   },
 }
