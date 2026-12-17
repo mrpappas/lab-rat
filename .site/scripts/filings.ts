@@ -724,23 +724,40 @@ export function createFilings(pages: Page[], site: Site) {
     )
   }
 
+  /** Every open-market sale, newest first. A corrected filing repeats a sale that is already counted, so it is left out. */
+  const openSales = (() => {
+    const sold = all.filter((f) => f.deal?.id === "sold" && f.value !== null).toReversed()
+    const key = (f: Filing) => `${f.who}|${f.when.join()}|${f.shares}`
+    return sold.filter((f) => !(f.amended && sold.some((x) => x !== f && !x.amended && key(x) === key(f))))
+  })()
+  const soldIn = (y: string) => openSales.filter((f) => f.year === y).reduce((s, f) => s + f.value!, 0)
+  const inMillions = (v: number) => (v ? `$${(v / 1e6).toFixed(1)} M` : "$0")
+
+  /** The insider sales panel on the home page: a bar for each year and the newest sales. */
+  function homeSales() {
+    const ys = yearsOf(openSales)
+    const most = Math.max(...ys.map(soldIn), 1)
+    const page = `.${listUrl("Insider Sales")}`
+    return (
+      `<div class="sales-years">${ys.map((y) => `<a href="${page}" data-list-year="${y}" aria-label="${y}: ${inMillions(soldIn(y))}"><span>${inMillions(soldIn(y))}</span><i style="--h:${(soldIn(y) / most).toFixed(3)}"></i><b>${y}</b></a>`).join("")}</div>` +
+      `<ul class="items">${openSales.slice(0, 4).map((f) => `<li><a href=".${url(f)}">${esc(tidyWho(f.who))} sold ${money(f.value!)}</a><span>${count(f.shares!)} shares, filed ${shortDay(f.date)}</span></li>`).join("")}<li><a href="${page}">See every insider sale, award and gift</a></li></ul>`
+    )
+  }
+
   function insiders() {
     const fs = all.filter((f) => f.kind.group === INSIDER && f.kind !== KINDS.f3).toReversed()
     const names: [string, string][] = [["sold", "Sold"], ["plan", "Planned to sell"], ["award", "Received"], ["dist", "Passed to fund investors"], ["other", "Other changes"], ["stake", "Stake reports"]] // prettier-ignore
     const n = tallies(fs, (f) => did(f).chip)
-    // a corrected filing repeats a sale that is already counted
-    const key = (f: Filing) => `${f.who}|${f.when.join()}|${f.shares}`
-    const sales = fs.filter((f) => f.deal?.id === "sold" && f.value !== null && !(f.amended && fs.some((x) => x !== f && x.deal?.id === "sold" && !x.amended && key(x) === key(f))))
     // shares put into an exchange fund: the forms use the sale code, but nothing was sold for cash
     const swaps = fs.filter((f) => f.facts.has("Swapped Into a Fund")).toReversed()
     const swapped = (xs: Filing[]) => xs.reduce((s, f) => s + (first(f.facts.get("Swapped Into a Fund")) ?? 0), 0)
     const years = yearsOf(fs).map((y): [string, number, string, number] => {
-      const v = sales.filter((f) => f.year === y).reduce((s, f) => s + f.value!, 0)
-      return [y, v, v ? `$${(v / 1e6).toFixed(1)} M` : "$0", swapped(swaps.filter((f) => f.year === y))]
+      const v = soldIn(y)
+      return [y, v, inMillions(v), swapped(swaps.filter((f) => f.year === y))]
     })
     const swapYears = years.filter(([, , , s]) => s).map(([y, , , s]) => `$${(s / 1e6).toFixed(1)}\u00a0M in ${y}`).join(", ")
     const top = years.reduce((x, y) => (y[1] > x[1] ? y : x))
-    const largest = sales.filter((f) => f.year === top[0]).sort((x, y) => y.value! - x.value!)[0]
+    const largest = openSales.filter((f) => f.year === top[0]).sort((x, y) => y.value! - x.value!)[0]
     const note = largest && largest.value! > top[1] / 2 ? `$${(largest.value! / 1e6).toFixed(1)} M of ${top[0]}’s sales is ${a(url(largest), `one sale by ${esc(tidyWho(largest.who))}`)}.` : ""
     const body = fs
       .map((f) => {
@@ -769,6 +786,7 @@ export function createFilings(pages: Page[], site: Site) {
 
   const LISTS: Record<string, () => string> = { "SEC Filings (All).md": () => everything(), "Insider Sales.md": insiders }
   return {
+    homeSales,
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
     build(p: Page, data: Record<string, any>) {
       if (of.has(p)) return build(p, data)
@@ -784,6 +802,12 @@ export const filterScript = `document.addEventListener("nav", () => {
   for (const a of document.querySelectorAll("a[data-who]")) {
     const to = new URL(a.href)
     to.searchParams.set("who", a.dataset.who)
+    a.href = to.href
+  }
+  // a year on the home page opens the list with that year already chosen
+  for (const a of document.querySelectorAll("a[data-list-year]")) {
+    const to = new URL(a.href)
+    to.searchParams.set("year", a.dataset.listYear)
     a.href = to.href
   }
   for (const box of document.querySelectorAll(".filing-list")) {
@@ -819,8 +843,10 @@ export const filterScript = `document.addEventListener("nav", () => {
     for (const s of picks) s.addEventListener("change", () => set({ [s.dataset.by]: s.value }))
     clear.addEventListener("click", () => set({ type: "", year: "", who: "" }))
     more.addEventListener("click", () => { shown += step; draw() })
-    const who = new URLSearchParams(location.search).get("who")
-    if (who && picks.some((s) => s.dataset.by === "who" && [...s.options].some((o) => o.value === who))) on.who = who
+    for (const by of ["who", "year"]) {
+      const want = new URLSearchParams(location.search).get(by)
+      if (want && picks.some((s) => s.dataset.by === by && [...s.options].some((o) => o.value === want))) on[by] = want
+    }
     draw()
   }
 })`
