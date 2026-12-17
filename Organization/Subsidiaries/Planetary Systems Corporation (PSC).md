@@ -2,13 +2,13 @@
 
 name: Planetary Systems Corporation (PSC)
 website: https://www.rocketlabusa.com/space-systems/separation-systems/
-acquired: 2021-11-15
+acquired: 2021-12-01
 cost: $42,000,000
 ---
 
 **Name:** Planetary Systems Corporation (PSC)
 **Website:** https://www.rocketlabusa.com/space-systems/separation-systems/
-**Acquired:** 2021-11-15
+**Acquired:** 2021-12-01
 **Cost:** $42,000,000
 
 >[!summary]
