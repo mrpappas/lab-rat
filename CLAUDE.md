@@ -34,15 +34,32 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Every other table (SEC Filings, Insider Sales, Partners, People, Launches By Year/Quarter, the News table on each launch page and so on) is a Dataview query that the website runs itself on every build (`.site/scripts/dataview.ts`). Nobody needs to refresh tables for the website. The totals on Launches By Year are counted from its tables too.
 - In the vault, each table is an ordinary `dataview` code block, which Obsidian shows as a live table. Write new tables the same way, and never paste in a finished copy of the results. The old Dataview Publisher markers (`%% DATAVIEW_PUBLISHER ... %%`) are no longer used.
 - `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
+- The quarterly report pages (`Financial/Quarterly Reports`) are designed by the website from each page's properties (`.site/scripts/earnings.ts`). See "Quarterly report properties" below.
 - After a build, look for "could not build a table" warnings. They name the page and the problem.
 - If you rename or delete a page that was on the old Obsidian Publish site, add it to `MOVED` in `.site/scripts/prepare.ts` so old links keep working.
+
+## Quarterly report properties
+
+- A page gets the new design once it has a `headline`. Without one it keeps the plain look, but its numbers still feed the charts and year-on-year changes of later quarters.
+- Money is in $ millions (`267.834` is $267.8 M) and margins are in percent. Take the exact figure from the press release tables or the 10-Q or 10-K. The website does the rounding.
+- `_gaap` and `_non_gaap` at the end of a name say which kind of number it is. Never mix them.
+- Losses are positive numbers (`net_loss_gaap: 79.677`). A profit is a negative loss.
+- `gross_margin_gaap` is gross profit divided by revenue, to one decimal.
+- `cash_and_securities` is cash and cash equivalents plus current and non-current marketable securities. It leaves out restricted cash.
+- `launches` counts Electron launches in the quarter, HASTE included.
+- Q4 segment revenue is the full year in the 10-K minus the nine months in the Q3 10-Q.
+- The `next_...` properties hold the guidance given for the following quarter, written like `270 to 290`. The following page compares its results with them.
+- `key_numbers_note` is an optional line under the tiles for a one-off that skews a comparison.
+- Leave a number blank if it can't be confirmed. The page then says "Not confirmed".
+- In the page itself, use the sections `## Summary`, `## Key events`, `## Links` and `## Transcript`. In the transcript, give each speaker a `### Name` heading and start the questions with `### Q&A Session`.
 
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
-4. Redesign the SEC filing pages first. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
-5. People and partners.
-6. Interviews since January 2, 2026.
-7. Later: a scheduled task that drafts updates for the owner to review.
+4. Redesign the quarterly report pages, before the SEC filing redesign. 2025 Q3 to 2026 Q3 are done. Next, the older quarters in small batches, newest first: 2024 Q3 to 2025 Q2 (their numbers are already in), then 2023 Q3 to 2024 Q2, 2022 Q3 to 2023 Q2, and 2021 Q2 to 2022 Q2. Check every number against Rocket Lab's press release or SEC filing.
+5. Redesign the SEC filing pages. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
+6. People and partners.
+7. Interviews since January 2, 2026.
+8. Later: a scheduled task that drafts updates for the owner to review.

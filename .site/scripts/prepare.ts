@@ -10,6 +10,7 @@ import sharp from "sharp"
 import YAML from "yaml"
 import { slugifyFilePath, type FilePath } from "../quartz/util/path"
 import { createTables } from "./dataview"
+import { createEarnings } from "./earnings"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -113,6 +114,7 @@ function fixLinks(text: string) {
 
 // ---------- Dataview tables, built fresh from each page's metadata ----------
 const table = createTables(pages)
+const earnings = createEarnings(pages)
 const tables = { built: 0, failed: 0 }
 function buildTable(p: Page, query: string, saved: string) {
   try {
@@ -423,6 +425,7 @@ for (const p of pages) {
   } else if (p.src === "Launches.md") body = withList(body, launchList())
   else if (p.src === "Interviews.md") body = withList(body, interviewList())
   else if (p.src === "News.md") body = withList(body, newsList())
+  else if (earnings.applies(p)) body = earnings.build(p, body)
   else if (p.src.startsWith("News/")) {
     body = newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
