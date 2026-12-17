@@ -23,6 +23,8 @@ const DEFINITIONS = "Filings/Filing Definitions.md"
 const QUARTERS = "Financial/Quarterly Reports/"
 /** Before this date the filings were made by the company Rocket Lab merged with. */
 const MERGED = "2021-08-25"
+/** From this date the filings are made by the new parent company. */
+const NEW_PARENT = "2025-05-23"
 const SHOWN = 40
 
 // ---------- small helpers ----------
@@ -43,7 +45,7 @@ const linked = (v: unknown) => String(v ?? "").match(/\[\[([^\]|#]+)/)?.[1].trim
 const count = (n: number) => n.toLocaleString("en-US")
 const big = (n: number) => (n >= 999_500 ? `${(n / 1e6).toFixed(2)} M` : count(n))
 const money = (n: number) =>
-  n >= 999_500 ? `$${(n / 1e6).toFixed(2)} M` : `$${count(Math.round(n))}`
+  n >= 999_500_000 ? `$${(n / 1e9).toFixed(2)} B` : n >= 999_500 ? `$${(n / 1e6).toFixed(2)} M` : `$${count(Math.round(n))}`
 const first = (s: string | undefined) => {
   const m = plain(s).match(/^\$?\s*([\d,]+(?:\.\d+)?)/)
   return m ? Number(m[1].replace(/,/g, "")) : null
@@ -101,21 +103,23 @@ const KINDS: Record<string, Kind> = {
   ars: kind("ars", "Annual report to shareholders", "Annual Report to Security Holders", REPORT, "ARS"),
   b3: kind("b3", "424B3", "424B3", OFFER, "424B3"),
   b5: kind("b5", "424B5", "424B5", OFFER, "424B5"),
+  b7: kind("b7", "424B7", "424B7", OFFER, "424B7"),
   s1: kind("s1", "Form S-1", "Form S-1", OFFER, "S-1"),
   s3: kind("s3", "Form S-3", "Form S-3", OFFER, "S-3"),
   s4: kind("s4", "Form S-4", "Form S-4", OFFER, "S-4"),
   s8: kind("s8", "Form S-8", "Form S-8", OFFER, "S-8"),
   effect: kind("effect", "Notice of Effectiveness", "Notice of Effectiveness", OFFER, "Effect"),
-  c425: kind("c425", "Form 425", "Form 425", "Merger news (2021)", "425", "Form"),
+  c425: kind("c425", "Form 425", "Form 425", "Merger news", "425", "Form"),
   a14: kind("a14", "Schedule 14A", "Schedule 14A", OTHER, "14A"),
   sd: kind("sd", "Form SD", "Form SD", OTHER, "SD"),
   a8: kind("a8", "Form 8-A", "Form 8-A", OTHER, "8-A"),
+  f15: kind("f15", "Form 15", "Form 15", OTHER, "15", "Form"),
   f25: kind("f25", "Form 25", "Form 25", OTHER, "25", "Form"),
 }
 const BY_LABEL: [RegExp, string][] = [
-  [/12b-25/, "late"], [/13D/, "d13"], [/13G/, "g13"], [/424B5/, "b5"], [/424B3/, "b3"], [/S-1/, "s1"], [/S-3/, "s3"],
+  [/12b-25/, "late"], [/13D/, "d13"], [/13G/, "g13"], [/424B5/, "b5"], [/424B3/, "b3"], [/424B7/, "b7"], [/S-1/, "s1"], [/S-3/, "s3"],
   [/S-4/, "s4"], [/S-8/, "s8"], [/14A/, "a14"], [/SD/, "sd"], [/8-A/, "a8"], [/8-K/, "k8"], [/10-K/, "k10"], [/10-Q/, "q10"],
-  [/144/, "f144"], [/425/, "c425"], [/Form 3/, "f3"], [/Form 4/, "f4"], [/25/, "f25"],
+  [/144/, "f144"], [/425/, "c425"], [/Form 3/, "f3"], [/Form 4/, "f4"], [/Form 15/, "f15"], [/25/, "f25"],
 ] // prettier-ignore
 function kindOf(p: Page): Kind {
   if (p.src.includes("/EFFECT/")) return KINDS.effect
@@ -292,7 +296,7 @@ export function createFilings(pages: Page[], site: Site) {
       who ? tidyWho(who)
       : k === KINDS.effect ? "the SEC"
       : k === KINDS.f25 || /\bCERT\b/.test(file) ? "Nasdaq"
-      : plain(p.data.Filer) || (date < MERGED ? "Vector Acquisition Corporation" : "Rocket Lab USA, Inc.") // prettier-ignore
+      : plain(p.data.Filer) || (date < MERGED ? "Vector Acquisition Corporation" : date < NEW_PARENT ? "Rocket Lab USA, Inc." : "Rocket Lab Corporation") // prettier-ignore
     f.title = titleOf(f)
     return f
   }
@@ -629,7 +633,11 @@ export function createFilings(pages: Page[], site: Site) {
     const lede = ledeOf(f)
     const what = short.get(f.kind.heading)
     const tiles = tilesOf(f)
-    const notes = [f.notes, f.rest].filter(Boolean).join("\n\n")
+    // a link to another filing shows that filing's title instead of its file name
+    const notes = [f.notes, f.rest].filter(Boolean).join("\n\n").replace(/\[\[([^\]|#]+)\]\]/g, (link, to: string) => {
+      const other = byName.get(to.trim())
+      return other && of.has(other) ? `[[${to}|${of.get(other)!.title}]]` : link
+    })
     return (
       [
         `<div class="filed-by"><p>${f.amended ? "Amended " : ""}${f.kind.name}, filed ${longDay(f.date)} by ${f.who ? person(f.who, esc(f.by)) : esc(f.by)}</p></div>`,
@@ -648,7 +656,7 @@ export function createFilings(pages: Page[], site: Site) {
   }
 
   // ---------- lists ----------
-  const MORE = `<a href="https://investors.rocketlabcorp.com/">Rocket Lab’s investor page</a>`
+  const MORE = `<a href="https://investors.rocketlabcorp.com/financial-information/sec-filings">Rocket Lab’s investor page</a>`
   const newest = all.at(-1)
   const fresh = newest ? `The newest filing saved here is from ${longDay(newest.date)}. For anything later, see ${MORE}.` : ""
   const options = (xs: string[], every: string) => `<option value="">${every}</option>${xs.map((x) => `<option>${esc(x)}</option>`).join("")}`
@@ -678,19 +686,22 @@ export function createFilings(pages: Page[], site: Site) {
     return Array.from({ length: Math.max(...ys) - from + 1 }, (_, i) => String(from + i))
   }
 
+  const yearList = (src: string) => src.match(/^SEC Filings \((\d{4})\)\.md$/)?.[1]
+
   function everything(year?: string) {
     const fs = all.filter((f) => !year || f.year === year).toReversed()
     const groups = tallies(fs, (f) => f.kind.group)
-    const order = ["Announcements", REPORT, INSIDER, OFFER, "Merger news (2021)", OTHER]
+    const order = ["Announcements", REPORT, INSIDER, OFFER, "Merger news", OTHER]
     const years = tallies(fs, (f) => f.year)
     const body = fs
       .map((f) =>
         row(f, f.kind.group, `<td class="nw wide-only">${shortDay(f.date)}</td><td>${a(url(f), esc(f.title))}<span class="narrow">${shortDay(f.date)}, ${f.kind.name}</span></td><td class="wide-only">${f.kind.name}</td><td class="wide-only">${f.who ? person(f.who, esc(tidyWho(f.who))) : esc(f.by.replace(/ USA, Inc\.$| Corporation$/, ""))}</td>`),
       )
       .join("")
-    const nav = year ? `${a(listUrl("SEC Filings (All)"), "SEC filings from every year")}` : `${a(listUrl("Insider Sales"), "Insider sales")}`
+    const byYear = pages.map((p) => yearList(p.src)).filter((y) => y !== undefined).sort().reverse()
+    const nav = year ? a(listUrl("SEC Filings (All)"), "SEC filings from every year") : [...byYear.map((y) => a(listUrl(`SEC Filings (${y})`), y)), a(listUrl("Insider Sales"), "Insider sales")].join(", ")
     return (
-      `<p class="lede">Every document Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n<p class="what">${fresh} ${nav}, ${a(site.url(DEFINITIONS), "what each type means")}</p>\n\n` +
+      `<p class="lede">The documents Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n<p class="what">${fresh} ${nav}, ${a(site.url(DEFINITIONS), "what each type means")}</p>\n\n` +
       wrap(
         (year ? "" : bars("Filings saved, by year", "", yearsOf(fs).map((y) => [y, years.get(y) ?? 0, String(years.get(y) ?? 0)]))) +
           chips(order.map((g) => [g, g, groups.get(g) ?? 0]), fs.length) +
@@ -737,7 +748,6 @@ export function createFilings(pages: Page[], site: Site) {
   }
 
   const LISTS: Record<string, () => string> = { "SEC Filings (All).md": () => everything(), "Insider Sales.md": insiders }
-  const yearList = (src: string) => src.match(/^SEC Filings \((\d{4})\)\.md$/)?.[1]
   return {
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
     build(p: Page, data: Record<string, any>) {

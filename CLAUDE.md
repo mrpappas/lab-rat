@@ -69,6 +69,9 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Form 4: `Transaction Type` must say what really happened. Use `Sale` only for code S in the filing. The others are `Award`, `Gift`, `Exchange`, `Transfer to own company`, `Distribution to fund investors`, `Received from fund`, `Award shares reported`, `Forfeited` and `No longer an insider`.
 - Form 4 numbers: `Number of Shares`, `Transaction Price` and `Remaining Holdings` each start with the total, with any detail in brackets. If there were several prices, give the average and add `Total Value`. The website works out the percentages itself.
 - Only tag a Form 4 `InsiderSales` if it is a sale.
+- The official list is SEC company number 1819994: `https://data.sec.gov/submissions/CIK0001819994.json`. Name each PDF after the filing's SEC number, such as `0001628280-25-038900.pdf`.
+- If the same document was filed several times on one day, once per registration, make one page and say so in the notes. A Form 425 that copies an 8-K gets a short page that links to it and uses the same PDF.
+- Keep `$` and full stops out of file names.
 - A new year needs its own list page: copy `SEC Filings (2025).md` and change the year in its name and query.
 
 ## Plan (one section per chat)
@@ -77,7 +80,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
-5. Redesign the SEC filing pages. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
+5. Redesign of the SEC filing pages: done (2026-12-16). Company filings (8-K, 10-Q, 10-K, merger papers, share sales, annual meetings) are added up to 2026-12-15. Next: the insider and investor filings (Forms 3, 4 and 144, 13D and 13G) since May 23, 2025. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
 6. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
 7. Interviews since January 2, 2026.
 8. Later: a scheduled task that drafts updates for the owner to review.

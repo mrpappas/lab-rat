@@ -1,9 +1,8 @@
 [[Home|🏠]] <span style="color: LightSlateGray">></span> SEC Filings (All)
 
->[!tip] For more info on Rocket Lab's SEC filings [check out their investor relations page](https://investors.rocketlabusa.com/financials/sec-filings/default.aspx)
+>[!tip] For more info on Rocket Lab's SEC filings [check out their investor relations page](https://investors.rocketlabcorp.com/financial-information/sec-filings)
 
->[!Warning]
->The automated process I built for gathering SEC Filing data broke so filings after May 23 are not uploaded, working to get it back up and running, apologies for the inconvenience
+By year: [[SEC Filings (2026)|2026]], [[SEC Filings (2025)|2025]]
 
 ```dataview
 table Filing_Type as "Filing Type", Filing_Date as "Date"

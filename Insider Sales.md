@@ -1,6 +1,6 @@
 [[Home|🏠]] <span style="color: LightSlateGray">></span> Insider Sales
 
->[!tip] For more info on Rocket Lab's SEC filings [check out their investor relations page](https://investors.rocketlabusa.com/financials/sec-filings/default.aspx)
+>[!tip] For more info on Rocket Lab's SEC filings [check out their investor relations page](https://investors.rocketlabcorp.com/financial-information/sec-filings)
 
 List of all SEC Filings: [[SEC Filings (All)]]
 

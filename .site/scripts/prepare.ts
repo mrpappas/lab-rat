@@ -392,6 +392,11 @@ const MOVED: Record<string, string> = {
   "Filings/2022/13G+13D/11-18-23 SC 13DA - Bessemer Venture Partners.md": "Filings/2022/13G+13D/11-18-22 SC 13DA - Bessemer Venture Partners.md",
   "Filings/2021/Form 3/9-07-22 Form 3 - Bessemer Venture Partners.md": "Filings/2021/Form 3/9-07-21 Form 3 - Bessemer Venture Partners.md",
   "Filings/2024/13G+13D/11-04-24 SC 13GA - The Vanguard Group.md": "Filings/2024/13G+13D/11-12-24 SC 13GA - The Vanguard Group.md",
+  "Filings/2025/8-K/01-07-2025 8-K - Preferred Stock Exchange with The Equatorial Trust.md": "Filings/2025/8-K/01-10-25 8-K - Preferred Stock Exchange with The Equatorial Trust.md",
+  "Filings/2025/13G + 13D/01-07-25 13D - Preferred Stock Exchange and Ownership Details.md": "Filings/2025/13G + 13D/01-10-25 13D - Preferred Stock Exchange and Ownership Details.md",
+  "Filings/2022/Form 4/3-16-22 Form 4 - Bessemer Venture Partners.md": "Filings/2022/Form 4/3-07-22 Form 4 - Bessemer Venture Partners.md",
+  "Filings/2023/Form 3/11-02-23 Form 3 - Nina Armagno.md": "Filings/2023/Form 3/11-01-23 Form 3 - Nina Armagno.md",
+  "Filings/2023/Form 4/11-02-23 Form 4 - Nina Armagno.md": "Filings/2023/Form 4/11-01-23 Form 4 - Nina Armagno.md",
 }
 /** The address Obsidian Publish used: spaces become +, and "&" and "," become %26 and %2C. */
 const oldUrl = (src: string) =>

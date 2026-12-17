@@ -38,6 +38,13 @@ SEC Form 12b-25, also known as the Notification of Late Filing, is the document 
 
 [Investopedia](https://www.investopedia.com/terms/s/sec-form-12b-25.asp)  
 
+## Form 15  
+**In short:** Tells the SEC that a company no longer has to file its own reports.  
+
+A company can file a Form 15 when it has very few shareholders left, for example after it becomes part of another company.  
+
+[SEC.gov](https://www.sec.gov/files/form15.pdf)  
+
 ## Form 25  
 **In short:** Removes shares or warrants from a stock exchange.  
 
@@ -65,6 +72,13 @@ SEC Form 424B3 is an amendment form that the SEC requires companies to file if t
 SEC Form 424B5 is a supplemental prospectus a company must file with the Securities and Exchange Commission (SEC) prior to launching an initial public offering (IPO)—should it wish to make changes to the essential offering information previously stated in earlier documents.  
 
 [Investopedia](https://www.investopedia.com/terms/s/sec-form-424b5.asp)  
+
+## 424B7  
+**In short:** Lets shareholders named in it resell their shares. The company gets no money from the sales.  
+
+A Form 424B7 adds the names of the selling shareholders, and how many shares each can sell, to an earlier registration. Rocket Lab files one after paying for a company with shares.  
+
+[SEC.gov](https://www.sec.gov/rules-regulations/staff-guidance/compliance-disclosure-interpretations/securities-act-rules)  
 
 ## Form 3  
 **In short:** An insider’s first report of what they own in the company.  

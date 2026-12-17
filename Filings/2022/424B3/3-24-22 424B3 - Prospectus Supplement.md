@@ -16,6 +16,7 @@ Linked Document:
 
 - This document is a supplement to the **Prospectus dated October 7, 2021**, which is part of Rocket Lab’s Registration Statements **333-259797** and **333-257440**.
 - It incorporates information from Rocket Lab’s **Form 10-K for the fiscal year ended December 31, 2021**, filed on March 24, 2022.
+- The same document was filed twice that day, once for each registration.
 
 ### Highlights:
 
