@@ -46,7 +46,7 @@ The mission will launch the next of BlackSky’s Gen-3 satellites to a mid-incli
 
 ## Payload
 
-![[BlackSky#🛰️ Space Systems#BlackSky Gen-3]]
+![[BlackSky#BlackSky Gen-3]]
 
 ## Launch Video
 
