@@ -30,6 +30,7 @@ function verb(link: string, source: string, article: boolean) {
   if (/vimeo/.test(host)) return "Watch on Vimeo"
   if (/cnbc|bloomberg/.test(host)) return `Watch at ${/cnbc/.test(host) ? "CNBC" : "Bloomberg"}`
   if (/iheart|omny|spotify|apple|newstalkzb|podcast/.test(host)) return `Listen at ${source}`
+  if (/stockanalysis/.test(host)) return "Recording and transcript at Stock Analysis"
   return article ? `Read at ${source}` : "Open the original"
 }
 
