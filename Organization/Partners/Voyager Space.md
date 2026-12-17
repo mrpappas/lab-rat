@@ -1,5 +1,7 @@
 ---
 name: Voyager Space
+website: https://voyagertechnologies.com/
+headline: "Space and defense company now called Voyager Technologies. It went public in 2025."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Voyager Space
 

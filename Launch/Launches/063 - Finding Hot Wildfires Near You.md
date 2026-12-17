@@ -5,7 +5,7 @@ tags:
 mission_name: Finding Hot Wildfires Near You
 launch_date: 2025-03-26 15:30
 outcome: ✅
-customer: "[[Orora Technlogies]]"
+customer: "[[OroraTech]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -33,7 +33,7 @@ Launched on March 27th 2025, the mission delivered 8x OroraTech Constellation Ph
 | ------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | **Launch Date**    | 2025-03-26 15:30 UTC                                                                                                                                                                                                                                                                                                         |
 | **Outcome**        | ✅ Success                                                                                                                                                                                                                                                                                                                    |
-| **Customer**       | [[Orora Technlogies]]                                                                                                                                                                                                                                                                                                        |
+| **Customer**       | [[OroraTech]]                                                                                                                                                                                                                                                                                                        |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                                                                                                                                                                                                                            |
 | **Vehicle**        | [[Electron]]                                                                                                                                                                                                                                                                                                                 |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                                                                                                                                                                                                                                               |
@@ -48,9 +48,9 @@ Launched on March 27th 2025, the mission delivered 8x OroraTech Constellation Ph
 ![[Pasted image 20250320132549.png|300]]
 ## Payload
 
-x8 [[Orora Technlogies#OTC-P1]] satellites
+x8 [[OroraTech#OTC-P1]] satellites
 
-![[Orora Technlogies#OTC-P1]]
+![[OroraTech#OTC-P1]]
 
 ## Launch Video
 

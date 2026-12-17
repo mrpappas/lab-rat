@@ -1,6 +1,9 @@
 ---
 name: Geost
 website: https://www.geost.com/
+headline: "Makes cameras and sensors that spot missiles and track objects in space. Rocket Lab bought it in August 2025."
+partner_type:
+  - Bought by Rocket Lab
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Geost
 

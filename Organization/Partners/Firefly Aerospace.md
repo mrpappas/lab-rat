@@ -1,6 +1,9 @@
 ---
 name: Firefly Aerospace
 website: https://fireflyspace.com/
+headline: "Texas rocket and Moon lander company. Rocket Lab's software and components flew on its first Moon landing, in March 2025."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Firefly Aerospace
 

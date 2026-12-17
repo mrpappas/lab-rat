@@ -1,5 +1,6 @@
 ---
 name: Spaceflight
+headline: "Booked rides to space for small satellites, including several on Electron. Firefly Aerospace bought it in June 2023."
 website: https://en.wikipedia.org/wiki/Spaceflight,_Inc.
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Spaceflight

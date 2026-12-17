@@ -1,9 +1,11 @@
 ---
-
-name: Immersat Government
+name: Inmarsat Government
 website: https://www.inmarsatgov.com/
+headline: "Sells satellite communications to the U.S. government. It chose Rocket Lab to develop a satellite radio for a NASA project."
+partner_type:
+  - Spacecraft customer
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Astrix Astronautics
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Inmarsat Government
 
 **Website:** https://www.inmarsatgov.com/
 

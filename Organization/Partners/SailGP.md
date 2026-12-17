@@ -1,7 +1,7 @@
 ---
-
 name: SailGP Technologies
 website: https://www.sailgptechnologies.com/
+headline: "Builds the F50 racing catamarans for the SailGP league. Rocket Lab bought its New Zealand factory and took on its team."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> SailGP
 

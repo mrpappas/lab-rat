@@ -3,7 +3,7 @@ title: Rocket Lab Successfully Launches Mission for Global Wildfire Detection Co
 source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
 author: "[[Rocket Lab]]"
 published: 2025-03-26
-customer: "[[Orora Technlogies]]"
+customer: "[[OroraTech]]"
 mission: "[[063 - Finding Hot Wildfires Near You]]"
 tags:
   - electron
@@ -15,7 +15,7 @@ tags:
 **Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-26
-**Customer:** [[Orora Technlogies]]
+**Customer:** [[OroraTech]]
 **Mission**: [[063 - Finding Hot Wildfires Near You]]
 
 *From contract to launch in just four months, Rocket Lab successfully deploys eight satellites for wildfire detection mission.*

@@ -1,7 +1,7 @@
 ---
-
 name: NOAA (National Oceanic and Atmospheric Administration)
 website: https://www.noaa.gov/
+headline: "America's weather and ocean agency. Rocket Lab made the solar panels for its SWFO-L1 space weather satellite."
 partner_type:
   - Government
 ---

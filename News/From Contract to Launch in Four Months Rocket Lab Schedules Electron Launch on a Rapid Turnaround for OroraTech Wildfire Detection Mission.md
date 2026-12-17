@@ -3,7 +3,7 @@ title: "From Contract to Launch in Four Months: Rocket Lab Schedules Electron La
 source: https://www.rocketlabusa.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
 author: "[[Rocket Lab]]"
 published: 2025-03-18
-customer: "[[Orora Technlogies]]"
+customer: "[[OroraTech]]"
 mission: "[[063 - Finding Hot Wildfires Near You]]"
 tags:
   - electron
@@ -16,7 +16,7 @@ tags:
 **Source:** https://www.rocketlabusa.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-18
-**Customer:** [[Orora Technlogies]]
+**Customer:** [[OroraTech]]
 **Mission:** [[063 - Finding Hot Wildfires Near You]]
 
 **Long Beach, Calif. March 18, 2025**: Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has scheduled a rapid turnaround mission on Electron for OroraTech, a Germany-based global provider of wildfire detection and monitoring solutions.                   

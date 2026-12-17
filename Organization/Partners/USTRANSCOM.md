@@ -1,7 +1,7 @@
 ---
-
 name: USTRANSCOM (United States Transportation Command)
 website: https://www.ustranscom.mil/
+headline: "Moves cargo and troops for the U.S. military. It is studying with Rocket Lab whether rockets could deliver cargo."
 partner_type:
   - Government
 ---

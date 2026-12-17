@@ -1,6 +1,9 @@
 ---
 name: Alaska Aerospace Corporation
 website: https://akaerospace.com/
+headline: "Alaska's state-owned spaceport company. Rocket Lab hired it for launch safety on the first Electron flights."
+partner_type:
+  - Supplier
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Alaska Aerospace Corporation
 

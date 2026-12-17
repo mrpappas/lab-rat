@@ -84,7 +84,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - People: `role`, `joined`, `left`, `linkedin` and `bio` (a link to an official biography). `group` is `Executive`, `Leadership` or `Unconfirmed` (no source says whether the person still has the role; explain in `role_note`, which shows on the page). Directors have the tag `board-member`; keep the tag after they leave and fill in `left`, which moves them to the former directors.
 - Dates: write the 1st of the month if only the month is known, and January 1 if only the year is. The site then hides the day.
 - `shares_chart_from` starts the shares chart at a later date, for people whose first filings left out some of their shares. `shares_note` adds a sentence under the chart.
-- Partners: `name` (the full name), `website` and `partner_type`, a list of `Government`, `Supplier` or `Spacecraft customer`. "Launch customer" comes from the launch pages.
+- Partners: `name` (the full name), `website` and `partner_type`, a list of `Government`, `Supplier`, `Spacecraft customer` (satellites, parts or software) or `Bought by Rocket Lab`. "Launch customer" comes from the launch pages.
 - In a person's text, use `## Career` for a timeline, one line per job: `- **2011 to 2018**: MaxLinear, Chief Financial Officer`.
 - Only public, professional information about people. No home addresses, family details or other private facts.
 - The first picture on the page is the photo or logo.
@@ -102,6 +102,6 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
    - list pages that all work the same way, with filters like the ones on the SEC filing lists (launches, interviews, news, people, partners)
    - links across topics: a person to their interviews, filings and sales, and a launch to its customer and news
    - the Explorer on the left shows the vault's folders, which suits the owner more than a visitor
-7. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`. Progress: the design, the three lists, the executives and everyone who has left are done (2026-12-17). The other directors and the leadership team were checked the same day against the 2026 proxy statement and https://rocketlabcorp.com/about/team/. Still to do: the partners.
+7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026.
 9. Last: a scheduled task that drafts updates for the owner to review.

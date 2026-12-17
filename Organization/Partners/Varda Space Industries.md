@@ -1,7 +1,9 @@
 ---
-
 name: Varda Space Industries
 website: https://www.varda.com/
+headline: "Makes medicines in orbit and brings them back to Earth. Rocket Lab built the spacecraft for its first three missions."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> York Space Systems
 

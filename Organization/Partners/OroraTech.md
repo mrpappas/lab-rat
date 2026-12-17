@@ -1,8 +1,9 @@
 ---
 name: Orora Technologies
 website: https://ororatech.com/
+headline: "German company that spots wildfires from space with heat cameras."
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Orora Technlogies
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> OroraTech
 
 Website: https://ororatech.com/
 

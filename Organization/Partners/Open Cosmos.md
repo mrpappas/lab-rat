@@ -11,8 +11,6 @@ Open Cosmos is a satellite mission provider and microsatellite manufacturer, foc
 
 ## Launches
 
-## Launches
-
 ```dataview
 table launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
 from "Launch/Launches"

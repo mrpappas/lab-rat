@@ -5,7 +5,7 @@ author:
   - "[[Rocket Lab]]"
 published: 2025-01-22
 customer:
-  - "[[Orora Technlogies]]"
+  - "[[OroraTech]]"
 mission:
   - "[[063 - Finding Hot Wildfires Near You]]"
 tags:
@@ -18,7 +18,7 @@ tags:
 Source: "https://www.rocketlabusa.com/updates/rocket-lab-to-launch-global-wildfire-detection-and-monitoring-mission-for-ororatech-2/"
 Author: [[Rocket Lab]]
 Published: 2025-01-22
-Customer: [[Orora Technlogies]]
+Customer: [[OroraTech]]
 Mission: [[063 - Finding Hot Wildfires Near You]]
 
 ## Rocket Lab to Launch Global Wildfire Detection and Monitoring Mission for OroraTech

@@ -1,8 +1,10 @@
 ---
 name: Space Development Agency (SDA)
 website: https://www.sda.mil/
+headline: "U.S. military agency building a large network of satellites in low orbit. It is one of Rocket Lab's biggest spacecraft customers."
 partner_type:
   - Government
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Space Development Agency (SDA)
 

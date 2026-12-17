@@ -1,6 +1,9 @@
 ---
 name: CesiumAstro
 website: https://www.cesiumastro.com/
+headline: "Texas maker of satellite antennas and radios. It supplies a communications payload for Rocket Lab's Space Development Agency satellites."
+partner_type:
+  - Supplier
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> CesiumAstro
 

@@ -1,6 +1,7 @@
 ---
 name: ESA (European Space Agency)
 website: https://www.esa.int/
+headline: "Europe's space agency. Electron launched two of its Celeste navigation test satellites."
 partner_type:
   - Government
 ---
@@ -8,7 +9,7 @@ partner_type:
 
 Website: https://www.esa.int/
 
->[!warning] Coming Soon
+ESA is testing navigation satellites in low Earth orbit with the Celeste program, to add to Europe's Galileo system.
 
 ## Space Systems
 

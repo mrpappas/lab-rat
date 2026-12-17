@@ -1,6 +1,7 @@
 ---
 name: Kratos Defense & Security Solutions
 website: https://www.kratosdefense.com/
+headline: "American defense company. It chose HASTE for hypersonic test flights for the U.S. military."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Kratos
 

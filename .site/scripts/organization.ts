@@ -455,7 +455,7 @@ export function createOrganization(pages: Page[], site: Site) {
   }
   /** "Launch customer" comes from the launches. The others are set in the partner_type property. */
   const LAUNCH = "Launch customer"
-  const KINDS: [string, string][] = [[LAUNCH, "Launch customers"], ["Spacecraft customer", "Spacecraft customers"], ["Government", "Government"], ["Supplier", "Suppliers"]] // prettier-ignore
+  const KINDS: [string, string][] = [[LAUNCH, "Launch customers"], ["Spacecraft customer", "Spacecraft customers"], ["Government", "Government"], ["Supplier", "Suppliers"], ["Bought by Rocket Lab", "Bought by Rocket Lab"]] // prettier-ignore
   const kindsOf = (p: Page) => [
     ...(flights(nameOf(p)).length ? [LAUNCH] : []),
     ...list(p.data.partner_type).map(String),

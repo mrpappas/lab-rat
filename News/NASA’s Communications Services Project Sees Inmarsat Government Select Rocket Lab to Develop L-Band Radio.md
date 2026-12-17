@@ -7,7 +7,7 @@ author:
 published: 2022-11-03
 description: "*NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio*"
 customer: 
- - "[[Immersat Government]]"
+ - "[[Inmarsat Government]]"
  - "[[NASA]]"
 tags:
   - "space-systems"
@@ -19,7 +19,7 @@ tags:
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-03
 **Description:** *NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio*
-**Customer:** [[Immersat Government]], [[NASA]]
+**Customer:** [[Inmarsat Government]], [[NASA]]
 
 Source: https://www.rocketlabusa.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/
 
