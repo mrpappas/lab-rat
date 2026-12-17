@@ -30,7 +30,9 @@ Filing_Date: 2022-12-07
 
 ### Additional Information:
 - This prospectus is part of a **Shelf Registration Statement**, allowing the resale of shares over time.  
-- The offering is not underwritten; shares will be sold directly by the selling securityholders.  
+- The offering is not underwritten; shares will be sold directly by the selling securityholders.
+- The same document was filed three times that day, once for each registration.
+
 ---
 
 

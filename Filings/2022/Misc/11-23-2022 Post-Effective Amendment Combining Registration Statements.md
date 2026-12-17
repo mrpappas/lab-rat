@@ -26,6 +26,7 @@ Filing_Date: 2022-11-23
 - The company will not receive proceeds from these sales.  
 - The filing allows selling securityholders to sell shares at market or negotiated prices.  
 - As of the filing date, the closing price for **RKLB** on Nasdaq was **$4.32**.
+- The same document was filed three times that day, once for each registration.
 
 ---
 

@@ -4,7 +4,7 @@ tags:
   - Form13D
 Insider: "[[Peter Beck]]"
 Filing_Type: "[[Filing Definitions#Schedule 13D|Schedule 13D]]"
-Filing_Date: 2025-01-07
+Filing_Date: 2025-01-10
 Insider: "[[Peter Beck]]"
 Shares_Owned: 51306468
 Percent_Owned: 10.26
@@ -13,7 +13,7 @@ Percent_Owned: 10.26
 
 **Insider Name**: [[Peter Beck]]  
 **Type of Filing**: [[Filing Definitions#Schedule 13D|Schedule 13D]]  
-**Filing Date**: 2025-01-07  
+**Filing Date**: 2025-01-10  
 **Aggregate Amount Beneficially Owned**: 51,306,468 shares  
 **Percent of Class**: 10.26%  
 

@@ -3,7 +3,7 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2025-01-07  
+Filing_Date: 2025-01-10  
 Insider: "[[Peter Beck]]"
 title: "Preferred stock exchange completed"
 Headline: "The swap of Peter Beck's 50,951,250 common shares for preferred shares was completed."
@@ -14,7 +14,7 @@ Attached:
 ---
 ## Filing Overview
 
-**Filing Date**: 2025-01-07  
+**Filing Date**: 2025-01-10  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 
 

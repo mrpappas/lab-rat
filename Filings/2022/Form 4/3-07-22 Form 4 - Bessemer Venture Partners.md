@@ -4,14 +4,14 @@ tags:
   - Form4
 Filing_Party: "[[Bessemer Venture Partners]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2022-03-16
+Filing_Date: 2022-03-07
 ---
 
 ## Filing Overview
 
 **Filing Party**: [[Bessemer Venture Partners]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 2022-03-16  
+**Filing Date**: 2022-03-07  
 **Transaction Date**: 2022-03-03  
 **Transaction Type**: Distribution to fund investors  
 **Number of Shares**: 8,142,482  

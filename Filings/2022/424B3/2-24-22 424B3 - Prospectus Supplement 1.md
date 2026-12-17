@@ -33,3 +33,8 @@ Filing_Date: 2022-02-24
 - **Forward-Looking Statements**:
     - Anticipates timely delivery of spacecraft buses by 2024.
     - Risks include potential schedule delays, supply chain issues, and regulatory changes.
+
+---
+## Filing
+
+![[0001193125-22-052416.pdf]]

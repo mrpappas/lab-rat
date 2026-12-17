@@ -39,3 +39,8 @@ Filing_Date: 2021-03-01
 - **Vision for Growth**:
     
     - Expansion into **space applications** and data services to create an end-to-end platform, leveraging Rocket Lab’s launch and spacecraft capabilities.
+
+---
+## Filing
+
+![[0001213900-21-012605.pdf]]
