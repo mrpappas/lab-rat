@@ -331,8 +331,7 @@ ${fleets}
 <div class="panel s-money">${head("Earnings Calls.md", "Earnings calls", "Transcript, slides and filings for every quarter")}<div class="quarters">${qYears
     .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
     .join("")}</div></div>
-<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${inDir("Filings").filter((p) => p.src.split("/").length > 3).length} documents since 2020, readable in the page`)}<ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div>
-<div class="panel s-filings full">${head("Insider Sales.md", "Insider sales", "What directors, executives and large investors sold on the open market, by year filed")}<div class="split">${filings.homeSales()}</div></div>
+<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${inDir("Filings").filter((p) => p.src.split("/").length > 3).length} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
 <div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
     .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
     .join("")}</ul></div>
