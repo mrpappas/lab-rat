@@ -41,7 +41,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
-3. Earnings: 2025 Q4, then 2026 Q1, Q2 and Q3.
+3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. SEC filings since May 23, 2025 (the last ones saved), then insider sales.
 5. People and partners.
 6. Interviews since January 2, 2026.
