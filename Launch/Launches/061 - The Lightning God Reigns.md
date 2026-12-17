@@ -2,7 +2,7 @@
 tags:
   - electron
   - launch
-mission_name: The Lighting God Reigns
+mission_name: The Lightning God Reigns
 launch_date: 2025-03-15 00:00
 outcome: ✅
 customer: "[[iQPS]]"
@@ -29,7 +29,7 @@ The mission launched a single [[📦 Payload Types#Synthetic Aperture Radar (SAR
 
 #electron #launch 
 
-| **Mission Name**   | The Lighting God Reigns                                                                                     |
+| **Mission Name**   | The Lightning God Reigns                                                                                    |
 | ------------------ | ----------------------------------------------------------------------------------------------------------- |
 | **Launch Date**    | 2025-03-15 00:00 UTC                                                                                        |
 | **Outcome**        | ✅ Success                                                                                                   |
@@ -42,7 +42,7 @@ The mission launched a single [[📦 Payload Types#Synthetic Aperture Radar (SAR
 | **Target Orbit**   | 575 km \| 42°                                                                                               |
 | **Achieved Orbit** | 572 x 573 km \| 42.00°                                                                                      |
 | **Recovery**       | No Attempt                                                                                                  |
-| **Mission Link**   | [The Lighting God Reigns](https://www.rocketlabusa.com/missions/missions-launched/the-lightning-god-reigns) |
+| **Mission Link**   | [The Lightning God Reigns](https://www.rocketlabusa.com/missions/missions-launched/the-lightning-god-reigns) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F61-The-Lightning-God-Reigns-press-kit-final-.pdf) |
 
 

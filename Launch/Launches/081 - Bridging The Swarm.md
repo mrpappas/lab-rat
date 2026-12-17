@@ -19,7 +19,7 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/bridging-the-
 
 >[!success] Mission Success
 
-The ‘Bridging The Swarm’ mission is a dedicated Electron launch for the Satellite Technology Research Center (SaTReC) at the Korea Advanced Institute of Science and Technology (KAIST), Korea’s leading university dedicated to science and technology. The mission will deploy NEONSAT-1A, an advanced Earth observation satellite equipped with a high-resolution optical camera. 
+The ‘Bridging The Swarm’ mission was a dedicated Electron launch for the Satellite Technology Research Center (SaTReC) at the Korea Advanced Institute of Science and Technology (KAIST), Korea’s leading university dedicated to science and technology. The mission deployed NEONSAT-1A, an advanced Earth observation satellite equipped with a high-resolution optical camera. 
 
 Designed to capture near-real time natural disaster monitoring for the Korean peninsula, KAIST’s NEONSAT constellation is a collaboration across multiple Korean academic, industry, and research institutions, including SaTReC, which is leading the program’s system design and engineering. The NEONSAT program is funded by the Korean government’s Ministry of Science and ICT (MSIT).
 

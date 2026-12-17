@@ -5,7 +5,7 @@ tags:
   - success
   - rutherford
 mission_name: We Love The Nightlife
-launch_date: 2023-08-24 23:45
+launch_date: 2023-08-23 23:45
 outcome: ✅
 customer: "[[Capella Space]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -29,11 +29,11 @@ The mission was also a recovery mission, with Electron's first stage brought bac
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720309925613/)
 
 >[!summary] Mission Notes
->- This marks the first launch of an Electron Rocket with a previously flown [[Electron#Rutherford Engine|Rutherford Engine]] 
+>- This marks the first launch of an Electron Rocket with a previously flown [[Rutherford|Rutherford Engine]] 
 
 | **Mission Name**   | We Love The Nightlife                                                                                |
 | ------------------ | ---------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2023-08-24 23:45                                                                                     |
+| **Launch Date**    | 2023-08-23 23:45 UTC                                                                                 |
 | **Outcome**        | ✅ Success                                                                                            |
 | **Customer**       | [[Capella Space]]                                                                                    |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                    |

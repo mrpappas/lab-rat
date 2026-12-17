@@ -8,8 +8,8 @@ outcome: "✅"
 customer: "[[Hypersonix]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC-2]]"
 vehicle: "[[HASTE]]"
-orbit_type: Suborbital
-target_orbit: n/a
+orbit_type: "n/a"
+target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
 mission_link: https://rocketlabcorp.com/missions/launches/thats-not-a-knife/
@@ -35,8 +35,8 @@ This HASTE launch reflects Rocket Lab’s investment in restoring the nation’s
 | **Customer**     | [[Hypersonix]]                                                 |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                             |
 | **Vehicle**      | [[HASTE]]                                                      |
-| **Orbit Type**   | Suborbital                                                     |
-| **Target Orbit** | n/a                                                            |
+| **Orbit Type**   | n/a                                                            |
+| **Target Orbit** | Suborbital                                                     |
 | **Payload Mass** | Unknown                                                        |
 | **Recovery**     | n/a                                                            |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/thats-not-a-knife/ |

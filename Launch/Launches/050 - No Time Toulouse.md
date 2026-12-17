@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: No Time Toulouse
-launch_date: 2024-06-18 18:13
+launch_date: 2024-06-20 18:13
 outcome: ✅
 customer: "[[Kinéis]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -19,7 +19,7 @@ mission_link: https://www.rocketlabusa.com/missions/missions-launched/no-time-to
 
 >[!Success] Mission Success
 
-The ‘No Time Toulouse’ mission was our milestone 50th [[Electron]] launch that launched on June 19th, 2024 from Rocket Lab Launch Complex 1 in Mahia, New Zealand.
+The ‘No Time Toulouse’ mission was our milestone 50th [[Electron]] launch that launched on June 20th, 2024 from Rocket Lab Launch Complex 1 in Mahia, New Zealand.
 
 The mission was the first of five dedicated Electron launches for [[Kinéis]], a company backed by private and public investors including the French government’s space agency CNES (Centre National d'Études Spatiales) and CLS (Collecte Localisation Satellites) an international space-based solutions provider, to improve global IoT connectivity. Kinéis’ new constellation will connect any object anywhere in the world and guarantee the transmission of targeted and useful data to users, in near-real time, with low energy consumption with more powerful 30kg-class nanosats that integrate IoT technology.  The constellation also includes a second mission: a ship-tracking Automatic Identification System (AIS). Once deployed, these technologies will allow Kinéis to expand across multiple industries and scale from 20,000 devices connected to millions.
 
@@ -29,7 +29,7 @@ The mission was the first of five dedicated Electron launches for [[Kinéis]], a
 
 | **Mission Name**    | No Time Toulouse                                                                                                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2024-06-18 18:13                                                                                                                                                                                          |
+| **Launch Date**     | 2024-06-20 18:13 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                                                                                                                         |

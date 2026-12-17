@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Still Testing
-launch_date: 2018-01-21 02:43
+launch_date: 2018-01-21 01:43
 outcome: ✅
 customer:
   - "[[Planet Labs]]"
@@ -31,7 +31,7 @@ Still Testing carried a Dove Pioneer Earth-imaging satellite for [[Planet Labs]]
 | Field            | Details                                                                                 |
 | ---------------- | --------------------------------------------------------------------------------------- |
 | **Mission Name** | Still Testing                                                                           |
-| **Launch Date**  | 2018-01-21 02:43                                                                        |
+| **Launch Date**  | 2018-01-21 01:43 UTC                                                                    |
 | **Outcome**      | ✅ Success                                                                               |
 | **Customer**     | [[Planet Labs]], [[Spire Global]]                                                       |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                       |

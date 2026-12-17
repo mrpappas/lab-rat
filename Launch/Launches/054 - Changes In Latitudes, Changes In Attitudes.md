@@ -43,7 +43,7 @@ Rocket Lab’s rapid call-up launch capability, its standardized and rapid produ
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                                                |
 | **Vehicle**        | [[Electron]]                                                                                                                                     |
 | **Orbit Type**     | [[Orbits#SSO]]                                                                                                                                   |
-| **Payload Mass**   | 100 kg                                                                                                                                           |
+| **Payload Mass**   | Classified                                                                                                                                       |
 | **Target Orbit**   | Classified                                                                                                                                       |
 | **Achieved Orbit** | 635 x 651 km \| 97.92°                                                                                                                           |
 | **Recovery**       | No Attempt                                                                                                                                       |

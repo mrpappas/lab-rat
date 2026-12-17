@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Ice AIS Baby
-launch_date: 2024-11-25 04:55
+launch_date: 2024-11-25 03:55
 outcome: ✅
 customer: "[[Kinéis]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -27,7 +27,7 @@ The “Ice AIS Baby” mission launched successfully on November 25th NZDT, 2024
 
 | **Mission Name**    | Ice AIS Baby                                                                                                                                                                                              |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2024-11-25 04:55                                                                                                                                                                                          |
+| **Launch Date**     | 2024-11-25 03:55 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                                                                                                                         |

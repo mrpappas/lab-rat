@@ -3,10 +3,10 @@ tags:
   - electron
   - launch
 mission_name: Full Stream Ahead
-launch_date: 2025-06-03 23:57
+launch_date: 2025-06-02 23:57
 outcome: ✅
 customer: "[[BlackSky]]"
-location: "[[Launch Complex 1#Launch Pad A|LC1-B]]"
+location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 59°
@@ -18,17 +18,17 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/full-stream-a
 
 >[!success]  Mission Success
 
-“Full Stream Ahead”, will launch from Rocket Lab Launch Complex 1 in New Zealand during a launch window that opens on May 28th, 2025 UTC.
+“Full Stream Ahead” launched from Rocket Lab Launch Complex 1 in New Zealand on June 2, 2025 at 23:57 UTC.
 
-The mission will launch the next of BlackSky’s Gen-3 satellites to a mid-inclination circular 470km orbit, where it will join the remainder of the company’s constellation delivering very high-resolution imagery and AI-enabled analytics for daily intelligence operations.
+The mission launched the next of BlackSky’s Gen-3 satellites to a mid-inclination circular 470km orbit, to join the remainder of the company’s constellation delivering very high-resolution imagery and AI-enabled analytics for daily intelligence operations.
 
 “Full Stream Ahead” is the second in a series of four Electron launches booked by BlackSky to deploy its Gen-3 satellites to orbit this year, and the tenth overall launch for the company – making Electron the most prolific launcher for their constellation to date.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720326569466/)
 
-| **Mission Name**   | The Sea God Sees                                                                                                    |
+| **Mission Name**   | Full Stream Ahead                                                                                                   |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2025-06-03 23:57 UTC                                                                                                |
+| **Launch Date**    | 2025-06-02 23:57 UTC                                                                                                |
 | **Outcome**        | ✅ Success                                                                                                           |
 | **Customer**       | [[BlackSky]]                                                                                                        |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                   |
