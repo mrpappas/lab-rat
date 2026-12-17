@@ -6,6 +6,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 
 - `scripts/prepare.ts` copies the vault, builds the home page and the Launches, Interviews and News lists from each note's properties, and shrinks images. It never changes the vault.
 - `scripts/dataview.ts` runs the Dataview queries in the notes, so every table on the site is up to date each time it builds. If it meets a query it doesn't understand, it keeps the saved table and the build log names the page.
+- `scripts/earnings.ts` builds the quarterly report pages (number tiles, charts, guidance table, buttons and transcript) from each page's properties.
 - `quartz/styles/custom.scss` holds the colours and layout.
 - `quartz.config.yaml` holds the site settings.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
