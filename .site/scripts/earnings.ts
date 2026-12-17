@@ -20,6 +20,7 @@ const COMPANY: Record<string, string> = {
   "Murielle Baker": "Rocket Lab",
   "Muriel Baker": "Rocket Lab",
   "Colin Canfield": "Rocket Lab",
+  "Morgan Bailey": "Rocket Lab",
 }
 
 const esc = (s: unknown) =>
@@ -347,7 +348,11 @@ function range(p: Page | undefined, key: string): [number, number] | null {
   return m ? [+m[1], +m[2]] : null
 }
 const showRange = ([lo, hi]: [number, number], unit: Guided["unit"]) =>
-  unit === "money" ? `$${lo}–${hi} M` : `${lo}–${hi}%`
+  unit === "money"
+    ? `$${lo}–${hi} M`
+    : lo < 0
+      ? `−${-lo}% to ${hi < 0 ? "−" : ""}${Math.abs(hi)}%`
+      : `${lo}–${hi}%`
 
 function verdict(kind: Guided["kind"], v: number, [lo, hi]: [number, number]): [string, string] {
   // guidance is given in whole numbers, so a result that rounds to the top of the range is at the top, not above it
@@ -495,7 +500,7 @@ function transcript(section: string) {
       // "The next question comes from Jane Doe with Some Bank."
       const m = [
         ...t.text.matchAll(
-          /(?:comes?|is) from (?:the line of )?(.+?) (?:with|from|of|at) ([^.]+?)\./g,
+          /(?:(?:comes?|is) from|go (?:first )?to|up is|up here from) (?:the line of )?(.+?)(?: with| from| of| at|,) ([^.,]+?)\./g,
         ),
       ].at(-1)
       introduced = m ? m[2].trim() : ""

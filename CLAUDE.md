@@ -59,7 +59,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
-4. Redesign the quarterly report pages, before the SEC filing redesign. 2024 Q3 to 2026 Q3 are done. Next, the older quarters in small batches, newest first: 2023 Q3 to 2024 Q2 (their numbers are already in), then 2022 Q3 to 2023 Q2, and 2021 Q2 to 2022 Q2. Check every number against Rocket Lab's press release or SEC filing.
+4. Redesign the quarterly report pages, before the SEC filing redesign. 2023 Q3 to 2026 Q3 are done. Next, the older quarters in small batches, newest first: 2022 Q3 to 2023 Q2 (their numbers are already in), then 2021 Q2 to 2022 Q2. Check every number against Rocket Lab's press release or SEC filing.
 5. Redesign the SEC filing pages. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
 6. People and partners.
 7. Interviews since January 2, 2026.
