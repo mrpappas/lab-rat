@@ -382,7 +382,7 @@ export function createTables(pages: VaultPage[], now = new Date()) {
       })
       .slice(0, q.limit)
     const columns = q.withId
-      ? [{ name: "File", get: (s: Scope) => link(s.row.src) as Value }, ...q.columns]
+      ? [{ name: "Page", get: (s: Scope) => link(s.row.src) as Value }, ...q.columns]
       : q.columns
     const line = (cells: string[]) => `| ${cells.join(" | ")} |`
     return [

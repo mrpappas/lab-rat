@@ -39,7 +39,7 @@ function take(root: Root | Element, names: string[]): Element | undefined {
   }
 }
 const all = (node: Root | Element, test: (el: Element) => boolean, out: Element[] = []) => {
-  for (const child of node.children) if (child.type === "element") (test(child) && out.push(child), all(child, test, out))
+  for (const child of node.children) if (child.type === "element" && !classes(child).includes("transclude")) (test(child) && out.push(child), all(child, test, out))
   return out
 }
 const toString = (node: Root | Element): string => node.children.map((c) => (c.type === "text" ? c.value : c.type === "element" ? toString(c) : "")).join("").trim()
@@ -174,7 +174,7 @@ export const WikiFrame: PageFrame = {
             </div>
           </div>
         )}
-        <main class="w">
+        <main class={isList && lists.some(([to]) => to === at) || ["interviews/", "news/", "misc/mynaric-news-archive/"].includes(at) ? "w own-list" : "w"}>
           <Near />
           <div class={showToc ? "with-toc" : ""}>
             <div class="center">

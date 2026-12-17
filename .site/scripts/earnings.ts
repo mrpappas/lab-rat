@@ -633,7 +633,6 @@ export function createEarnings(pages: Page[]) {
             : "",
           part("Webcast", take("webcast")),
           part("Transcript", transcript(take("transcript"))),
-          `<div class="flight-nav">\n\n${[link(last, `← Previous: ${last ? quarterOf(last) : ""}`), link(next, `Next: ${next ? quarterOf(next) : ""} →`) || "[[Earnings Calls|All earnings calls]]"].filter(Boolean).join("\n\n")}\n\n</div>`,
         ]
           .filter(Boolean)
           .join("\n\n") + "\n"

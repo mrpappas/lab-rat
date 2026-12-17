@@ -30,7 +30,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 
 ## Good to know
 
-- The home page and the Launches, Interviews and News lists build themselves from each page's properties.
+- The home page and the lists build themselves from each page's properties.
 - Every other table (SEC Filings, Insider Sales, Partners, People, the News table on each launch page and so on) is a Dataview query that the website runs itself on every build (`.site/scripts/dataview.ts`). Nobody needs to refresh tables for the website.
 - In the vault, each table is an ordinary `dataview` code block, which Obsidian shows as a live table. Write new tables the same way, and never paste in a finished copy of the results. The old Dataview Publisher markers (`%% DATAVIEW_PUBLISHER ... %%`) are no longer used.
 - `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
@@ -50,6 +50,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Over: related pages are shown in the page, sorted by kind.
 - "On this page" is on the right on a computer, and folded at the top on a phone. It only shows on pages with three or more headings.
 - Lists: one sentence at the top, then buttons for kinds, a search box, a year, and a count with "Clear filters". Newest first, grouped by year, with "Show more" for long lists.
+- A hardware, mission, location, contract or funding page ends with "In the archive": every page that links to it, sorted by kind. A page without text of its own, such as `Neutron.md`, is built from news, filings, quarterly reports and interviews until someone writes it. Its text then comes first.
+- `headline` on `Rocket Lab.md` replaces the introduction of "What is Rocket Lab?".
 - Every list must work at phone width without scrolling sideways.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
 - A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
@@ -130,7 +132,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 6. Navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. In separate pull requests:
    - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
    - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
-   - the lists (interviews, news, quarterly reports, missions, locations, funding) and the pages that were empty (Neutron, Rocket Lab, Resources), and the latest news at the top of the home page
+   - done (2026-12-17): the lists (interviews, news, quarterly reports, presentations, missions, locations, funding), the Investors page, the pages that were empty (Neutron, Rocket Lab, Resources), and the four latest things at the top of the home page (`.site/scripts/lists.ts`)
    - search that shows the kind of page and the date, and opens a transcript at the right passage
    - folder pages, tag pages and yearly SEC lists forward to the main list, and Subsidiaries becomes part of Acquisitions
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
