@@ -12,13 +12,14 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 42°
 payload_mass: 138 kg
 recovery: No Attempt Made
+headline: "Electron carried one Earth-imaging satellite for a customer that Rocket Lab did not name, thought to be BlackSky."
 mission_link: https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 102 - Insight In Shining Armor
 
 >[!success] Mission Success
 
-"Insight In Shining Armor" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The launch was not announced until after it had flown. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
+"Insight In Shining Armor" was a dedicated Electron launch carrying one Gen-3 Earth observation satellite for [[BlackSky]]. The launch was [not announced](https://www.space.com/space-exploration/launches-spacecraft/rocket-lab-electron-surprise-launch-confidential-customer-insight-in-shining-armor) until after it had flown. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
 >[!info] Customer identified by launch trackers
 Rocket Lab listed the customer as confidential. [Next Spaceflight](https://nextspaceflight.com/launches/details/8174/) and [Space Launch Now](https://spacelaunchnow.app/launch/electron-insight-in-shining-armor-blacksky-gen-3-6/) identify the satellite as a BlackSky Gen-3. BlackSky has not announced it yet.

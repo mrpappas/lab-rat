@@ -121,5 +121,5 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)
    - done (2026-12-17): facts that contradicted each other. All launch times up to 095 were compared with a second source. The payload mass on 033 (90 kg) and the pads on 065, 067 and 070 are not stated by Rocket Lab
-   - then batches of about 5: a headline, a summary in our own words, and whatever is missing (payload, orbit reached after 079, photos, news, video)
+   - next, batches of about 5, newest first (098 to 102 done on 2026-12-17, so 093 to 097 are next): a headline, a summary in our own words, and whatever is missing (payload, orbit reached after 079, photos, news, video)
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103
