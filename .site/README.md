@@ -4,11 +4,12 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 
 **You don't need to open this folder to add content.** Edit notes in Obsidian, push to GitHub, and the site rebuilds.
 
-- `scripts/prepare.ts` copies the vault, builds the home page and the Launches, Interviews and News lists from each note's properties, and shrinks images. It never changes the vault.
+- `scripts/prepare.ts` copies the vault, builds the home page, and shrinks images. It never changes the vault.
 - `scripts/dataview.ts` runs the Dataview queries in the notes, so every table on the site is up to date each time it builds. If it meets a query it doesn't understand, it keeps the saved table and the build log names the page.
 - `scripts/earnings.ts` builds the quarterly report pages (number tiles, charts, guidance table, buttons and transcript) from each page's properties.
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
 - `scripts/emblem.ts` draws a badge, such as "HASTE 10", for launches that have no mission patch.
+- `scripts/lists.ts` builds the other lists (interviews, news, quarterly reports and more), the Investors and "What is Rocket Lab?" pages, and "In the archive" on pages such as Neutron.
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists. Share counts come from the newest SEC filing.

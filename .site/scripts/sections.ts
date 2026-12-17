@@ -126,6 +126,10 @@ export const TITLES: Record<string, string> = {
   "financial/": "Investors",
   "financial/capital-raises/": "Funding and early investors",
   resources: "Explainers",
+  "launch/launches-by-year": "Launches by year",
+  "launch/launches-by-quarter": "Launches by quarter",
+  "launch/launches-trailing": "Launches in any 12 months",
+  "filings/filing-definitions": "SEC filing types",
 }
 
 /** "missions/index" -> "missions/" */

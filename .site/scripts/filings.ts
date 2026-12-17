@@ -809,12 +809,16 @@ export function createFilings(pages: Page[], site: Site) {
   return {
     homeSales,
     filed,
+    /** The newest filings and open-market sales, for the home page and the Investors page. */
+    latest: (n: number) => all.toReversed().slice(0, n).map((f) => ({ date: f.date, url: url(f), title: f.title, note: f.kind.name })),
+    sales: (n: number) => openSales.slice(0, n).map((f) => ({ date: f.date, url: url(f), who: tidyWho(f.who), shares: f.shares === null ? "" : count(f.shares), value: money(f.value!) })),
+    titleOf: (p: Page) => of.get(p)?.title ?? nameOf(p),
     holdings,
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
     build(p: Page, data: Record<string, any>) {
       if (of.has(p)) return build(p, data)
       const year = yearList(p.src)
-      if (p.src !== "Insider Sales.md") data.title = year ? `SEC Filings in ${year}` : "SEC Filings"
+      if (p.src !== "Insider Sales.md") data.title = year ? `SEC filings in ${year}` : "SEC filings"
       return year ? everything(year) : LISTS[p.src]()
     },
   }

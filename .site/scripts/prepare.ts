@@ -16,6 +16,7 @@ import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
+import { createLists } from "./lists"
 import { createOrganization, imageOf } from "./organization"
 
 const vault = path.resolve(process.argv[2] ?? "..")
@@ -126,7 +127,8 @@ function buildTable(p: Page, query: string, saved: string) {
   try {
     const t = table(query.replace(/^\s*```\w*\s*\n|\n?\s*```\s*$/g, ""), p)
     tables.built++
-    return `\n${t}\n`
+    // a table with a heading and no rows looks broken
+    return t.trim().split("\n").length < 3 ? "\nNothing yet.\n" : `\n${t}\n`
   } catch (e) {
     tables.failed++
     console.warn(`WARNING: could not build a table in "${p.src}": ${(e as Error).message}`)
@@ -256,32 +258,6 @@ function interviewPage(p: Page, body: string) {
   return `<div class="filed-by">\n\n${[by, longDate(p.data.date)].filter(Boolean).join(", ")}\n\n</div>\n\n${neighbours(p, interviews, fileName)}${body}`
 }
 
-// ---------- section lists, rebuilt from each page's metadata ----------
-const interviewList = () =>
-  byYear(interviews, (p) => p.data.date)
-    .map(
-      ([y, ps]) =>
-        `## ${y}\n\n|  | Interview | With | Source | Date |\n| --- | --- | --- | --- | --- |\n${ps
-          .map((p) => {
-            const who = list(p.data.insider).map(label)
-            const face = who[0] ? portrait(who[0]) : ""
-            return `| ${face ? `<img class="thumb face" loading="lazy" alt="" src=".${face}">` : ""} | [[${fileName(p)}]] | ${cell(list(p.data.insider).join(", "))} | ${cell(p.data.source)} | ${longDate(p.data.date)} |`
-          })
-          .join("\n")}`,
-    )
-    .join("\n\n")
-const newsList = () =>
-  byYear(newsItems, (p) => p.data.published)
-    .map(
-      ([y, ps]) =>
-        `## ${y}\n\n| Date | Headline | Mission |\n| --- | --- | --- |\n${ps
-          .map((p) => `| ${longDate(p.data.published)} | [[${p.src.replace(/\.md$/, "")}\\|${cell(String(p.data.title ?? fileName(p)).trim().replace(/[[\]]/g, ""))}]] | ${cell(list(p.data.mission).join(", "))} |`)
-          .join("\n")}`,
-    )
-    .join("\n\n")
-/** Swap the saved Dataview table for the generated one; text around it stays. */
-const withList = (body: string, gen: string) => body.replace(/🔗.*\n/g, "").replace(/^\|[\s\S]*?\|\s*$(?!\n\|)/m, () => gen)
-
 // ---------- home page ----------
 function home() {
   const n = (x: number) => x.toLocaleString("en-US")
@@ -327,7 +303,6 @@ function home() {
     `<li>${link ? `<a href="${link}">${esc(name)}</a>` : `<span>${esc(name)}</span>`}<i style="width:${((k / max) * 100).toFixed(1)}%"></i><b>${k}</b></li>`
   const hw = (dir: string, names: string[]) =>
     `<div><h3>${dir}</h3>${names.map((x) => [x, pages.find((p) => p.src.startsWith("Hardware/") && fileName(p) === x)] as const).filter(([, p]) => p).map(([x, p]) => `<a href="${href(p!.dest)}">${x}</a>`).join("")}</div>`
-  const more = ["People.md", "Board of Directors.md", "Missions.md", "Contracts & Vehicles.md", "Subsidiaries.md", "Acquisitions.md", "Resources.md"].filter(find)
 
   return `---
 title: RKLB Wiki
@@ -338,26 +313,26 @@ description: "The open archive of everything Rocket Lab: every launch, interview
 <h1>Everything Rocket Lab has flown, filed and said</h1>
 <div class="years" role="group" aria-label="Launches by year">${bars}</div>
 </div>
+${lists.now()}
 ${fleets}
 <p class="all"><a href="${to("Launches.md")}">See all ${flown.length} launches in one list</a></p>
 </section>
+<p class="newhere"><span>New to Rocket Lab? See what it does, who runs it and where to start.</span><a href="./rocket-lab">What is Rocket Lab?</a></p>
 <section class="panels">
+<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${inDir("Filings").filter((p) => p.src.split("/").length > 3).length} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
+<div class="panel s-money">${head("Earnings Calls.md", "Quarterly reports", "Results, charts and the call for every quarter")}<div class="quarters">${qYears
+    .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
+    .join("")}</div></div>
+<div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
+    .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
+    .join("")}</ul></div>
+<div class="panel s-hardware">${head("Hardware.md", "Hardware", "What Rocket Lab builds")}<div class="kit">${hw("Rockets", ["Electron", "HASTE", "Neutron"])}${hw("Engines", ["Rutherford", "Curie", "Archimedes"])}${hw("Spacecraft", ["Photon", "Pioneer", "Explorer", "Lightning", "Flatellite"])}${hw("Satellite parts", ["Frontier Radio", "STARRAY", "Motorized Lightband", "12 Nms Reaction Wheel", "ST-16RT2 Star Tracker"])}</div></div>
 <div class="panel s-interviews wide">${head("Interviews.md", "Interviews", `${interviews.length} conversations, ${n(Math.round(words / 1000) * 1000)} words of transcript`)}
 <div class="split"><ul class="guests">${guests
     .map(([g, k]) => `<li><a href="${people.has(g) ? href(people.get(g)!.dest) : to("Interviews.md")}">${portrait(g) ? `<img src="${portrait(g)}" alt="">` : ""}<b>${esc(g)}</b><span>${k} ${k === 1 ? "interview" : "interviews"}</span></a></li>`)
     .join("")}</ul><ul class="items">${interviews.slice(0, 4).map((p) => item(p, fileName(p), p.data.date)).join("")}</ul></div></div>
 <div class="panel s-news">${head("News.md", "News", `${newsItems.length} releases, linked to their missions`)}<ul class="items">${news.slice(0, 4).map((p) => item(p, String(p.data.title ?? fileName(p)).trim(), p.data.published)).join("")}</ul></div>
-<div class="panel s-money">${head("Earnings Calls.md", "Earnings calls", "Transcript, slides and filings for every quarter")}<div class="quarters">${qYears
-    .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
-    .join("")}</div></div>
-<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${inDir("Filings").filter((p) => p.src.split("/").length > 3).length} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
-<div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
-    .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
-    .join("")}</ul></div>
-<div class="panel s-hardware">${head("Hardware.md", "Hardware", "What Rocket Lab builds")}<div class="kit">${hw("Rockets", ["Electron", "HASTE", "Neutron"])}${hw("Engines", ["Rutherford", "Curie", "Archimedes"])}${hw("Spacecraft", ["Photon", "Pioneer", "Explorer", "Lightning", "Flatellite"])}${hw("Satellite parts", ["Frontier Radio", "STARRAY", "Motorized Lightband", "12 Nms Reaction Wheel", "ST-16RT2 Star Tracker"])}</div></div>
 </section>
-<section class="more"><h2>More in the archive</h2><p>${more.map((f) => `<a href="${to(f)}">${esc(f.replace(/\.md$/, ""))}</a>`).join("")}</p>
-<p class="start">New to Rocket Lab? Start with <a href="https://arkaea-static-assets.s3.us-east-1.amazonaws.com/Rocket_Lab_Report_Final.pdf">Payload Space's Rocket Lab report</a>, a clear overview of the business and where it could go.</p></section>
 `
 }
 
@@ -423,6 +398,16 @@ const launchPages = createLaunches(pages, {
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
   flights,
 })
+const lists = createLists({
+  pages,
+  url: newUrl,
+  slug,
+  interviews,
+  news: newsItems,
+  portrait: (name) => portrait(name).replace(/^\./, ""),
+  launches,
+  filings,
+})
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
 const logos = new Map<string, string>() // file in assets/logos -> image in the vault
 const organization = createOrganization(pages, {
@@ -450,7 +435,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -458,8 +443,7 @@ for (const p of pages) {
     if (!/^[12]/.test(String(data.launch_date))) delete data.launch_date
     else data.date = String(data.launch_date).slice(0, 10)
   } else if (launchLists.applies(p)) body = launchLists.build(p, data)
-  else if (p.src === "Interviews.md") body = withList(body, interviewList())
-  else if (p.src === "News.md") body = withList(body, newsList())
+  else if (lists.applies(p)) body = lists.build(p)
   else if (earnings.applies(p)) body = earnings.build(p, body)
   else if (filings.applies(p)) body = filings.build(p, data)
   else if (organization.applies(p)) body = organization.build(p, data)
@@ -468,12 +452,19 @@ for (const p of pages) {
     body = neighbours(p, newsItems, newsTitle) + newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
   }
+  else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
   // keep dates in tables on one line
   body = body.replace(/^\|.*$/gm, (row) => row.replace(/(?<=\| *)(\d{4}-\d\d-\d\d(?: \d\d:\d\d)?|[A-Z][a-z]+ \d{1,2}, \d{4})(?= *\|)/g, '<span class="nw">$1</span>'))
   fs.writeFileSync(dest, `---\n${YAML.stringify(data)}---\n${fixLinks(body)}`)
   if (oldPages.has(p.src)) redirect(p.src, newUrl(p.dest))
+}
+
+for (const [file, title, body] of lists.extra()) {
+  if (pages.some((p) => p.dest === file)) continue // a note with this address wins
+  fs.mkdirSync(path.join(out, path.dirname(file)), { recursive: true })
+  fs.writeFileSync(path.join(out, file), `---\n${YAML.stringify({ title, cssclasses: ["undated"] })}---\n${body}\n`)
 }
 
 for (const f of files.filter((f) => !f.endsWith(".md") && !IMAGE.test(f))) {
