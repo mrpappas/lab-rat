@@ -1,6 +1,9 @@
 ---
 name: Eta Space
 website: https://etaspace.com/about
+headline: "Florida company that works on storing very cold rocket fuel in space. Rocket Lab built the spacecraft for its LOXSAT test."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Eta Space
 

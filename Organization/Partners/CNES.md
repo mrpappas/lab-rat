@@ -1,7 +1,7 @@
 ---
-
 name: CNES (France’s National Centre for Space Studies)
 website: https://cnes.fr/en
+headline: "France's space agency, and a backer of Kinéis, whose 25 satellites all launched on Electron."
 partner_type:
   - Government
 ---

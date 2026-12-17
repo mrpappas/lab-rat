@@ -1,12 +1,15 @@
 ---
 name: HawkEye 360
 website: https://www.he360.com/
+headline: "Finds and locates radio signals from space, such as ships that hide their position. It has been listed in New York since May 2026."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> HawkEye 360
 
 **Website:** https://www.he360.com/
 
 HawkEye 360 is a geospatial analytics company that operates a constellation of satellites to detect, characterize, and geolocate radio frequency (RF) signals. Their services provide insights for applications such as maritime domain awareness, spectrum monitoring, and national security. By analyzing RF data, HawkEye 360 helps identify illegal activities like maritime piracy, smuggling, and unlicensed spectrum usage.
+
+HawkEye 360 began trading on the New York Stock Exchange on May 7, 2026 under the symbol HAWK. [Source](https://www.satellitetoday.com/finance/2026/05/07/hawkeye-360-raises-416m-pricing-at-high-end-for-ipo/)
 
 ![[hawkeye360.webp|300]]
 

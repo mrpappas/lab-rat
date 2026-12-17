@@ -1,7 +1,7 @@
 ---
-
 name: ISRO (Indian Space Research Organization)
 website: https://www.isro.gov.in/
+headline: "India's space agency. Its rockets have used separation systems made by a company Rocket Lab now owns."
 partner_type:
   - Government
 ---

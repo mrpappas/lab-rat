@@ -1,7 +1,7 @@
 ---
-
 name: EchoStar
 website: https://www.echostar.com/
+headline: "American satellite and telecom company. It owns Boost Mobile, Hughesnet, DISH and Sling."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> EchoStar
 

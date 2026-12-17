@@ -1,6 +1,9 @@
 ---
 name: Airbus
 website: https://www.airbus.com/en
+headline: "Europe's largest aircraft maker, which also builds satellites. It buys solar panels from Rocket Lab for the OneWeb internet satellites."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Airbus
 

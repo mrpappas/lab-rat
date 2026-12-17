@@ -1,6 +1,7 @@
 ---
 name: True Anomaly
 website: https://www.trueanomaly.space/
+headline: "Colorado company whose spacecraft was the other half of VICTUS HAZE, a U.S. Space Force exercise with Rocket Lab."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> True Anomaly
 

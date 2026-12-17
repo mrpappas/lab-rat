@@ -1,6 +1,9 @@
 ---
 name: KSAT (Kongsberg Satellite Services)
 website: https://www.ksat.no/
+headline: "Norwegian operator of ground stations, the antennas that talk to satellites. Rocket Lab uses its network."
+partner_type:
+  - Supplier
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> KSAT
 

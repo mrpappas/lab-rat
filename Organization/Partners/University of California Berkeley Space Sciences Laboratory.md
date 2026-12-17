@@ -1,6 +1,9 @@
 ---
 name: University of California Berkeley Space Sciences Laboratory
 website: https://www.ssl.berkeley.edu/
+headline: "Runs NASA's ESCAPADE mission to Mars. Rocket Lab built its two spacecraft."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> University of California Berkeley Space Sciences Laboratory
 

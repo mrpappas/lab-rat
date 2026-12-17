@@ -1,7 +1,7 @@
 ---
-
 name: Boston University
 website: https://www.bu.edu/
+headline: "Students and professors at the university built ANDESITE, a small satellite that flew on Electron."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Boston University
 

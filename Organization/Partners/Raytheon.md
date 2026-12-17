@@ -1,6 +1,7 @@
 ---
 name: Raytheon
 website: https://www.rtx.com/raytheon
+headline: "American missile and defense company. It is working with Rocket Lab on a space-based interceptor program."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Raytheon
 

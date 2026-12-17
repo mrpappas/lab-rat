@@ -1,12 +1,15 @@
 ---
 name: Astro Digital
 website: https://astrodigital.com/
+headline: "Denver company that builds satellites for other businesses and governments. It agreed in September 2026 to go public."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Astro Digital
 
 **Website:** https://astrodigital.com/
 
 Astro Digital is a satellite manufacturer and operator specializing in delivering turnkey solutions for Earth observation, communications, and data analytics. The company focuses on designing, building, and operating small satellite systems to provide rapid access to data for commercial and government customers. Astro Digital offers customizable platforms for satellite missions, including payload integration, mission operations, and ground support. Known for its flexible approach, the company serves clients requiring Earth imagery, environmental monitoring, and IoT data transmission.
+
+It plans to merge with the listed company Proem Acquisition Corp I, in a deal worth $587 million. [Source](https://satnews.com/2026/09/30/astro-digital-to-go-public-via-587-million-spac-merger-with-proem-acquisition-corp-i/)
 
 ![[Pasted image 20251211031134.jpg|300]]
 

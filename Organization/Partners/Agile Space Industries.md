@@ -1,6 +1,7 @@
 ---
 name: Agile Space Industries
 website: https://agilespaceindustries.com/ 
+headline: "Colorado maker of rocket thrusters and engines for spacecraft."
 ---
 
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Agile Space Industries

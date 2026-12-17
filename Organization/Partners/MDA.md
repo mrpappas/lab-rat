@@ -1,6 +1,9 @@
 ---
 name: MDA
 website: https://mda.space/
+headline: "Canadian space company that builds satellites for Globalstar. It hired Rocket Lab to make the main body of each one."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> MDA
 

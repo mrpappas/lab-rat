@@ -1,6 +1,9 @@
 ---
 name: Viasat
 website: https://www.viasat.com/
+headline: "American satellite internet company. Rocket Lab is building a spacecraft for its Echo test mission for NASA."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Viasat
 

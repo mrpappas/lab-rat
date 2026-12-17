@@ -1,7 +1,7 @@
 ---
-
 name: EUMETSAT (European Organisation for the Exploitation of Meteorological Satellites)
-website:
+website: https://www.eumetsat.int/
+headline: "Runs Europe's weather satellites. It helps run the Argos tracking system, which also uses Kinéis satellites launched by Rocket Lab."
 partner_type:
   - Government
 ---

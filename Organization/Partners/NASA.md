@@ -3,6 +3,7 @@ name: NASA
 website: https://www.nasa.gov/
 partner_type:
   - Government
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> NASA
 

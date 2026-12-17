@@ -1,12 +1,17 @@
 ---
 name: Globalstar
 website: https://www.globalstar.com/en-us
+headline: "Satellite phone and data company behind the iPhone's emergency satellite messages. Rocket Lab is building parts of its new satellites."
+partner_type:
+  - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Globalstar
 
 **Website:** https://www.globalstar.com/en-us
 
 Globalstar operates a **Low Earth Orbit (LEO)** satellite constellation delivering **mobile satellite voice and data services**. The company supports **IoT connectivity, personal communication, asset tracking, and emergency response** for industries such as agriculture, energy, transportation, and government. Globalstar's network provides coverage in remote and underserved areas globally, enabling reliable two-way communication and real-time data transmission.
+
+In April 2026 Amazon agreed to buy Globalstar for about $11.6 billion. The deal is expected to close in 2027. [Source](https://news.bloomberglaw.com/tech-and-telecom-law/amazon-to-buy-satellite-operator-globalstar-for-90-a-share)
 
 ## Missions
 

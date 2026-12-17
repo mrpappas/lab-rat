@@ -1,6 +1,7 @@
 ---
 name: Iridium
 website: https://www.iridium.com/
+headline: "Satellite phone and data network that covers the whole Earth. Rocket Lab agreed in June 2026 to buy it for about $8 billion."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Iridium
 

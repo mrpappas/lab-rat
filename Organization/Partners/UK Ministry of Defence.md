@@ -1,6 +1,7 @@
 ---
 name: UK Ministry of Defence
 website: https://www.gov.uk/government/organisations/ministry-of-defence
+headline: "Britain's defense ministry. HASTE is approved to compete for its hypersonic weapons research."
 partner_type:
   - Government
 ---
