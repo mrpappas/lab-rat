@@ -49,6 +49,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - `launches` counts Electron launches in the quarter, HASTE included.
 - Q4 segment revenue is the full year in the 10-K minus the nine months in the Q3 10-Q.
 - The `next_...` properties hold the guidance given for the following quarter, written like `270 to 290`, or as one number if Rocket Lab gave only one. The following page compares its results with them.
+- `year_ago_...` properties are only on 2021 Q2 to 2022 Q1. They hold the numbers from a year earlier, because there are no pages for those quarters.
 - `key_numbers_note` is an optional line under the tiles for a one-off that skews a comparison.
 - Leave a number blank if it can't be confirmed. The page then says "Not confirmed".
 - In the page itself, use the sections `## Summary`, `## Key events`, `## Links`, `## Webcast` (only if there is a video) and `## Transcript`. In the transcript, give each speaker a `### Name` heading and start the questions with `### Q&A Session`. An analyst's firm comes from the operator's introduction. To set it by hand, write `### Name (Firm)`.
@@ -75,7 +76,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
-4. Redesign the quarterly report pages, before the SEC filing redesign. 2022 Q3 to 2026 Q3 are done. Last batch: 2021 Q2 to 2022 Q2 (the numbers from 2021 Q3 on are already in). Check every number against Rocket Lab's press release or SEC filing.
+4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign the SEC filing pages. Next, in this order: add SEC filings since May 23, 2025 (the last ones saved), then insider sales. Still missing: the 8-K filed 2021-08-20, and PDFs for six 424B3 and 425 pages.
 6. People and partners.
 7. Interviews since January 2, 2026.

@@ -21,6 +21,8 @@ const COMPANY: Record<string, string> = {
   "Muriel Baker": "Rocket Lab",
   "Colin Canfield": "Rocket Lab",
   "Morgan Bailey": "Rocket Lab",
+  "Gideon Massey": "Rocket Lab",
+  "Arjun Kampani": "Rocket Lab",
 }
 
 const esc = (s: unknown) =>
@@ -51,6 +53,18 @@ const arrow = (up: boolean) =>
   `<svg width="11" height="11" viewBox="0 0 11 11" aria-hidden="true"><path d="${up ? "M5.5 1 10 9H1z" : "M5.5 10 1 2h9z"}" fill="currentColor"/></svg>`
 
 // ---------- number tiles ----------
+/** The first pages have no page a year before them, so they carry those numbers themselves as `year_ago_...`. */
+function olderYear(p: Page): Page | undefined {
+  const old = Object.entries(p.data).filter(([k]) => k.startsWith("year_ago_"))
+  return old.length
+    ? {
+        src: "",
+        body: "",
+        data: Object.fromEntries(old.map(([k, v]) => [k.replace("year_ago_", ""), v])),
+      }
+    : undefined
+}
+
 type Measure = { key: string; name: string; basis: Basis; unit: Unit; loss?: boolean }
 
 /** Year-on-year change in words, with an arrow. Green is good news, red is bad. */
@@ -91,10 +105,7 @@ function figure(m: Measure, p: Page, before: Page | undefined) {
   const then = num(before, m.key)
   const name =
     m.loss && now !== null && now < 0
-      ? m.name
-          .replace("Net loss", "Net profit")
-          .replace(/\bloss\b/i, "profit")
-          .replace("Loss", "Profit")
+      ? m.name.replace("Loss", "Profit").replace("loss", "profit")
       : m.name
   const was =
     then === null
@@ -368,14 +379,16 @@ const showRange = ([lo, hi]: [number, number], unit: Guided["unit"]) => {
 }
 
 function verdict(kind: Guided["kind"], v: number, [lo, hi]: [number, number]): [string, string] {
-  // guidance is given in whole numbers, so a result that rounds to the top of the range is at the top, not above it
-  if (v >= lo && v <= hi) return v >= hi - 0.05 ? ["", "Top of range"] : ["", "Within range"]
-  if (Math.round(v) === hi) return ["", "Top of range"]
-  if (Math.round(v) === lo) return ["", "Bottom of range"]
+  // guidance is given in round numbers, so a result within a hair of either end is at that end, not outside it
+  const near = (end: number) => Math.abs(v - end) <= Math.min(0.5, Math.abs(end) * 0.02)
+  if (near(hi) && v >= hi - 0.05) return ["", lo === hi ? "As guided" : "Top of range"]
+  if (v >= lo && v <= hi) return ["", "Within range"]
+  if (near(lo)) return ["", lo === hi ? "As guided" : "Bottom of range"]
   const above = v > hi
   if (kind === "cost") return above ? ["bad", "Higher costs"] : ["good", "Lower costs"]
   if (kind === "loss") return above ? ["bad", "Bigger loss"] : ["good", "Smaller loss"]
-  return above ? ["good", "Above range"] : ["bad", "Below range"]
+  const what = lo === hi ? "guidance" : "range"
+  return above ? ["good", `Above ${what}`] : ["bad", `Below ${what}`]
 }
 
 function strip(v: number, [lo, hi]: [number, number]) {
@@ -383,7 +396,7 @@ function strip(v: number, [lo, hi]: [number, number]) {
   const to = Math.max(hi, v)
   const pad = Math.max(to - from, hi - lo) * 0.28
   const at = (n: number) => 6 + ((n - from + pad) / (to - from + 2 * pad)) * 148
-  return `<svg width="160" height="22" viewBox="0 0 160 22" aria-hidden="true"><line class="rail" x1="0" x2="160" y1="11" y2="11"/><rect class="band" x="${at(lo).toFixed(1)}" y="4" width="${(at(hi) - at(lo)).toFixed(1)}" height="14" rx="3"/><circle class="result" cx="${at(v).toFixed(1)}" cy="11" r="6"/></svg>`
+  return `<svg width="160" height="22" viewBox="0 0 160 22" aria-hidden="true"><line class="rail" x1="0" x2="160" y1="11" y2="11"/><rect class="band" x="${at(lo).toFixed(1)}" y="4" width="${Math.max(4, at(hi) - at(lo)).toFixed(1)}" height="14" rx="3"/><circle class="result" cx="${at(v).toFixed(1)}" cy="11" r="6"/></svg>`
 }
 
 function guidance(p: Page, last: Page) {
@@ -514,12 +527,12 @@ function transcript(section: string) {
   let introduced = "" // the firm in the operator's last introduction
   const say = (t: Turn) => {
     const operator = isOperator(t.who)
-    const analyst = t.qa && !operator && !companyRole(t.who)
+    const analyst = t.qa && !operator && (Boolean(t.note) || !companyRole(t.who))
     if (operator) {
       // "The next question comes from Jane Doe with Some Bank."
       const m = [
         ...t.text.matchAll(
-          /(?:(?:comes?|is) from|go (?:first )?to|up is|up here from) (?:the line of )?(.+?)(?: with| from| of| at|,) ([^.,]+?)\./g,
+          /(?:(?:comes?|is) from|goes? (?:first )?to|up is|up here from) (?:the line of )?(.+?)(?: with| from| of| at|,) ([^.,]+?)\./g,
         ),
       ].at(-1)
       introduced = m ? m[2].trim() : ""
@@ -578,7 +591,7 @@ export function createEarnings(pages: Page[]) {
       const i = quarters.indexOf(p)
       const [year, q] = quarterOf(p).split(" ")
       const yearAgo = `${+year - 1} ${q}`
-      const before = at(yearAgo)
+      const before = at(yearAgo) ?? olderYear(p)
       const last = quarters[i - 1]
       const next = quarters[i + 1]
       const after = q === "Q4" ? `${+year + 1} Q1` : `${year} Q${+q[1] + 1}`
