@@ -19,6 +19,7 @@ Headline: "Sold 12,500 shares, and swapped another 96,000 for a stake in an exch
 **Number of Shares**: 12,500  
 **Transaction Price**: $90.00  
 **Total Value**: $1,125,000  
+**Swapped Into a Fund**: $8,311,680 (96,000 shares at $86.58)  
 **Remaining Holdings**: 280,029 (held directly)  
 **Change in Holdings**: <span style="color:orangered">-4.27%</span>  
 

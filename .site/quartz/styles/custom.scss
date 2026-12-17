@@ -316,8 +316,8 @@ article table:is(.guidance, .numbers table) { th { font-weight: 650; } tbody th 
 }
 
 /* ---------- SEC filings (built by scripts/filings.ts) ---------- */
-:root { --f-tile: #f4f4f5; --f-lead: #f0eee8; --f-kept: #8d8672; --f-up: #23702a; }
-:root[saved-theme="dark"] { --f-tile: #2d2d31; --f-lead: #3a3832; --f-kept: #a39c88; --f-up: #a4e2a0; }
+:root { --f-tile: #f4f4f5; --f-lead: #f0eee8; --f-kept: #8d8672; --f-up: #23702a; --f-swap: #0a5fa8; }
+:root[saved-theme="dark"] { --f-tile: #2d2d31; --f-lead: #3a3832; --f-kept: #a39c88; --f-up: #a4e2a0; --f-swap: #5b9be0; }
 
 /* header: the type of form in large letters, with who filed it and when underneath the title */
 $codes: ("f3": "3", "f4": "4", "f144": "144", "c425": "425", "f25": "25", "d13": "13D", "g13": "13G", "k8": "8-K", "k10": "10-K", "q10": "10-Q", "late": "12b-25", "ars": "ARS", "b3": "424B3", "b5": "424B5", "s1": "S-1", "s3": "S-3", "s4": "S-4", "s8": "S-8", "effect": "Effect", "a14": "14A", "sd": "SD", "a8": "8-A");
@@ -383,7 +383,13 @@ article .f-table { margin-top: 0; th:first-child { width: 22%; } }
   i { display: block; min-height: 2px; margin-top: 4px; border-radius: 3px 3px 0 0; background: var(--f-kept); }
   b { font-weight: 450; padding-top: 4px; border-top: 2px solid var(--gray); }
   button:hover i { opacity: 0.8; }
+  .swap + i { margin-top: 2px; border-radius: 0; }
+  .f-key { display: flex; flex-wrap: wrap; gap: 0.1rem 1.25rem; margin-top: 0.5rem;
+    span::before { content: ""; display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 7px; background: var(--f-kept); }
+    .swap::before { background: var(--f-swap); }
+  }
   [aria-pressed="true"] { color: var(--dark); font-weight: 700; b { font-weight: 700; } i { background: var(--dark); } }
+  i.swap, [aria-pressed="true"] i.swap { background: var(--f-swap); }
 }
 .f-chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 1.6rem 0 0.9rem;
   button { min-height: 44px; padding: 0.3rem 0.85rem; border: 1px solid var(--lightgray); border-radius: 5px; background: none; color: var(--darkgray); font: inherit; font-size: 0.97rem; font-weight: 600; cursor: pointer; }

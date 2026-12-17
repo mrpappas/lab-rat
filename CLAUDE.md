@@ -68,6 +68,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - 10-Q and 10-K: the numbers come from the matching quarterly report page, found from `Reporting Period` or `Fiscal Year End`.
 - Form 4: `Transaction Type` must say what really happened. Use `Sale` only for code S in the filing. The others are `Award`, `Gift`, `Exchange`, `Transfer to own company`, `Transfer to family trust`, `Exchange fund contribution`, `Distribution to fund investors`, `Received from fund`, `Award shares reported`, `Forfeited` and `No longer an insider`.
 - Form 4 numbers: `Number of Shares`, `Transaction Price` and `Remaining Holdings` each start with the total, with any detail in brackets. If there were several prices, give the average and add `Total Value`. The website works out the percentages itself.
+- Shares put into an exchange fund are not a sale, even though the form uses code S. Add `**Swapped Into a Fund**: $8,311,680 (96,000 shares at $86.58)`, and the Insider Sales chart shows them in their own color.
 - Only tag a Form 4 `InsiderSales` if it is a sale.
 - The official list is SEC company number 1819994: `https://data.sec.gov/submissions/CIK0001819994.json`. Name each PDF after the filing's SEC number, such as `0001628280-25-038900.pdf`.
 - If the same document was filed several times on one day, once per registration, make one page and say so in the notes. A Form 425 that copies an 8-K gets a short page that links to it and uses the same PDF.

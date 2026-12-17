@@ -16,7 +16,7 @@ Headline: "Swapped for a stake in an exchange fund, which pools shares from many
 **Transaction Type**: Exchange fund contribution  
 **Number of Shares**: 88,000  
 **Transaction Price**: $107.98  
-**Total Value**: $9,502,240  
+**Swapped Into a Fund**: $9,502,240 (88,000 shares at $107.98)  
 **Remaining Holdings**: 264,705 (held directly)  
 **Change in Holdings**: <span style="color:orangered">-24.95%</span>  
 

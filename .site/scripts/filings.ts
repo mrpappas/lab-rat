@@ -678,10 +678,16 @@ export function createFilings(pages: Page[], site: Site) {
       .join("")}</div>`
   const controls = (fs: Filing[], who: string, years: boolean) =>
     `<div class="f-pick">${years ? `<label>Year<select data-by="year">${options([...new Set(fs.map((f) => f.year))].sort().reverse(), "All years")}</select></label>` : ""}<label>Person or fund<select data-by="who">${options([...new Set(fs.map((f) => tidyWho(f.who)).filter(Boolean))].sort((x, y) => x.localeCompare(y)), who)}</select></label><p class="f-count" aria-live="polite"><span>${fs.length} filings</span><button type="button" class="f-clear" hidden>Clear filters</button></p></div>`
-  const bars = (title: string, note: string, years: [string, number, string][]) => {
-    const most = Math.max(...years.map(([, v]) => v), 1)
-    return `<div class="f-years"><p class="chart-name">${title}</p>${note ? `<p>${note}</p>` : ""}<div>${years
-      .map(([y, v, label]) => `<button type="button" data-year="${y}" aria-pressed="false" aria-label="${y}: ${label}"><span>${label}</span><i style="height:${Math.round((v / most) * 118)}px"></i><b>${y}</b></button>`)
+  /** One bar a year. With a second amount, the bar is stacked and a key explains the two parts. */
+  const bars = (title: string, note: string, years: [string, number, string, number?][], keys?: [string, string]) => {
+    const most = Math.max(...years.map(([, v, , extra]) => v + (extra ?? 0)), 1)
+    const tall = (v: number) => Math.round((v / most) * 118)
+    const key = keys ? `<p class="f-key"><span>${keys[0]}</span><span class="swap">${keys[1]}</span></p>` : ""
+    return `<div class="f-years"><p class="chart-name">${title}</p>${note ? `<p>${note}</p>` : ""}${key}<div>${years
+      .map(([y, v, label, extra]) => {
+        const also = extra ? `, plus ${money(extra)} swapped` : ""
+        return `<button type="button" data-year="${y}" aria-pressed="false" aria-label="${y}: ${label}${also}"${also ? ` title="${y}: ${label} sold${also}"` : ""}><span>${label}</span>${extra ? `<i class="swap" style="height:${Math.max(4, tall(extra))}px"></i>` : ""}<i style="height:${tall(v)}px"></i><b>${y}</b></button>`
+      })
       .join("")}</div></div>`
   }
   const row = (f: Filing, type: string, cells: string) => `<tr data-type="${esc(type)}" data-year="${f.year}" data-who="${esc(tidyWho(f.who))}">${cells}</tr>`
@@ -725,13 +731,17 @@ export function createFilings(pages: Page[], site: Site) {
     // a corrected filing repeats a sale that is already counted
     const key = (f: Filing) => `${f.who}|${f.when.join()}|${f.shares}`
     const sales = fs.filter((f) => f.deal?.id === "sold" && f.value !== null && !(f.amended && fs.some((x) => x !== f && x.deal?.id === "sold" && !x.amended && key(x) === key(f))))
-    const years = yearsOf(fs).map((y): [string, number, string] => {
+    // shares put into an exchange fund: the forms use the sale code, but nothing was sold for cash
+    const swaps = fs.filter((f) => f.facts.has("Swapped Into a Fund")).toReversed()
+    const swapped = (xs: Filing[]) => xs.reduce((s, f) => s + (first(f.facts.get("Swapped Into a Fund")) ?? 0), 0)
+    const years = yearsOf(fs).map((y): [string, number, string, number] => {
       const v = sales.filter((f) => f.year === y).reduce((s, f) => s + f.value!, 0)
-      return [y, v, v ? `$${(v / 1e6).toFixed(1)} M` : "$0"]
+      return [y, v, v ? `$${(v / 1e6).toFixed(1)} M` : "$0", swapped(swaps.filter((f) => f.year === y))]
     })
+    const swapYears = years.filter(([, , , s]) => s).map(([y, , , s]) => `$${(s / 1e6).toFixed(1)}\u00a0M in ${y}`).join(", ")
     const top = years.reduce((x, y) => (y[1] > x[1] ? y : x))
     const largest = sales.filter((f) => f.year === top[0]).sort((x, y) => y.value! - x.value!)[0]
-    const note = largest && largest.value! > top[1] / 2 ? `$${(largest.value! / 1e6).toFixed(1)} M of ${top[0]}’s total is ${a(url(largest), `one sale by ${esc(tidyWho(largest.who))}`)}.` : ""
+    const note = largest && largest.value! > top[1] / 2 ? `$${(largest.value! / 1e6).toFixed(1)} M of ${top[0]}’s sales is ${a(url(largest), `one sale by ${esc(tidyWho(largest.who))}`)}.` : ""
     const body = fs
       .map((f) => {
         const d = did(f)
@@ -742,14 +752,13 @@ export function createFilings(pages: Page[], site: Site) {
       })
       .join("")
     // the forms use the sale code for these, so the page says why they are not in the totals
-    const swaps = fs.filter((f) => f.deal && /exchange fund/i.test(f.notes)).toReversed()
     const swapNote = swaps.length
-      ? ` Some insiders swapped shares for a stake in an exchange fund, which pools shares from many owners. The SEC forms use the sale code for these swaps, so other trackers may count them as sales. The totals here leave them out: ${swaps.map((f) => a(url(f), `${esc(tidyWho(f.who))}, ${shortDay(f.when[0] ?? f.date)}`)).join(" and ")}.`
+      ? ` Some insiders swapped shares for a stake in an exchange fund, which pools shares from many owners. The SEC forms use the sale code for these swaps, so other trackers may count them as sales. The dollar amounts on the chart leave them out: ${swaps.map((f) => a(url(f), `${esc(tidyWho(f.who))}, ${shortDay(f.when[0] ?? f.date)}`)).join(" and ")}.`
       : ""
     return (
       `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n<p class="what">${fresh} ${a(listUrl("SEC Filings (All)"), "All SEC filings")}</p>\n\n` +
       wrap(
-        bars("Sold on the open market, by year filed", note, years) +
+        bars(swaps.length ? "Shares sold or swapped, by year filed" : "Sold on the open market, by year filed", note, years, swaps.length ? ["Sold on the open market (the amount above each bar)", `Swapped into an exchange fund: ${swapYears}`] : undefined) +
           chips(names.map(([id, label]) => [id, label, n.get(id) ?? 0]), fs.length) +
           controls(fs, "Everyone", true) +
           `<table class="f-list"><thead><tr><th scope="col" class="wide-only">Filed</th><th scope="col">Who</th><th scope="col" class="wide-only">What happened</th><th scope="col" class="r">Shares</th><th scope="col" class="r">Value</th></tr></thead><tbody>${body}</tbody></table>`,
