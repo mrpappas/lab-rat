@@ -39,12 +39,10 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^locations\/(?!index$)./, "company", "locations/", "Location"],
   [/^locations(\/|$)/, "company", undefined, "List"],
   [/^board-of-directors$/, "company", "people", "List"],
-  [/^subsidiaries$/, "company", "acquisitions", "List"],
   [/^(rocket-lab|people|partners|acquisitions|resources)$/, "company", undefined, "List"],
   [/^filings\/filing-definitions$/, "investors", "sec-filings-(all)", "Explainer"],
-  [/^filings\/\d+\/form-(3|4|144)\//, "investors", "insider-sales", "Filing"],
+  [/^filings\/\d+\/form-(4|144)\//, "investors", "insider-sales", "Filing"],
   [/^filings(\/|$)/, "investors", "sec-filings-(all)", "Filing"],
-  [/^sec-filings-\(\d/, "investors", "sec-filings-(all)", "List"],
   [/^financial\/quarterly-reports\/\d/, "investors", "earnings-calls", "Quarterly report"],
   [/^financial\/quarterly-reports\/investor-presentations$/, "investors", undefined, "List"],
   [/^financial\/(capital-raises|pre-ipo-investors|institutional-investors)\/(?!index$)./, "investors", "financial/capital-raises/", "Funding"],
@@ -150,3 +148,32 @@ export function trail(slug: string): [string, string][] {
   if (up && up !== m.href) steps.push([up, listName(up)])
   return steps
 }
+
+/**
+ * Addresses that used to show a bare list of files, and the page on the same topic they lead to now.
+ * `folder` is the address of a folder without a page of its own, such as "filings/2025/form-4".
+ */
+export function forwardOf(folder: string): string {
+  const s = folder.toLowerCase().replace(/\/$/, "")
+  const [top, second, third] = s.split("/")
+  if (top === "filings") return `${/^form-(4|144)$/.test(third ?? "") ? "insider-sales" : "sec-filings-(all)"}${second ? `?year=${second}` : ""}`
+  if (top === "hardware") return `hardware/#${second === "launch-vehicles" ? "rockets" : second}`
+  if (top === "software") return "hardware/#software"
+  if (top === "launch") return "launches"
+  if (s === "organization") return "rocket-lab"
+  if (s === "misc" || s === "misc/reports") return "resources"
+  if (s === "financial/quarterly-reports") return "earnings-calls"
+  return placeOf(s + "/x").up ?? ""
+}
+/** Tags worth a page of their own already have one. Every other tag is only used on press releases, so it leads to News. */
+export const TAGS: Record<string, string> = {
+  electron: "hardware/launch-vehicles/electron", haste: "hardware/launch-vehicles/haste", neutron: "hardware/launch-vehicles/neutron", photon: "hardware/spacecraft/photon",
+  rutherford: "hardware/propulsion/rutherford", curie: "hardware/propulsion/curie", archimedes: "hardware/propulsion/archimedes", geost: "organization/partners/geost",
+  launch: "launches", acquisition: "acquisitions", earnings: "earnings-calls", "board-member": "people", contract: "news/?kind=contract", contracts: "contracts--and--vehicles/", solar: "hardware/#solar-solutions", "space-software": "hardware/#software",
+  "capital-raise": "financial/capital-raises/", insidersales: "insider-sales", form3: "sec-filings-(all)", form4: "insider-sales", form144: "insider-sales", secfiling: "sec-filings-(all)", annualreport: "sec-filings-(all)",
+} // prettier-ignore
+/** Notes that are lists in the vault but not pages on the website: the page that does the same job. */
+export const REPLACED: [RegExp, (year: string) => string][] = [
+  [/^Subsidiaries\.md$/, () => "acquisitions"],
+  [/^SEC Filings \((\d{4})\)\.md$/, (year) => `sec-filings-(all)?year=${year}`],
+]

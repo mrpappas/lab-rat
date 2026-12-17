@@ -617,7 +617,6 @@ article ul.a-rows { list-style: none; max-width: none; margin: 0; padding: 0; .l
   .note { text-align: right; }
   .face { display: grid; place-items: center; width: 48px; height: 48px; margin: 0; border-radius: 50%; object-fit: cover; font-style: normal; }
 }
-.own-list .page-listing { display: none; } /* Quartz adds a plain list of files to a folder's page */
 .transclude .in-archive { display: none; }
 article p.lede + ul.a-rows { margin-top: 1rem; }
 .q-bars { a, a.internal { text-decoration: none; }

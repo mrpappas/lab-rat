@@ -18,6 +18,7 @@ import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createLists } from "./lists"
 import { searchFiles } from "./search"
+import { REPLACED, TAGS, forwardOf } from "./sections"
 import { createOrganization, imageOf } from "./organization"
 
 const vault = path.resolve(process.argv[2] ?? "..")
@@ -112,6 +113,9 @@ function fixLinks(text: string) {
         } else if (indexed.has(key)) {
           alias ||= anchor.length ? `${page} ${anchor.join(" ")}` : page
           page = indexed.get(key)!.replace(/\.md$/, "")
+        } else if (key === "subsidiaries") {
+          alias ||= page
+          page = "Acquisitions"
         }
         const a = anchor.length ? "#" + anchor.join("#") : ""
         return `${bang}[[${page}${a}${alias ? pipe + alias : ""}]]`
@@ -428,10 +432,20 @@ const organization = createOrganization(pages, {
   filed: filings.filed,
   holdings: filings.holdings,
 })
+/** Addresses on this website that now lead somewhere else: [from, to]. */
+const forwards: [string, string][] = []
 const searchable: Parameters<typeof searchFiles>[0] = []
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
+  // lists that another page replaces on the website. The notes stay in the vault.
+  const replaced = REPLACED.find(([test]) => test.test(p.src))
+  if (replaced) {
+    const to = "/" + encodeURI(replaced[1](p.src.match(/\d{4}/)?.[0] ?? ""))
+    forwards.push([newUrl(p.dest), to])
+    if (oldPages.has(p.src)) redirect(p.src, to)
+    continue
+  }
   if (p.src === "Home.md") {
     fs.writeFileSync(dest, home())
     redirects.push("/Home / 301")
@@ -454,6 +468,7 @@ for (const p of pages) {
     body = neighbours(p, newsItems, newsTitle) + newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
   }
+  else if (p.src === "Acquisitions.md") body = lists.acquisitions(body)
   else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
@@ -560,7 +575,14 @@ for (const [file, img] of logos) {
 const MAX_REDIRECTS = 2000
 if (redirects.length > MAX_REDIRECTS)
   console.warn(`WARNING: ${redirects.length} redirects, but Cloudflare allows ${MAX_REDIRECTS}; some old links will stop working`)
-redirects.push(...looseRedirects)
+// folders without a page of their own, and tags, lead to the list on the same topic
+const withPage = new Set([...pages.map((p) => p.dest), ...lists.extra().map(([file]) => file)].filter((d) => d.endsWith("/index.md")).map((d) => path.dirname(d)))
+const parents = new Set<string>()
+for (const p of pages) for (let d = path.dirname(p.dest); d !== "."; d = path.dirname(d)) parents.add(d)
+for (const d of parents) if (!withPage.has(d)) forwards.push([newUrl(d + "/index.md").replace(/\/$/, ""), "/" + encodeURI(forwardOf(slug(d + "/index.md").replace(/\/index$/, "")))])
+for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
+const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
+redirects.push(...forwarded, "/tags/* /news/ 301", ...looseRedirects)
 redirects.splice(MAX_REDIRECTS)
 fs.writeFileSync("redirects.txt", redirects.join("\n") + "\n")
 const mb = (x: number) => (x / 2 ** 20).toFixed(0) + " MB"
