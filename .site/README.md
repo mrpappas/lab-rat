@@ -10,6 +10,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
 - `quartz/styles/custom.scss` holds the colours and layout.
 - `quartz.config.yaml` holds the site settings.
+- `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
 ## Cloudflare settings (Workers)
