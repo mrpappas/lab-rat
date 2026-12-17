@@ -77,7 +77,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
-5. Done (2026-12-16): redesign the SEC filing pages. Next, in this order: add SEC filings since May 23, 2025 (the last ones saved), then insider sales. Still missing: the 8-K filed 2021-08-20, and PDFs for six 424B3 and 425 pages.
-6. People and partners.
+5. Redesign the SEC filing pages. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
+6. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
 7. Interviews since January 2, 2026.
 8. Later: a scheduled task that drafts updates for the owner to review.
