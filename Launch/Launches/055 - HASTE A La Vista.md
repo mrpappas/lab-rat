@@ -13,26 +13,27 @@ vehicle: "[[HASTE]]"
 orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: unknown
+contract: "[[MACH-TB]]"
 recovery: n/a
+headline: "HASTE's second flight carried a hypersonic test for the U.S. Department of Defense."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/haste-a-la-vista/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  055 - HASTE A La Vista
 
 >[!Success] Mission Success
 
-This mission provided hypersonic test launch capabilities under the Multi-Service Advanced Capability Hypersonics Test Bed (MACH-TB) project, which aims to increase hypersonic flight testing for the United States in support of technology maturation. The project was awarded by Naval Surface Warfare Center (NSWC) Crane through the Strategic and Spectrum Missions Advanced Resilient Trusted Systems (S2MARTS) Other Transaction Authority (OTA) vehicle on behalf of the U.S. Department of Defense Test Resource Management Center (TRMC).
+The flight was part of [[MACH-TB]], a Department of Defense project that uses commercial rockets to test hypersonic technology more often.
 
-Rocket Lab’s launch vehicle showcased a new suite of cutting-edge technologies optimized for hypersonic technology tests with vastly increased payloads. Rocket Lab also designed, manufactured, assembled, and integrated the experimental hypersonic instrumentation which was launched on this mission, but on a highly accelerated timeline.
+Rocket Lab also designed and built the test instruments on board.
 
-🚫 No Official Mission Photo Album
-
-#haste #launch #success
+Another Electron lifted off from New Zealand less than 24 hours later, with [[056 - Ice AIS Baby|Ice AIS Baby]]. That was Rocket Lab's fastest turnaround between launches at the time.
 
 | **Mission Name** | HASTE A La Vista                                                                              |
 | ---------------- | --------------------------------------------------------------------------------------------- |
 | **Launch Date**  | 2024-11-24 06:00                                                                              |
 | **Outcome**      | ✅ Success                                                                                     |
 | **Customer**     | [[U.S. Department of Defense]]                                                                |
+| **Contract**     | [[MACH-TB]]                                                                                   |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                                                            |
 | **Vehicle**      | [[HASTE]]                                                                                     |
 | **Orbit Type**   | n/a                                                                                           |

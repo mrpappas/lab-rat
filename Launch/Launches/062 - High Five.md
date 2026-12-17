@@ -12,22 +12,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 643 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron carried the last five of Kinéis's 25 satellites, finishing the company's network in nine months."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/high-five
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  062 - High Five
 
 >[!success] Mission Success
 
-The "High Five" mission launched from Launch Complex 1 in New Zealand to deploy five satellites for French IoT company Kinéis and complete the delivery of their entire constellation to orbit in less than a year.
+[[Kinéis]] is a French company whose satellites connect small devices, such as trackers and sensors, in places with no phone signal. It bought five Electron launches, each carrying five satellites, and this was the last.
 
-The mission was the fifth of five dedicated Electron launches for Kinéis. The previous missions were successfully launched on Electron from Launch Complex 1 in June, September, and November of 2024, as well as February 2025. Each launch deployed five Internet-of-Things (IOT) satellites.
+The first of the five flew in June 2024. Having each rocket to itself let Kinéis choose the date and the orbit, which a shared launch does not allow.
 
-Across these five launches in total, Rocket Lab deployed Kinéis’ complete constellation of 25 satellites. The launch has been tailored specifically to meet Kinéis’ mission requirements, giving them greater control over launch schedule, orbit, and deployment parameters than would be possible on a larger rideshare mission.
-
-[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720324480162) 
-
-
-#electron #launch
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720324480162)
 
 | **Mission Name**    | High Five                                                                                                                                                                                                 |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
