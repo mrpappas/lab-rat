@@ -66,8 +66,9 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - 8-K: add `Headline`, `Event_Date`, `Items` (the section numbers, such as `["5.02", "7.01"]`, without 9.01) and `Attached` (such as `99.1 Press release`).
 - 13D and 13G: add `Shares_Owned` and `Percent_Owned`, using the total for the whole group.
 - 10-Q and 10-K: the numbers come from the matching quarterly report page, found from `Reporting Period` or `Fiscal Year End`.
-- Form 4: `Transaction Type` must say what really happened. Use `Sale` only for code S in the filing. The others are `Award`, `Gift`, `Exchange`, `Transfer to own company`, `Distribution to fund investors`, `Received from fund`, `Award shares reported`, `Forfeited` and `No longer an insider`.
+- Form 4: `Transaction Type` must say what really happened. Use `Sale` only for code S in the filing. The others are `Award`, `Gift`, `Exchange`, `Transfer to own company`, `Transfer to family trust`, `Exchange fund contribution`, `Distribution to fund investors`, `Received from fund`, `Award shares reported`, `Forfeited` and `No longer an insider`.
 - Form 4 numbers: `Number of Shares`, `Transaction Price` and `Remaining Holdings` each start with the total, with any detail in brackets. If there were several prices, give the average and add `Total Value`. The website works out the percentages itself.
+- Shares put into an exchange fund are not a sale, even though the form uses code S. Add `**Swapped Into a Fund**: $8,311,680 (96,000 shares at $86.58)`, and the Insider Sales chart shows them in their own color.
 - Only tag a Form 4 `InsiderSales` if it is a sale.
 - The official list is SEC company number 1819994: `https://data.sec.gov/submissions/CIK0001819994.json`. Name each PDF after the filing's SEC number, such as `0001628280-25-038900.pdf`.
 - If the same document was filed several times on one day, once per registration, make one page and say so in the notes. A Form 425 that copies an 8-K gets a short page that links to it and uses the same PDF.
@@ -80,7 +81,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
-5. Redesign of the SEC filing pages: done (2026-12-16). Company filings (8-K, 10-Q, 10-K, merger papers, share sales, annual meetings) are added up to 2026-12-15. Next: the insider and investor filings (Forms 3, 4 and 144, 13D and 13G) since May 23, 2025. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
+5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
 6. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
 7. Interviews since January 2, 2026.
 8. Later: a scheduled task that drafts updates for the owner to review.
