@@ -56,7 +56,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Search shows what kind of page each result is, its date, and the sentence that was found, and opens the page there. It downloads nothing until someone opens it. Never load the text of the whole archive on every page.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
 - A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
-- Old addresses keep working. Ask the owner before removing a page or changing an address.
+- Old addresses keep working. Cloudflare allows 2,000 forwarding rules, and the build prints how many are used. Ask the owner before removing a page or changing an address.
 
 ## Quarterly report properties
 
@@ -77,7 +77,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ## SEC filing pages
 
-- The website designs every page in `Filings/<year>/<type>` and the three lists (`SEC Filings (All)`, `SEC Filings (2025)`, `Insider Sales`) with `.site/scripts/filings.ts`. In the vault they stay plain notes and Dataview tables.
+- The website designs every page in `Filings/<year>/<type>` and the two lists (`SEC Filings (All)` and `Insider Sales`) with `.site/scripts/filings.ts`. In the vault they stay plain notes and Dataview tables.
 - Start from an existing page of the same type. Keep the sections `## Filing Overview` (one `**Name**: value  ` per line), `## Notes` and `## Filing` (the PDF).
 - Name the file with the day the SEC received the filing: `MM-DD-YY Form 4 - Name`. `Filing_Date` is that same day, not the day it was signed or the end of the quarter.
 - Every page needs `Filing_Type` and `Filing_Date`, or it is left out of the lists. Pages about a person or fund also need `Insider` or `Filing_Party`.
@@ -93,7 +93,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - The official list is SEC company number 1819994: `https://data.sec.gov/submissions/CIK0001819994.json`. Name each PDF after the filing's SEC number, such as `0001628280-25-038900.pdf`.
 - If the same document was filed several times on one day, once per registration, make one page and say so in the notes. A Form 425 that copies an 8-K gets a short page that links to it and uses the same PDF.
 - Keep `$` and full stops out of file names.
-- A new year needs its own list page: copy `SEC Filings (2025).md` and change the year in its name and query.
+- The yearly notes, such as `SEC Filings (2025).md`, are for Obsidian. On the website their addresses lead to the main list with that year chosen.
 
 ## Launch pages
 
@@ -135,7 +135,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
    - done (2026-12-17): the lists (interviews, news, quarterly reports, presentations, missions, locations, funding), the Investors page, the pages that were empty (Neutron, Rocket Lab, Resources), and the four latest things at the top of the home page (`.site/scripts/lists.ts`)
    - done (2026-12-17): search that shows the kind of page and the date, and opens a transcript at the right passage (`.site/scripts/search.ts`)
-   - folder pages, tag pages and yearly SEC lists forward to the main list, and Subsidiaries becomes part of Acquisitions
+   - done (2026-12-17): folder pages, tag pages and yearly SEC lists forward to the main page on the same topic, and Subsidiaries is part of Acquisitions (`forwardOf`, `TAGS` and `REPLACED` in `.site/scripts/sections.ts`)
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026.
 9. Last: a scheduled task that drafts updates for the owner to review.

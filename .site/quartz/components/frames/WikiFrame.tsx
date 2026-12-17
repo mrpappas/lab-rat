@@ -174,7 +174,7 @@ export const WikiFrame: PageFrame = {
             </div>
           </div>
         )}
-        <main class={isList && lists.some(([to]) => to === at) || ["interviews/", "news/", "misc/mynaric-news-archive/"].includes(at) ? "w own-list" : "w"}>
+        <main class="w">
           <Near />
           <div class={showToc ? "with-toc" : ""}>
             <div class="center">

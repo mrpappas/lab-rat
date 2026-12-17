@@ -200,7 +200,8 @@ export function createLists(site: Site) {
       `<p>${go("insider-sales", "All insider sales")}</p>`,
     ].join("\n\n")
   }
-  const dateOf = (p: Page) => String(p.data.date instanceof Date ? p.data.date.toISOString() : (p.data.date ?? "")).slice(0, 10)
+  const dateText = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).slice(0, 10)
+  const dateOf = (p: Page) => dateText(p.data.date)
   const funding = () =>
     [
       lede("How Rocket Lab was paid for: the funding rounds, the first investors, and funds that have reported a stake."),
@@ -379,6 +380,12 @@ export function createLists(site: Site) {
       const rest = archive(p).filter((s) => !tale.length || !/^### (News|SEC filings|Quarterly reports|Interviews)\n/.test(s))
       const intro = empty ? (INTRO[p.src] ? lede(INTRO[p.src]) : tale.length || rest.length ? `<p class="lede">There is no text here yet. This is what the archive holds about it.</p>` : `<p class="lede">There is no text here yet.</p>`) : ""
       return [intro, empty ? "" : body, ...tale, rest.length ? `<div class="in-archive">\n\n## ${empty ? "Related pages" : "In the archive"}\n\n${rest.join("\n\n")}\n\n</div>` : ""].filter(Boolean).join("\n\n") + "\n"
+    },
+    /** Subsidiaries has no page of its own on the website: its list is the end of Acquisitions. */
+    acquisitions(body: string) {
+      const own = inDir("Organization/Subsidiaries").sort((x, y) => fileName(x).localeCompare(fileName(y)))
+      const since = (p: Page) => (p.data.established ? `Set up by Rocket Lab, ${day(dateText(p.data.established))}` : p.data.acquired ? `Bought ${day(dateText(p.data.acquired)) || plain(p.data.acquired).replace(/^(\d{4}) (\w+)$/, "$2 $1")}` : "")
+      return `${body.trimEnd()}\n\n## Pages about Rocket Lab’s own companies\n\n${cards(own.map((p) => card(url(p.dest), fileName(p), since(p))))}\n`
     },
     /** The four newest things, at the top of the home page. */
     now() {
