@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 635 km | 98°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron's 50th launch carried the first five satellites for Kinéis."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/no-time-toulouse/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  050 - No Time Toulouse
 
 >[!Success] Mission Success
 
-The ‘No Time Toulouse’ mission was our milestone 50th [[Electron]] launch that launched on June 20th, 2024 from Rocket Lab Launch Complex 1 in Mahia, New Zealand.
+Rocket Lab says Electron reached 50 launches faster than any other commercially developed rocket.
 
-The mission was the first of five dedicated Electron launches for [[Kinéis]], a company backed by private and public investors including the French government’s space agency CNES (Centre National d'Études Spatiales) and CLS (Collecte Localisation Satellites) an international space-based solutions provider, to improve global IoT connectivity. Kinéis’ new constellation will connect any object anywhere in the world and guarantee the transmission of targeted and useful data to users, in near-real time, with low energy consumption with more powerful 30kg-class nanosats that integrate IoT technology.  The constellation also includes a second mission: a ship-tracking Automatic Identification System (AIS). Once deployed, these technologies will allow Kinéis to expand across multiple industries and scale from 20,000 devices connected to millions.
+It carried the first five satellites for [[Kinéis]], a French company that connects small devices from space. Its investors include [[CNES]], the French space agency. With its new network, Kinéis wanted to grow from 20,000 connected devices to millions. The satellites also track ships.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720317752795/)
-
-#electron #launch #success
 
 | **Mission Name**    | No Time Toulouse                                                                                                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

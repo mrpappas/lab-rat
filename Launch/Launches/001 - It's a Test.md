@@ -13,17 +13,28 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 85°
 payload_mass: 0 kg
 recovery: No Attempt
+headline: "Electron flew for the first time and reached space, but a ground equipment error ended the flight before orbit."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-a-test/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  001 - It's a Test
 
 >[!failure] Mission Failure
 
-**It's a Test** was the first flight of Rocket Lab's Electron launch vehicle. The mission, launched from [[Launch Complex 1]] on New Zealand's Mahia Peninsula, marked a significant milestone as the first orbital-class rocket launched from a private launch site.  
+This was the first flight of [[Electron]], and a test with no customers on board. Rocket Lab says it was also the first time an orbital-class rocket had reached space from a private launch site, [[Launch Complex 1]] in New Zealand.
 
-Despite not reaching orbit, the mission successfully demonstrated key systems including a perfect first stage burn, stage separation, second stage ignition, and fairing separation, putting Rocket Lab in a strong position for future commercial operations.
+The first stage, stage separation, the start of the second stage and the release of the nose cone all worked.
 
-#electron #launch #failure
+## What went wrong
+
+Nothing was wrong with the rocket. Four minutes into the flight, at 224 km up, ground equipment lost contact with Electron for a moment. Safety officials have to end a flight when that happens, so they did.
+
+The equipment belonged to a contractor and had been set up wrongly. Rocket Lab's own data showed that Electron was on course.
+
+## Return to flight
+
+- 2017-05-25: Safety officials end the flight after four minutes.
+- 2017-08-07: Rocket Lab publishes the cause. ([[Rocket Lab Completes Post-Flight Analysis for Electron 'Its a Test'|Review]])
+- 2018-01-21: Electron flies again and reaches orbit with [[002 - Still Testing|Still Testing]].
 
 | **Mission Name** | It's a Test                                                                        |
 | ---------------- | ---------------------------------------------------------------------------------- |
@@ -40,16 +51,16 @@ Despite not reaching orbit, the mission successfully demonstrated key systems in
 
 ![[Pasted image 20250406125925.png|300]]
 
+## Payload
+
+None. This was a test flight.
+
 ## Launch Video
 
 <div class="responsive-video">
 <iframe src="https://www.youtube.com/embed/5Nyf035NKy4" title="Rocket Lab&#39;s Electron - It's a Test Mission" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>   
 </div>
 
-## Notes
-
- - "Rocket Lab’s investigation team determined the launch, named ‘It’s a Test’, was terminated due to a data loss time out, which was caused by misconfiguration of telemetry equipment owned and operated by a third-party contractor who was supporting the launch from Rocket Lab’s Launch Complex 1."
- - Being the first [[Electron]] launch, there was no customer payload.
 
 ## News
 ```dataview

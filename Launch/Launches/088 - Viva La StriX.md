@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 572 km | 44.8°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's ninth launch with Rocket Lab."
 mission_link: https://rocketlabcorp.com/missions/launches/viva-la-strix-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 088 - Viva La StriX

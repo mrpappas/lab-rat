@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 38°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's 11th launch with Rocket Lab."
 mission_link: https://rocketlabcorp.com/missions/launches/owl-around-the-world/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 094 - Owl Around The World

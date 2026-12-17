@@ -19,21 +19,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 520 km | 94°
 payload_mass: Unknown
 recovery: Partial Failure (Aerial Capture)
+headline: "Electron carried 34 satellites, and a helicopter briefly caught its falling booster for the first time."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/there-and-back-again/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  026 - There And Back Again
 
 >[!success] Mission Success
 
-Launched from Pad A at Rocket Lab Launch Complex 1 on New Zealand’s Mahia Peninsula, the “There And Back Again” mission was Rocket Lab’s 26th Electron launch.
+As the first stage came down under a parachute, a helicopter hooked the line at about 2,000 meters (6,500 feet). The pilot felt the load behaving differently from the practice runs and let it go. The stage landed in the ocean and was picked up by a ship.
 
-The “There And Back Again” mission deployed 34 satellites to a sun synchronous orbit for a variety of customers including [[Alba Orbital]], [[Astrix Astronautics]], [[Aurora Propulsion Technologies]], [[E-Space]], [[Spaceflight]] Inc., and [[Unseenlabs]], and brought the total number of satellites launched by Electron to 146.
-
-“There And Back Again” was also a recovery mission where, for the first time, Rocket Lab caught Electron’s first stage as it returned from space under parachutes using a helicopter. The successful catch brings Electron one step closer to being the first reusable orbital small sat launcher.
+On top were 34 satellites for several customers: [[Alba Orbital]], [[Astrix Astronautics]], [[Aurora Propulsion Technologies]], [[E-Space]], [[Spaceflight]] and [[Unseenlabs]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720301762910/)
-
-#electron #launch #success
 
 | **Mission Name** | There And Back Again                                                                                                        |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------- |
@@ -51,6 +48,10 @@ The “There And Back Again” mission deployed 34 satellites to a sun synchrono
 
 ![[Pasted image 20250406135854.png|300]]
 
+
+## Payload
+
+34 small satellites for [[Alba Orbital]], [[Astrix Astronautics]], [[Aurora Propulsion Technologies]], [[E-Space]], [[Spaceflight]] and [[Unseenlabs]]
 
 ## Launch Video
 

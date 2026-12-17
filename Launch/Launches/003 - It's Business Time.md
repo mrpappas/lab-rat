@@ -16,17 +16,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 85°
 payload_mass: 45 kg
 recovery: No Attempt
+headline: "Electron carried seven payloads on its first commercial launch."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-business-time/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  003 - It's Business Time
  
 >[!success] Mission Success
 
-It's Business Time was Rocket Lab's third Electron launch. It's Business Time was manifested with commercial satellites from Spire Global, Tyvak Nano-Satellite Systems, Fleet Space Technologies, as well as an educational payload from the Irvine CubeSat STEM Program (ICSP) and a drag sail technology demonstrator designed and built by High Performance Space Structure Systems GmBH (HPS GmbH).
+After two test flights, this was the first launch where Electron went to work for paying customers. It carried satellites for [[Spire Global]], [[Tyvak Nano-Satellite Systems]] and [[Fleet Space]], and one built by high school students in Irvine, California. A German company, HPS, sent a test of a small sail that slows down old satellites so they fall out of orbit.
 
-The payloads were launched to a 210km x 500km circular orbit at 85 degrees, before being circularized to 500 x 500 km using Rocket Lab’s Curie engine powered Kick Stage.  
-
-#electron #launch #success
+Electron first reached a stretched-out orbit. Its small upper stage then lifted the satellites into a circular orbit at 500 km.
 
 | **Mission Name** | It's Business Time                                                                               |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
@@ -43,6 +42,14 @@ The payloads were launched to a 210km x 500km circular orbit at 85 degrees, befo
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Its-Business-Time-Press-Kit7.pdf)       |
 
 ![[Pasted image 20250406130017.png|300]]
+
+## Payload
+
+Seven payloads, including:
+
+- satellites for [[Spire Global]], [[Tyvak Nano-Satellite Systems]] and [[Fleet Space]]
+- a satellite from the Irvine CubeSat STEM Program
+- a drag sail test from HPS
 
 ## Launch Video
 

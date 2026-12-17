@@ -12,15 +12,15 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 42°
 payload_mass: 138 kg
 recovery: No Attempt
+headline: "Electron carried BlackSky's fourth Gen-3 satellite, which took its first image within days."
 mission_link: https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-friend-indeed/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Insight At Speed Is A Friend Indeed
 
 >[!success] Mission Success
 
-“Insight At Speed Is A Friend Indeed” was a dedicated Electron mission to deploy a single commercial satellite to a 470 km low Earth orbit. The satellite was deployed from a Rocket Lab Motorized Lightband, a separation system for satellites with 100% mission success that showcases the streamlined service Rocket Lab delivers customers from across its vertically-integrated launch and space systems products.
+Electron carried one Gen-3 Earth observation satellite for [[BlackSky]]. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
->[!info] Customer identified from BlackSky's own news
 Rocket Lab listed the customer as confidential. BlackSky [announced days later](https://ir.blacksky.com/news-events/press-releases/news-details/2026/BlackSky-Fourth-Gen-3-Satellite-Achieves-On-Orbit-First-Light-Operations-Within-Hours/) that its fourth Gen-3 satellite had taken its first image on March 8, 2026.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332394294/)
@@ -50,7 +50,7 @@ x1 [[BlackSky#BlackSky Gen-3]]
 
 ## Launch Video
 
-![](https://www.youtube.com/watch?v=**VQhLu0hOB14**)
+![](https://www.youtube.com/watch?v=VQhLu0hOB14)
 
 🔗 Backup Link: https://www.youtube.com/watch?v=VQhLu0hOB14
 

@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 450 km | 42°
 payload_mass: 120 kg
 recovery: Success (Ocean Landing)
+headline: "Electron carried two BlackSky satellites, seven days after a launch from the other side of the world."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-beat-goes-on/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  035 - The Beat Goes On
 
 >[!success] Mission Success
 
-“The Beat Goes On” mission launched two of [[BlackSky]]’s Gen-2 Earth-imaging satellites from Pad B at Rocket Lab Launch Complex 1 in Mahia, New Zealand and brought the total number of satellites delivered by Electron to orbit to 159. 
+Electron carried two Gen-2 Earth observation satellites for [[BlackSky]]. The company combines its pictures with artificial intelligence to track what is happening at places such as ports and construction sites.
 
-The pair of high-resolution, multi-spectral, Gen-2 satellites launched on [[Electron]] expanded BlackSky’s network in space and its offering of real-time geospatial intelligence and monitoring services. BlackSky combines high-resolution images captured by its constellation of microsatellites with its proprietary artificial intelligence software to deliver analytics and insights to industries including transportation, infrastructure, land use, defense, supply chain management, and humanitarian aid.
+It lifted off from New Zealand just seven days after [[034 - Stronger Together]] left Virginia, Rocket Lab's fastest turnaround at the time. The first stage came down by parachute and landed in the ocean.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720306962454/)
-
-#electron #launch #success
 
 | **Mission Name**    | The Beat Goes On                                                                              |
 | ------------------- | --------------------------------------------------------------------------------------------- |
@@ -58,9 +57,6 @@ x2 [[BlackSky#BlackSky Gen-2]]
 <iframe src="https://www.youtube.com/embed/rvPcY3SrgAs" title="Rocket Lab&#39;s Electron - The Beat Goes On Mission" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>     
 </div>
 
-## Notes
-
-- This mission launched only 7 days after [[034 - Stronger Together]], marking the fastest ever turnaround
 
 ## News
 ```dataview

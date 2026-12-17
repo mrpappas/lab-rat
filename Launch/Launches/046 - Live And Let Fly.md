@@ -13,23 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: Classified
 payload_mass: Classified
 recovery: No Attempt
+headline: "Electron carried a secret mission for the U.S. agency that runs spy satellites, its first from American soil."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/live-and-let-fly/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  046 - Live And Let Fly
 
 >[!Success] Mission Success
 
-The NROL-123 mission, called ‘Live And Let Fly’,was Rocket Lab’s first launch for the [[National Reconnaissance Office (NRO)]] from the United States after previously launching four NRO missions from Launch Complex 1 on New Zealand’s Mahia Peninsula. It was Rocket Lab’s 4th mission from [[Launch Complex 2]], a dedicated pad for the Electron rocket located at Virginia Spaceport Authority's Mid-Atlantic Regional Spaceport within the NASA Wallops Flight Facility in Virginia.  
+This was mission NROL-123 for the [[National Reconnaissance Office (NRO)]], the U.S. agency that runs spy satellites. Electron had launched four NRO missions before, all from New Zealand. This was the first from Virginia.
 
-The ‘Live And Let Fly’ launch service was acquired using NRO’s Rapid Acquisition of a Small Rocket (RASR) contract. RASR enables the NRO to explore new opportunities for launching small satellites through a streamlined, commercial approach. NRO missions provide critical information to more than a half-million government users, including every member of the Intelligence Community, two dozen domestic agencies, the military, lawmakers, and decision makers.  
+The payloads were classified. They were later identified as [USA 352](https://space.skyrocket.de/doc_sdat/usa-352.htm), [Mola](https://space.skyrocket.de/doc_sdat/mola.htm) and [AeroCube 16A and 16B](https://space.skyrocket.de/doc_sdat/aerocube-16.htm).
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720315524540/)
-
->[!summary] Notes
->Classified Payloads later revealed as: 
->- [USA 352](https://space.skyrocket.de/doc_sdat/usa-352.htm)
->- [Mola](https://space.skyrocket.de/doc_sdat/mola.htm)
->- [AeroCube 16A + AeroCube 16B](https://space.skyrocket.de/doc_sdat/aerocube-16.htm)
 
 | **Mission Name**    | Live And Let Fly                                                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -49,6 +44,10 @@ The ‘Live And Let Fly’ launch service was acquired using NRO’s Rapid Acqui
 
 ![[Pasted image 20250406142138.png|300]]
 
+
+## Payload
+
+x4 satellites, not confirmed by the [[National Reconnaissance Office (NRO)|NRO]]: USA 352, Mola, AeroCube 16A and AeroCube 16B
 
 ## Launch Video
 

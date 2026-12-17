@@ -13,23 +13,20 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron returned to flight after its September 2023 failure, with a radar satellite for Japan's iQPS."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-moon-god-awakes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  042 - The Moon God Awakens
 
 >[!Success] Mission Success
 
-Rocket Lab launched a dedicated Electron mission for the Institute for Q-shu Pioneers of Space, Inc. ([[iQPS]]), a Japan-based Earth imaging company. 
+This was Electron's first launch since [[041 - We Will Never Desert You]] failed 87 days earlier.
 
-The mission carried iQPS’s QPS-SAR-5 satellite named “TSUKUYOMI-I” into orbit on a dedicated Electron mission from Rocket Lab [[Launch Complex 1]] in Mahia, New Zealand. The mission has been named “The Moon God Awakens” in acknowledgement of Tsukuyomi, the Japanese God of the Moon.
+It carried QPS-SAR-5 for [[iQPS]], a Japanese Earth observation company and first-time customer. The radar satellite is nicknamed TSUKUYOMI-I, after the Japanese god of the moon. iQPS plans a group of 36 satellites that can check on chosen places about every ten minutes.
 
-QPS-SAR-5 is a [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Radar (SAR)]] satellite that joins iQPS's QPS-SAR-6 satellite already in orbit. iQPS’s satellites are small, high-performance SAR satellites that use a lightweight, large, stowable antenna to collect high resolution images of Earth, even through clouds and adverse weather conditions. Ultimately, the iQPS constellation is planned to have 36 satellites capable of monitoring specific fixed points on Earth every 10 minutes.
-
-In addition to being launched by Electron, the QPS-SAR-5 satellite used Rocket Lab’s Mark II Motorized Lightband (MLB) as its separation system demonstrating the Company’s vertically integrated space systems strategy.
+The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720311276533/)
-
-#electron #launch #success
 
 | **Mission Name**   | The Moon God Awakens                                                                                 |
 | ------------------ | ---------------------------------------------------------------------------------------------------- |

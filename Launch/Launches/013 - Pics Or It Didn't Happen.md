@@ -17,28 +17,28 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 500 km | 97.5°
 payload_mass: 75 kg
 recovery: No Attempt
+headline: "Electron's second-stage engine shut down early, and seven satellites were lost."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/pics-or-it-didnt-happen/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  013 - Pics Or It Didn't Happen
 
 >[!failure] Mission Failure
 
-‘Pics Or It Didn’t Happen’ was a rideshare mission for seven small satellites for a range of customers including Spaceflight Inc.’s customer Canon Electronics, as well as Planet and In-Space Missions.
+Electron was carrying seven small satellites: five for [[Planet Labs]], one for [[Canon Electronics]] and one for the British company [[In-Space Missions]]. The first stage, stage separation and the start of the second stage all worked as planned.
 
-The primary payload aboard this mission, Canon Electronics Inc.’s CE-SAT-IB, was procured by satellite rideshare and mission management provider Spaceflight Inc. The mission objective for the CE-SAT-IB satellite is to demonstrate Canon Electronics Inc.’s Earth-imaging technology with high-resolution and wide-angle cameras, as well as test the microsatellite for mass production.
+It was Electron's first failure after 11 successful orbital launches in a row.
 
-The next five spacecraft manifested for this mission are the latest generation of SuperDove satellites manufactured by Planet, operator of the world’s largest constellation of Earth-observation satellites. Planet’s satellites are capable of imaging the Earth’s entire landmass on a near-daily basis. This unprecedented dataset helps researchers, students, businesses and governments discover patterns, detect early signals of change, and make timely, informed decisions. These five SuperDoves, Flock 4e, are equipped with new sensors to enable higher image quality with sharper, more vibrant colors and accurate surface reflectance values for advanced algorithms and time-series analysis.
+## What went wrong
 
-The final spacecraft aboard Electron for this mission was supplied by British small mission prime, In-Space Missions. 
+One electrical connection in the second stage was loose. It came and went during the flight, and grew hot. The material around it softened until the connection came apart. That cut the power, and the engine shut down several minutes into its burn.
 
-On July 4, 2020, the Electron launch vehicle successfully lifted-off from Launch Complex 1 and proceeded through a nominal first stage engine burn, Stage 1-2 separation, Stage 2 ignition, and fairing jettison as planned. Several minutes into the second stage burn, the engine performed a safe shutdown resulting in a failure to reach orbit.
+Rocket Lab's checks before the flight had missed it, because the connection held during the usual shaking, vacuum and temperature tests. Rocket Lab repeated the fault on the ground and added new tests to catch it.
 
-Due to the controlled way the engine shut down, Rocket Lab continued to receive telemetry from the vehicle, providing engineers with extensive data to conduct a robust investigation into the issue. After reviewing more than 25,000 channels of data and carrying out extensive testing, Rocket Lab’s Accident Investigation Board was able to confidently narrow the issue down to a single anomalous electrical connection. This connection was intermittently secure through flight, creating increasing resistance that caused heating and thermal expansion in the electrical component. This caused the surrounding potting compounds to liquefy, leading to the disconnection of the electrical system and subsequent engine shutdown. The issue evaded pre-flight detection as the electrical connection remained secure during standard environmental acceptance testing including vibration, thermal vacuum, and thermal cycle tests.
+## Return to flight
 
-Rocket Lab has now reliably replicated the issue in test and identified that it can be mitigated through additional testing and procedures. Corrective measures are now in place for all future missions.
-
-
-#electron #launch #failure
+- 2020-07-04: The second-stage engine shuts down early, and the mission is lost. ([[Rocket Lab Mission Fails to Reach Orbit|Launch update]])
+- 2020-07-31: Rocket Lab publishes the cause, and the FAA approves its return to flight. ([[Rocket Lab to Resume Electron Launches in August|Review]])
+- 2020-08-31: Electron flies again with [[014 - I Can't Believe It's Not Optical|I Can't Believe It's Not Optical]].
 
 | **Mission Name** | Pics Or It Didn't Happen                                                                                     |
 | ---------------- | ------------------------------------------------------------------------------------------------------------ |
@@ -55,6 +55,12 @@ Rocket Lab has now reliably replicated the issue in test and identified that it 
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F13-PicOrItDidntHappen-Presskit.pdf)          |
 
 ![[Pasted image 20250406132507.jpg|300]]
+
+## Payload
+
+- x5 SuperDove satellites for [[Planet Labs]]
+- x1 CE-SAT-IB for [[Canon Electronics]], booked through [[Spaceflight]]
+- x1 satellite from [[In-Space Missions]]
 
 ## Launch Video
 

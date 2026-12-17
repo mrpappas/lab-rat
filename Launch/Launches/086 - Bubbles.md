@@ -12,6 +12,7 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
+headline: "HASTE's eighth flight, for a customer Rocket Lab has not named."
 mission_link: https://rocketlabcorp.com/missions/launches/haste-4/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 086 - Bubbles

@@ -13,24 +13,20 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 45°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron returned to flight after its July 2020 failure, with a radar satellite for Capella Space."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/i-cant-believe-its-not-optical/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  014 - I Can't Believe It's Not Optical
  
 >[!success] Mission Success
 
-‘I Can’t Believe It’s Not Optical’ was a dedicated mission for Capella Space, an information services company providing Earth observation data on demand.
+This was Electron's first launch since [[013 - Pics Or It Didn't Happen]] failed 57 days earlier.
 
-Capella’s payload, ‘Sequoia’, is a single 100 kg class microsatellite which will be the first publicly available satellite in the company’s commercial Synthetic Aperture Radar (SAR) constellation. By positioning the satellite to a 45-degree inclination, Capella Space will maximize coverage over important areas such as the Middle East, Korea, Japan, Europe, South East Asia, Africa, and the U.S.
+It carried Sequoia, a radar satellite for the U.S. company [[Capella Space]]. Radar works at night and in any weather, which is where the mission name comes from. Sequoia can pick out details smaller than half a meter.
 
-The mission name is a nod to Capella’s SAR technology that provides high quality images of the Earth day or night, and in any weather conditions. Capella’s space-based radar can detect sub-0.5 meter changes on the surface of the Earth, providing insights and data that can be used for security, agricultural and infrastructure monitoring, as well as disaster response and recovery.
-
->[!hint] [[Photon]]
->This mission marks the first time Rocket Lab deployed a [[Photon]] spacecraft named 'First Light' into orbit. 
+After releasing it, Electron's upper stage began a second job. It became First Light, the first [[Photon]] spacecraft that Rocket Lab put in orbit.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72157716859999646/)
-
-#electron #launch #success
 
 | **Mission Name** | I Can't Believe It's Not Optical                                                                                            |
 | ---------------- | --------------------------------------------------------------------------------------------------------------------------- |
@@ -48,6 +44,11 @@ The mission name is a nod to Capella’s SAR technology that provides high quali
 
 
 ![[Pasted image 20250406132608.png|300]]
+
+## Payload
+
+- x1 Sequoia, a radar satellite for [[Capella Space]]
+- x1 [[Photon]] First Light, Rocket Lab's own spacecraft
 
 ## Launch Video
 

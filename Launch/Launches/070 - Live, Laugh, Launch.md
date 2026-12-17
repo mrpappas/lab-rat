@@ -12,18 +12,17 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 650 km | 96°
 payload_mass: Unknown
 recovery: Attempt Unlikely
+headline: "Electron's 70th launch carried five satellites for a customer Rocket Lab did not name."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/live-laugh-launch/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 070 - Live, Laugh, Launch
 
 >[!success] Mission Success
 
->[!hint] Confidential Customer
->Customer and Payload confidential but it's speculated the customer is [[EchoStar]] launching a [[EchoStar#Lyra Block-1|Lyra Block-1]] Satellite along with 4 CubeSats
+Electron carried five satellites for a commercial customer that Rocket Lab kept confidential. The launch came less than three weeks after the one before it.
 
-'Live, Laugh, Launch' was a dedicated mission on Electron for a confidential commercial customer (Likely [[EchoStar]]). The mission launched from Launch Complex 1 at 22:42 UTC and was Electron's 70th launch to date and 12th this year. 
-
-[📸 Mission Photo Album]()
+>[!hint] Who the customer might be
+>The customer is thought to be [[EchoStar]], with one [[EchoStar#Lyra Block-1|Lyra Block-1]] satellite and four smaller CubeSats. Rocket Lab has not confirmed this.
 
 | **Mission Name**   | Live, Laugh, Launch                                                                            |
 | ------------------ | ---------------------------------------------------------------------------------------------- |

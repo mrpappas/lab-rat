@@ -13,23 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 620 km | 40°
 payload_mass: Classified
 recovery: No Attempt
+headline: "Electron carried a secret satellite for the U.S. and Australia, the first of two launched three weeks apart."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/wise-one-looks-ahead/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  028 - Wise One Looks Ahead
  
 >[!success] Mission Success
 
-Wise One Looks Ahead was the first of two back-to-back launches for the National Reconnaissance Office. 
+This was mission NROL-162 for the [[National Reconnaissance Office (NRO)]], the U.S. agency that runs spy satellites. The NRO built the satellite in partnership with Australia's Department of Defence, and what it does is classified.
 
-The Wise One Looks Ahead mission (NROL-162) lifted-off from Launch Complex 1’s Pad A at 06:30 UTC on July 13, 2022. The mission will be followed up with Antipodean Adventure (NROL-199) as early as July 22, 2022.
-
-The NROL-162 and NROL-199 missions carry national security payloads designed, built, and operated by the National Reconnaissance Office in partnership with the Australian Department of Defence as part of a broad range of cooperative satellite activities with Australia. The satellites will support the NRO to provide critical information to government agencies and decision makers monitoring international issues.
-
-These twin missions are a demonstration of responsive launch under NRO’s Rapid Acquisition of a Small Rocket (RASR) contract for launching small satellite through a streamlined, commercial approach, and are the third and fourth missions contracted to Rocket Lab by the NRO under the contract. NROL-151 (RASR-1) was successfully deployed to space on a dedicated Electron launch in early 2020, followed by RASR-2 on another Electron launch in June 2020.
+[[029 - Antipodean Adventure]] followed 22 days later. The NRO ordered the pair to show how quickly small satellites could be launched.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720301774032/)
-
-#electron #launch #success
 
 | **Mission Name** | Wise One Looks Ahead                                                                                  |
 | ---------------- | ----------------------------------------------------------------------------------------------------- |
@@ -49,6 +44,10 @@ These twin missions are a demonstration of responsive launch under NRO’s Rapid
 
 ![[Pasted image 20250406140104.png|300]]
 
+
+## Payload
+
+A classified payload from the [[National Reconnaissance Office (NRO)]] and Australia's Department of Defence
 
 ## Launch Video
 

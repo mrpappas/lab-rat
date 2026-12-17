@@ -12,17 +12,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 59°
 payload_mass: 138 kg
 recovery: No Attempt
+headline: "Electron carried BlackSky's second Gen-3 satellite."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/full-stream-ahead-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  065 - Full Stream Ahead
 
 >[!success]  Mission Success
 
-“Full Stream Ahead” launched from Rocket Lab Launch Complex 1 in New Zealand on June 2, 2025 at 23:57 UTC.
+Electron carried one Gen-3 Earth observation satellite for [[BlackSky]]. It was the second of four Gen-3 launches that BlackSky had ordered, after [[060 - Fasten Your Space Belts]], and Rocket Lab's tenth launch for the company since 2019.
 
-The mission launched the next of BlackSky’s Gen-3 satellites to a mid-inclination circular 470km orbit, to join the remainder of the company’s constellation delivering very high-resolution imagery and AI-enabled analytics for daily intelligence operations.
-
-“Full Stream Ahead” is the second in a series of four Electron launches booked by BlackSky to deploy its Gen-3 satellites to orbit this year, and the tenth overall launch for the company – making Electron the most prolific launcher for their constellation to date.
+The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720326569466/)
 

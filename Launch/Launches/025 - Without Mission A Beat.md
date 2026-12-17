@@ -13,21 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 430 km | 53°
 payload_mass: 120 kg
 recovery: No Attempt
+headline: "Electron carried two BlackSky satellites, growing the company's network to 14."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/without-mission-a-beat/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  025 - Without Mission A Beat
  
 >[!success] Mission Success
 
-Rocket Lab launched the “Without Mission A Beat” mission from Rocket Lab Launch Complex 1 Pad A on April 2, 2022 UTC.  The launch was a dedicated mission for BlackSky through global launch services provider Spaceflight Inc. 
+Electron carried two Gen-2 Earth observation satellites for [[BlackSky]], which brought the company's network to 14. [[Spaceflight]], a company that arranges launches for others, booked the flight.
 
-“Without Mission A Beat” carried a pair of BlackSky rapid-revisit, high-resolution Earth-imaging satellites to low Earth orbit, which expanded BlackSky’s constellation to 14 satellites. Rocket Lab has delivered the majority of BlackSky’s constellation to orbit on Electron missions since 2019.
-
-“Without Mission A Beat” was Rocket Lab’s 25th Electron launch brought the total number of satellites launched by the company to 112. 
+Rocket Lab had now put 112 satellites in orbit, and most of BlackSky's.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720301776029/)
-
-#electron #launch #success
 
 | **Mission Name**    | Without Mission A Beat                                                                                     |
 | ------------------- | ---------------------------------------------------------------------------------------------------------- |

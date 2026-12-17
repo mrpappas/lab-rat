@@ -13,26 +13,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 561 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's fourth launch with Rocket Lab."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-night-long/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  045 - Owl Night Long
 
 >[!Success] Mission Success
 
-The “Owl Night Long” mission successfully lifted off from Rocket Lab Launch Complex 1 in New Zealand and deployed a [[Synspective#StriX|StriX-3]] satellite to orbit. 
+Electron carried StriX-3, a radar satellite for [[Synspective]], a Japanese Earth observation company. Radar satellites send out their own signal and listen for the echo, so they can take pictures at night and through cloud.
 
-Rocket Lab has been the exclusive launch provider for [[Synspective]] to date and the “Owl Night Long” mission was our fourth launch for the constellation operator following launches in 2020 and 2022:
-
-- The Owl's Night Begins: Launched December 2020
-- The Owl’s Night Continues: Launched February 2022
-- The Owl Spreads its Wings: Launched September 2022
-
-Synspective is a satellite data solutions provider with its own constellation of SAR satellites. [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Rader (SAR)]] is an active system that transmits microwave pulses toward the Earth's surface and receives the reflected signals to create an image of the target area. Unlike other imaging technologies, SAR can penetrate clouds and other atmospheric conditions, enabling it to collect data day or night with frequent revisit rates.
+Rocket Lab had launched all of Synspective's satellites so far: [[017 - The Owl's Night Begins]], [[024 - The Owl's Night Continues]] and [[030 - The Owl Spreads Its Wings]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720315392064/)
-
-
-#electron #launch #success
 
 | **Mission Name**   | Owl Night Long                                                                                           |
 | ------------------ | -------------------------------------------------------------------------------------------------------- |

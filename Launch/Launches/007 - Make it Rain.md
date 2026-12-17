@@ -16,18 +16,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 450 km | 45°
 payload_mass: 80 kg
 recovery: No Attempt
+headline: "Electron carried seven satellites, including one for BlackSky and one built by students in Melbourne."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/make-it-rain
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  007 - Make it Rain
  
 >[!success] Mission Success
 
-The Make It Rain mission launched multiple spacecraft as part of a rideshare flight procured by Spaceflight. The launch took place from Rocket Lab [[Launch Complex 1]] on New Zealand’s Māhia Peninsula.
+[[Spaceflight]], a company that arranges launches for others, booked the whole rocket for seven satellites. They included Global-3, an Earth observation satellite for [[BlackSky]], and ACRUX-1, built by the [[Melbourne Space Program]] in Australia.
 
-The mission was named ‘Make it Rain’ in a nod to the high volume of rainfall in Seattle, where [[Spaceflight]] is headquartered, as well in New Zealand where Launch Complex 1 is located. Among the payloads on the mission for Spaceflight were [[BlackSky]]’s Global-3 satellite and [[Melbourne Space Program]]’s ACRUX-1 CubeSat.
-
-
-#electron #launch #success
+The name is a joke about the weather. It rains a lot in Seattle, where Spaceflight is based, and in New Zealand, where the rocket launched.
 
 | **Mission Name** | Make It Rain                                                                                    |
 | ---------------- | ----------------------------------------------------------------------------------------------- |
@@ -44,6 +42,13 @@ The mission was named ‘Make it Rain’ in a nod to the high volume of rainfall
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-MAKE-IT-RAIN-press-kit.pdf) |
 
 ![[Pasted image 20250406131737.png|300]]
+
+## Payload
+
+Seven satellites, booked through [[Spaceflight]]. They include:
+
+- Global-3 for [[BlackSky]]
+- ACRUX-1 for the [[Melbourne Space Program]]
 
 ## Launch Video
 

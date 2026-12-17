@@ -123,5 +123,6 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)
    - done (2026-12-17): the four launch lists
    - done (2026-12-17): facts that contradicted each other. All launch times up to 095 were compared with a second source. The payload mass on 033 (90 kg) and the pads on 065, 067 and 070 are not stated by Rocket Lab
-   - next, batches of about 5, newest first (098 to 102 done on 2026-12-17, so 093 to 097 are next): a headline, a summary in our own words, and whatever is missing (payload, orbit reached after 079, photos, news, video)
+   - done (2026-12-17): a headline, a summary in our own words and a payload section on every page
+   - still missing, to fill in when a source turns up: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103

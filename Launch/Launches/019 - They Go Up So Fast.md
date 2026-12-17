@@ -21,28 +21,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 450 km and 550 km | 45°
 payload_mass: Unknown
 recovery: No Attempt
+headline: "Electron carried six small satellites and a Rocket Lab spacecraft that rehearsed for a Moon mission."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/they-go-up-so-fast/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  019 - They Go Up So Fast
  
 >[!success] Mission Success
 
-Rocket Lab's 19th Electron mission deployed a range of satellites for commercial and government satellite operators, as well as placed a next-generation Rocket Lab Photon spacecraft in orbit to build spacecraft heritage ahead of Rocket Lab’s mission to the Moon for [[NASA]] later this year. 
+Six satellites for different customers shared this launch. They included an Earth observation satellite for [[BlackSky]], two that connect small devices for [[Fleet Space]] and [[Myriota]], and tests for [[UNSW Canberra Space]], [[Care Weather]] and the U.S. Army.
 
- Seven satellites featured on the mission manifest, including:
-
-- An Earth-observation satellite for [[BlackSky]] via launch services provider Spaceflight Inc.;
-- Two Internet-Of-Things (IoT) nanosatellites for companies [[Fleet Space]] and [[Myriota]], procured by [[Tyvak Nano-Satellite Systems]];
-- A technology demonstration satellite for the University of [[UNSW Canberra Space |New South Wales (UNSW) Canberra Space]];
-- a weather satellite pathfinder technology demonstration from [[Care Weather]] technologies;
-- A technology demonstrator for the [[U.S. Army Space and Missile Defense Command]]’s Space and Missile Defense Command (SMDC) through launch integration and program management services provider, [[TriSept]].
-
-The final payload on this mission was Rocket Lab’s in-house designed and built [[Photon]] Pathstone. The spacecraft will operate on orbit as a risk reduction demonstration to build spacecraft heritage ahead of Rocket Lab’s mission to the Moon for NASA later this year([[CAPSTONE]]), as well as Rocket Lab's private mission to Venus in 2023. Photon Pathstone will demonstrate power management, thermal control, and attitude control subsystems, as well as newly-integrated technologies including deep-space radio capability, an upgraded RCS (reaction control system) for precision pointing in space, and sun sensors and star trackers. Pathstone is the second Photon spacecraft to be deployed to orbit, following the launch of Photon First Light in August 2020.
+The seventh was Rocket Lab's own. [[Photon]] Pathstone stayed in orbit to try out the power, steering and radio systems that Rocket Lab needed for [[CAPSTONE]], its mission to the Moon for [[NASA]]. It was the second Photon in space.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302048611/)
-
-
-#electron #launch #success
 
 | **Mission Name** | They Go Up So Fast                                                                                                                                                                    |
 | ---------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -59,6 +49,15 @@ The final payload on this mission was Rocket Lab’s in-house designed and built
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-19-They-Go-Up-So-Fast-Press-Kit-small.pdf)                                                                            |
 
 ![[Pasted image 20250406133130.png|300]]
+
+## Payload
+
+- x1 Earth observation satellite for [[BlackSky]], booked through [[Spaceflight]]
+- x2 satellites that connect small devices, for [[Fleet Space]] and [[Myriota]], booked through [[Tyvak Nano-Satellite Systems]]
+- x1 technology test for [[UNSW Canberra Space]]
+- x1 weather satellite test for [[Care Weather]]
+- x1 technology test for the [[U.S. Army Space and Missile Defense Command]], arranged by [[TriSept]]
+- x1 [[Photon]] Pathstone, Rocket Lab's own spacecraft
 
 ## Launch Video
 

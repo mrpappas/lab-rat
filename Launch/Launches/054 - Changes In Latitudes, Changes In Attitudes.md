@@ -6,40 +6,32 @@ tags:
 mission_name: Changes In Latitudes, Changes In Attitudes
 launch_date: 2024-11-05 10:54
 outcome: ✅
-customer:
-  - "[[E-Space]]"
-  - Confidential Customer
+customer: "[[E-Space|E-Space (Confidential)]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
 target_orbit: Classified
 payload_mass: Classified
 recovery: No Attempt
+headline: "Electron carried one satellite for a customer Rocket Lab did not name, under ten weeks after the contract was signed."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/changes-in-latitudes-changes-in-attitudes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  054 - Changes In Latitudes, Changes In Attitudes
 
 >[!Success] Mission Success
 
-[[Electron]]'s 54th mission, **'Changes in Latitudes, Changes in Attitudes'**, was a dedicated mission to low Earth orbit for a confidential commercial customer that launched from Rocket Lab [[Launch Complex 1]] on November 5th, 2024. The mission was Rocket Lab's 12th launch of 2024, increasing the record number of [[Electron]] launches achieved annually since orbital launch services began in 2018. 
+Electron carried one satellite for a commercial customer that Rocket Lab kept confidential. The contract had been signed less than ten weeks earlier, one of the company's fastest turnarounds [from contract to launch](https://www.rocketlabusa.com/updates/from-contract-to-space-in-less-than-ten-weeks-rocket-lab-launches-its-54th-electron-mission/).
 
-Rocket Lab’s rapid call-up launch capability, its standardized and rapid production of [[Electron]] launch vehicles that ensures a rocket can be assigned a payload for on-demand launch within days, responsive launch sites, and its experienced team behind the second most frequently launched U.S. orbital rocket, were key enablers for this mission.
+>[!hint] Who the customer might be
+>[A list of New Zealand government documents](https://www.mbie.govt.nz/about/open-government-and-official-information/release-of-information/lists-of-ministerial-documents-by-portfolio/space#September) points to [[E-Space]]. The satellite is thought to be ProtoSat-1, a technology test. It is registered in Rwanda, which has applied to run a network of about 300,000 satellites with E-Space.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720321266011/)
-
->[!summary] Notes
-> - From contract to launch in less than 10 weeks - [Source](https://www.rocketlabusa.com/updates/from-contract-to-space-in-less-than-ten-weeks-rocket-lab-launches-its-54th-electron-mission/)
-> - Confidential customer has been leaked as [[E-Space]] - [Source](https://www.mbie.govt.nz/about/open-government-and-official-information/release-of-information/lists-of-ministerial-documents-by-portfolio/space#September)
-> - Payload is likely 'ProtoSat-1' a tech demo - "The identification of E-Space as the owner is tentative, based on the registration of the satellite with Rwanda, as the Rwandan government filed an application to the International Telecom Union for a 300,000 satellite constellation to be operated under Rwandan authority by E-Space."
-
-
-#electron #launch #success
 
 | **Mission Name**   | Changes In Latitudes, Changes In Attitudes                                                                                                       |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Launch Date**    | 2024-11-05 10:54                                                                                                                                 |
 | **Outcome**        | ✅ Success                                                                                                                                        |
-| **Customer**       | [[E-Space]], Confidential Customer                                                                                                               |
+| **Customer**       | Confidential Customer (Likely [[E-Space]])                                                                                                               |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                                                |
 | **Vehicle**        | [[Electron]]                                                                                                                                     |
 | **Orbit Type**     | [[Orbits#SSO]]                                                                                                                                   |
@@ -55,9 +47,7 @@ Rocket Lab’s rapid call-up launch capability, its standardized and rapid produ
 
 ## Payload
 
-Likely [[E-Space]] Protosat 1
-
-https://space.skyrocket.de/doc_sdat/protosat-1.htm
+Probably [ProtoSat-1](https://space.skyrocket.de/doc_sdat/protosat-1.htm), a test satellite for [[E-Space]]. Rocket Lab has not confirmed this.
 
 ## Launch Video
 

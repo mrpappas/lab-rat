@@ -13,22 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 643 km | 98°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron carried five satellites for Kinéis, the second of five launches."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/kineis-killed-the-radiot-star/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  053 - Kinéis Killed the RadIOT Star
 
 >[!success] Mission Success
 
-Rocket Lab launched the “Kinéis Killed the RadIOT Star” mission from Rocket Lab [[Launch Complex 1]] Pad A on 21st September, 2024.  The launch was a dedicated mission for [[Kinéis]], a French Internet of Things (IoT) company.
+Electron carried five satellites for [[Kinéis]], a French company that connects small devices from space. The first five flew on [[050 - No Time Toulouse]] three months earlier. The full network has 25 satellites of about 30 kg each.
 
-“Kinéis Killed the RadIOT Star” was the second of five dedicated [[Electron]] launches for Kinéis (the first mission, ‘[[050 - No Time Toulouse]],’ successfully launched on June 20, 2024). Across all five launches, Rocket Lab will deploy [[Kinéis]]’ complete constellation of 25 satellites. “Kinéis Killed the RadIOT Star” was Rocket Lab’s 53rd [[Electron]] launch and brought the total number of satellites launched by the company to 192.
-
-[[Kinéis]]’ constellation will connect any object anywhere in the world and guarantee the transmission of targeted and useful data to users, in near-real time, with low energy consumption with more powerful 30kg-class nanosats that integrate IoT technology.
+Rocket Lab had now put 192 satellites in orbit.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720320421478/)
-
-#electron #launch #success
-
 
 | **Mission Name**    | Kinéis Killed the RadIOT Star                                                                                                                                                                             |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

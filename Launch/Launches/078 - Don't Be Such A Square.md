@@ -14,24 +14,20 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 550 km | 45°
 payload_mass: Unknown
 recovery: No Attempt Likely
+headline: "Electron carried the first four DiskSats, flat round satellites that could replace the usual box shape."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/dont-be-such-a-square/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Don't Be Such A Square
 
 >[!success] Mission Success
 
-"Don't Be Such A Square" launched the Space Test Program [[STP-S30]] mission for the [[U.S. Space Force]] Space Systems Command from [[Launch Complex 2]] on Wallops Island, Virginia.
+Electron carried four DiskSats for the [[U.S. Space Force]]'s Space Test Program, on a mission called [[STP-S30]]. DiskSats are thin, disk-shaped satellites developed by [[The Aerospace Corporation]] and paid for by [[NASA]]. They are meant as an alternative to the box-shaped CubeSats that most small missions use.
 
-The STP-S30 mission will deploy the first DiskSats to space: a disk-shaped spacecraft platform developed by The Aerospace Corporation (Aerospace) and funded by NASA that offers an alternative approach to small satellites. Electron will deliver the constellation of four DiskSats to a 550km low Earth orbit where Aerospace will test their maneuverability, launch dispenser mechanism and orbit-changing capabilities using electric propulsion - key features in flexible, responsive space operations.
+The four satellites were built to test how well they can change orbit with electric thrusters. The plan was for one pair to fly low while the other stayed high.
 
-‘Don’t Be Such A Square will be Electron’s 20th launch of the year and 78th mission overall.
+Rocket Lab launched the mission five months ahead of schedule.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720330995448/)
-
->[!summary] Notes
->-  This mission is supported by NASA’s [Small Spacecraft and Distributed Systems](https://www.nasa.gov/smallspacecraft/smallsat_overview/) program, based at NASA’s Ames Research Center
->- Mission Profile: one pair will fly at low altitude, and the other will demonstrate high-altitude operations to showcase DiskSat’s maneuverability
->- Payloads are named: DiscSat A, DiscSat B, DiscSat C, and DiscSat D
 
 | **Mission Name**    | Don't Be Such A Square (AVALANCHE, STP-S30)                                                                                                                      |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |

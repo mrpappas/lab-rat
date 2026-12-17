@@ -16,21 +16,20 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 500 km | 97.5°
 payload_mass: 72 kg
 recovery: No Attempt
+headline: "Electron carried nine satellites for Planet Labs and one for Canon."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/in-focus/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  015 - In Focus
  
 >[!success] Mission Success
 
-'In Focus' was a rideshare mission to low Earth orbit for [[Planet Labs]] and Spaceflight Inc.’s customer [[Canon Electronics]]. The mission deployed a total of 10 satellites to precise and individual orbits from Rocket Lab Launch Complex 1 in Mahia, New Zealand.
+Nine of the ten satellites were SuperDoves for [[Planet Labs]]. The company uses a large group of them to photograph almost all of Earth's land every day. They were released from [[Maxwell CubeSat Dispenser|Maxwell dispensers]], which Rocket Lab makes.
 
-Planet had nine of their latest generation SuperDove satellites deployed to a 500km morning-crossing Sun Synchronous Orbit (SSO). Each of the nine SuperDoves were integrated with and deployed from Rocket Lab’s [[Maxwell CubeSat Dispenser]]s, the industry’s lightest CubeSat dispenser in its class. Planet’s Flock 4e’ of SuperDoves join the company’s constellation of Earth-observation satellites already on orbit providing medium-resolution global coverage and near-daily revisit.
+The tenth was CE-SAT-IIB, a test satellite from [[Canon Electronics]] with a very sensitive camera that can photograph Earth at night. [[Spaceflight]] booked its place.
 
-The 10th and final payload, Canon Electronics Inc.’s CE-SAT-IIB, was arranged by satellite rideshare and mission management provider Spaceflight Inc. CE-SAT-IIB is a technical demonstration microsatellite developed by Canon Electronics Inc. It has a middle-size telescope equipped with an ultra-high sensitivity camera to take night images of the Earth and small size telescopes which are suitable for CubeSat use.
+Both customers had lost satellites on [[013 - Pics Or It Didn't Happen]] four months earlier.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72157716860029003/)
-
-#electron #launch #success
 
 | **Mission Name** | In Focus                                                                                   |
 | ---------------- | ------------------------------------------------------------------------------------------ |
@@ -48,6 +47,11 @@ The 10th and final payload, Canon Electronics Inc.’s CE-SAT-IIB, was arranged 
 
 
 ![[Pasted image 20250406132716.png|300]]
+## Payload
+
+- x9 SuperDove satellites for [[Planet Labs]]
+- x1 CE-SAT-IIB for [[Canon Electronics]], booked through [[Spaceflight]]
+
 ## Launch Video
 
 <div class="responsive-video">

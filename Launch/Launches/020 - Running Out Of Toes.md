@@ -14,17 +14,31 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 430 km | 50°
 payload_mass: 120 kg
 recovery: Success (Ocean Landing)
+headline: "Electron's second-stage engine shut down just after it started, and two BlackSky satellites were lost."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/running-out-of-toes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  020 - Running Out Of Toes
  
 >[!failure] Mission Failure
 
-Launched in May 2021 from Launch Complex 1 in New Zealand, the ‘Running Out Of Toes’, mission was Rocket Lab’s 20th Electron launch overall and the second of three planned ocean splashdown recovery missions. The mission was scheduled to deploy two Earth-observation satellites for BlackSky’s global monitoring constellation, but Electron experienced an anomaly shortly before stage two ignition, resulting in the loss of the mission. 
+Electron was carrying two Earth observation satellites for [[BlackSky]]. The first stage and stage separation worked as planned, but the second stage's engine shut itself down soon after it lit.
+
+The first stage still came down by parachute, landed in the ocean and was recovered, as planned.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302067868/)
 
-#electron #launch #failure #anomaly
+## What went wrong
+
+A fault in the second-stage engine's igniter disturbed the signals inside the engine's computer. The computer then steered the engine too far off course and shut it down, about 3 minutes and 20 seconds into the flight.
+
+The fault only appears under a rare mix of pressure and other conditions in flight. It had not shown up in more than 1,500 engine tests. Rocket Lab repeated it on the ground and added backups to the igniter system.
+
+## Return to flight
+
+- 2021-05-15: The second stage shuts down, and the mission is lost. ([[Rocket Lab Experiences Anomaly During Launch|Launch update]])
+- 2021-06-02: The FAA clears Rocket Lab to launch again while the review goes on. ([[The Federal Aviation Administration Approves Rocket Lab To Resume Launches|FAA news]])
+- 2021-07-19: Rocket Lab publishes the cause. ([[Rocket Lab Completes Anomaly Review, Next Mission on the Pad in July|Review]])
+- 2021-07-29: Electron flies again with [[021 - It's A Little Chile Up Here|It's A Little Chile Up Here]].
 
 | **Mission Name** | Running Out Of Toes                                                                                             |
 | ---------------- | --------------------------------------------------------------------------------------------------------------- |

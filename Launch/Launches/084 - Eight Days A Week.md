@@ -13,17 +13,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 573 km | 50.2°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's eighth launch with Rocket Lab."
 mission_link: https://rocketlabcorp.com/missions/launches/eight-days-a-week/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Eight Days A Week
 
->[!success] 084 - Eight Days A Week
+>[!success] Mission Success
 
-"Eight Days A Week" was a dedicated Electron launch with a single StriX Earth observation satellite for Synspective, a Japan-based commercial constellation operator.
+Electron carried one StriX radar satellite for [[Synspective]], a Japanese Earth observation company. Its customers use the images for city planning, for watching over buildings and roads, and for disaster response.
 
-The mission was the eighth Synspective launch on Electron to build out the company's synthetic aperture radar (SAR) imaging constellation over Japan that provides data for urban development planning, construction and infrastructure monitoring, and disaster response.
-
-Rocket Lab has been the sole launch provider for Synspective's constellation since 2020, with another 19 missions booked to deliver the rest of their constellation to orbit before 2030.
+Rocket Lab has launched every Synspective satellite since 2020. Another 19 missions were booked after this one, to finish the network before 2030.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332624200/)
 
@@ -57,7 +56,7 @@ x1 [[Synspective#StriX|StriX]] SAR Satellite
 🔗 Backup Link: https://www.youtube.com/watch?v=WKE08UfCMYU
 ## News
 
-https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-latest-satellite-for-synspective-2/
+[Rocket Lab's announcement](https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-latest-satellite-for-synspective-2/)
 
 ---
 

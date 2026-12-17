@@ -14,23 +14,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 550 km | 32°
 payload_mass: 10 kg
 recovery: No Attempt
+headline: "Electron carried the last two of NASA's four TROPICS satellites, which watch hurricanes form."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/coming-to-a-storm-near-you/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  037 - Coming To A Storm Near You
  
 >[!success] Mission Success
 
-Coming To A Storm Near You was the second of two launches on Electron to deploy NASA’s Time-Resolved Observations of Precipitation structure and storm Intensity with a Constellation of Smallsats (TROPICS) mission.
+This was the second of two launches for [[NASA]]'s [TROPICS](https://science.nasa.gov/mission/tropics/) mission, 18 days after [[036 - Rocket Like A Hurricane]].
 
-NASA’s TROPICS constellation will monitor the formation and evolution of tropical cyclones, including hurricanes, and will provide rapidly updating observations of storm intensity. This data will help scientists better understand the processes that effect these high-impact storms, ultimately leading to improved modelling and prediction.
-
-The constellation, which is part of NASA’s Earth System Science Pathfinder Program, consists of four CubeSats that require launch to a specific orbit at an altitude of 550 kilometers and inclination of about 30 degrees. All four satellites needed to be deployed into their operational orbit within a 60-day period, making Electron the ideal launch vehicle as it enables dedicated launch to unique orbits on highly responsive timelines. 
-
-More info on TROPICS: [Mission Overview | TROPICS](https://science.nasa.gov/mission/tropics/)
+TROPICS is a group of four small satellites that pass over tropical storms again and again. That lets scientists see how quickly a hurricane is growing. All four had to reach orbit within 60 days of each other, in time for the 2023 hurricane season.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720308583318/)
-
-#electron #launch #success
 
 | **Mission Name**    | Coming To A Storm Near You                                                                                        |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------- |
@@ -49,6 +44,10 @@ More info on TROPICS: [Mission Overview | TROPICS](https://science.nasa.gov/miss
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/TROPICS-PRESS-KIT-F36-F37.pdf)                           |
 
 ![[Pasted image 20250406141023.png|300]]
+
+## Payload
+
+x2 TROPICS satellites, small storm-watching CubeSats for [[NASA]]
 
 ## 📽️ Launch Video
 

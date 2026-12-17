@@ -13,18 +13,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 400 km | 37°
 payload_mass: Classified
 recovery: Controlled (Atmosphere Test)
+headline: "Electron carried a secret satellite, its first dedicated launch for the U.S. spy agency NRO."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/birds-of-a-feather/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  011 - Birds of a Feather
 
 >[!success] Mission Success
 
-Rocket Lab's 11th Electron flight - Birds of a Feather - launched a dedicated mission for the United States [[National Reconnaissance Office (NRO)]]. The mission successfully lifted off from Rocket Lab Launch Complex 1 at 15:56 NZDT, 31 January 2020. 
+This was Rocket Lab's first launch just for the [[National Reconnaissance Office (NRO)]], the U.S. agency that runs spy satellites. It was also the first time an NRO satellite had a launch of its own from New Zealand. What it does is classified.
 
-The NRO competitively awarded the contract under the Rapid Acquisition of a Small Rocket (RASR) contract vehicle. RASR allows the NRO to explore new launch opportunities that can provide a streamlined, commercial approach for getting small satellites into space.
-
-
-#electron #launch #success
+Electron's first stage was guided back through the atmosphere, as on [[010 - Running Out Of Fingers]]. Rocket Lab was testing whether a booster could survive the trip home.
 
 | **Mission Name** | Birds of a Feather                                                                                  |
 | ---------------- | --------------------------------------------------------------------------------------------------- |
@@ -39,6 +37,10 @@ The NRO competitively awarded the contract under the Rapid Acquisition of a Smal
 | **Recovery**     | Controlled (Atmosphere Test)                                                                        |
 | **Mission Link** | [Birds of a Feather](https://www.rocketlabusa.com/missions/missions-launched/birds-of-a-feather/)   |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F11-Birds-of-a-Feather-Presskit.pdf) |
+
+## Payload
+
+A classified payload from the [[National Reconnaissance Office (NRO)]]
 
 ## Launch Video
 

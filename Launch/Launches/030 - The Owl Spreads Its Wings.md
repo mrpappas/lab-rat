@@ -13,17 +13,16 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 563 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron's 30th launch carried a radar satellite for Synspective, Rocket Lab's 150th satellite."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owl-spreads-its-wings/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  030 - The Owl Spreads Its Wings
 
 >[!success] Mission Success
 
-“The Owl Spreads Its Wings” mission launched from Rocket Lab[[ Launch Complex 1]] at 20:38 UTC on September 15, 2022.
+Electron carried StriX-1, the first commercial satellite for [[Synspective]], a Japanese Earth observation company. The two before it were tests. By comparing radar images, the satellites can show the ground moving by just a few millimeters.
 
-The mission was the second of a bulk buy of three Electron launches by [[Synspective]] to deliver their [[Synspective#🛰️ Space Systems#StriX|StriX]] satellites to low Earth orbit. StriX-1 is [[Synspective]]’s first commercial satellite for its synthetic aperture radar (SAR) satellite constellation to deliver imagery that can detect millimeter-level changes to the Earth’s surface from space, independent of weather conditions on Earth and at any time of the day or night. “The Owl Spreads Its Wings” was Rocket Lab’s third mission for Synspective after successful launches in December 2020 and February 2022.
-
-The mission for Synspective marked a series of company milestones for Rocket Lab: its 30th Electron launch, its 300th Rutherford engine, and the single StriX-1 satellite manifested on this Electron launch brought Rocket Lab’s tally of satellites delivered to orbit to 150.
+The launch passed three milestones for Rocket Lab: its 30th Electron, its 150th satellite in orbit and its 300th [[Rutherford]] engine.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302130207/)
 

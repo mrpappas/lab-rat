@@ -12,18 +12,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 42°
 payload_mass: 138 kg
 recovery: No Attempt
+headline: "Electron carried a BlackSky satellite and set a new yearly record, two days after a HASTE launch from Virginia."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/follow-my-speed/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Follow My Speed
 
 >[!success] Mission Success
 
-‘Follow My Speed’ lifted off at 12:43 UTC on November 20, 2025 to deploy a single satellite for [[BlackSky]]. The mission was Electron's 76th launch to date and 18th this year. 
+Electron carried one Gen-3 Earth observation satellite for [[BlackSky]]. Rocket Lab listed the customer as confidential, and BlackSky [later confirmed](https://spaceflightnow.com/2025/11/27/blacksky-confirms-it-was-the-confidential-customer-on-recent-rocket-lab-electron-rocket-launch/) that it was theirs.
 
->[!info] Customer confirmed by BlackSky
-Rocket Lab listed the customer as confidential. BlackSky [confirmed to Spaceflight Now](https://spaceflightnow.com/2025/11/27/blacksky-confirms-it-was-the-confidential-customer-on-recent-rocket-lab-electron-rocket-launch/) that its Gen-3 satellite was on board.
+It was Rocket Lab's 18th launch of 2025, beating its 2024 record of 16. It came two days after [[075 - Prometheus Run]] flew from Virginia.
 
-[📸 Mission Photo Album](https://flickr.com/photos/rocketlab/albums/72177720330444407/)
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720330444407/)
 
 | **Mission Name**   | Follow My Speed                                                                          |
 | ------------------ | ---------------------------------------------------------------------------------------- |

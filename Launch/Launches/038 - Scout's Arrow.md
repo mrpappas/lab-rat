@@ -15,23 +15,18 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: unknown
 recovery: n/a
+headline: "HASTE flew for the first time, giving the U.S. a new way to test hypersonic technology."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/scouts-arrow/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  038 - Scout's Arrow
  
 >[!success] Mission Success
 
-Rocket Lab successfully launched its first suborbital testbed launch vehicle called HASTE (Hypersonic Accelerator Suborbital Test Electron) for Leidos on June 17, 2023.
+HASTE is a version of [[Electron]] made for hypersonic tests, at more than five times the speed of sound. It can carry up to 700 kg, more than double Electron's load, and it releases its cargo at high speed without going into orbit.
 
-The inaugural launch lifted-off at 21:24 Eastern local time (June 18, 01:24 UTC) from Rocket Lab’s Launch Complex 2 at Virginia’s Mid-Atlantic Regional Spaceport within NASA’s Wallops Flight Facility.
-
-Rocket Lab was selected by Leidos to provide hypersonic test launch capabilities under its Multi-Service Advanced Capability Hypersonic Test Bed (MACH-TB) program to increase the speed of testing for all commercially available hypersonic systems. The program also called for the creation of an experimental glide body (EGB) that will allow the team to gather data on and validate performance of hypersonic glide body components. 
-
-The HASTE suborbital launch vehicle is derived from the Company’s Electron rocket but has a modified Kick Stage for hypersonic payload deployment, a larger payload capacity of up to 700 kg / 1,540 lbs, and options for tailored fairings to accommodate larger payloads, including air-breathing, ballistic re-entry, boost-glide, and space-based applications payloads. By leveraging the heritage of Rocket Lab’s low-cost Electron – the world’s most frequently launched commercial small launch vehicle – HASTE offers true commercial testing capability at a fraction of the cost of current full-scale tests.
+The customer was [[Leidos]], for a U.S. Department of Defense project called [[MACH-TB]]. The project uses commercial rockets to run hypersonic tests more often and for less money. Part of it is an experimental glider that collects data at hypersonic speed.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720309200406/)
-
-#haste #launch #success
 
 | **Mission Name** | Scout's Arrow                                                                          |
 | ---------------- | -------------------------------------------------------------------------------------- |
@@ -50,6 +45,10 @@ The HASTE suborbital launch vehicle is derived from the Company’s Electron roc
 
 
 ![[Pasted image 20250406141123.png|300]]
+
+## Payload
+
+Rocket Lab has not said what was on board.
 
 ## Launch Video
 

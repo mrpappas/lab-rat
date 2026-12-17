@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 750 km | 98°
 payload_mass: 118 kg
 recovery: No Attempt
+headline: "Electron carried a satellite that collects data from sensors all over the world, and set a new yearly record."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/it-argos-up-from-here/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  031 - It Argos Up From Here
 
 >[!success] Mission Success
 
-The “It Argos Up From Here” mission launched the [[General Atomics Electromagnetic Systems]] designed and manufactured satellite carrying the Argos-4 Advanced Data Collection System (A-DCS) hosted payload. The A-DCS mission is supported by the [National Oceanic and Atmospheric Administration (NOAA)](https://www.noaa.gov/) Cooperative Data and Rescue Services Program, which arranged the launch through the Hosted Payload Solutions contract vehicle administered by the [[U.S. Space Force]]’s Space Systems Command.
+Electron carried GAzelle, a satellite built by [[General Atomics Electromagnetic Systems]]. On board is Argos-4, an instrument that picks up signals from sensors around the world, such as ocean buoys and animal trackers. The U.S. weather and ocean agency, NOAA, supports the program.
 
-This dedicated mission for General Atomics launched the GAzelle satellite carrying Argos-4 from Pad B at Launch Complex 1.
+It was Rocket Lab's eighth launch of 2022, one more than its previous record of seven in 2020.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302455707/)
-
-#electron #launch #success
 
 | **Mission Name** | It Argos Up From Here                                                                                   |
 | ---------------- | ------------------------------------------------------------------------------------------------------- |
@@ -45,6 +44,10 @@ This dedicated mission for General Atomics launched the GAzelle satellite carryi
 
 ![[Pasted image 20250406140441.png|300]]
 
+
+## Payload
+
+x1 GAzelle, a satellite from [[General Atomics Electromagnetic Systems]] that carries the Argos-4 instrument
 
 ## Launch Video
 

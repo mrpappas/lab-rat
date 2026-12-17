@@ -13,25 +13,20 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 600 km | 37°
 payload_mass: Unknown
 recovery: No Attempt
+headline: "Electron returned to flight after its May 2021 failure, with a test satellite for the U.S. Space Force."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-a-little-chile-up-here/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  021 - It's A Little Chile Up Here
  
 >[!success] Mission Success
 
-Rocket Lab launched a dedicated mission for the United States Space Force (USSF) and deployed a single research and development satellite to low Earth orbit.
+This was Electron's first launch since [[020 - Running Out Of Toes]] failed 75 days earlier.
 
-Rocket Lab carried the Monolith satellite for the USSF's Space Test Program (STP) to space to explore and demonstrate the use of a deployable sensor, where the sensor’s mass is a substantial fraction of the total mass of the spacecraft, changing the spacecraft’s dynamic properties and testing ability to maintain spacecraft attitude control. Analysis from the use of a deployable sensor aims to enable the use of smaller satellite buses when building future deployable sensors such as weather satellites, thereby reducing the cost, complexity, and development timelines.
+It carried Monolith, a research satellite for the [[U.S. Space Force]]'s Space Test Program. Monolith has a sensor that unfolds in orbit and is heavy compared with the satellite itself. The test was whether the satellite could stay steady while that happened. If so, future weather satellites could be smaller and cheaper.
 
-The mission was named ‘It’s a Little Chile Up Here’ in a nod to the beloved green chile of New Mexico where the Space Test Program is based. ‘It’s a Little Chile Up Here’ was Rocket Lab’s fourth launch for the year and the company’s 21st Electron launch overall.
+The name is a nod to the green chile of New Mexico, where the Space Test Program is based.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720301764530/)
-
->[!summary] Mission Notes
->Payload: STP-27RM - "Monolith"
->- https://www.americaspace.com/2023/01/25/rocket-lab-successfully-launches-first-electron-mission-from-u-s-soil/
->- https://www.mbie.govt.nz/dmsdocument/16454-permitting-decision-summary-stp-27rm-monolith-us-air-force-research-laboratory-united-states-air-force-pdf
->- https://spacenews.com/electron-rocket-successfully-launches-satellite-for-us-space-force-from-rocket-lab-usaaeurs-new-zealand-launch-site/
 
 | **Mission Name**   | It's A Little Chile Up Here                                                                                        |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------ |
@@ -49,6 +44,12 @@ The mission was named ‘It’s a Little Chile Up Here’ in a nod to the belove
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Its-A-Little-Chile-Up-Here-Press-Kit-sml.pdf)  |
 
 ![[Pasted image 20250406135406.png|300]]
+
+## Payload
+
+x1 Monolith (STP-27RM), a research satellite for the [[U.S. Space Force]]
+
+More about the satellite: [SpaceNews](https://spacenews.com/electron-rocket-successfully-launches-satellite-for-us-space-force-from-rocket-lab-usaaeurs-new-zealand-launch-site/), and the [New Zealand government's permit (PDF)](https://www.mbie.govt.nz/dmsdocument/16454-permitting-decision-summary-stp-27rm-monolith-us-air-force-research-laboratory-united-states-air-force-pdf)
 
 ## Launch Video
 

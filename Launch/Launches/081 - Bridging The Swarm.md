@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 540 km | 97.4°
 payload_mass: < 100 kg
 recovery: No attempt likely
+headline: "Electron carried a South Korean Earth observation satellite for KAIST."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/bridging-the-swarm/
 ---
 
@@ -19,16 +20,13 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/bridging-the-
 
 >[!success] Mission Success
 
-The ‘Bridging The Swarm’ mission was a dedicated Electron launch for the Satellite Technology Research Center (SaTReC) at the Korea Advanced Institute of Science and Technology (KAIST), Korea’s leading university dedicated to science and technology. The mission deployed NEONSAT-1A, an advanced Earth observation satellite equipped with a high-resolution optical camera. 
+Electron carried NEONSAT-1A, a camera satellite built by the satellite research center at [[KAIST]], a science and technology university in South Korea. It is part of NEONSAT, a government-funded group of small satellites that will watch the Korean peninsula for natural disasters.
 
-Designed to capture near-real time natural disaster monitoring for the Korean peninsula, KAIST’s NEONSAT constellation is a collaboration across multiple Korean academic, industry, and research institutions, including SaTReC, which is leading the program’s system design and engineering. The NEONSAT program is funded by the Korean government’s Ministry of Science and ICT (MSIT).
+NEONSAT-1A tests improvements learned from the first satellite, which Electron launched on [[047 - Beginning Of The Swarm]] in April 2024. Those improvements will go into the next ten satellites.
 
-[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720330925333/) 
+Two earlier attempts, on December 11 and 16, 2025, were called off.
 
->[!info] December 11 and December 16 launch scrubbed
-
->[!summary] NEONSAT-1A /  Verifier 
->The NeonSat-1A, carrying a high-resolution optical camera, is designed to test the constellation capabilities of the South Korean government's Earth observation micro-satellite constellation NEONSAT (New-space Earth Observation Satellite), in particular technology improvements identified from operations of NeonSat-1 after its [[047 - Beginning Of The Swarm|launch in April 2024]]. These technologies will in turn be incorporated into the next 10 NEONSAT under construction, as well as providing more site re-visiting capabilities along with NEONSAT-1.
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720330925333/)
 
 | **Mission Name** | Bridging The Swarm                                                                             |
 | ---------------- | ---------------------------------------------------------------------------------------------- |

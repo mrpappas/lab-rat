@@ -15,19 +15,18 @@ orbit_type: "[[Orbits#TLI]]"
 target_orbit: Translunar Injection (TLI)
 payload_mass: 320kg LEO / 80kg TLI
 recovery: No Attempt
+headline: "Electron and Rocket Lab's own spacecraft sent NASA's CAPSTONE satellite on its way to the Moon."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/capstone/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  027 - CAPSTONE
 
 >[!success] Mission Success
 
-On June 28, 2022 Rocket Lab launched the Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment (CAPSTONE) spacecraft for NASA and Advanced Space. On July 04, 2022, Rocket Lab's Lunar Photon spacecraft completed a trans lunar injection and successfully deployed CAPSTONE on its mission to the Moon.
+[[CAPSTONE]] is a small satellite for [[NASA]], owned and run by [[Advanced Space]] and built by [[Tyvak Nano-Satellite Systems]]. It was sent to test an unusual, stretched-out orbit around the Moon, the one NASA planned for its Gateway space station.
 
-Designed and built by [[Tyvak Nano-Satellite Systems]], a [[Terran Orbital]] Corporation, and owned and operated by Advanced Space on behalf of NASA, CAPSTONE will be the first spacecraft to test the Near Rectilinear Halo Orbit (NRHO) around the Moon. This is the same orbit intended for NASA’s Gateway, a multipurpose Moon-orbiting station that will provide essential support for long-term astronaut lunar missions as part of the Artemis program.
+Electron is too small to reach the Moon by itself, so Rocket Lab added a [[Photon]] spacecraft. Photon fired its engine again and again over six days, each time climbing higher. On July 4, 2022, it released CAPSTONE onto its path to the Moon.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720298851362/)
-
-#electron #launch #success
 
 | **Mission Name** | CAPSTONE                                                                          |
 | ---------------- | --------------------------------------------------------------------------------- |

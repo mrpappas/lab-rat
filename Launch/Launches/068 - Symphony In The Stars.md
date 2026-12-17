@@ -12,19 +12,17 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 650 km | 96°
 payload_mass: 74 kg
 recovery: Not Attempt Likely
+headline: "Electron launched twice from New Zealand in under 48 hours, this time for a customer Rocket Lab did not name."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/symphony-in-the-stars/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>   <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  068 - Symphony In The Stars
  
 >[!success] Mission Success
 
-'Symphony In The Stars' was the first of two dedicated missions on Electron to deploy a single spacecraft to a 650km circular Earth orbit for a confidential commercial customer. The mission launched less than 48 hours after Electron's 67th launch, making 'Symphony In The Stars' part of Rocket Lab's fastest launch turnaround from Launch Complex 1 to date.
+Electron carried one satellite for a commercial customer that Rocket Lab kept confidential. The launch came less than 48 hours after [[067 - Get The Hawk Outta Here]]. That was a record turnaround for [[Launch Complex 1]].
 
-A second dedicated launch on Electron to meet those same mission requirements is scheduled for launch before the end of 2025.
-
-These dedicated Electron launches demonstrate both the strength of Rocket Lab’s responsive launch capabilities and its increasing launch cadence as the global leader in dedicated small launch. With demand for 20+ launches in 2025 and 100% mission success for all Electron launches this year, Electron is continually sought after by satellite operators across commercial, civil, and government missions, and remains on track for another record year of launches from Rocket Lab’s Launch Complex 1 and Launch Complex 2 orbital launch sites in Mahia, New Zealand and Wallops Island, Virginia.
-
-> Note: The confidential customer was leaked to likely be [[EchoStar]] deploying one of their [[EchoStar#Lyra Block-1|Lyra Block-1]] satellites - [Source: @trypto_tran](https://x.com/trypto_tran/status/1936052601558385078)
+>[!hint] Who the customer might be
+>The satellite is thought to be one of [[EchoStar]]'s [[EchoStar#Lyra Block-1|Lyra Block-1]] satellites, according to [a post on X](https://x.com/trypto_tran/status/1936052601558385078). Rocket Lab has not confirmed this.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720327170026/with/54618999730)
 
