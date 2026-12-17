@@ -31,7 +31,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 ## Good to know
 
 - The home page and the Launches, Interviews and News lists build themselves from each page's properties.
-- Every other table (SEC Filings, Insider Sales, Partners, People, Launches By Year/Quarter, the News table on each launch page and so on) is a Dataview query that the website runs itself on every build (`.site/scripts/dataview.ts`). Nobody needs to refresh tables for the website. The totals on Launches By Year are counted from its tables too.
+- Every other table (SEC Filings, Insider Sales, Partners, People, the News table on each launch page and so on) is a Dataview query that the website runs itself on every build (`.site/scripts/dataview.ts`). Nobody needs to refresh tables for the website.
 - In the vault, each table is an ordinary `dataview` code block, which Obsidian shows as a live table. Write new tables the same way, and never paste in a finished copy of the results. The old Dataview Publisher markers (`%% DATAVIEW_PUBLISHER ... %%`) are no longer used.
 - `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
 - The quarterly report pages (`Financial/Quarterly Reports`) are designed by the website from each page's properties (`.site/scripts/earnings.ts`). See "Quarterly report properties" below.
@@ -86,6 +86,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Flight numbers belong to a rocket, so write "HASTE flight 10", not "flight 103". Rocket Lab counts HASTE flights as Electron launches too, so Electron's number includes them. Neutron has its own count.
 - `launch_date` is the moment of liftoff, not the opening of the launch window. Take it from the release that Rocket Lab puts out after the launch. If only others give the time, add "(unofficial)" to the table.
 - For a failure, add `## What went wrong` and `## Return to flight`. Return to flight is a list with one dated step per line, such as `- 2023-10-25: What happened`. `041 - We Will Never Desert You` is the example.
+- The lists `Launches`, `Launches By Year`, `Launches By Quarter` and `Launches Trailing` are designed by `.site/scripts/launch-lists.ts`: tabs, a chart on each page, and one shared list with filters and search. Everything comes from the launch pages, so a new launch or a new year appears by itself. In the vault they stay Dataview tables. A line in `Launches By Quarter` that starts with a link to a launch is shown under its chart.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
 ## People and partner pages
@@ -120,6 +121,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)
+   - done (2026-12-17): the four launch lists
    - done (2026-12-17): facts that contradicted each other. All launch times up to 095 were compared with a second source. The payload mass on 033 (90 kg) and the pads on 065, 067 and 070 are not stated by Rocket Lab
    - then batches of about 5: a headline, a summary in our own words, and whatever is missing (payload, orbit reached after 079, photos, news, video)
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103

@@ -14,6 +14,7 @@ import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
+import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createOrganization, imageOf } from "./organization"
 
@@ -138,12 +139,6 @@ const withTables = (p: Page) =>
     .replace(/%%\s*DATAVIEW_PUBLISHER: start([\s\S]*?)%%([\s\S]*?)%%\s*DATAVIEW_PUBLISHER: end\s*%%/g, (_, query, saved) => buildTable(p, query, saved))
     // ordinary Dataview block
     .replace(/^```dataview[ \t]*\n([\s\S]*?)^```[ \t]*$/gm, (_, query) => buildTable(p, query, "\n*This table could not be built.*\n"))
-    // totals typed above a launch table, counted again from the table itself
-    .replace(/(\*\*Total Launches\*\*: ).*\n(\*\*Success Rate\*\*: ).*(\s*\n)((?:\|.*\n)+)/g, (all, total, rate, gap, rows: string) => {
-      const won = rows.split("✅").length - 1
-      const n = won + rows.split("❌").length - 1
-      return n ? `${total}${n}\n${rate}${Math.round((won / n) * 100)}%${gap}${rows}` : all
-    })
 
 function clean(p: Page) {
   return (
@@ -243,23 +238,6 @@ const byYear = <T,>(xs: T[], date: (x: T) => unknown) => {
 const cell = (v: unknown) => String(v ?? "").replace(/\r?\n/g, " ").replace(/(?<!\\)\|/g, "\\|")
 
 // ---------- section lists, rebuilt from each page's metadata ----------
-function launchList() {
-  const rows = (ls: typeof launches) =>
-    ls
-      .toReversed()
-      .map(
-        (l) =>
-          `| <img class="thumb" loading="lazy" alt="" src="./assets/patches/${l.no}.webp"> | [[${fileName(l.p)}\\|${+l.no}. ${l.name}]] | ${cell(list(l.p.data.customer).join(", "))} | ${l.date.slice(0, 10)} | ${cell(l.p.data.vehicle)} | ${cell([l.p.data.target_orbit, l.p.data.payload_mass].filter(Boolean).join(", ").replace(/\s*\|\s*/g, ", "))} | ${l.ok ? "✅" : "❌"} |`,
-      )
-      .join("\n")
-  const pending = launches.filter((l) => !l.flown)
-  return `See also: [[Launches By Year]], [[Launches By Quarter]], [[Launches Trailing]]
-${pending.length ? `\nNot flown yet: ${pending.map((l) => `[[${fileName(l.p)}|${l.name}]]`).join(", ")}\n` : ""}
-${byYear(flown, (l) => l.date)
-  .map(([y, ls]) => `## ${y}\n\n${ls.length} ${ls.length === 1 ? "launch" : "launches"}\n\n|  | Launch | Customer | Date (UTC) | Vehicle | Orbit and mass | Outcome |\n| --- | --- | --- | --- | --- | --- | --- |\n${rows(ls)}`)
-  .join("\n\n")}
-`
-}
 const interviewList = () =>
   byYear(interviews, (p) => p.data.date)
     .map(
@@ -427,6 +405,7 @@ const launchPages = createLaunches(pages, {
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
   flights,
 })
+const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
 const logos = new Map<string, string>() // file in assets/logos -> image in the vault
 const organization = createOrganization(pages, {
   url: newUrl,
@@ -453,14 +432,14 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
     body = launchPages.build(p, body, data)
     if (!/^[12]/.test(String(data.launch_date))) delete data.launch_date
     else data.date = String(data.launch_date).slice(0, 10)
-  } else if (p.src === "Launches.md") body = withList(body, launchList())
+  } else if (launchLists.applies(p)) body = launchLists.build(p, data)
   else if (p.src === "Interviews.md") body = withList(body, interviewList())
   else if (p.src === "News.md") body = withList(body, newsList())
   else if (earnings.applies(p)) body = earnings.build(p, body)

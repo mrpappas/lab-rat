@@ -9,6 +9,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/earnings.ts` builds the quarterly report pages (number tiles, charts, guidance table, buttons and transcript) from each page's properties.
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
 - `scripts/emblem.ts` draws a badge, such as "HASTE 10", for launches that have no mission patch.
+- `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists. Share counts come from the newest SEC filing.
 - `quartz/styles/custom.scss` holds the colours and layout.
