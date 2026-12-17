@@ -38,6 +38,23 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - After a build, look for "could not build a table" warnings. They name the page and the problem.
 - If you rename or delete a page that was on the old Obsidian Publish site, add it to `MOVED` in `.site/scripts/prepare.ts` so old links keep working.
 
+## Navigation and colors
+
+The owner approved these rules, the mockup and the "Flight deck" colors on 2026-12-17. Follow them in every change to the website.
+
+- Decide as a visitor would: someone new to Rocket Lab, a shareholder checking in, or a space fan after details. Fewer clicks and less to work out wins. It is an archive, so no hype and no investing advice.
+- There are six sections: Launches, Hardware, Company, Investors, Interviews and News. Every page belongs to exactly one, and to one list inside it. The map is `.site/scripts/sections.ts`. A new kind of page is added there, and the menu, tabs, breadcrumbs, colors and search follow.
+- On every page: the top menu with search, the tabs of the section, the title band, and a footer that lists everything. There is no sidebar, no graph and no list of backlinks.
+- Up: breadcrumbs follow the topic, such as Home / Investors / Insider sales, never the vault's folders. Lists that are in the menu have tabs instead of breadcrumbs.
+- Across: launches, quarterly reports, filings, interviews and news have "previous, all, next" under the title and at the end of the page.
+- Over: related pages are shown in the page, sorted by kind.
+- "On this page" is on the right on a computer, and folded at the top on a phone. It only shows on pages with three or more headings.
+- Lists: one sentence at the top, then buttons for kinds, a search box, a year, and a count with "Clear filters". Newest first, grouped by year, with "Show more" for long lists.
+- Every list must work at phone width without scrolling sideways.
+- All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
+- A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
+- Old addresses keep working. Ask the owner before removing a page or changing an address.
+
 ## Quarterly report properties
 
 - A page gets the new design once it has a `headline`. Without one it keeps the plain look, but its numbers still feed the charts and year-on-year changes of later quarters.
@@ -110,12 +127,12 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
-6. Navigation across the whole site. Do this before People and Partners, so those pages are built to fit it. Show the owner a mockup and wait for an OK first. Change the website code and leave the vault's folders and notes as they are. The ideas so far:
-   - a menu of the main sections on every page
-   - breadcrumbs that follow the topic, such as Home > Insider Sales > Adam Spice, instead of the folder
-   - list pages that all work the same way, with filters like the ones on the SEC filing lists (launches, interviews, news, people, partners)
-   - links across topics: a person to their interviews, filings and sales, and a launch to its customer and news
-   - the Explorer on the left shows the vault's folders, which suits the owner more than a visitor
+6. Navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. In separate pull requests:
+   - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
+   - the top menu, tabs, title band, breadcrumbs, previous and next, and footer
+   - the lists (interviews, news, quarterly reports, missions, locations, funding) and the pages that were empty (Neutron, Rocket Lab, Resources), and the latest news at the top of the home page
+   - search that shows the kind of page and the date, and opens a transcript at the right passage
+   - folder pages, tag pages and yearly SEC lists forward to the main list, and Subsidiaries becomes part of Acquisitions
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026.
 9. Last: a scheduled task that drafts updates for the owner to review.

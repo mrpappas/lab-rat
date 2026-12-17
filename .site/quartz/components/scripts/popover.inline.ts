@@ -101,6 +101,8 @@ async function mouseEnterHandler(
       const contents = prefetched ? (prefetched.text ?? "") : await response!.text()
       const html = p.parseFromString(contents, "text/html")
       normalizeRelativeURLs(html, targetUrl)
+      // the preview uses the colors of the page it shows, not of the page it is on (styles/palette.scss)
+      popoverElement.dataset.section = html.body.dataset.section
       // prepend all IDs inside popovers to prevent duplicates
       html.querySelectorAll("[id]").forEach((el) => {
         const targetID = `popover-internal-${el.id}`

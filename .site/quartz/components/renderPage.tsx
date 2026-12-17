@@ -16,6 +16,7 @@ import {
   normalizeHastElement,
 } from "../util/path"
 import { clone } from "../util/clone"
+import { placeOf } from "../../scripts/sections"
 import { Root, Element, ElementContent } from "hast"
 import { GlobalConfiguration, SidebarModes } from "../cfg"
 import { i18n } from "../i18n"
@@ -458,7 +459,7 @@ export function renderPage(
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
-      <body data-slug={slug} data-basepath={basePath}>
+      <body data-slug={slug} data-section={placeOf(slug).section} data-basepath={basePath}>
         {frame.css && <style dangerouslySetInnerHTML={{ __html: frame.css }} />}
         <div id="quartz-root" class="page" data-frame={frame.name}>
           <Body {...componentData}>
