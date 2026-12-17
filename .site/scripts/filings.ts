@@ -735,7 +735,7 @@ export function createFilings(pages: Page[], site: Site) {
   const soldIn = (y: string) => openSales.filter((f) => f.year === y).reduce((s, f) => s + f.value!, 0)
   const inMillions = (v: number) => (v ? `$${(v / 1e6).toFixed(1)} M` : "$0")
 
-  /** The insider sales panel on the home page: a bar for each year and the newest sales. */
+  /** An insider sales panel: a bar for each year and the newest sales. The owner took it off the home page on 2026-12-17 "for now". To bring it back, show homeSales() in a `panel s-filings full` in prepare.ts. */
   function homeSales() {
     const ys = yearsOf(openSales)
     const most = Math.max(...ys.map(soldIn), 1)
