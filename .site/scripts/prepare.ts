@@ -12,6 +12,7 @@ import { slugifyFilePath, type FilePath } from "../quartz/util/path"
 import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { createFilings } from "./filings"
+import { createLaunches } from "./launches"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -187,19 +188,6 @@ for (const f of (process.env.FAKE_YEARS ?? "").split(",").filter(Boolean)) {
 const longDate = (d: unknown) => {
   const t = new Date(String(d).slice(0, 10) + "T00:00:00Z")
   return isNaN(+t) ? "" : t.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" })
-}
-
-function launchPage(p: Page, body: string) {
-  const i = launches.findIndex((l) => l.p === p)
-  const l = launches[i]
-  if (l.patch) {
-    body = body.replace(l.patch[0], "")
-    body = `<div class="patch">\n\n![[${webpName(l.patch[1])}]]\n\n</div>\n\n${body.trimStart()}`
-  }
-  const step = (n: (typeof launches)[0] | undefined, text: string) =>
-    n ? `[[${path.basename(n.p.src, ".md")}|${text}: ${n.name}]]` : ""
-  const nav = [step(launches[i - 1], "Previous"), step(launches[i + 1], "Next")].filter(Boolean)
-  return `${body.trimEnd()}\n\n<div class="flight-nav">\n\n${nav.join("\n\n")}\n\n</div>\n`
 }
 
 function newsPage(p: Page, body: string) {
@@ -429,6 +417,10 @@ const filings = createFilings(pages, {
   files: files.filter((f) => !f.endsWith(".md")),
   size: (f) => fs.statSync(path.join(vault, f)).size,
 })
+const launchPages = createLaunches(pages, {
+  url: newUrl,
+  patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
+})
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -441,7 +433,7 @@ for (const p of pages) {
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
-    body = launchPage(p, body)
+    body = launchPages.build(p, body, data)
     if (!/^[12]/.test(String(data.launch_date))) delete data.launch_date
     else data.date = String(data.launch_date).slice(0, 10)
   } else if (p.src === "Launches.md") body = withList(body, launchList())

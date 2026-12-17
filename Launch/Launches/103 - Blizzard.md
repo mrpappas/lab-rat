@@ -12,6 +12,7 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
+headline: "HASTE's tenth flight, with no announcement from Rocket Lab yet."
 mission_link:
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 103 - Blizzard

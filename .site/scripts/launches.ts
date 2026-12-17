@@ -1,0 +1,250 @@
+/**
+ * Builds the launch pages from each page's properties and its details table.
+ * Every page in Launch/Launches gets this design. What each property does is listed in CLAUDE.md.
+ */
+import path from "node:path"
+
+type Page = { src: string; data: Record<string, any>; body: string }
+type Site = { url: (dest: string) => string; patches: Map<string, string> }
+
+const esc = (s: unknown) =>
+  String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
+const list = (v: unknown): string[] => (Array.isArray(v) ? v : v ? [v] : []).map(String)
+const fileName = (p: Page) => path.posix.basename(p.src, ".md")
+const plain = (v: string) => v.replace(/\[\[([^\]]+)\]\]/g, (_, l) => l.split("|").pop()!.split("#")[0]).trim()
+const target = (v: string) => v.match(/\[\[([^\]|#]+)/)?.[1].trim() ?? ""
+const ordinal = (n: number) => `${n}${n % 100 > 10 && n % 100 < 14 ? "th" : (["th", "st", "nd", "rd"][n % 10] ?? "th")}`
+const unknown = (v: string) => !v || /^(unknown\*?|n\/a|none)$/i.test(v)
+const at = (s: string) => new Date(s.slice(0, 16).replace(" ", "T") + "Z")
+const dated = (l: { date: string }) => (isNaN(+at(l.date)) ? "Date not known" : day(at(l.date)))
+const day = (d: Date, month: "short" | "long" = "long", year = true) =>
+  d.toLocaleDateString("en-US", { month, day: "numeric", ...(year ? { year: "numeric" } : {}), timeZone: "UTC" })
+
+export function createLaunches(pages: Page[], site: Site) {
+  const all = pages
+    .filter((p) => /^Launch\/Launches\/\d+ - /.test(p.src))
+    .sort((a, b) => a.src.localeCompare(b.src))
+    .map((p) => {
+      const [, no, name] = fileName(p).match(/^(\d+) - (.*)$/)!
+      const rows = new Map<string, string>()
+      for (const m of p.body.matchAll(/^\| *\**([^|*]+?)\** *\| *(.*?) *\|\s*$/gm))
+        rows.set(m[1].toLowerCase(), m[2].replace(/\\\|/g, "|").replace(/&#124;/g, "|"))
+      const date = String(p.data.launch_date ?? "")
+      return {
+        p, rows, name, date,
+        no: +no,
+        year: date.slice(0, 4),
+        flown: /✅|❌/.test(p.data.outcome ?? ""),
+        ok: /✅/.test(p.data.outcome ?? ""),
+        haste: /HASTE/.test(String(p.data.vehicle)),
+        neutron: /Neutron/.test(String(p.data.vehicle)),
+        customers: list(p.data.customer),
+        patch: site.patches.get(p.src),
+      } // prettier-ignore
+    })
+  type Launch = (typeof all)[0]
+  const link = (l: Launch | undefined, text: string) => (l ? `[[${fileName(l.p)}|${text}]]` : "")
+  const emblem = (l: Launch) =>
+    l.patch && l.flown
+      ? `<img src="/assets/patches/${String(l.no).padStart(3, "0")}.webp" alt="" loading="lazy">`
+      : `<span class="nopatch">${l.no}</span>`
+
+  // ---------- key facts ----------
+  const tile = (name: string, html: string, cls = "") =>
+    html ? `<div class="tile-num${cls}"><div class="top"><span>${name}</span></div>\n\n${html}\n\n</div>` : ""
+  const big = (text: string, under = "") => `<div class="num">${text}</div>${under ? `<div class="was">${under}</div>` : ""}`
+  const notKnown = (text = "Not disclosed") => `<div class="unknown">${text}</div>`
+
+  function when(l: Launch) {
+    const t = at(l.date)
+    if (isNaN(+t)) return ""
+    const nz = /Complex 1/.test(String(l.p.data.location))
+    const zone = nz ? "Pacific/Auckland" : "America/New_York"
+    const there = t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: zone }).replace("AM", "am").replace("PM", "pm")
+    const thereDay = t.toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: zone })
+    const same = thereDay === day(t, "long", false)
+    return `${l.date.slice(11, 16)} UTC. At the launch site it ${l.flown ? "was" : "will be"} ${there}${same ? "" : ` on ${thereDay}`}.`
+  }
+  function outcome(l: Launch) {
+    const unofficial = /unofficial/i.test((l.rows.get("outcome") ?? "") + (l.rows.get("launch date") ?? ""))
+    return `<div class="tile-num lead${l.flown && !l.ok ? " lost" : ""}"><div class="top"><span>Outcome</span>${unofficial ? `<span class="tag">Not confirmed by Rocket Lab</span>` : ""}</div><div class="num">${l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet"}</div><div class="day">${dated(l)}</div><div class="was">${when(l)}</div></div>`
+  }
+  const customer = (l: Launch) => {
+    const known = l.customers.filter((c) => c.includes("[["))
+    const deal = list(l.p.data.contract)
+    return tile(
+      l.customers.length > 1 ? "Customers" : "Customer",
+      (known.length ? `<div class="names${known.length > 3 ? " many" : ""}">\n\n${known.join(known.length > 3 ? ", " : "\n\n")}\n\n</div>` : l.no === 1 ? `<div class="unknown">None, a test flight</div>` : notKnown()) +
+        (deal.length ? `<div class="was">\n\nContract: ${deal.join(", ")}\n\n</div>` : ""),
+    )
+  }
+  type Orbit = { name: string; lo: number; hi: number; tilt: number | null }
+  const num = (s: string) => +s.replace(/,/g, "")
+  function aimed(l: Launch): Orbit | null {
+    const m = String(l.p.data.target_orbit ?? "").match(/^\s*([\d,.]+)(?: x ([\d,.]+))? km(?: \| ([\d.]+)°)?\s*$/)
+    return m ? { name: "", lo: num(m[1]), hi: num(m[2] ?? m[1]), tilt: m[3] ? +m[3] : null } : null
+  }
+  function reached(l: Launch): Orbit[] {
+    const raw = l.rows.get("achieved orbit") ?? l.rows.get("achieved orbits") ?? l.rows.get("achieve orbits") ?? ""
+    return raw.split(/<br\s*\/?>/).flatMap((s) => {
+      const m = s.match(/^(?:\**([^*:]+)\**:\**\s*)?\**\s*([\d,.]+) x ([\d,.]+)(?: km)?(?: \| ([\d.]+)°?)?/)
+      return m ? [{ name: m[1]?.trim() ?? "", lo: num(m[2]), hi: num(m[3]), tilt: m[4] ? +m[4] : null }] : []
+    })
+  }
+  const ORBITS: Record<string, string> = { LEO: "Low Earth orbit", SSO: "Sun-synchronous orbit", TLI: "On the way to the Moon" }
+  function orbit(l: Launch) {
+    if (l.haste) return tile("Path", `<div class="words">Suborbital</div><div class="was">HASTE tests hypersonic technology and is not meant to reach orbit.</div>`)
+    const kind = String(l.p.data.orbit_type).match(/LEO|SSO|TLI/)?.[0] ?? ""
+    const a = aimed(l)
+    const under = [ORBITS[kind], a?.tilt ? `tilted ${a.tilt}°` : ""].filter(Boolean).join(", ")
+    if (kind === "TLI") return tile("Target orbit", `<div class="words">The Moon</div><div class="was">By way of a translunar injection</div>`)
+    if (a) return tile("Target orbit", big(`${a.lo.toLocaleString("en-US")}${a.hi > a.lo ? `–${a.hi}` : ""} km`, under))
+    const raw = String(l.p.data.target_orbit ?? "")
+    return tile("Target orbit", unknown(raw) || /classified/i.test(raw) ? notKnown(/classified/i.test(raw) ? "Classified" : undefined) + `<div class="was">${under}</div>` : `<div class="words">${esc(raw.replace(/ \| /g, ", "))}</div><div class="was">${under}</div>`)
+  }
+  function payload(l: Launch) {
+    const v = String(l.p.data.payload_mass ?? "").trim()
+    const m = v.match(/^([~<]?) ?(\d[\d.]*) ?kg$/)
+    return tile("Payload mass", m ? big(m[2] === "0" ? "None" : `${m[1] === "~" ? "About " : m[1] === "<" ? "Under " : ""}${m[2]} kg`) : /classified/i.test(v) ? notKnown("Classified") : unknown(v) ? notKnown() : `<div class="words">${esc(v)}</div>`)
+  }
+  function pad(l: Launch) {
+    const v = String(l.p.data.location)
+    const p = v.match(/Launch Pad (\w+)/)?.[1]
+    const complex = v.match(/Launch Complex \d+/)?.[0]
+    if (!complex) return tile("Launch site", notKnown("Not known"))
+    return tile("Launch site", `<div class="names">\n\n[[${complex}]]\n\n</div><div class="was">${p ? `Pad ${p}, ` : ""}${complex.endsWith(" 1") ? "Māhia, New Zealand" : "Wallops Island, Virginia"}</div>`)
+  }
+  /** Only shown when a recovery was really tried. Neutron is built to land, so it always gets the panel. */
+  function recovery(l: Launch) {
+    const v = String(l.p.data.recovery ?? "").trim()
+    const tried = !unknown(v) && !/attempt/i.test(v)
+    if (!tried && !l.neutron) return ""
+    // "Success (Ocean Landing)" -> the method in large letters, the result below
+    const [, result, method] = v.match(/^([^(]+?) *(?:\(([^)]+)\))?$/) ?? [, v, ""]
+    const sentence = (t: string) => t[0].toUpperCase() + t.slice(1).toLowerCase()
+    const words = !tried ? (/attempt/i.test(v) ? "Not attempted" : l.flown ? "Not known" : "Planned") : sentence(method || result!)
+    return tile("Booster recovery", `<div class="words">${esc(words)}</div>${tried && method ? `<div class="was">${esc(sentence(result!))}</div>` : ""}`)
+  }
+  function count(l: Launch) {
+    const wide = recovery(l) ? " w2" : " w3"
+    if (!l.flown) return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle || "Not known"}\n\n</div>`, wide)
+    const year = all.filter((x) => x.year === l.year && x.flown)
+    const i = year.indexOf(l) + 1
+    const kin = all.filter((x) => x.haste && x.no <= l.no).length
+    const dots = year.map((x) => `<a data-no-popover="true" href="${site.url(x.p.src)}" class="${x === l ? "on" : ""}${x.ok ? "" : " lost"}" title="${esc(`${x.no}. ${x.name}`)}" aria-label="${esc(`${x.no}. ${x.name}`)}"></a>`).join("")
+    return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle}\n\n</div><div class="was">${l.haste ? `${ordinal(kin)} HASTE flight and ` : ""}${ordinal(l.no)} Rocket Lab launch overall</div><div class="dots">${dots}</div><div class="was">${ordinal(i)} of ${year.length} launches in ${l.year}${l.year === all.findLast((x) => x.flown)!.year ? " so far" : ""}</div>`, wide)
+  }
+
+  // ---------- orbit ----------
+  function accuracy(l: Launch) {
+    const a = aimed(l)
+    const got = reached(l)
+    if (!a || !got.length || a.hi !== a.lo) return ""
+    const lo = Math.min(a.lo, ...got.map((o) => o.lo))
+    const hi = Math.max(a.lo, ...got.map((o) => o.hi))
+    const gap = Math.max(hi - lo, 4)
+    const x = (v: number) => 8 + ((v - lo) / gap) * 224
+    const strip = (o: Orbit) =>
+      `<svg viewBox="0 0 240 26" aria-hidden="true"><line class="rail" x1="0" x2="240" y1="13" y2="13"/><rect class="band" x="${(x(o.lo) - 4).toFixed(1)}" y="6" width="${(x(o.hi) - x(o.lo) + 8).toFixed(1)}" height="14" rx="4"/><line class="aim" x1="${x(a.lo).toFixed(1)}" x2="${x(a.lo).toFixed(1)}" y1="0" y2="26"/></svg>`
+    const rows = got.map((o, i) => `<tr><th scope="row">${esc(o.name || (got.length > 1 ? `Satellite ${i + 1}` : "Payload"))}</th><td class="wide-only">${strip(o)}</td><td class="nw">${o.lo.toLocaleString("en-US")} to ${o.hi.toLocaleString("en-US")} km</td><td class="r">${o.tilt === null ? "–" : `${o.tilt.toFixed(1)}°`}</td></tr>`)
+    return `## Orbit reached\n\n<table class="l-orbit"><thead><tr><th scope="col">Satellite</th><th scope="col" class="wide-only">Against the target</th><th scope="col">Lowest to highest</th><th scope="col" class="r">Tilt</th></tr></thead><tbody>${rows.join("")}</tbody></table><p class="small">The black line marks the ${a.lo.toLocaleString("en-US")} km target. The whole strip covers only ${Math.round(gap)} km.</p>\n`
+  }
+
+  // ---------- other launches ----------
+  function related(l: Launch) {
+    const mine = l.customers.map(target).filter(Boolean)
+    const who = mine.length === 1 ? mine[0] : ""
+    let same = who ? all.filter((x) => x.customers.some((c) => target(c) === who)) : []
+    let title = who ? `${plain(l.customers[0])} launches` : ""
+    if (l.haste && same.length < 3) {
+      same = all.filter((x) => x.haste)
+      title = "HASTE flights"
+    }
+    if (same.length < 2) return ""
+    const total = same.length
+    const i = same.indexOf(l)
+    const from = Math.max(0, Math.min(i - 2, total - 5))
+    if (total > 10) same = same.slice(from, from + 5)
+    return `## ${title}\n\n<div class="l-row">${same.map((x) => `<a data-no-popover="true" href="${site.url(x.p.src)}"${x === l ? ` aria-current="page"` : ""}${x.flown && !x.ok ? ` class="lost"` : ""}>${emblem(x)}<b>${esc(x.name)}</b><span>${x.flown ? `${x.ok ? "" : "Failed, "}${day(at(x.date), "short")}` : "Not flown yet"}</span></a>`).join("")}</div>${total > same.length ? `<p class="small">Showing ${same.length} of ${total}. \n\n[[Launches|All launches]]\n\n</p>` : ""}\n`
+  }
+
+  // ---------- the page ----------
+  function build(p: Page, body: string, data: Record<string, any>) {
+    const l = all.find((x) => x.p === p)!
+    const i = all.indexOf(l)
+    data.title = `${l.no}. ${l.name}`
+    data.cssclasses = [...list(data.cssclasses), "launch", ...(l.ok || !l.flown ? [] : ["lost"])]
+
+    const album = body.match(/https:\/\/www\.flickr\.com\/[^)\s]+/)?.[0]
+    body = body
+      .replace(/<!--[\s\S]*?-->/g, "")
+      .replace(/^\|.*\*\*Mission Name\*\*[^\n]*\n(?:\|.*\n?)+/m, "")
+      .replace(/!\[\[[^\]]+\.(?:png|jpe?g|webp)(?:\|[^\]]*)?\]\]/i, l.patch ? "" : "$&")
+      .replace(/^>\s*\[!\w+\] *Mission (Success|Failure|Pending).*\n/im, "")
+      .replace(/^(#\w[\w-]* *)+$/gm, "")
+      .replace(/^.*(Mission Photo Album|Backup Link|No Official Livestream|^No official launch video\.$).*$/gim, "")
+    const [intro, ...rest] = body.split(/^## +/m)
+    const sections = rest.map((s) => [s.slice(0, s.indexOf("\n")).trim(), s.slice(s.indexOf("\n") + 1).trim()] as [string, string])
+    const take = (re: RegExp) => {
+      const found = sections.filter(([n]) => re.test(n))
+      for (const f of found) sections.splice(sections.indexOf(f), 1)
+      return found.map(([, t]) => t).join("\n\n").trim()
+    }
+    const payloadText = take(/^Payload/i)
+      // "x5 [[Kinéis#Kinéis IoT]]" reads as "5 × Kinéis IoT"
+      .replace(/^x(\d+) *(?=\S)/gm, "$1 × ")
+      .replace(/(?<!!)\[\[([^\]|#]+)#([^\]|]+)\]\]/g, "[[$1#$2|$2]]")
+    const wrong = take(/^What went wrong/i)
+    const back = take(/^Return to flight/i)
+    const contract = take(/^Contract/i)
+    let video = take(/Launch Video/i)
+    let news = take(/^News/i)
+    const posts = [...(video + "\n" + news).matchAll(/!\[[^\]]*\]\((https:\/\/(?:x|twitter)\.com\/[^)]+)\)/g)].map((m) => `![](${m[1]})`)
+    const noPosts = (s: string) => s.replace(/!\[[^\]]*\]\(https:\/\/(?:x|twitter)\.com\/[^)]+\)/g, "").replace(/^-{3,}$/gm, "").trim()
+    video = noPosts(video)
+    news = noPosts(news)
+    if (!/^\| *\[\[|^https?:|\]\(http/m.test(news)) news = ""
+    const releases = [...news.matchAll(/^\| *\[\[([^\]]+)\]\] *\| *(.*?) *\|/gm)].map((m) => {
+      const [file] = m[1].replace(/\\\|/g, "|").split("|")
+      return `<div class="l-item">\n\n[[${file}|${path.posix.basename(file)}]]\n\n<span>${/^\d{4}-/.test(m[2]) ? day(at(m[2].slice(0, 10) + " 00:00"), "short") : m[2].replace(/ 0(\d,)/, " $1")}</span></div>`
+    })
+    const others = news.replace(/^\|.*$/gm, "").trim()
+
+    const kit = l.rows.get("press kit")?.match(/\((https?:[^)]+)\)/)?.[1]
+    const page = String(p.data.mission_link ?? "") || l.rows.get("mission link")?.match(/https?:[^)\s]+/)?.[0]
+    const go = [
+      video.includes("youtu") ? `<a data-no-popover="true" href="#launch-video">Watch the launch</a>` : "",
+      ...[["Photos", album], ["Press kit", kit], ["Rocket Lab’s page", page]].filter(([, u]) => u).map(([n, u]) => `<a data-no-popover="true" href="${esc(u)}">${n}</a>`),
+    ].filter(Boolean).join("") // prettier-ignore
+    const steps = [...back.matchAll(/^- (\d{4}-\d\d-\d\d): (.*)$/gm)].map((m) => `<li>\n\n**${day(at(m[1] + " 00:00"))}**\n\n${m[2]}\n\n</li>`)
+    const next = all[i + 1]
+    const days = next?.flown && !l.ok ? Math.round((+at(next.date) - +at(l.date)) / 864e5) : 0
+    const part = (title: string, html: string) => (html.trim() ? `## ${title}\n\n${html}\n` : "")
+    const by = l.customers.filter((c) => c.includes("[[")).map(plain)
+    const line = `${plain(String(l.p.data.vehicle ?? "")) || "Rocket Lab"} launch${by.length === 1 ? ` for ${/^(U\.S\.|National|Missile|University)/.test(by[0]) ? "the " : ""}${by[0]}` : by.length ? ` for ${by.length} customers` : ""}, ${dated(l)}`
+    return (
+      [
+        `<div class="flown-by"><p>${esc(line)}</p><div class="emblem">${l.patch ? `\n\n![[${l.patch}]]\n\n` : `<span class="nopatch"><small>Flight</small>${l.no}</span>`}</div></div>`,
+        `<div class="quarter-nav">\n\n${link(all[i - 1], `← ${all[i - 1]?.no}. ${all[i - 1]?.name}`) || "<span>First launch</span>"}\n\n${link(next, `${next?.no}. ${next?.name} →`) || "<span>Latest launch</span>"}\n\n</div>`,
+        p.data.headline ? `<p class="lede">${esc(String(p.data.headline).replace(/'/g, "’"))}</p>` : "",
+        go ? `<div class="doc-links">${go}</div>` : "",
+        `## Key facts\n\n<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,
+        accuracy(l),
+        part("What went wrong", wrong ? `<div class="l-cause">\n\n${wrong}\n\n</div>` : ""),
+        steps.length ? `## Return to flight\n\n${days ? `<p class="l-gap"><b>${days} days</b> between this launch and the next</p>\n\n` : ""}<ol class="l-steps">${steps.join("")}</ol>\n` : "",
+        part("About the mission", intro.trim()),
+        part("Payload", /^Unknown\b/.test(payloadText) ? payloadText.replace(/^Unknown\s*/, "") : payloadText),
+        part("Launch video", video),
+        related(l),
+        ...sections.filter(([, t]) => t).map(([n, t]) => part(n, t)),
+        contract ? part("Contract", contract) : "",
+        part("News", releases.join("") + (others ? `\n\n${others}` : "")),
+        part("Posts on X", posts.join("\n\n")),
+        `<div class="flight-nav">\n\n${[link(all[i - 1], `← Previous: ${all[i - 1]?.name}`), link(next, `Next: ${next?.name} →`) || "[[Launches|All launches]]"].filter(Boolean).join("\n\n")}\n\n</div>`,
+      ]
+        .filter(Boolean)
+        .join("\n\n") + "\n"
+    )
+  }
+  return { build }
+}
