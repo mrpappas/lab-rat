@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-09-21
+title: "Investor day and Neutron update"
+Headline: "Rocket Lab showed Neutron hardware and named NASA's Stennis Space Center as the Archimedes engine test site."
+Event_Date: 2022-09-21
+Items: ["7.01"]
+Attached:
+  - "99.1 Press release"
+  - "99.2 Investor presentation"
 ---
 ## Filing Overview
 

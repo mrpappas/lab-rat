@@ -15,8 +15,8 @@ Filing_Date: 2024-08-23
 **Name of Person from Whom Acquired**: Issuer  
 **Date Shares Acquired**: 08-22-2024  
 **Title of Class**: Common  
-**Number of Shares**: 38,684 + 13,787 = **52,471**  
-**Aggregate Market Value**: $52,214.72 (7,506 shares) + $146,480.85 (21,057 shares) = **$198,695.57**  
+**Number of Shares**: **28,563** (7,506 + 21,057)  
+**Aggregate Market Value**: **$198,695.57** ($52,214.72 + $146,480.85)  
 **Nature of Acquisition Transaction**: Restricted Stock Vesting  
 **Nature of Payment**: Compensation
 

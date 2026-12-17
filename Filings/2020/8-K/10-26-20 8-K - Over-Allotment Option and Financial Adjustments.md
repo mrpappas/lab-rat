@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2020-10-26
+Headline: "Vector Acquisition sold 2 million more units, taking the money in its trust to $320 M."
+Event_Date: 2020-10-20
+Items: ["8.01"]
+Attached:
+  - "99.1 Pro forma balance sheet"
+title: "Extra IPO units sold"
 ---
 
 ## Filing Overview

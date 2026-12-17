@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-05-06  
+title: "2024 Q1 results"
+Headline: "Revenue was up 69% from a year earlier."
+Event_Date: 2024-05-06
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

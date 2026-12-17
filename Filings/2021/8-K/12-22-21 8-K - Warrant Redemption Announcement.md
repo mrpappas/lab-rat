@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-12-22
+Headline: "Rocket Lab called in all its outstanding warrants, with a deadline of January 21, 2022."
+Event_Date: 2021-12-22
+Items: ["8.01"]
+Attached:
+  - "99.1 Press release"
+  - "99.2 Notice of redemption"
+title: "Warrant redemption announced"
 ---
 
 ## Filing Overview

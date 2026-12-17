@@ -3,13 +3,14 @@ tags:
   - SECFiling
   - FormS1
 Filing_Type: "[[Filing Definitions#Form S-1|Form S-1]]"
-Filing_Date: 2022-04-29
+Filing_Date: 2022-05-02
+title: "Share registrations combined"
 ---
 
 ## Filing Overview
 
 **Type of Filing**: [[Filing Definitions#Form S-1|Form S-1]]  
-**Filing Date**: 2022-04-29  
+**Filing Date**: 2022-05-02  
 **Registrant**: Rocket Lab USA, Inc.  
 **Primary Purpose**: Post-Effective Amendment to combine prior registration statements and update selling securityholders.  
 

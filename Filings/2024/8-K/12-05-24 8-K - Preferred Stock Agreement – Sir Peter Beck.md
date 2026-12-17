@@ -3,8 +3,16 @@ tags:
   - SECFiling
   - Form8K
 Insider: "[[Peter Beck]]"
-Filing_Type: "[[Filing Definitions#8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-12-05
+title: "Preferred stock agreement with Peter Beck"
+Headline: "Peter Beck's family trust agreed to swap 50,951,250 common shares for the same number of new preferred shares."
+Event_Date: 2024-12-03
+Items: ["1.01", "3.02", "5.02"]
+Attached:
+  - "3.1 Certificate of designation"
+  - "10.1 Exchange agreement"
+  - "10.2 Employment agreement"
 ---
 
 ## Filing Overview

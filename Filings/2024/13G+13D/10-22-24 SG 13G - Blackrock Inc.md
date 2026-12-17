@@ -5,12 +5,14 @@ tags:
 Filing_Party: "[[Blackrock Inc]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2024-10-22  
+Shares_Owned: 29811165
+Percent_Owned: 6
 ---
 ## Filing Overview
 
 **Filing Date**: 10-22-2024
 **Filing Party**: [[Blackrock Inc]]
-**Type of Filing**: [[Filing Definitions#Form 13G|Form 13G]]
+**Type of Filing**: [[Filing Definitions#Schedule 13G|Form 13G]]
 
 ----
 ## Filing

@@ -2,8 +2,15 @@
 tags:
   - SECFiling
   - Form8K
-Filing_Type: "[[Filing Definitions#8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-11-09  
+Headline: "Rocket Lab set out what its executives receive if their jobs end."
+Event_Date: 2021-11-03
+Items: ["5.02"]
+Attached:
+  - "10.1 Executive severance plan"
+  - "10.2 to 10.7 Stock award agreement forms"
+title: "Executive severance plan"
 ---
 
 ## Filing Overview

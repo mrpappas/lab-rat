@@ -3,11 +3,15 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2023-12-29  
+Filing_Date: 2024-01-04
+title: "$120 M equipment financing from Trinity Capital"
+Headline: "Trinity Capital agreed to lend Rocket Lab up to $120 M against its equipment."
+Event_Date: 2023-12-29
+Items: ["1.01", "1.02", "2.03", "3.02"]
 ---
 ## Filing Overview
 
-**Filing Date**: 12-29-2023  
+**Filing Date**: 2024-01-04  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 
 ---

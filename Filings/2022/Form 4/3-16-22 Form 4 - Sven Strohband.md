@@ -13,9 +13,9 @@ Filing_Date: 2022-03-16
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2022-03-16  
 **Transaction Date**: 2022-03-14  
-**Transaction Type**: <span style="color:lime">Award</span>  
+**Transaction Type**: Received from fund  
 **Number of Shares**: 67,552  
-**Transaction Price**: $0.00  
+**Transaction Price**: $0 (no money changed hands)  
 **Remaining Holdings**: 67,552  
 **Change in Holdings**: <span style="color:lime">+100%</span>  
 

@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Insider: "[[Vinod Khosla]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2024-08-14  
@@ -14,11 +13,11 @@ Filing_Date: 2024-08-14
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 08-14-2024  
 **Transaction Date**: 08-12-2024  
-**Transaction Type**: <span style="color:orangered">Sale</span> (Pro-rata Distribution for No Consideration)  
+**Transaction Type**: Distribution to fund investors  
 **Number of Shares**: 11,362,923 (10,752,561 + 610,362)  
-**Transaction Price**: $0 (Pro-rata Distribution)  
-**Remaining Holdings**: 37,823,617 (Indirect Ownership)  
-**Change in Holdings**: <span style="color:orangered">-23.11%</span>
+**Transaction Price**: $0 (no money changed hands)  
+**Remaining Holdings**: 40,664,350 (across three funds)  
+**Change in Holdings**: <span style="color:orangered">-21.84%</span>  
 
 ---
 

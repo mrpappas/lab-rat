@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-05-31
+---
 ## Filing Overview
 
 **Filing Date**: May 27, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 
 ---
 ## Notes
@@ -23,5 +30,3 @@ This prospectus provides for the public resale of shares issued during the PSC a
 ---
 
 ![[dde948fd-5d58-417d-9815-c7db0c4aac6c.pdf]]
-
-#SECFiling #424B3

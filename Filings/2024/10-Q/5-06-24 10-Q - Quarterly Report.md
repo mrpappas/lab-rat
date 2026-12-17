@@ -3,11 +3,11 @@ tags:
   - SECFiling
   - Form10Q
 Filing_Type: "[[Filing Definitions#10-Q|10-Q]]"
-Filing_Date: 2024-03-31
+Filing_Date: 2024-05-06
 ---
 ## Filing Overview
 
-**Filing Date:** 03-31-2024  
+**Filing Date:** 2024-05-06  
 **Type of Filing**: [[Filing Definitions#10-Q|10-Q]]  
 **Reporting Period:** Quarter ended March 31, 2024  
 

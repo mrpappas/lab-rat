@@ -3,12 +3,12 @@ tags:
   - SECFiling
   - FormS3
 Filing_Type: "[[Filing Definitions#Form S-3|Form S-3]]"
-Filing_Date: 2022-11-22
+Filing_Date: 2022-11-23
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2022-11-22  
+**Filing Date**: 2022-11-23  
 **Type of Filing**: [[Filing Definitions#Form S-3|Form S-3]]  
 **Registration Statement Nos.**: 333-257440, 333-259797, 333-264781  
 **Securities Offered**: Up to 279,438,367 shares of common stock  

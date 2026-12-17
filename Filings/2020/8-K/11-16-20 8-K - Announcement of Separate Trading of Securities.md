@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2020-11-16
+Headline: "Vector Acquisition's shares and warrants began trading separately on Nasdaq."
+Event_Date: 2020-11-16
+Items: ["8.01"]
+title: "Shares and warrants to trade separately"
 ---
 
 ## Filing Overview

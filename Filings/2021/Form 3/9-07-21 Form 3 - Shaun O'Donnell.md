@@ -14,7 +14,7 @@ Filing_Date: 2021-09-07
 **Transaction Date**: 2021-08-25  
 **Transaction Type**: Initial Statement of Ownership  
 **Number of Shares**: 180,713 (Direct)  
-**Number of Derivative Securities**: 2,559,158 (Direct)  
+**Number of Derivative Securities**: 2,661,158 (Direct)  
 **Transaction Price**: N/A  
 
 ---

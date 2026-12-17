@@ -15,8 +15,8 @@ Filing_Date: 2024-11-25
 **Name of Person from Whom Acquired**: Issuer  
 **Date Shares Acquired**: 11/22/2024  
 **Title of Class**: Common  
-**Number of Shares**: 7,505 (First Sale), 21,057 (Second Sale)  
-**Aggregate Market Value**: $181,212.73 (First Sale), $508,433.90 (Second Sale)  
+**Number of Shares**: **28,562** (7,505 + 21,057)  
+**Aggregate Market Value**: **$689,646.63** ($181,212.73 + $508,433.90)  
 **Nature of Acquisition Transaction**: Restricted Stock Vesting  
 **Nature of Payment**: Compensation
 

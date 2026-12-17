@@ -3,11 +3,15 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-06-23
+Filing_Date: 2022-06-27
+title: "2022 annual meeting results"
+Headline: "Shareholders elected three directors and approved the auditor at the 2022 annual meeting."
+Event_Date: 2022-06-23
+Items: ["5.07"]
 ---
 ## Filing Overview
 
-**Filing Date**: 2022-06-23  
+**Filing Date**: 2022-06-27  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Event Date**: 2022-06-23  
 

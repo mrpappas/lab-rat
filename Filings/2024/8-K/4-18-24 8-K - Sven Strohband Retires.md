@@ -5,6 +5,12 @@ tags:
 Insider: "[[Sven Strohband]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-04-18
+title: "Sven Strohband to leave the board"
+Headline: "Sven Strohband, a director since 2013, decided not to stand for re-election."
+Event_Date: 2024-04-12
+Items: ["5.02"]
+Attached:
+  - "99.1 Press release"
 ---
 
 ## Filing Overview

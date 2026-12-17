@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-06-14
+title: "2024 annual meeting results"
+Headline: "Shareholders elected two directors and approved executive pay at the 2024 annual meeting."
+Event_Date: 2024-06-12
+Items: ["5.07"]
 ---
 
 ## Filing Overview

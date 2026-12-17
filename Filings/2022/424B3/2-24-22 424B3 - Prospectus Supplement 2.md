@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-02-24
+---
 ### Filing Overview
 
 **Filing Date**: February 24, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Documents**: 
 - [[2-24-22 8-K - $143 Million MDA Subcontract]]
 
@@ -31,5 +38,3 @@
 ---
 
 ![[6cd3ca62-bd04-4c13-81ab-47a220064f11.pdf]]
-
-#SECFiling #424B3

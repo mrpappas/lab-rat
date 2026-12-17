@@ -2,14 +2,21 @@
 tags:
   - SECFiling
   - Form8K
-Filing_Type: "[[Filing Definitions#Form 8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-09-08
+title: "First half 2021 results"
+Headline: "Rocket Lab's first results as a public company: revenue of $29.5 M for the first half of 2021, up 237%."
+Event_Date: 2021-09-08
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
+  - "99.2 Investor presentation"
 ---
 
 ## Filing Overview
 
 **Filing Date**: 2021-09-08  
-**Type of Filing**: [[Filing Definitions#Form 8-K|Form 8-K]]  
+**Type of Filing**: [[Filing Definitions#8-K|Form 8-K]]  
 
 ---
 

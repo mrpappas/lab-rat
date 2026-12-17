@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-01-07
+---
 ### Filing Overview
 
 **Filing Date**: January 7, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 Linked Documents: 
 - [[1-07-22 8-K - Warrant Redemption Fair Market Value Announcement]]
 
@@ -30,5 +37,3 @@ Linked Documents:
 ---
 
 ![[ddc4bd24-98d6-4ccd-a6fe-aa2c5b0ab931.pdf]]
-
-#SECFiling #424B3

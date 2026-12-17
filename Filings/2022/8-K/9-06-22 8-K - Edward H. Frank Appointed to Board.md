@@ -4,13 +4,19 @@ tags:
   - Form8K
 Insider: "[[Edward H. Frank]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-09-02
+Filing_Date: 2022-09-06
+title: "Edward H. Frank appointed to the board"
+Headline: "Edward Frank, formerly of Apple and Broadcom, joined the board."
+Event_Date: 2022-09-02
+Items: ["5.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 
 **Insider Name**: [[Edward H. Frank]]  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
-**Filing Date**: 2022-09-02  
+**Filing Date**: 2022-09-06  
 
 ---
 ## Notes

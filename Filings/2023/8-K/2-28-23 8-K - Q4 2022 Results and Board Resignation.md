@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-02-28  
+title: "2022 Q4 results and board resignation"
+Headline: "Revenue for 2022 was $211 M, more than three times the year before."
+Event_Date: 2023-02-27
+Items: ["2.02", "5.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

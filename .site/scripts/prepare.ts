@@ -11,6 +11,7 @@ import YAML from "yaml"
 import { slugifyFilePath, type FilePath } from "../quartz/util/path"
 import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
+import { createFilings } from "./filings"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -387,6 +388,10 @@ const MOVED: Record<string, string> = {
     "News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow.md",
   "News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Succes.md":
     "News/Rocket Lab Successfully Launches for iQPS, Ends 2025 with 21 Launches and 100% Mission Success.md",
+  "Filings/2024/8-K/1-04-23 8-K - Material Definitive Agreement.md": "Filings/2024/8-K/1-04-24 8-K - Material Definitive Agreement.md",
+  "Filings/2022/13G+13D/11-18-23 SC 13DA - Bessemer Venture Partners.md": "Filings/2022/13G+13D/11-18-22 SC 13DA - Bessemer Venture Partners.md",
+  "Filings/2021/Form 3/9-07-22 Form 3 - Bessemer Venture Partners.md": "Filings/2021/Form 3/9-07-21 Form 3 - Bessemer Venture Partners.md",
+  "Filings/2024/13G+13D/11-04-24 SC 13GA - The Vanguard Group.md": "Filings/2024/13G+13D/11-12-24 SC 13GA - The Vanguard Group.md",
 }
 /** The address Obsidian Publish used: spaces become +, and "&" and "," become %26 and %2C. */
 const oldUrl = (src: string) =>
@@ -407,6 +412,12 @@ for (const [from, to] of Object.entries(MOVED)) {
   else console.warn("MOVED points to a page that does not exist:", to)
 }
 
+const filings = createFilings(pages, {
+  url: newUrl,
+  portrait: (name) => portrait(name).replace(/^\./, ""),
+  files: files.filter((f) => !f.endsWith(".md")),
+  size: (f) => fs.statSync(path.join(vault, f)).size,
+})
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -426,6 +437,7 @@ for (const p of pages) {
   else if (p.src === "Interviews.md") body = withList(body, interviewList())
   else if (p.src === "News.md") body = withList(body, newsList())
   else if (earnings.applies(p)) body = earnings.build(p, body)
+  else if (filings.applies(p)) body = filings.build(p, data)
   else if (p.src.startsWith("News/")) {
     body = newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)

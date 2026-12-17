@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-09-06
+---
 ## Filing Overview
 
 **Filing Date**: September 6, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 -  [[9-06-22 8-K - Edward H. Frank Appointed to Board]]  
 -  [[5-27-22 EFFECT - 333-264781]]
@@ -21,5 +28,3 @@ This filing ensures the prospectus reflects up-to-date governance and leadership
 ---
 
 ![[3f5442b1-1446-4ce4-bdbd-6ff3762f0ab6.pdf]]
-
-#SECFiling #424B3

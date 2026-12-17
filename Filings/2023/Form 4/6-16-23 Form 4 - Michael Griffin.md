@@ -17,7 +17,7 @@ Filing_Date: 2023-06-16
 **Number of Shares**: 39,446  
 **Transaction Price**: $0.00  
 **Remaining Holdings**: 77,536  
-**Change in Holdings**: <span style="color:lime">+103.77%</span>  
+**Change in Holdings**: <span style="color:lime">+103.56%</span>  
 
 ---
 ## Notes

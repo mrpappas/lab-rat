@@ -18,7 +18,7 @@ Filing_Date: 2025-03-18
 **Number of Shares**: 62,843  
 **Transaction Price**: $18.1814 (weighted average)  
 **Remaining Holdings**: 1,196,679  
-**Change in Holdings**: <span style="color:orangered">-5.25%</span>  
+**Change in Holdings**: <span style="color:orangered">-4.99%</span>  
 
 ## Notes
 

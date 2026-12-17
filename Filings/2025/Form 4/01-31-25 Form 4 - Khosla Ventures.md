@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Filing_Party: "[[Khosla Ventures]]"
 Insider: "[[Vinod Khosla]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
@@ -17,11 +16,11 @@ Shares_Sold: 3,000,000
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2025-01-31  
 **Transaction Dates**: 2025-01-29, 2025-01-30, 2025-01-31  
-**Transaction Type**: <span style="color:orangered">Sale</span>  
-**Number of Shares**: 3,000,000 (1,000,000 per transaction)  
-**Transaction Price**: $0  
+**Transaction Type**: Distribution to fund investors  
+**Number of Shares**: 3,000,000 (1,000,000 a day for three days)  
+**Transaction Price**: $0 (no money changed hands)  
 **Remaining Holdings**: 23,323,617  
-**Change in Holdings**: <span style="color:orangered">-11.39%</span>  
+**Change in Holdings**: <span style="color:orangered">-11.40%</span>  
 
 ## Notes
 

@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-12-21  
+title: "$515 M satellite contract"
+Headline: "Rocket Lab won a US government contract worth up to $515 M to build and operate 18 satellites."
+Event_Date: 2023-12-21
+Items: ["8.01"]
 ---
 ## Filing Overview
 

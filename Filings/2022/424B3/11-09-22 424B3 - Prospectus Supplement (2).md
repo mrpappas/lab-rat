@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-11-09
+---
 ## Filing Overview
 
 **Filing Date**: November 9, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 - [[5-04-22 EFFECT - 333-259797]]
 - [[5-04-22 EFFECT - 333-257440]]
@@ -23,5 +30,3 @@ This filing ensures compliance and provides investors with the most recent opera
 ---
 
 ![[8b1e54d0-a8ce-4220-9a9a-511573429f77 (2).pdf]]
-
-#SECFiling #424B3

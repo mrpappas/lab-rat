@@ -3,13 +3,14 @@ tags:
   - SECFiling
   - ProxyStatement
 Filing_Type: "[[Filing Definitions#Schedule 14A|Schedule 14A]]"
-Filing_Date: 2022-06-22
+Filing_Date: 2022-05-02
+title: "2022 annual meeting: extra materials"
 ---
 
 ## Filing Overview
 
 **Type of Filing**: [[Filing Definitions#Schedule 14A|Schedule 14A]]  
-**Filing Date**: 2022-06-22  
+**Filing Date**: 2022-05-02  
 **Purpose**: Proxy materials for the 2022 Annual Meeting of Stockholders of Rocket Lab USA, Inc.  
 **Meeting Date**: 2022-06-23  
 **Meeting Format**: Virtual  

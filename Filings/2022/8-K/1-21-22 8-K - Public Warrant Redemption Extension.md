@@ -3,11 +3,17 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-01-20
+Filing_Date: 2022-01-21
+Headline: "Warrant holders got ten more days to act, until January 31, 2022."
+Event_Date: 2022-01-20
+Items: ["8.01"]
+Attached:
+  - "99.1 Press release"
+title: "Warrant redemption extended"
 ---
 ## Filing Overview
 
-**Filing Date**: 2022-01-20  
+**Filing Date**: 2022-01-21  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Event Date**: 2022-01-20  
 

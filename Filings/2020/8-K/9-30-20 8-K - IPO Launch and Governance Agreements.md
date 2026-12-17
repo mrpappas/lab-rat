@@ -4,6 +4,14 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2020-09-30
+Headline: "Vector Acquisition, the company that later merged with Rocket Lab, raised $300 M in its IPO."
+Event_Date: 2020-09-24
+Items: ["1.01", "3.02", "5.03"]
+Attached:
+  - "1.1 Underwriting agreement"
+  - "4.1 Warrant agreement"
+  - "10.1 Private placement warrants agreement"
+title: "IPO launch and governance agreements"
 ---
 
 ## Filing Overview

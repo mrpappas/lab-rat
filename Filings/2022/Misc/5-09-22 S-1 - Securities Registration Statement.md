@@ -3,14 +3,14 @@ tags:
   - SECFiling
   - FormS1
 Filing_Type: "[[Filing Definitions#Form S-1|Form S-1]]"
-Filing_Date: 2022-05-06
+Filing_Date: 2022-05-09
 partner: "[[Planetary Systems Corporation (PSC)]]"
 ---
 
 ## Filing Overview
 
 **Type of Filing**: [[Filing Definitions#Form S-1|Form S-1]]  
-**Filing Date**: 2022-05-06  
+**Filing Date**: 2022-05-09  
 **Issuer**: Rocket Lab USA, Inc.  
 **Registration Purpose**: Offering and sale of 2,676,864 shares of common stock by selling securityholders.
 

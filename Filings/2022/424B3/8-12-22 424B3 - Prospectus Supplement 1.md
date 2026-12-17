@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-08-12
+---
 ### Filing Overview
 
 **Filing Date**: August 11, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 - [[8-11-22 10-Q - Quarterly Report]]
 - [[5-27-22 EFFECT - 333-264781]]
@@ -21,5 +28,3 @@
 ---
 
 ![[a8554b27-fa4c-4207-b057-0ad1714b71c6.pdf]]
-
-#SECFiling #424B3

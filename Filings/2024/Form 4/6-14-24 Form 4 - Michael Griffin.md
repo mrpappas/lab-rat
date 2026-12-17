@@ -18,7 +18,7 @@ Filing_Date: 2024-06-14
 **Number of Shares**: 42,353 (RSUs)  
 **Transaction Price**: $0  
 **Remaining Holdings**: 81,799 (Direct Ownership)  
-**Change in Holdings**: <span style="color:lime">+107.48%</span>
+**Change in Holdings**: <span style="color:lime">+107.37%</span>
 
 ---
 

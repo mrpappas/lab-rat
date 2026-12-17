@@ -3,12 +3,16 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2021-04-29
+Filing_Date: 2021-05-03
+Headline: "Vector Acquisition restated its 2020 accounts after the SEC changed how warrants should be treated."
+Event_Date: 2021-04-29
+Items: ["4.02"]
+title: "Vector Acquisition restates its accounts"
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2021-04-29  
+**Filing Date**: 2021-05-03  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 
 ---

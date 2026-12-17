@@ -13,11 +13,13 @@ Filing_Date: 2025-03-18
 **Insider Name**: [[Arjun Kampani]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2025-03-18  
-**Transaction Date**:  
-  - **2025-03-14**: <span style="color:orangered">Sale</span> of **28,836 shares** at **$18.1814**  
-  - **2025-03-17**: <span style="color:orangered">Sale</span> of **5,277 shares** at **$19.3527**  
+**Transaction Date**: 2025-03-14, 2025-03-17  
 **Remaining Holdings**: 574,883  
-**Change in Holdings**: <span style="color:orangered">-5.58%</span>  
+**Change in Holdings**: <span style="color:orangered">-5.60%</span>  
+**Transaction Type**: <span style="color:orangered">Sale</span>  
+**Number of Shares**: 34,113  
+**Transaction Price**: $18.3626 (average of $18.1814 on 2025-03-14 and $19.3527 on 2025-03-17)  
+**Total Value**: $626,403  
 
 
 ## Notes

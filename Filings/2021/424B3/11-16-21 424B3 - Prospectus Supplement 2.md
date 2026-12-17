@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2021-11-16
+---
 ### Filing Overview
 
 **Filing Date**: November 15, 2021  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Documents:
 - [[11-15-21 10-Q - Quarterly Report]]
 

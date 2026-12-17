@@ -15,10 +15,11 @@ Filing_Date: 2024-12-04
 **Filing Date**: 12-04-2024  
 **Transaction Date**: 12-02-2024, 12-03-2024  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
-**Number of Shares**: 100,000 (50,000 per transaction)  
-**Transaction Price**: Weighted average: $24.2846 (12/02/2024), $23.0016 (12/03/2024)  
-**Remaining Holdings**: 534,675 (Indirect), 119,889 (Direct)  
-**Change in Holdings**: <span style="color:orangered">-15.75%</span>  
+**Number of Shares**: 100,000  
+**Transaction Price**: $23.6431 (average of $24.2846 on 2024-12-02 and $23.0016 on 2024-12-03)  
+**Remaining Holdings**: 654,564 (534,675 through Abalone Cove LLLP, 119,889 direct)  
+**Change in Holdings**: <span style="color:orangered">-13.25%</span>  
+**Total Value**: $2,364,310  
 
 ---
 

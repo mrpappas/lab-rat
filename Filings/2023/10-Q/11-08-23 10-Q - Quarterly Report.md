@@ -3,11 +3,11 @@ tags:
   - SECFiling
   - Form10Q
 Filing_Type: "[[Filing Definitions#10-Q|10-Q]]"
-Filing_Date: 2023-09-30  
+Filing_Date: 2023-11-08
 ---
 ## Filing Overview
 
-**Filing Date**: 09-30-2023  
+**Filing Date**: 2023-11-08  
 **Type of Filing**: [[Filing Definitions#10-Q|10-Q]]  
 **Reporting Period**: Quarter ended September 30, 2023  
 

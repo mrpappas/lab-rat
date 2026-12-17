@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2021-12-23
+---
 ### Filing Overview
 
 **Filing Date**: December 22, 2021  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Issuer**: Rocket Lab USA, Inc.
 Linked Document: 
 - [[10-07-21 424B3 - Prospectus 1]]

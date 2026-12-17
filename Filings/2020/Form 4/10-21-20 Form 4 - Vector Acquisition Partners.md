@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Insider: "[[Alexander R. Slusky]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2020-10-21
@@ -14,7 +13,7 @@ Filing_Date: 2020-10-21
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2020-10-21  
 **Transaction Date**: 2020-10-20  
-**Transaction Type**: <span style="color:orangered">Sale</span>  
+**Transaction Type**: Forfeited  
 **Number of Shares**: 625,000  
 **Transaction Price**: $0  
 **Remaining Holdings**: 7,950,000  

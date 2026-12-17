@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-09-26  
+title: "Electron launch failure"
+Headline: "The 41st Electron mission failed in flight, and Rocket Lab lowered its Q3 forecast."
+Event_Date: 2023-09-19
+Items: ["7.01", "8.01"]
+Attached:
+  - "99.1 Press release, September 19"
+  - "99.2 Press release, September 26"
 ---
 ## Filing Overview
 

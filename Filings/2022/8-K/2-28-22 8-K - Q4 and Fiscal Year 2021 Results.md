@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-02-28
+title: "2021 Q4 and full-year results"
+Headline: "Revenue for 2021 was $62.2 M, up 77%."
+Event_Date: 2022-02-28
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
+  - "99.2 Investor presentation"
 ---
 ## Filing Overview
 

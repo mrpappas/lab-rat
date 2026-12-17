@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-03-24
+---
 ### Filing Overview
 
 **Filing Date**: March 24, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Document:
 
 ---
@@ -15,7 +22,7 @@ Linked Document:
 - **Financial Updates**:
     - Revenue: **$62.2 million** for FY 2021.
     - Net Loss: **$(117.3 million)** for FY 2021.
-    - Cash and cash equivalents: **$672.4 million** as of December 31, 2021.
+    - Cash and cash equivalents: **$691.0 million** as of December 31, 2021.
 - **Operational Updates**:
     - 20 successful Electron launches and 109 spacecraft deployed by the end of FY 2021.
     - Progress on the Neutron launch vehicle and expansion into space systems, including acquisitions in spacecraft components and systems.
@@ -29,5 +36,3 @@ This supplement ensures that the prospectus remains up to date with the latest f
 ---
 
 ![[fbd2fb8e-ea47-42b4-9ccd-dcc55d1a2be6.pdf]]
-
-#SECFiling #424B3

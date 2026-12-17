@@ -5,6 +5,7 @@ tags:
 Filing_Type: "[[Filing Definitions#Form 8-A|Form 8-A]]"
 Filing_Date: 2020-09-24
 Filing_Party: "[[Vector Acquisition Partners, L.P.]]"
+title: "Nasdaq approves the Vector listing"
 ---
 
 ## Filing Overview

@@ -3,12 +3,12 @@ tags:
   - SECFiling
   - Form10Q
 Filing_Type: "[[Filing Definitions#10-Q|10-Q]]"
-Filing_Date: 2021-11-09
+Filing_Date: 2021-11-15
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2021-11-09  
+**Filing Date**: 2021-11-15  
 **Type of Filing**: [[Filing Definitions#10-Q|10-Q]]  
 **Reporting Period**: Quarter ended September 30, 2021  
 

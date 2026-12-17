@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-08-08  
+title: "2024 Q2 results"
+Headline: "Record revenue of $106 M, up 71%, and the first test firing of Neutron's Archimedes engine."
+Event_Date: 2024-08-08
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 
 ## Filing Overview

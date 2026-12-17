@@ -16,9 +16,9 @@ Filing_Date: 2024-05-13
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 05-13-2024  
 **Transaction Date**: 05-09-2024  
-**Transaction Type**: <span style="color:lime">Award</span> (Pro Rata Distribution)  
+**Transaction Type**: Received from fund  
 **Number of Shares**: 25,104  
-**Transaction Price**: $0 (Distributed for No Consideration)  
+**Transaction Price**: $0 (no money changed hands)  
 **Remaining Holdings**: 324,341  
 **Change in Holdings**: <span style="color:lime">+8.38%</span>
 

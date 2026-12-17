@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[The Vanguard Group]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2023-02-09
+Shares_Owned: 24223186
+Percent_Owned: 5.12
 ---
 ## Filing Overview
 

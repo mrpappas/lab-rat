@@ -17,10 +17,7 @@ Filing_Date: 2024-12-04
 **Transaction Type**: <span style="color:lime">Gift</span>  
 **Number of Shares**: 156,361  
 **Transaction Price**: $0  
-**Remaining Holdings**:  
-  - **Abalone Cove LLLP**: 634,675  
-  - **Direct Holdings**: 119,889  
-  - **Trust**: 0 (post-gift)  
+**Remaining Holdings**: 754,564 (634,675 through Abalone Cove LLLP, 119,889 direct)  
 
 ---
 

@@ -5,6 +5,12 @@ tags:
 Insider: "[[Kenneth R. Possenriede]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-08-23
+title: "Kenneth Possenriede joins the board"
+Headline: "Kenneth Possenriede, a former Lockheed Martin finance chief, joined the board."
+Event_Date: 2024-08-21
+Items: ["5.02"]
+Attached:
+  - "99.1 Press release"
 ---
 
 ## Filing Overview

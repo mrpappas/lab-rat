@@ -16,8 +16,8 @@ Filing_Date: 2023-06-16
 **Transaction Type**: <span style="color:lime">Award</span>  
 **Number of Shares**: 39,446  
 **Transaction Price**: $0.00  
-**Remaining Holdings**: 43,992  
-**Change in Holdings**: <span style="color:lime">+100%</span>  
+**Remaining Holdings**: 439,922  
+**Change in Holdings**: <span style="color:lime">+9.85%</span>  
 
 ---
 ## Notes
@@ -27,7 +27,7 @@ Filing_Date: 2023-06-16
   - The one-year anniversary of the grant date.
   - The next Annual Meeting of Stockholders.  
 
-Following the award, [[Merline Saintil]]'s total holdings increased to **43,992 shares**.
+Following the award, [[Merline Saintil]]'s total holdings increased to **439,922 shares**.
 
 ---
 ## Filing

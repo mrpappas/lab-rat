@@ -2,19 +2,18 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Insider: "[[Vector Acquisition Partners, L.P.]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2021-08-27
+Filing_Date: 2021-09-03
 ---
 
 ## Filing Overview
 
 **Insider Name**: [[Vector Acquisition Partners, L.P.]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 2021-08-27  
+**Filing Date**: 2021-09-03  
 **Transaction Date**: 2021-08-25  
-**Transaction Type**: <span style="color:orangered">Sale</span>  
+**Transaction Type**: No longer an insider  
 **Number of Shares**: N/A  
 **Transaction Price**: N/A  
 **Remaining Holdings**: Ceased to be insiders  

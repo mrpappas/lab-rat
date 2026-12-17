@@ -17,8 +17,8 @@ Filing_Date: 2022-11-29
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 456,190  
 **Transaction Price**: $5.62 (weighted average, see note)  
-**Remaining Holdings**: 0  
-**Change in Holdings**: <span style="color:orangered">-100%</span>  
+**Remaining Holdings**: 190,156  
+**Change in Holdings**: <span style="color:orangered">-70.58%</span>  
 
 ---
 

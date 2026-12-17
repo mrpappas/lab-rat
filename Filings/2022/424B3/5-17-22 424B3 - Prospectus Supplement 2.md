@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-05-17
+---
 ## Filing Overview
 
 **Filing Date**: May 16, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Documents: 
 -  [[5-16-22 10-Q - Quarterly Report]]
 -  [[5-04-22 EFFECT - 333-259797]]
@@ -32,5 +39,3 @@ This filing ensures the prospectus remains aligned with Rocket Lab's latest fina
 ---
 
 ![[865f26a7-ee5d-48b3-81c6-3df8bab55087.pdf]]
-
-#SECFiling #424B3

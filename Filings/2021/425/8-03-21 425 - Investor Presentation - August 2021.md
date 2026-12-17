@@ -1,3 +1,10 @@
+---
+tags:
+  - SECFiling
+  - Form425
+Filing_Type: "[[Filing Definitions#Form 425|Form 425]]"
+Filing_Date: 2021-08-03
+---
 ### Filing Overview
 
 **Filing Date**: August 2021  
@@ -23,4 +30,3 @@
     - **Peter Beck**, CEO of Rocket Lab, highlighted the company’s innovation in reducing barriers to space access and expanding its capabilities beyond launch.
 
 ---
-

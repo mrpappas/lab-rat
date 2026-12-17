@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-03-24
+Headline: "A weather delay to one launch moved its revenue into the next quarter, cutting the Q1 forecast to about $40 M."
+Event_Date: 2022-03-24
+Items: ["7.01"]
+Attached:
+  - "99.1 Press release"
+title: "Launch delay and revenue update"
 ---
 ## Filing Overview
 

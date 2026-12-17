@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-03-29
+---
 ### Filing Overview
 
 **Filing Date**: March 29, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Documents:
 - [[3-29-22 8-KA - Amendment]]
 
@@ -26,5 +33,3 @@ This filing ensures compliance with SEC rules, confirming that financial and pro
 ---
 
 ![[c4f06e8e-6416-48fc-a42d-0d0570e0021d.pdf]]
-
-#SECFiling #424B3

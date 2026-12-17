@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-05-25  
+title: "Purchase of Virgin Orbit assets"
+Headline: "Rocket Lab agreed to buy Virgin Orbit's Long Beach factory lease and equipment for $16.1 M."
+Event_Date: 2023-05-25
+Items: ["1.01", "7.01"]
+Attached:
+  - "10.1 Asset purchase agreement"
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

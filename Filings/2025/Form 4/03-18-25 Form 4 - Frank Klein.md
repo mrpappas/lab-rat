@@ -13,11 +13,13 @@ Filing_Date: 2025-03-18
 **Insider Name**: [[Frank Klein]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2025-03-18  
-**Transaction Date**:  
-  - **2025-03-14**: <span style="color:orangered">Sale</span> of **44,553 shares** at **$18.1814**  
-  - **2025-03-17**: <span style="color:orangered">Sale</span> of **1,835 shares** at **$19.93**  
+**Transaction Date**: 2025-03-14, 2025-03-17  
 **Remaining Holdings**: 1,417,644  
 **Change in Holdings**: <span style="color:orangered">-3.17%</span>  
+**Transaction Type**: <span style="color:orangered">Sale</span>  
+**Number of Shares**: 46,388  
+**Transaction Price**: $18.2506 (average of $18.1814 on 2025-03-14 and $19.93 on 2025-03-17)  
+**Total Value**: $846,607  
 
 
 ## Notes

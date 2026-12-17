@@ -4,11 +4,13 @@ tags:
   - Form13G
 Filing_Party: "[[Linden Capital Partners]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
-Filing_Date: 2021-02-04
+Filing_Date: 2021-02-08
+Shares_Owned: 1980325
+Percent_Owned: 6.6
 ---
 ## Filing Overview
 
-**Filing Date**: 2021-02-04  
+**Filing Date**: 2021-02-08  
 **Type of Filing**: [[Filing Definitions#Schedule 13G|Schedule 13G]]  
 **Filing Party**: [[Linden Capital Partners]]  
 **Class of Securities**: Class A Ordinary Shares  

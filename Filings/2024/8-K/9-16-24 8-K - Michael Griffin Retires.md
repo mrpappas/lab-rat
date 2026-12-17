@@ -5,6 +5,10 @@ tags:
 Insider: "[[Michael D. Griffin]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-09-16  
+Headline: "Michael Griffin retired from the board, effective immediately."
+Event_Date: 2024-09-12
+Items: ["5.02"]
+title: "Michael Griffin retires"
 ---
 ## Filing Overview
 

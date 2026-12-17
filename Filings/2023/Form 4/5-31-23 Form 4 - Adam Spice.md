@@ -5,13 +5,13 @@ tags:
   - InsiderSales
 Insider: "[[Adam Spice]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2023-05-30  
+Filing_Date: 2023-05-31
 ---
 ## Filing Overview
 
 **Insider Name**: [[Adam Spice]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 05-30-2023  
+**Filing Date**: 2023-05-31  
 **Transaction Date**: 05-26-2023  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 66,582  

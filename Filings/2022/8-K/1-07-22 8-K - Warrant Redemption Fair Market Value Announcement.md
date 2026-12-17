@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-01-07
+Headline: "Rocket Lab set the value used for swapping its warrants into shares: $11.57."
+Event_Date: 2022-01-07
+Items: ["8.01"]
+Attached:
+  - "99.1 Press release"
+  - "99.2 Notice of fair market value"
+title: "Warrant redemption value set"
 ---
 ## Filing Overview
 

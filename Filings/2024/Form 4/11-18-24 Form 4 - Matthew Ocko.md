@@ -16,9 +16,10 @@ Filing_Date: 2024-11-18
 **Transaction Date**: 11-14-2024, 11-15-2024  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 5,366,193  
-**Transaction Price**: Weighted averages: $17.7262 (11-14-2024), $18.2143 (11-15-2024)  
-**Remaining Holdings**: 3,388,249  
-**Change in Holdings**: <span style="color:orangered">-61.29%</span>  
+**Transaction Price**: $18.0324 (average of $17.7262 on 2024-11-14 and $18.2143 on 2024-11-15)  
+**Remaining Holdings**: 4,766,192 (1,377,943 and 3,388,249 in two funds)  
+**Change in Holdings**: <span style="color:orangered">-52.96%</span>  
+**Total Value**: $96,765,249  
 
 ---
 

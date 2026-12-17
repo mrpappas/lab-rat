@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Vector Acquisition Partners, L.P.]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2021-02-16  
+Shares_Owned: 7950000
+Percent_Owned: 19.9
 ---
 ## Filing Overview
 
