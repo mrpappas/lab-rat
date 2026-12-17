@@ -54,6 +54,7 @@ article a:hover { text-decoration-color: currentColor; }
 .popover .popover-inner { border-radius: 6px; background: var(--light); }
 .callout { border-radius: 4px; border-width: 0; }
 iframe.external-embed, iframe.pdf { width: 100%; border-radius: 4px; }
+.responsive-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 4px; }
 iframe.external-embed.youtube { aspect-ratio: 16 / 9; height: auto; }
 
 /* page heading: a block in the section's colour */
@@ -298,6 +299,7 @@ article table:is(.guidance, .numbers table) { th { font-weight: 650; } tbody th 
     .to-qa { padding: 0 1rem; border-radius: 5px; background: var(--fill); color: #16130f; text-decoration: none; }
     .to-qa:hover { background: #16130f; color: #fff; }
   }
+  > h4 { scroll-margin-top: 5rem; margin: 1.75rem 0 0.25rem; padding-left: 1rem; font-size: 1rem; }
   .ask-label { margin: 0 0 0.5rem; color: var(--gray); font-size: 0.94rem; }
   .askers { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 1.25rem;
     a { border: 1px solid var(--lightgray); border-radius: 5px; padding: 0.5rem 0.75rem; font-size: 0.94rem; font-weight: 600; line-height: 1.4; text-decoration: none; }

@@ -18,6 +18,7 @@ const COMPANY: Record<string, string> = {
   "Peter Beck": "Chief executive",
   "Adam Spice": "Chief financial officer",
   "Murielle Baker": "Rocket Lab",
+  "Muriel Baker": "Rocket Lab",
   "Colin Canfield": "Rocket Lab",
 }
 
@@ -417,57 +418,107 @@ function buttons(section: string) {
 }
 
 // ---------- transcript ----------
-type Turn = { who: string; time: string; text: string; qa: boolean }
+/** A turn with no speaker yet (who = "") belongs to whoever spoke last. `topic` is a heading shown above the turn. */
+type Turn = { who: string; note: string; time: string; text: string; qa: boolean; topic: string }
 
-function turns(section: string): { intro: string; list: Turn[] } {
+const isQA = (heading: string) => /^(Q&A|Questions?\b)/i.test(heading)
+const isOperator = (who: string) => /\boperator\b/i.test(who)
+/** "Sir Peter Beck" and "Adam C. Spice" are still Peter Beck and Adam Spice. */
+const companyRole = (who: string) => COMPANY[who.replace(/^Sir /, "").replace(/ [A-Z]\. /, " ")]
+/** Splits "Jane Doe (Some Bank)" or "Jane Doe (02:20)" into a name and a note or time. */
+function speaker(heading: string) {
+  const m = heading.trim().match(/^(.*?)\s*(?:\(([^)]*)\))?$/)!
+  const timed = /^\d[\d:]*$/.test(m[2] ?? "")
+  return { who: m[1], time: timed ? m[2] : "", note: timed ? "" : (m[2] ?? "") }
+}
+
+/** Most transcripts: one "### Name" heading per speaker. */
+function headedTurns(section: string): { intro: string; list: Turn[] } {
   const [intro, ...blocks] = section.split(/^### +/m)
   const list: Turn[] = []
   let qa = false
   for (const block of blocks) {
     const [head, ...rest] = block.split("\n")
     const text = rest.join("\n").trim()
-    if (/^(Q&A|Questions?\b)/i.test(head.trim())) {
+    if (isQA(head.trim())) {
       qa = true
       continue
     }
-    const m = head.trim().match(/^(.*?)\s*(?:\((\d[\d:]*)\))?$/)!
-    const last = list.at(-1)
     if (!text) continue
+    const s = speaker(head)
+    const last = list.at(-1)
     // a heading that is only a time carries on with the same speaker
-    if (!m[1] && last) last.text += `\n\n<span class="at">${m[2]}</span>\n\n${text}`
-    else list.push({ who: m[1], time: m[2] ?? "", text, qa })
+    if (!s.who && last) last.text += `\n\n<span class="at">${s.time}</span>\n\n${text}`
+    else list.push({ ...s, text, qa, topic: "" })
   }
   return { intro: intro.trim(), list }
 }
 
-function transcript(section: string) {
-  const { intro, list } = turns(section)
-  if (!list.length) return section.trim()
-  // "The next question comes from Jane Doe with Some Bank." gives each analyst's firm
-  const firms = new Map<string, string>()
+/** Some transcripts: headings are topics, and speakers are bold, as in "[0:35:04] **Jane Doe (Some Bank):** Thanks." */
+const BOLD_SPEAKER = /^(?:\[([\d:]+)\]\s*)?\*\*([^*:]+)(?::\*\*|\*\*:)[ \t]*(.*)$/
+function topicTurns(section: string): { intro: string; list: Turn[] } {
+  const list: Turn[] = []
+  const intro: string[] = []
+  let qa = false
+  let topic = ""
+  for (const line of section.split("\n")) {
+    const heading = line.match(/^#{3,4} +(.*)$/)
+    const m = line.match(BOLD_SPEAKER)
+    if (heading) {
+      if (isQA(heading[1].trim())) qa = true
+      else topic = heading[1].trim()
+    } else if (m) {
+      list.push({ ...speaker(m[2]), time: m[1] ?? "", text: m[3], qa, topic })
+      topic = ""
+    } else if (topic && line.trim()) {
+      list.push({ who: list.at(-1)?.who ?? "", note: "", time: "", text: line, qa, topic })
+      topic = ""
+    } else if (list.length) list.at(-1)!.text += "\n" + line
+    else intro.push(line)
+  }
   for (const t of list)
-    if (t.who === "Operator")
-      for (const m of t.text.matchAll(
-        /(?:comes|is) from (?:the line of )?((?:[^.]|\b[A-Z]\.)+?) (?:with|from|of|at) ([^.]+?)\./g,
-      ))
-        firms.set(m[1].trim(), m[2].trim())
+    t.text = t.text.trim().replace(/^\[([\d:]+)\]\s*/gm, '<span class="at">$1</span> ')
+  return { intro: intro.join("\n").trim(), list: list.filter((t) => t.text) }
+}
+
+function transcript(section: string) {
+  const bold = section.split("\n").filter((l) => BOLD_SPEAKER.test(l)).length
+  const { intro, list } = bold > 5 ? topicTurns(section) : headedTurns(section)
+  if (!list.length) return section.trim()
   const ids = new Map<string, string>()
+  const firms = new Map<string, string>()
+  let introduced = "" // the firm in the operator's last introduction
   const say = (t: Turn) => {
-    const analyst = t.qa && t.who !== "Operator" && !COMPANY[t.who]
+    const operator = isOperator(t.who)
+    const analyst = t.qa && !operator && !companyRole(t.who)
+    if (operator) {
+      // "The next question comes from Jane Doe with Some Bank."
+      const m = [
+        ...t.text.matchAll(
+          /(?:comes?|is) from (?:the line of )?(.+?) (?:with|from|of|at) ([^.]+?)\./g,
+        ),
+      ].at(-1)
+      introduced = m ? m[2].trim() : ""
+    }
     let id = ""
     if (analyst && !ids.has(t.who)) {
       id =
         "question-" +
         t.who
+          .normalize("NFD")
           .toLowerCase()
+          .replace(/[\u0300-\u036f]/g, "")
           .replace(/[^a-z]+/g, "-")
           .replace(/^-|-$/g, "")
       ids.set(t.who, id)
+      firms.set(t.who, t.note || introduced || "Analyst")
+      introduced = ""
     }
-    const role = analyst ? (firms.get(t.who) ?? "Analyst") : (COMPANY[t.who] ?? "")
+    const role = analyst ? firms.get(t.who) : operator ? "" : (companyRole(t.who) ?? t.note)
     const under = [role, t.time].filter(Boolean).join(", ")
-    const cls = analyst ? " asks" : t.who === "Operator" ? " operator" : ""
-    return `<div class="say${cls}"${id ? ` id="${id}"` : ""}>\n<div class="who"><b>${esc(t.who)}</b>${under ? `<span>${esc(under)}</span>` : ""}</div>\n<div class="words">\n\n${t.text}\n\n</div>\n</div>`
+    const cls = analyst ? " asks" : operator ? " operator" : ""
+    const topic = t.topic ? `#### ${t.topic}\n\n` : ""
+    return `${topic}<div class="say${cls}"${id ? ` id="${id}"` : ""}>\n<div class="who"><b>${esc(t.who)}</b>${under ? `<span>${esc(under)}</span>` : ""}</div>\n<div class="words">\n\n${t.text}\n\n</div>\n</div>`
   }
   const remarks = list
     .filter((t) => !t.qa)
@@ -539,10 +590,11 @@ export function createEarnings(pages: Page[]) {
           trend.length > 1 ? part("Trends", trends(trend, before)) : "",
           last ? part("Guidance and actual", guidance(p, last)) : "",
           part(`Guidance for ${after}`, nextGuidance(p)),
-          part("Key events", take("key events")),
+          part("Key events", take("key events").replace(/(\$[\d.]+) ([MB])\b/g, "$1\u00a0$2")),
           summary
             ? `<details class="written"><summary>Read the full written summary</summary>\n\n${summary}\n\n</details>`
             : "",
+          part("Webcast", take("webcast")),
           part("Transcript", transcript(take("transcript"))),
           `<div class="flight-nav">\n\n${[link(last, `← Previous: ${last ? quarterOf(last) : ""}`), link(next, `Next: ${next ? quarterOf(next) : ""} →`) || "[[Earnings Calls|All earnings calls]]"].filter(Boolean).join("\n\n")}\n\n</div>`,
         ]
