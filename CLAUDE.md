@@ -130,7 +130,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
-6. Navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. In separate pull requests:
+6. Done (2026-12-17): navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. Still to do: text for the pages that have none, listed in the pull request from `nav-6-polish`.
    - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
    - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
    - done (2026-12-17): the lists (interviews, news, quarterly reports, presentations, missions, locations, funding), the Investors page, the pages that were empty (Neutron, Rocket Lab, Resources), and the four latest things at the top of the home page (`.site/scripts/lists.ts`)
