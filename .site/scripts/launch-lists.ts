@@ -1,6 +1,7 @@
 /**
  * Builds the four launch lists: Launches, Launches By Year, Launches By Quarter and Launches Trailing.
- * They share one list with filters, and each has its own chart above it. In the vault they stay Dataview tables.
+ * They share one list with filters. On Launches the chart is a view of that list, called Calendar. On the others it is above the list.
+ * In the vault they stay Dataview tables.
  */
 import { flightName, type Flight } from "./emblem"
 
@@ -66,13 +67,13 @@ export function createLaunchLists(site: Site) {
   }
 
   // ---------- charts ----------
-  /** Every launch as its patch, in the month it flew. */
+  /** Every launch as its patch, in the month it flew. It is the Calendar view of the list on the Launches page, so it starts hidden. */
   function calendar() {
     const most = (m: number) => Math.max(...years.map((y) => inYear(y).filter((l) => +l.date.slice(5, 7) === m).length))
-    return `## Every launch so far\n\n<div class="ll-cal" style="--cols:${MONTHS.map((_, m) => `minmax(0,${Math.max(2, Math.min(3, most(m + 1)))}fr)`).join(" ")}"><span></span>${MONTHS.map((m) => `<span class="m">${m}<i>${m[0]}</i></span>`).join("")}${years
+    return `<div class="ll-when" role="group" aria-label="Every launch so far, by year and month" hidden><div class="ll-cal" style="--cols:${MONTHS.map((_, m) => `minmax(0,${Math.max(2, Math.min(3, most(m + 1)))}fr)`).join(" ")}"><span></span>${MONTHS.map((m) => `<span class="m">${m}<i>${m[0]}</i></span>`).join("")}${years
       .toReversed()
       .map((y) => `<b>${y}</b>${MONTHS.map((_, m) => `<div>${inYear(y).filter((l) => +l.date.slice(5, 7) === m + 1).map((l) => `<a data-no-popover="true" href="${url(l)}"${l.ok ? "" : ` class="lost"`} title="${esc(label(l))}" aria-label="${esc(label(l))}">${patch(l)}</a>`).join("")}</div>`).join("")}`)
-      .join("")}</div><p class="small">Faded patches with a red ring are launches that failed.</p>\n`
+      .join("")}</div><p class="small">Faded patches with a red ring are launches that failed.</p></div>`
   }
   /** One line a year, climbing a step at each launch. */
   function race() {
@@ -162,7 +163,7 @@ export function createLaunchLists(site: Site) {
     const data = { date: l.date.slice(0, 10), year: l.date.slice(0, 4), quarter: quarterOf(l.date), rocket: rocket(l), result: l.ok ? "won" : "lost", site: place(l), customer: who.map((w) => w.name).join("|"), words: `${+l.no} ${l.name} ${l.customer} ${rocket(l)}`.toLowerCase() } // prettier-ignore
     return `<li${l.ok ? "" : ` class="lost"`} ${Object.entries(data).map(([k, v]) => `data-${k}="${esc(v)}"`).join(" ")}><a data-no-popover="true" class="pic" href="${url(l)}" tabindex="-1" aria-hidden="true">${patch(l)}</a><div class="what"><a href="${url(l)}">${+l.no}. ${esc(l.name)}</a><span>${who.slice(0, 3).map((w) => (w.to ? `<a href="${site.url(w.to.dest)}">${esc(w.words)}</a>` : esc(w.words))).join(", ")}${who.length > 3 ? ` and ${who.length - 3} more` : ""}</span></div><div class="when"><b>${show(l.date)}</b><span>${flightName(site.flights.get(l.p)!)}</span></div><div class="facts">${esc(facts)}</div><div class="end">${l.ok ? "Success" : "Failed"}</div></li>`
   }
-  function launchTable(by: "year" | "quarter" | "", preset: Record<string, string> = {}) {
+  function launchTable(by: "year" | "quarter" | "", preset: Record<string, string> = {}, chart = "") {
     const groups = new Map<string, Launch[]>()
     for (const l of flown.toReversed()) {
       const k = by === "year" ? l.date.slice(0, 4) : by === "quarter" ? quarterOf(l.date) : ""
@@ -176,7 +177,7 @@ export function createLaunchLists(site: Site) {
     return (
       `<div class="launch-list" data-preset="${esc(JSON.stringify(preset))}"><div class="f-chips" role="group" aria-label="Rocket or result"><button type="button" data-set="all" data-value="" aria-pressed="true">Everything <small>${flown.length}</small></button>${["Electron", "HASTE", "Neutron"].map((r) => chip("rocket", r, r, flown.filter((l) => rocket(l) === r).length)).join("")}${chip("result", "lost", "Failed", flown.filter((l) => !l.ok).length)}</div>` +
       `<div class="f-pick"><label class="ll-find">Find<input type="search" data-by="words" placeholder="Name, number or customer" autocomplete="off"></label>${options("Year", "year", tally(flown.map((l) => l.date.slice(0, 4))).toReversed(), "All years")}${options("Customer", "customer", who, "Everyone")}${options("Launch site", "site", tally(flown.map(place).filter(Boolean)).sort(), "All sites")}</div>` +
-      `<div class="ll-bar"><p class="f-count" aria-live="polite"><span>${many(flown.length, "launch")}, ${rate(flown)} successful</span><button type="button" class="f-clear" hidden>Clear filters</button></p><div class="ll-view" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="patches" aria-pressed="false">Patches</button></div></div>` +
+      `<div class="ll-bar"><p class="f-count" aria-live="polite"><span>${many(flown.length, "launch")}, ${rate(flown)} successful</span><button type="button" class="f-clear" hidden>Clear filters</button></p><div class="ll-view" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="patches" aria-pressed="false">Patches</button>${chart ? `<button type="button" data-view="calendar" aria-pressed="false">Calendar</button>` : ""}</div></div>${chart}` +
       [...groups]
         .map(([k, ls]) => `<section>${k ? `<h3>${k} <small>${tell(ls.length, ls.filter((l) => !l.ok).length)}</small></h3>` : ""}<ul class="ll-rows">${ls.map(row).join("")}</ul></section>`)
         .join("") +
@@ -195,7 +196,7 @@ export function createLaunchLists(site: Site) {
       data.cssclasses = [...list(data.cssclasses), "launch-lists"]
       const src = p.src as Src
       const body: Record<Src, () => string[]> = {
-        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, soon, summary(), calendar(), "## Find a launch", launchTable("year")],
+        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar())],
         "Launch/Launches By Year.md": () => [yearBars(), race(), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
         "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
@@ -205,7 +206,7 @@ export function createLaunchLists(site: Site) {
   }
 }
 
-/** Runs in the reader's browser: filters, search and the two views. Without it, every launch is shown. */
+/** Runs in the reader's browser: filters, search and the views. Without it, every launch is shown. */
 export const launchListScript = `document.addEventListener("nav", () => {
   const box = document.querySelector(".launch-list")
   if (!box) return
@@ -238,6 +239,9 @@ export const launchListScript = `document.addEventListener("nav", () => {
     const hits = rows.filter((r) => fits(r))
     const open = new Set(hits)
     for (const r of rows) r.hidden = !open.has(r)
+    // the calendar keeps every launch in its month, and fades the ones that don't match
+    const links = new Set(hits.map((r) => r.querySelector(".pic").href))
+    for (const a of box.querySelectorAll(".ll-cal a")) a.inert = !links.has(a.href)
     for (const s of box.querySelectorAll("section")) {
       const seen = [...s.querySelectorAll("li")].filter((r) => open.has(r))
       const n = seen.length
@@ -267,9 +271,20 @@ export const launchListScript = `document.addEventListener("nav", () => {
   for (const p of picks) p.addEventListener("input", () => set(p.dataset.by === "year" ? { quarter: "", year: p.value } : { [p.dataset.by]: p.value }))
   clear.addEventListener("click", () => set({ ...none, ...preset }))
   const views = [...box.querySelectorAll("[data-view]")]
+  const chart = box.querySelector(".ll-when")
+  const look = (view) => {
+    box.classList.toggle("as-patches", view === "patches")
+    box.classList.toggle("as-calendar", view === "calendar")
+    if (chart) chart.hidden = view !== "calendar"
+    for (const x of views) x.setAttribute("aria-pressed", String(x.dataset.view === view))
+  }
   for (const v of views) v.addEventListener("click", () => {
-    box.classList.toggle("as-patches", v.dataset.view === "patches")
-    for (const x of views) x.setAttribute("aria-pressed", String(x === v))
+    look(v.dataset.view)
+    // the address remembers the calendar too, so it can be shared and the Back button returns to it
+    const to = new URL(location.href)
+    v.dataset.view === "calendar" ? to.searchParams.set("view", "calendar") : to.searchParams.delete("view")
+    if (to.href !== location.href) history.replaceState(history.state, "", to)
   })
+  if (chart && asked.get("view") === "calendar") look("calendar")
   draw()
 })`
