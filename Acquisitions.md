@@ -1,38 +1,40 @@
 [[Home|🏠]] <span style="color: LightSlateGray">></span> Acquisitions
-## Pending Acquisitions
+## Pending
 
-| Company     | Date          | Cost                                         |
-| ----------- | ------------- | -------------------------------------------- |
-| [[Mynaric]] | March 11 2025 | $75 million + $75 million performance based  |
-| Geost       | May 27 2025   | $275 million + $50 million performance based |
+| Company     | Agreed       | Price                                         | Source |
+| ----------- | ------------ | --------------------------------------------- | ------ |
+| [[Iridium]] | June 28 2026 | About $8.0 billion with debt, $54 for each share | [[06-29-26 8-K - Agreement to Acquire Iridium\|SEC filing]] |
 
+The FCC approved the purchase on December 15, 2026, the last approval it needed. It was expected to close on or about December 17: [[12-15-26 8-K - FCC Approves Iridium Purchase|SEC filing]].
 
-🔗 [[Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company]]
-🔗 [[Rocket Lab Enters Payload Market with Agreement to Acquire Geost, Positioning Itself as Disruptive Prime to U.S. National Security]]
+## Completed
 
-## Complete Acquisitions
-Rocket Lab has completed  6 strategic acquisitions, 4 companies and 2 asset purchases:
+| Company                                 | Closed           | Price                                         | Source |
+| --------------------------------------- | ---------------- | --------------------------------------------- | ------ |
+| Motiv Space Systems                     | May 26 2026      | $44.5 million                                 | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm) |
+| [[Mynaric]]                             | April 14 2026    | $155.3 million, almost all in shares          | [[04-14-26 8-K - Mynaric Acquisition Completed\|SEC filing]] |
+| Precision Components Limited            | February 26 2026 | Unknown                                       | [News release](https://investors.rocketlabcorp.com/node/12076/pdf) |
+| Optical Support Inc.                    | February 2026    | Unknown                                       | [[2025 Q4\|2025 Q4 report]] |
+| [[Geost]]                               | August 12 2025   | $275 million in cash and shares, and up to $50 million more | [[08-12-25 8-K - Geost Acquisition Completed\|SEC filing]] |
+| [[SolAero Technologies]]                | January 18 2022  | $80 million                                   | [[1-19-22 8-K - SolAero Acquisition\|SEC filing]] |
+| [[Planetary Systems Corporation (PSC)]] | December 1 2021  | $42 million and 1,720,841 shares, and up to 956,023 more shares | [[Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation\|News release]] |
+| [[Advanced Solutions Inc]]              | October 12 2021  | $40 million, and up to $5.5 million more      | [[10-12-21 8-K - Acquisition Agreement with ASI Aerospace LLC\|SEC filing]] |
+| [[Sinclair Interplanetary]]             | April 30 2020    | Undisclosed                                   | [[Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary\|News release]] |
 
-| **Company**                             | Date            | Cost        |
-| --------------------------------------- | --------------- | ----------- |
-| [[Sinclair Interplanetary]]             | March 2020      | Undisclosed |
-| [[Advanced Solutions Inc]]              | October 12 2021 | $40,000,000 |
-| [[SolAero Technologies]]                | December 2021   | $80,000,000 |
-| [[Planetary Systems Corporation (PSC)]] | December 2021   | $42,000,000 |
+Planetary Systems and Sinclair are listed with the day Rocket Lab announced that the purchase had closed.
 
 ## Asset Purchases
 ### Virgin Orbit
 
-Rocket Lab purchased many of [[Virgin Orbit]]'s assets after their bankruptcy:
+Rocket Lab bought many of [[Virgin Orbit]]'s assets after its bankruptcy:
 
-- [[Rocket Lab Bolsters Neutron Rocket Program with Purchase of Virgin Orbit Long Beach California Assets|📰 New Release]]
-- [🔗 Spacenews.com Article](https://spacenews.com/rocket-lab-opens-engine-facility-in-former-virgin-orbit-headquarters/)
-- [[5-25-23 8-K - Asset Purchase Agreement (APA) with Virgin Orbit Holdings|💼 SEC Filing]]
+- [[Rocket Lab Bolsters Neutron Rocket Program with Purchase of Virgin Orbit Long Beach California Assets|News release]]
+- [SpaceNews article](https://spacenews.com/rocket-lab-opens-engine-facility-in-former-virgin-orbit-headquarters/)
+- [[5-25-23 8-K - Asset Purchase Agreement (APA) with Virgin Orbit Holdings|SEC filing]]
 
-### SailGp
+### SailGP
 
-**October 03, 2023** Rocket Lab acquired acquired SailGP Technologies’ world-class manufacturing complex in Warkworth, New Zealand
-**Source**: [[From sea to skies, Rocket Lab acquires SailGP Technologies facilities and team in Warkworth, New Zealand]]
+On October 3, 2023, Rocket Lab acquired SailGP Technologies’ manufacturing complex in Warkworth, New Zealand: [[From sea to skies, Rocket Lab acquires SailGP Technologies facilities and team in Warkworth, New Zealand|News release]]
 
 ## Vertical Integration Strategy
 
