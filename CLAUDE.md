@@ -56,7 +56,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Search shows what kind of page each result is, its date, and the sentence that was found, and opens the page there. It downloads nothing until someone opens it. Never load the text of the whole archive on every page.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
 - A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
-- Old addresses keep working. Cloudflare allows 2,000 forwarding rules, and the build prints how many are used. Ask the owner before removing a page or changing an address.
+- Old addresses keep working. Cloudflare allows 2,000 forwarding rules, and the build prints how many are used. Rules with a `*` go last, or Cloudflare refuses to publish the site. After a change to them, wait for "Workers Builds" to pass on the pull request. Ask the owner before removing a page or changing an address.
 
 ## Quarterly report properties
 
