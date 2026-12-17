@@ -1,6 +1,6 @@
 import { Element, ElementContent, Root } from "hast"
 import { toHtml } from "hast-util-to-html"
-import { MENU, TITLES, addressOf, placeOf, trail } from "../../../scripts/sections"
+import { MENU, NOT_TABS, TITLES, addressOf, placeOf, trail } from "../../../scripts/sections"
 import { PageFrame, PageFrameProps } from "./types"
 
 /**
@@ -136,6 +136,10 @@ export const WikiFrame: PageFrame = {
     const form = own.includes("filing") ? FORMS[own.find((c) => c.startsWith("is-"))?.slice(3) ?? ""] : undefined
     const dated = !by && series && !own.includes("undated") ? longDay(fileData.frontmatter?.date) : ""
     const here = lists.some(([to]) => to === at) ? at : place.up
+    const tabs = here && NOT_TABS.has(here) ? [] : lists.filter(([to]) => !NOT_TABS.has(to))
+    // on the launch lists the tabs are under the title, where they are easier to see
+    const under = section === "launches" && tabs.some(([to]) => to === at)
+    const Tabs = () => <>{tabs.map(([to, label]) => <a href={url(to)} aria-current={to === here ? "page" : undefined} data-no-popover="true">{label}</a>)}</>
     const name = (a: Element) => toString(a).replace(/^←\s*|\s*→$/g, "")
 
     const Near = ({ end }: { end?: boolean }) =>
@@ -151,9 +155,9 @@ export const WikiFrame: PageFrame = {
     return (
       <>
         <Bar section={section} tools={<div class="tools"><button type="button" class="find" data-search aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15.5 15.5 5 5M10.5 17a6.500 6.500 0 1 1 0-13 6.500 6.500 0 0 1 0 13z" fill="none" stroke="currentColor" stroke-width="2.2" /></svg><span>Search</span><kbd>/</kbd></button>{left.map((C) => <C {...componentData} />)}</div>} />
-        {lists.length > 0 && (
+        {tabs.length > 0 && !under && (
           <nav class="tabs" aria-label={`In ${MENU[section as keyof typeof MENU].name}`}>
-            <div class="w">{lists.map(([to, label]) => <a href={url(to)} aria-current={to === here ? "page" : undefined} data-no-popover="true">{label}</a>)}</div>
+            <div class="w"><Tabs /></div>
           </nav>
         )}
         {at !== "" && (
@@ -175,6 +179,7 @@ export const WikiFrame: PageFrame = {
           </div>
         )}
         <main class="w">
+          {under && <nav class="ll-tabs" aria-label="Launch lists"><Tabs /></nav>}
           <Near />
           <div class={showToc ? "with-toc" : ""}>
             <div class="center">

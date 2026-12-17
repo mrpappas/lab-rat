@@ -299,7 +299,7 @@ article .l-row a, article .l-row a:hover { text-decoration: none; }
 
 /* ---------- launch lists (built by scripts/launch-lists.ts) ---------- */
 .ll-tabs { display: flex; flex-wrap: wrap; gap: 4px 1.6rem; margin: -0.75rem 0 1.6rem; border-bottom: 1px solid var(--lightgray);
-  a, a.internal { display: inline-flex; align-items: center; min-height: 46px; margin-bottom: -1px; border-bottom: 3px solid transparent; color: var(--darkgray); font-weight: 620; text-decoration: none; }
+  a, a.internal { display: inline-flex; align-items: center; min-height: 50px; margin-bottom: -1px; border-bottom: 4px solid transparent; color: var(--darkgray); font-size: 1.12rem; font-weight: 650; text-decoration: none; }
   a:hover { border-color: var(--lightgray); }
   a[aria-current] { color: var(--dark); border-color: var(--fill); }
 }
@@ -395,6 +395,7 @@ article .as-patches ul.ll-rows { display: grid; grid-template-columns: repeat(au
   .lost .end { display: block; text-align: center; font-size: 0.9rem; }
 }
 @media (max-width: 700px) {
+  .ll-tabs { justify-content: space-between; gap: 0 0.6rem; a { font-size: 0.96rem; font-stretch: 90%; } }
   .ll-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ll-tiles .tile-num.lead { grid-column: auto; }
   .ll-cal { grid-template-columns: 2.5rem repeat(12, minmax(0, 1fr)); .m { padding: 0; text-align: center; font-size: 0; i { display: inline; font-style: normal; font-size: 0.85rem; } }
