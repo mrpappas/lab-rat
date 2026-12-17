@@ -69,7 +69,8 @@ body:not([data-slug="index"]) .center > .page-header {
   .breadcrumb-container a, .breadcrumb-container p, .content-meta { color: #16130f !important; }
   .content-meta { margin: 0.5rem 0 0; font-weight: 500; }
 }
-.center:has(article.undated) .content-meta, body:has(.undated) .center .content-meta { display: none; }
+/* `.center` in `body:has(.center ...)` is needed: a link preview holds a copy of another page, outside .center, and must not restyle this one */
+.center:has(article.undated) .content-meta, body:has(.center .undated) .center .content-meta { display: none; }
 
 /* navigation stays neutral; each folder carries its section's colour */
 .sidebar .explorer { font-size: 0.95rem; }
@@ -324,7 +325,7 @@ article table:is(.guidance, .numbers table) { th { font-weight: 650; } tbody th 
 /* ---------- launches (built by scripts/launches.ts) ---------- */
 :root { --l-tile: #f4f4f5; --l-lead: #ffe6de; --l-won: #e3f5e1; --l-won-text: #23702a; --l-lost: #f9dedb; --l-band: #ff9d83; }
 :root[saved-theme="dark"] { --l-tile: #2d2d31; --l-lead: #4a3029; --l-won: #2c3d2d; --l-won-text: #a4e2a0; --l-lost: #54292a; --l-band: #c2573b; }
-body:has(article.launch) .center > .page-header { margin-bottom: 0; padding-bottom: 0.5rem; padding-right: 13.5rem; border-radius: 6px 6px 0 0;
+body:has(.center article.launch) .center > .page-header { margin-bottom: 0; padding-bottom: 0.5rem; padding-right: 13.5rem; border-radius: 6px 6px 0 0;
   .content-meta { display: none; }
   .breadcrumb-element:last-child, .breadcrumb-element:nth-last-child(2) p { display: none; }
 }
@@ -362,7 +363,7 @@ article .l-row a, article .l-row a:hover { text-decoration: none; }
 }
 .l-item { border-bottom: 1px solid var(--lightgray); padding: 0.65rem 0; line-height: 1.4; p { margin: 0; } span { color: var(--gray); font-size: 0.92rem; } }
 @media (max-width: 700px) {
-  body:has(article.launch) .center > .page-header { padding-right: 1.6rem; min-height: 0; }
+  body:has(.center article.launch) .center > .page-header { padding-right: 1.6rem; min-height: 0; }
   .flown-by { padding-right: 1.6rem; min-height: 0; .emblem { position: static; width: 7.5rem; height: 7.5rem; margin-top: 1rem; place-items: center start; img { max-height: 7.5rem; } } }
   .l-tiles .tile-num, .l-tiles .w2, .l-tiles .w3, .l-tiles .lead { grid-column: 1 / -1; }
   article ol.l-steps { grid-template-columns: minmax(0, 1fr); }
@@ -375,9 +376,9 @@ article .l-row a, article .l-row a:hover { text-decoration: none; }
 
 /* header: the type of form in large letters, with who filed it and when underneath the title */
 $codes: ("f3": "3", "f4": "4", "f144": "144", "c425": "425", "f25": "25", "d13": "13D", "g13": "13G", "k8": "8-K", "k10": "10-K", "q10": "10-Q", "late": "12b-25", "ars": "ARS", "b3": "424B3", "b5": "424B5", "s1": "S-1", "s3": "S-3", "s4": "S-4", "s8": "S-8", "effect": "Effect", "a14": "14A", "sd": "SD", "a8": "8-A");
-@each $key, $code in $codes { body:has(article.is-#{$key}) { --code: "#{$code}"; } }
-body:is(:has(article.is-f3), :has(article.is-f4), :has(article.is-f144), :has(article.is-c425), :has(article.is-f25)) { --form: "Form"; --label: "Form "; }
-body:has(article.filing) .center > .page-header {
+@each $key, $code in $codes { body:has(.center article.is-#{$key}) { --code: "#{$code}"; } }
+body:is(:has(.center article.is-f3), :has(.center article.is-f4), :has(.center article.is-f144), :has(.center article.is-c425), :has(.center article.is-f25)) { --form: "Form"; --label: "Form "; }
+body:has(.center article.filing) .center > .page-header {
   display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 1.5rem; align-items: end; margin-bottom: 0; padding-bottom: 0.5rem; border-radius: 6px 6px 0 0;
   > .popover-hint { display: contents; }
   .breadcrumb-container, .article-title { grid-column: 1; }
@@ -386,7 +387,7 @@ body:has(article.filing) .center > .page-header {
   &::after { content: var(--code); grid-column: 2; grid-row: 2; align-self: start; margin-top: 0.7rem; text-align: right; font-size: 4.6rem; font-weight: 860; font-stretch: 125%; letter-spacing: -0.05em; line-height: 0.85; }
   &::before { content: var(--form, none); grid-column: 2; grid-row: 1; align-self: end; text-align: right; font-size: 1.1rem; font-weight: 700; font-stretch: 118%; line-height: 1; }
 }
-body:is(:has(article.is-b3), :has(article.is-b5), :has(article.is-late), :has(article.is-effect)) .center > .page-header::after { font-size: 3.2rem; }
+body:is(:has(.center article.is-b3), :has(.center article.is-b5), :has(.center article.is-late), :has(.center article.is-effect)) .center > .page-header::after { font-size: 3.2rem; }
 .filed-by { background: var(--fill); border-radius: 0 0 6px 6px; padding: 0 1.6rem 1.4rem; margin: 0 0 1rem;
   p { margin: 0; font-weight: 500; color: #16130f; }
   a.internal { color: #16130f !important; }
@@ -465,7 +466,7 @@ article .f-table { margin-top: 0; th:first-child { width: 22%; } }
   .f-clear { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 620; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
 }
 .f-more { width: 100%; min-height: 44px; margin-top: 1rem; border: 0; border-radius: 5px; background: var(--fill); color: #16130f; font: inherit; font-weight: 620; cursor: pointer; &:hover { background: #16130f; color: #fff; } }
-body:has(.filing-list) .backlinks { display: none; } /* every filing links here */
+body:has(.center .filing-list) .backlinks { display: none; } /* every filing links here */
 .filing-list [hidden] { display: none !important; }
 
 body article.popover-hint:is(.filing, :has(.filing-list)) { container: report filing / inline-size; }
@@ -480,7 +481,7 @@ body article.popover-hint:is(.filing, :has(.filing-list)) { container: report fi
   .f-pick { label { flex: 1 1 140px; min-width: 0; } select { max-width: none; } .f-count { width: 100%; margin: 0; justify-content: space-between; } }
 }
 @media all and ($mobile) {
-  body:has(article.filing) .center > .page-header { grid-template-columns: minmax(0, 1fr);
+  body:has(.center article.filing) .center > .page-header { grid-template-columns: minmax(0, 1fr);
     &::before { content: none; }
     &::after, &:is(*, :not(#x))::after { content: var(--label, "") var(--code); grid-column: 1; grid-row: 2; font-size: 3.2rem; line-height: 1; text-align: left; margin-top: 0.9rem; }
     .article-title { grid-row: 3; margin-top: 0.5rem; }
@@ -491,7 +492,7 @@ body article.popover-hint:is(.filing, :has(.filing-list)) { container: report fi
 /* ---------- people and partners (built by scripts/organization.ts) ---------- */
 :root { --o-lead: #eee6ff; --o-then: #c9b3f3; --o-now: #6a3cc0; }
 :root[saved-theme="dark"] { --o-lead: #383048; --o-then: #5f4d85; --o-now: #c8aaff; }
-body:has(article.org) .center > .page-header { margin-bottom: 0; padding-bottom: 0.4rem; border-radius: 6px 6px 0 0; .content-meta { display: none; } }
+body:has(.center article.org) .center > .page-header { margin-bottom: 0; padding-bottom: 0.4rem; border-radius: 6px 6px 0 0; .content-meta { display: none; } }
 .org .filed-by { margin-bottom: 1.6rem; }
 .o-top { display: flex; align-items: flex-start; gap: 1.6rem; margin-bottom: 1.8rem; > div { flex: 1 1 0; min-width: 0; } .doc-links { margin-top: 1.1rem; } }
 .o-face, article img.o-face { flex: none; width: 210px; height: 210px; margin: 0; border-radius: 8px; object-fit: cover; }
@@ -543,9 +544,9 @@ article ul.o-patches { list-style: none; max-width: none; margin: 0; padding: 0;
 .org-list ul.o-names { list-style: none; max-width: none; margin: 0; padding: 0; columns: 3; column-gap: 1.75rem; li { margin: 0; padding: 0.3rem 0; break-inside: avoid; line-height: 1.35; } }
 /* the lists use the width of the empty right column */
 @media all and ($desktop) {
-  body:has(.org-list) { .sidebar.right { display: none; } #quartz-body > .center, #quartz-body > .page-header, #quartz-body > footer { grid-column: 2 / -1; box-sizing: border-box; min-width: 0; max-width: none; width: calc(100% - 2rem); } }
+  body:has(.center .org-list) { .sidebar.right { display: none; } #quartz-body > .center, #quartz-body > .page-header, #quartz-body > footer { grid-column: 2 / -1; box-sizing: border-box; min-width: 0; max-width: none; width: calc(100% - 2rem); } }
 }
-body:has(.org-list) .backlinks { display: none; }
+body:has(.center .org-list) .backlinks { display: none; }
 
 body article.popover-hint:is(.org, :has(.org-list)) { container: report / inline-size; }
 @container report (width <= 640px) {
