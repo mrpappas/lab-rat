@@ -644,3 +644,18 @@ article p.newhere { display: flex; flex-wrap: wrap; align-items: center; justify
 }
 article iframe { max-width: 100%; }
 article div:has(> p.lede) + div > ul.a-rows { margin-top: 1rem; }
+
+/* ---------- satellites on partner and launch pages ---------- */
+.sat { margin: 0.9rem 0 2.2rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.3rem 1.8rem;
+  &.pictured { grid-template-columns: minmax(0, 1fr) minmax(0, 20rem); }
+  > * { min-width: 0; }
+  .sat-text { > :first-child { margin-top: 0; } > :last-child { margin-bottom: 0; } .doc-links { margin-top: 1.1rem; } }
+  .sat-pic, .sat-more { p { margin: 0; } img { display: block; width: 100%; height: auto; max-height: 22rem; margin: 0; border-radius: 8px; object-fit: contain; object-position: top; } }
+  .sat-specs, .sat-more { grid-column: 1 / -1; }
+  .sat-specs { .table-container { margin: 0; overflow: visible; } table { display: block; width: 100%; margin: 0; border: 0; } thead { display: none; }
+    tbody { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 15rem), 1fr)); gap: 0 1.6rem; }
+    tr { display: block; padding: 0.6rem 0; border: 0; border-top: 1px solid var(--lightgray); background: none; }
+    td { display: block; padding: 0; border: 0; text-align: left; overflow-wrap: anywhere; strong { font-weight: inherit; } }
+    td:first-child { color: var(--gray); font-size: 0.86rem; } td:last-child { color: var(--dark); font-weight: 560; line-height: 1.4; } }
+  @media (max-width: 800px) { &.pictured { grid-template-columns: minmax(0, 1fr); } .sat-pic { order: -1; } .sat-specs tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.1rem; } }
+}

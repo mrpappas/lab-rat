@@ -119,9 +119,19 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Dates: write the 1st of the month if only the month is known, and January 1 if only the year is. The site then hides the day.
 - `shares_chart_from` starts the shares chart at a later date, for people whose first filings left out some of their shares. `shares_note` adds a sentence under the chart.
 - Partners: `name` (the full name), `website` and `partner_type`, a list of `Government`, `Supplier`, `Spacecraft customer` (satellites, parts or software) or `Bought by Rocket Lab`. "Launch customer" comes from the launch pages.
+- Satellites and other hardware on a partner page: a `### Name` heading under `## Space Systems`, then the text, links on lines of their own, one picture, and a table with two columns (`Specification` and `Value`). The order doesn't matter: the website puts the picture beside the text, turns the links into buttons and lays the numbers out in a grid. A launch page shows the same block with `![[Synspective#StriX]]`, so renaming a heading breaks that. A heading with nothing under it is left out.
 - In a person's text, use `## Career` for a timeline, one line per job: `- **2011 to 2018**: MaxLinear, Chief Financial Officer`.
 - Only public, professional information about people. No home addresses, family details or other private facts.
 - The first picture on the page is the photo or logo.
+
+## Interview pages
+
+- Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published.
+- An interview is a conversation with someone from Rocket Lab: TV, radio, podcasts, YouTube shows, investor conferences and stage talks. Earnings calls belong on the quarterly report pages. Skip reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
+- Transcript: a `### Topic (12:34)` heading for each subject, and `**Name (Role) (12:34):**` before each turn. The time is the one in the video.
+- Transcripts start from the raw text the owner attaches. Fix punctuation, misheard names and terms (such as Neutron, Archimedes, HASTE, Mynaric) and who is speaking. Filler words can go. Never summarize, shorten, reorder or add anything. Write `[unclear]` where the words can't be made out.
+- Work through a long transcript in parts, then compare the finished text with the raw text by script, and look at every place where words are missing or new.
+- Never commit the raw text.
 
 ## Plan (one section per chat)
 
@@ -137,7 +147,10 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - done (2026-12-17): search that shows the kind of page and the date, and opens a transcript at the right passage (`.site/scripts/search.ts`)
    - done (2026-12-17): folder pages, tag pages and yearly SEC lists forward to the main page on the same topic, and Subsidiaries is part of Acquisitions (`forwardOf`, `TAGS` and `REPLACED` in `.site/scripts/sections.ts`)
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
-8. Interviews since January 2, 2026.
+8. Interviews since January 2, 2026, in three parts:
+   - a list of every interview, for the owner to check before any page is made
+   - a page for each one, without a transcript, about 5 to 10 in a pull request
+   - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)

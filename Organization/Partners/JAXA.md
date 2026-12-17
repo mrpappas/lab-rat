@@ -42,7 +42,7 @@ This mission is a critical part of JAXA's [Innovative Satellite Technology Demon
 | Power Generation (EOL) | > 180W                                                        |
 | Transmission Power     | >105Wh, EOL: >62Wh                                            |
 | Battery                | Lithium Ion                                                   |
-| Stabiliation           | 3-Axis Stabilized                                             |
+| Stabilization          | 3-Axis Stabilized                                             |
 | Bus Manufacturer       | Mitsubishi Heavy Industries                                   |
 | Mission Period         | 2 months of initial operation, 13 months of regular operation |
 

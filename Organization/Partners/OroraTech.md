@@ -35,7 +35,7 @@ sort launch_date desc
 | GSD             | 200 m             |
 | Swath           | 410 km            |
 | Detector NEdT   | <50mK             |
-| Acuisition Mode | Continuous        |
+| Acquisition Mode | Continuous        |
 
 ![[Pasted image 20250122180814.png]]
 

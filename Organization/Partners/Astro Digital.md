@@ -38,7 +38,7 @@ Datasheet: https://www.spacemanic.com/files/datasheet/6U.pdf
 | Specification                     | Value                                                                                                   |
 | --------------------------------- | ------------------------------------------------------------------------------------------------------- |
 | Mass                              | Up to 12 kg                                                                                             |
-| Dimensions                        | 10cm x 20cm x 30xm                                                                                      |
+| Dimensions                        | 10cm x 20cm x 30cm                                                                                      |
 | Payload Mass                      | Up to 4 kg                                                                                              |
 | Payload Volume                    | Up to 4U                                                                                                |
 | Spacecraft Sun-pointing Power Gen | 40 W*                                                                                                   |
@@ -119,7 +119,7 @@ On orbit heritage since 2021, Corvus-XL is the largest flight-heritage platform 
 
 ### Raven
 
-The Raven bus has been developed in response to customer demand to provide more capability in terms of paylaod mass and power generation. The platform has an optional radiation-tolerant architecture designed to operate in GEO and Deep Space environments. The first Raven buses are under contract for GEO launches starting Q4 2025.
+The Raven bus has been developed in response to customer demand to provide more capability in terms of payload mass and power generation. The platform has an optional radiation-tolerant architecture designed to operate in GEO and Deep Space environments. The first Raven buses are under contract for GEO launches starting Q4 2025.
 
 ![[Pasted image 20250621182238.png]]
 

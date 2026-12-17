@@ -21,7 +21,7 @@ CesiumAstro was selected as a subcontractor for Rocket Lab's [[SDA Tranche 2 - T
 🔗 [[Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development]]
 
 ### NASA Starling
-Part of of [NASA's Starling](https://www.nasa.gov/smallspacecraft/what-is-starling/) mission, CesiumAstro was selected to provide crosslink radios and antennas for the MANET (Mobile Ad-hoc Network) experiment. The CommPacks were installed on each of the four cubesats launched on [[039 - Baby Come Back]] 
+As part of [NASA's Starling](https://www.nasa.gov/smallspacecraft/what-is-starling/) mission, CesiumAstro was selected to provide crosslink radios and antennas for the MANET (Mobile Ad-hoc Network) experiment. The CommPacks were installed on each of the four cubesats launched on [[039 - Baby Come Back]] 
 
 
 ## Launches
@@ -39,7 +39,7 @@ sort launch_date desc
 
 https://www.cesiumastro.com/systems/vireo
 
-A complete solution for uplink and downlink opperations from LEO, the Vireo payload supports to 8-beam opperation with independently steerable, shapable beams. Jam resistant and reconfigurable on-orbit to meet evolving threats.
+A complete solution for uplink and downlink operations from LEO, the Vireo payload supports to 8-beam operation with independently steerable, shapable beams. Jam resistant and reconfigurable on-orbit to meet evolving threats.
 
 | Specification   | Value                                                    |
 | --------------- | -------------------------------------------------------- |
