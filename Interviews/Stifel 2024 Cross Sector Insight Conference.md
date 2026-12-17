@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: Stifel 2024 Cross Sector Insight Conference
 link: https://www.youtube.com/watch?v=CyWKcnxHoN4
 date: 2024-06-04
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> June 4 2024
 

@@ -20,6 +20,7 @@ import { createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf } from "./sections"
 import { createOrganization, imageOf } from "./organization"
+import { interviewBody, lengthOf } from "./interviews"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -260,7 +261,7 @@ function interviewPage(p: Page, body: string) {
     .replace(/^.*🏠.*\n/, "")
     .replace(/^\*\*(Insiders?|Source|Date)\s*(:\*\*|\*\*\s*:).*\n?/gm, "")
     .trimStart()
-  return `<div class="filed-by">\n\n${[by, longDate(p.data.date)].filter(Boolean).join(", ")}\n\n</div>\n\n${neighbours(p, interviews, fileName)}${body}`
+  return `<div class="filed-by">\n\n${[by, longDate(p.data.date), lengthOf(p)].filter(Boolean).join(", ")}\n\n</div>\n\n${neighbours(p, interviews, fileName)}${interviewBody(p, body)}`
 }
 
 // ---------- home page ----------

@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: TechCrunch
 link: https://www.youtube.com/watch?v=OZ-tEuGRffo
 date: 2019-09-26
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> September 26 2019
 

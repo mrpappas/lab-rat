@@ -9,6 +9,7 @@ insider:
 source: Rocket Lab 2022 Investor Day
 link: https://www.youtube.com/watch?v=Q6FW3WQu0w0
 date: 2022-09-22
+kind: Rocket Lab
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> September 9 2022
 

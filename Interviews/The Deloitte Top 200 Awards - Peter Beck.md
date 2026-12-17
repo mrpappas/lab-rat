@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Deloitte Top 200 Awards
 link: https://www.youtube.com/watch?v=TPkKuXvpvXs
 date: 2022-03-06
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> March 6 2022
 

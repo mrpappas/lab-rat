@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: Goldman Sachs Industrials & Materials Conference 2025
 link: https://www.youtube.com/watch?v=Ttmji4wSxis
 date: 2025-12-04
+kind: Talk
 ---
 🏠 > [[Interviews]] > December 4 2025
 

@@ -4,6 +4,7 @@ source: Bloomberg Technology Summit 2023
 event: Bloomberg Technology Summit 2023
 link: https://www.youtube.com/watch?v=P310I19L3Ko
 date: 2023-06-22
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> June 22 2023
 

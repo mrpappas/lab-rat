@@ -4,6 +4,7 @@ source: 25th Annual International Mars Society Convention
 event: 25th Annual International Mars Society Convention
 link: https://www.youtube.com/watch?v=cNQOl7Zqolg
 date: 2022-11-03
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> November 3 2022
 

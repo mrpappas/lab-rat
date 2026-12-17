@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: 27th Annual Needham Growth Conference
 link: https://www.youtube.com/watch?v=VSBTfYEV8PM
 date: 2025-01-14
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> January 14 2025
 

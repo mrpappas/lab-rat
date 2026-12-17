@@ -441,8 +441,8 @@ function buttons(section: string) {
           .trim() || "Financial statement"
     found.push([name, m[2] ?? m[3]])
   }
-  // a filing saved in the vault: "[[page|💰 Financial Statement 10-Q]]"
-  const saved = [...section.matchAll(/\[\[([^\]|]+)\|[^\]]*?(10-[QK]|8-K)\]\]/g)].map(
+  // a filing or interview in the vault: "[[page|💰 Financial Statement 10-Q]]", "[[page|🎙️ Shareholder questions]]"
+  const saved = [...section.matchAll(/\[\[([^\]|]+)\|[^\]]*?(10-[QK]|8-K|Shareholder questions)\]\]/g)].map(
     (m) => `[[${m[1]}|${m[2]}]]`,
   )
   const first = (n: string) => (n === "Press release" ? 0 : n === "Presentation" ? 1 : 2)

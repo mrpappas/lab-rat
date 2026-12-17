@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: B of A 31st Annual Transportation, Airlines and Industrials Conference
 link: https://www.youtube.com/watch?v=9gsEoqMAR6c&t=2s
 date: 2024-05-15
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> May 15 2024
 

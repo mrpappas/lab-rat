@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Auckland Startup & Tech Meetup 2014
 link: https://www.youtube.com/watch?v=EKMpO_ngX_k
 date: 2015-01-13
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> January 13 2015
 

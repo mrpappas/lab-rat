@@ -4,6 +4,7 @@ source: TechCrunch
 event: TechCrunch Disrupt 2024
 link: https://www.youtube.com/watch?v=iiaJA4Zlojw
 date: 2024-10-28
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> October 28 2024
 

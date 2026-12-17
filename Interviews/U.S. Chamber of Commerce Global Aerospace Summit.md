@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: U.S. Chamber of Commerce Global Aerospace Summit
 link: https://www.youtube.com/watch?v=kB50pxINgL4
 date: 2022-09-14
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> September 14 2022
 

@@ -4,6 +4,7 @@ source: Rocket Lab
 event: 2025 SmallSat Symposium
 link: https://www.youtube.com/watch?v=V54mWqnM8zQ
 date: 2025-02-10
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> February 10 2025
 

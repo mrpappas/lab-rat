@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: TD Cowan 46th Annual Aerospace & Defense Conference
 link: https://www.youtube.com/watch?v=0-VRTqB5rbA
 date: 2025-02-12
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> February 12 2025
 

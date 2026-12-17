@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Techweek NZ
 link: https://www.youtube.com/watch?v=T51pmvmZftk
 date: 2018-08-15
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> August 15 2018
 

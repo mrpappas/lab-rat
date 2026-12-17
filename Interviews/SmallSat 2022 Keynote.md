@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Small Satellite Conference
 link: https://www.youtube.com/watch?v=0d2VZezle4s
 date: 2022-08-08
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> August 8 2022
 

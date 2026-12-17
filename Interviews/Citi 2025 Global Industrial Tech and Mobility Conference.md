@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: Citi 2025 Global Industrial Tech and Mobility Conference
 link: https://www.youtube.com/watch?v=jQrNLIRULkw
 date: 2025-02-17
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> February 17 2025
 

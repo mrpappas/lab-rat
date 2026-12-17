@@ -3,6 +3,7 @@ insider: "[[Stephen Ananias]]"
 source: Global Industrials Conference 2025
 link: https://bofa.veracast.com/webcasts/bofa/globalindustrialsuk2025/id080j24.cfm
 date: 2025-03-18
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> March 18 2025
 
