@@ -88,7 +88,7 @@ export function createLists(site: Site) {
   }
   const rowsOf = (xs: [string, string, string][]) => `<ul class="a-rows">${xs.map(([when, what, note]) => `<li><span class="when">${when}</span><div>${what}</div><span class="note">${note}</span></li>`).join("")}</ul>`
 
-  const interviews = () =>
+  const interviews = (note: Page) =>
     lede("Talks by the people of Rocket Lab: interviews, conferences and the company's own updates, most of them with a full transcript.") +
     `\n\n<p class="aside">To find something that was said, use the search at the top of the page. Earnings calls are with the ${go("earnings-calls", "quarterly reports")}.</p>\n\n` +
     filtered(
@@ -107,7 +107,9 @@ export function createLists(site: Site) {
       }),
       ["recording", "recordings"],
       { kinds: KINDS, people: true, faces: true },
-    )
+    ) +
+    // what the note says under its table, such as "Recordings we're looking for"
+    "\n\n" + (note.body.match(/^## [\s\S]*/m)?.[0] ?? "")
 
   const kindOf = (p: Page) => {
     const tags = list(p.data.tags).map((t) => t.toLowerCase().replace(/^#/, ""))
