@@ -241,7 +241,6 @@ export function createLaunches(pages: Page[], site: Site) {
         contract ? part("Contract", contract) : "",
         part("News", releases.join("") + (others ? `\n\n${others}` : "")),
         part("Posts on X", posts.join("\n\n")),
-        `<div class="flight-nav">\n\n${[link(all[i - 1], `← Previous: ${all[i - 1]?.name}`), link(next, `Next: ${next?.name} →`) || "[[Launches|All launches]]"].filter(Boolean).join("\n\n")}\n\n</div>`,
       ]
         .filter(Boolean)
         .join("\n\n") + "\n"

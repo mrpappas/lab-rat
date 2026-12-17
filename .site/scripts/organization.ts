@@ -197,12 +197,6 @@ export function createOrganization(pages: Page[], site: Site) {
       }))
       .filter((i) => !seen.has(i.text) && seen.add(i.text))
   }
-  const step = (all: Page[], p: Page, every: string, file: string) => {
-    const i = all.indexOf(p)
-    const to = (x: Page | undefined, f: (s: string) => string) =>
-      x ? a(site.url(x.dest), f(esc(nameOf(x)))) : ""
-    return `<div class="flight-nav"><p>${to(all[i - 1], (s) => `← ${s}`)}</p><p>${a(site.url(byName.get(file)!.dest), every)}</p><p>${to(all[i + 1], (s) => `${s} →`)}</p></div>`
-  }
   /** "- **2011 to 2018**: MaxLinear, finance chief" becomes a small timeline. */
   const timeline = (text: string) => {
     const rows = [...text.matchAll(/^\s*-\s+\*\*([^*]+?):?\*\*:?\s*(.+)$/gm)]
@@ -359,7 +353,6 @@ export function createOrganization(pages: Page[], site: Site) {
         items("SEC filings", filed, "all % filings"),
         ...sections.map((s) => section(p, s)),
         items("News", newsOf(name, "insider"), "all % releases"),
-        step(people, p, "All people", "People"),
       ]
         .filter(Boolean)
         .join("\n\n") + "\n"
@@ -447,7 +440,6 @@ export function createOrganization(pages: Page[], site: Site) {
         !line && !start && !sections.length && !all.length && !news.length
           ? `<p class="small">There is nothing here yet beyond the name. If you know more, it can be added in the vault.</p>`
           : "",
-        step(partners, p, "All partners", "Partners"),
       ]
         .filter(Boolean)
         .join("\n\n") + "\n"

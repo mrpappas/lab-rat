@@ -654,7 +654,6 @@ export function createFilings(pages: Page[], site: Site) {
         notes ? `## Notes\n\n<div class="f-notes">\n\n${notes}\n\n</div>\n` : "",
         document(f),
         related(f),
-        `<div class="flight-nav"><p>${step(row[i - 1], (s) => `← Previous ${same}: ${s}`)}</p><p>${step(row[i + 1], (s) => `Next ${same}: ${s} →`) || a(listUrl("SEC Filings (All)"), "All SEC filings")}</p></div>`,
       ]
         .filter(Boolean)
         .join("\n\n") + "\n"

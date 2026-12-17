@@ -42,6 +42,11 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
     li span { display: block; margin-top: 0.15rem; font-size: 0.92rem; font-weight: 450; color: #b9b9c1; }
   }
 }
+/* a small computer window: the search becomes a button, so the menu fits */
+@media (980px < width <= 1180px) {
+  .bar { > .w { gap: 0.8rem; } .find { min-width: 44px; width: 44px; padding: 0; justify-content: center; span, kbd { display: none; } } }
+  #menu > div > a, #menu button { padding: 0 0.6rem; }
+}
 @media #{$narrow} {
   .wide-only, #menu li span { display: none !important; }
   .bar { > .w { gap: 0.4rem; } .tools, .tools > div { gap: 0.1rem !important; } .menu-open { display: flex; }
@@ -160,3 +165,5 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
 }
 .found { background: color-mix(in srgb, var(--fill) 32%, transparent); box-shadow: 0 0 0 0.5rem color-mix(in srgb, var(--fill) 32%, transparent); border-radius: 2px; }
 @media #{$phone} { .finder { min-height: 100dvh; padding: 0 1rem 2rem; border-radius: 0; .hit { grid-template-columns: 5px minmax(0, 1fr); em { grid-column: 2; } } } }
+/* the launches chart on the home page: 26 instead of 2026 when there is little room */
+@media (800px < width <= 980px) { .years .y span { display: none; } }
