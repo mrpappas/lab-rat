@@ -741,6 +741,11 @@ export function createFilings(pages: Page[], site: Site) {
         return row(f, d.chip, `<td class="nw wide-only">${shortDay(f.date)}</td><td>${a(url(f), esc(tidyWho(f.who)))}<span class="narrow"><b${tone}>${d.text}${fixed}</b><br>${shortDay(f.date)}, ${form}</span></td><td class="wide-only"><b${tone}>${d.text}${fixed}</b>, ${form}</td><td class="r">${f.shares === null ? dash : count(f.shares)}</td><td class="r">${f.value === null ? dash : money(f.value)}</td>`)
       })
       .join("")
+    // the forms use the sale code for these, so the page says why they are not in the totals
+    const swaps = fs.filter((f) => f.deal && /exchange fund/i.test(f.notes)).toReversed()
+    const swapNote = swaps.length
+      ? ` Some insiders swapped shares for a stake in an exchange fund, which pools shares from many owners. The SEC forms use the sale code for these swaps, so other trackers may count them as sales. The totals here leave them out: ${swaps.map((f) => a(url(f), `${esc(tidyWho(f.who))}, ${shortDay(f.when[0] ?? f.date)}`)).join(" and ")}.`
+      : ""
     return (
       `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n<p class="what">${fresh} ${a(listUrl("SEC Filings (All)"), "All SEC filings")}</p>\n\n` +
       wrap(
@@ -749,7 +754,7 @@ export function createFilings(pages: Page[], site: Site) {
           controls(fs, "Everyone", true) +
           `<table class="f-list"><thead><tr><th scope="col" class="wide-only">Filed</th><th scope="col">Who</th><th scope="col" class="wide-only">What happened</th><th scope="col" class="r">Shares</th><th scope="col" class="r">Value</th></tr></thead><tbody>${body}</tbody></table>`,
       ) +
-      `<p class="small">Only “Sold” is an open-market sale. Its value is shares × average price. Shares that were awarded, given away or passed to a fund’s investors have no price. The shares in a stake report are everything that investor owned.</p>\n`
+      `<p class="small">Only “Sold” is an open-market sale. Its value is shares × average price. Shares that were awarded, given away or passed to a fund’s investors have no price. The shares in a stake report are everything that investor owned.${swapNote}</p>\n`
     )
   }
 
