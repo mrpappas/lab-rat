@@ -4,13 +4,13 @@ tags:
   - Form3
 Insider: "[[Nina Armagno]]"
 Filing_Type: "[[Filing Definitions#Form 3|Form 3]]"
-Filing_Date: 2023-11-01  
+Filing_Date: 2023-11-02
 ---
 ## Filing Overview
 
 **Insider Name**: [[Nina Armagno]]  
 **Type of Filing**: [[Filing Definitions#Form 3|Form 3]]  
-**Filing Date**: 11-01-2023  
+**Filing Date**: 2023-11-02  
 **Transaction Date**: 10-30-2023  
 **Transaction Type**: Initial Statement of Ownership (No Shares Owned)  
 **Number of Shares**: 0  

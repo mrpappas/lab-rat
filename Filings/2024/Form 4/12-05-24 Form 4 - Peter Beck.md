@@ -17,8 +17,8 @@ Filing_Date: 2024-12-05
 **Transaction Type**: <span style="color:lime">Award</span>  
 **Number of Shares**: 789,373  
 **Transaction Price**: $0  
-**Remaining Holdings**: 50,951,250 (indirect)  
-**Change in Holdings**: <span style="color:lime">+1.58%</span>  
+**Remaining Holdings**: 51,740,623 (789,373 direct, 50,951,250 through the Equatorial Trust)  
+**Change in Holdings**: <span style="color:lime">+1.55%</span>  
 
 ---
 

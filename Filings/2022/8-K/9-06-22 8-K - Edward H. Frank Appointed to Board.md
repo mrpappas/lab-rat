@@ -4,13 +4,13 @@ tags:
   - Form8K
 Insider: "[[Edward H. Frank]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-09-02
+Filing_Date: 2022-09-06
 ---
 ## Filing Overview
 
 **Insider Name**: [[Edward H. Frank]]  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
-**Filing Date**: 2022-09-02  
+**Filing Date**: 2022-09-06  
 
 ---
 ## Notes

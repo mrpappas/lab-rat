@@ -13,9 +13,9 @@ Filing_Date: 2021-09-07
 **Filing Date**: 2021-09-07  
 **Transaction Date**: 2021-08-25  
 **Transaction Type**: Initial Statement of Ownership  
-**Number of Shares**: 10,130,385 (Indirect Ownership)  
+**Number of Shares**: 10,132,385 (Indirect Ownership)  
 **Transaction Price**: N/A  
-**Remaining Holdings**: 10,130,385  
+**Remaining Holdings**: 10,132,385  
 **Change in Holdings**: N/A  
 
 ---

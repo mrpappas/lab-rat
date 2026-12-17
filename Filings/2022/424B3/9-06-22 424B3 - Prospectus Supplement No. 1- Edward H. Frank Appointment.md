@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-09-06
+---
 ## Filing Overview
 
 **Filing Date**: September 6, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**: 
 -  [[9-06-22 8-K - Edward H. Frank Appointed to Board]]  
 -  [[5-04-22 EFFECT - 333-259797]]
@@ -22,5 +29,3 @@ This supplement ensures investors have up-to-date information on Rocket Lab’s 
 ---
 
 ![[083251fe-5630-4148-b298-5eb3f6d42ec0.pdf]]
-
-#SECFiling #424B3

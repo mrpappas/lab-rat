@@ -17,8 +17,8 @@ Filing_Date: 2022-06-27
 **Transaction Type**: <span style="color:lime">Award</span>  
 **Number of Shares**: 38,090  
 **Transaction Price**: $0.00  
-**Remaining Holdings**: 294,310 (Direct), 199,084 (Indirect via entities)  
-**Change in Holdings**: <span style="color:lime">+11.47%</span>  
+**Remaining Holdings**: 493,394 (294,310 direct, 199,084 indirect)  
+**Change in Holdings**: <span style="color:lime">+8.37%</span>  
 
 ---
 

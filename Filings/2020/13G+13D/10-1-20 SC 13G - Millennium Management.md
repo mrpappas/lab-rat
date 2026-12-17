@@ -4,12 +4,12 @@ tags:
   - Form13G
 Filing_Party: Integrated Core Strategies (US) LLC, Riverview Group LLC, ICS Opportunities, Ltd., Millennium Management LLC
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
-Filing_Date: 2020-09-30
+Filing_Date: 2020-10-01
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2020-09-30  
+**Filing Date**: 2020-10-01  
 **Type of Filing**: [[Filing Definitions#Schedule 13G|Schedule 13G]]  
 **Filing Party**: Integrated Core Strategies (US) LLC, Riverview Group LLC, ICS Opportunities, Ltd., Millennium Management LLC  
 **Class of Securities**: Class A Ordinary Shares, $0.0001 par value  

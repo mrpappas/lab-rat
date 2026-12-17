@@ -3,7 +3,7 @@ tags:
   - SECFiling
   - Form8K
 Insider: "[[Peter Beck]]"
-Filing_Type: "[[Filing Definitions#8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-12-05
 ---
 

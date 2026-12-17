@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-05-06
+---
 ## Filing Overview
 
 **Filing Date**: May 4, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 
 ---
 ## Notes
@@ -21,5 +28,3 @@ This filing facilitates selling by Securityholders and does not provide proceeds
 ---
 
 ![[f40d6fa9-ff3d-4881-b805-3b50bde7aae3.pdf]]
-
-#SECFiling #424B3

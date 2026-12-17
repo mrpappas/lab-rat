@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-01-21
+---
 ### Filing Overview
 
 **Filing Date**: January 20, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Documents**:
 - [[1-21-22 8-K - Public Warrant Redemption Extension]]
 
@@ -27,5 +34,3 @@
 ---
 
 ![[446fa6cc-58a4-4dd7-8e70-05ed6b739d4c.pdf]]
-
-#SECFiling #424B3

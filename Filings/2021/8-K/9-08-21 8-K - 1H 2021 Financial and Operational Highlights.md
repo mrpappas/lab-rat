@@ -2,14 +2,14 @@
 tags:
   - SECFiling
   - Form8K
-Filing_Type: "[[Filing Definitions#Form 8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-09-08
 ---
 
 ## Filing Overview
 
 **Filing Date**: 2021-09-08  
-**Type of Filing**: [[Filing Definitions#Form 8-K|Form 8-K]]  
+**Type of Filing**: [[Filing Definitions#8-K|Form 8-K]]  
 
 ---
 

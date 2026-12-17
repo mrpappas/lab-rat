@@ -4,12 +4,12 @@ tags:
   - Form13G
 Filing_Party: [[Linden Capital Partners]]
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
-Filing_Date: 2020-10-02
+Filing_Date: 2020-10-05
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2020-10-02  
+**Filing Date**: 2020-10-05  
 **Type of Filing**: [[Filing Definitions#Schedule 13G|Schedule 13G]]  
 **Filing Party**: [[Linden Capital Partners]], Linden Advisors LP, Siu Min Wong  
 **Class of Securities**: Class A Ordinary Shares, $0.0001 par value  

@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-08-12
+---
 ## Filing Overview
 
 **Filing Date**: August 11, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s:  
 -  [[8-11-22 10-Q - Quarterly Report]]
 -  [[5-04-22 EFFECT - 333-259797]]
@@ -17,8 +24,8 @@
 ### Highlights:
 - **Financial Updates**:
   - Revenue: **$55.5 million** for Q2 2022.  
-  - Net Loss: **$(37.2 million)** for Q2 2022.  
-  - Cash and cash equivalents: **$542.1 million** as of June 30, 2022.  
+  - Net Loss: **$(37.4 million)** for Q2 2022.  
+  - Cash and cash equivalents: **$542.5 million** as of June 30, 2022.  
 
 - **Operational Updates**:
   - Continued progress with Electron launches.  
@@ -32,5 +39,3 @@ This supplement ensures the prospectus remains aligned with the latest financial
 
 ---
 ![[4d4ec3fb-d78c-4865-b8c0-1cb720e6b159.pdf]]
-
-#SECFiling #424B3

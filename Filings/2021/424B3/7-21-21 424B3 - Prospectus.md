@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2021-07-21
+---
 ### Filing Overview
 
 **Filing Date**: 07-21-2021  
-**Type of Filing**: [[Filing Definitions#Prospectus|Prospectus]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus]]  
 **Filing Party**: Vector Acquisition Corporation
 
 ---

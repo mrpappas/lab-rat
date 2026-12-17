@@ -3,13 +3,13 @@ tags:
   - SECFiling
   - FormS1
 Filing_Type: "[[Filing Definitions#Form S-1|Form S-1]]"
-Filing_Date: 2022-05-23
+Filing_Date: 2022-05-24
 partner: "[[Planetary Systems Corporation (PSC)]]"
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2022-05-23  
+**Filing Date**: 2022-05-24  
 **Type of Filing**: [[Filing Definitions#Form S-1|Form S-1]]  
 
 ---

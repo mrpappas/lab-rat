@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Filing_Party: "[[Bessemer Venture Partners]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2022-06-03
@@ -14,11 +13,11 @@ Filing_Date: 2022-06-03
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2022-06-03  
 **Transaction Date**: 2022-06-01  
-**Transaction Type**: <span style="color:orangered">Sale</span>  
+**Transaction Type**: Distribution to fund investors  
 **Number of Shares**: 4,071,241  
-**Transaction Price**: $0.00 (pro-rata distribution)  
+**Transaction Price**: $0 (no money changed hands)  
 **Remaining Holdings**: 69,237,231  
-**Change in Holdings**: <span style="color:orangered">-5.56%</span>  
+**Change in Holdings**: <span style="color:orangered">-5.55%</span>  
 
 ---
 

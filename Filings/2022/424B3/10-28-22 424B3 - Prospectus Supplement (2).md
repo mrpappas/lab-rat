@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-10-28
+---
 ## Filing Overview
 
 **Filing Date**: October 28, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 - [[5-04-22 EFFECT - 333-259797]]
 - [[5-04-22 EFFECT - 333-257440]]
@@ -24,5 +31,3 @@ This filing supplements existing disclosures and highlights strategic leadership
 ---
 
 ![[01b00c5f-44c8-46e8-8026-f7889e5eddb8.pdf]]
-
-#SECFiling #424B3

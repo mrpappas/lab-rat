@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2021-10-12
+---
 ### Filing Overview
 
 **Filing Date**: October 12, 2021  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Documents: 
 - [[10-12-21 8-K - Acquisition Agreement with ASI Aerospace LLC]]
 - [[10-07-21 424B3 - Prospectus 1]]

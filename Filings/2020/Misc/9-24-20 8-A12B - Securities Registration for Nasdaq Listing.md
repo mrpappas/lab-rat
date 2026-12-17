@@ -2,14 +2,14 @@
 tags:
   - SECFiling
   - Form8A
-Filing_Type: "[[Filing Definitions#8-A|Form 8-A]]"
+Filing_Type: "[[Filing Definitions#Form 8-A|Form 8-A]]"
 Filing_Date: 2020-09-24
 ---
 
 ## Filing Overview
 
 **Filing Date**: 2020-09-24  
-**Type of Filing**: [[Filing Definitions#8-A|Form 8-A]]  
+**Type of Filing**: [[Filing Definitions#Form 8-A|Form 8-A]]  
 **Registrant**: Vector Acquisition Corporation  
 **Jurisdiction**: Cayman Islands  
 **Securities Registered**:  

@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Insider: "[[Michael D. Griffin]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2024-08-16  
@@ -14,12 +13,10 @@ Filing_Date: 2024-08-16
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 08-16-2024  
 **Transaction Date**: 08-14-2024  
-**Transaction Type**: <span style="color:orangered">Sale</span> (Transfer of Shares to Controlled Entity)  
+**Transaction Type**: Transfer to own company  
 **Number of Shares**: 39,446  
-**Transaction Price**: $0  
-**Remaining Holdings**:  
-- **Direct**: 42,353 shares  
-- **Indirect**: 39,446 shares (via LogiQ, Inc.)  
+**Transaction Price**: $0 (no money changed hands)  
+**Remaining Holdings**: 81,799 (42,353 direct, 39,446 through LogiQ, Inc.)  
 
 ---
 

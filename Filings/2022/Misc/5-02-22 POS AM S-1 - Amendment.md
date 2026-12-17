@@ -3,13 +3,13 @@ tags:
   - SECFiling
   - FormS1
 Filing_Type: "[[Filing Definitions#Form S-1|Form S-1]]"
-Filing_Date: 2022-04-29
+Filing_Date: 2022-05-02
 ---
 
 ## Filing Overview
 
 **Type of Filing**: [[Filing Definitions#Form S-1|Form S-1]]  
-**Filing Date**: 2022-04-29  
+**Filing Date**: 2022-05-02  
 **Issuer**: Rocket Lab USA, Inc.  
 **Shares Registered**: 343,252,087 common shares  
 **Use of Proceeds**: The issuer will not receive any proceeds; proceeds will go to the Selling Securityholders.  

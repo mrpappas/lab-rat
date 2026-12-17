@@ -10,7 +10,7 @@ Filing_Date: 2024-10-22
 
 **Filing Date**: 10-22-2024
 **Filing Party**: [[Blackrock Inc]]
-**Type of Filing**: [[Filing Definitions#Form 13G|Form 13G]]
+**Type of Filing**: [[Filing Definitions#Schedule 13G|Form 13G]]
 
 ----
 ## Filing

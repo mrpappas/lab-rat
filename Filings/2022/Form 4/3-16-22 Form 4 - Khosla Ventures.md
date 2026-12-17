@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Filing_Party: "[[Khosla Ventures]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2022-03-16
@@ -14,11 +13,11 @@ Filing_Date: 2022-03-16
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2022-03-16  
 **Transaction Date**: 2022-03-14  
-**Transaction Type**: <span style="color:orangered">Sale</span>  
-**Number of Shares**: 14,550,478  
-**Transaction Price**: $0.00 (pro-rata distribution)  
-**Remaining Holdings**: 52,371,162  
-**Change in Holdings**: <span style="color:orangered">-21.7%</span>  
+**Transaction Type**: Distribution to fund investors  
+**Number of Shares**: 11,500,478 (5,376,280 + 305,180 + 5,819,018)  
+**Transaction Price**: $0 (no money changed hands)  
+**Remaining Holdings**: 103,504,317 (across three funds)  
+**Change in Holdings**: <span style="color:orangered">-10.00%</span>  
 
 ---
 

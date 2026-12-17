@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-10-28
+---
 ## Filing Overview
 
 **Filing Date**: October 28, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 - [[5-27-22 EFFECT - 333-264781]]
 - [[10-28-22 8-K - Shaun O'Donnell Transitions to Chief Engineer for Neutron Development]]
@@ -23,5 +30,3 @@ This filing updates the Prospectus with leadership changes to align investors wi
 ---
 
 ![[b4ccec25-bf17-436b-ad20-bc05d0ff29d7.pdf]]
-
-#SECFiling #424B3

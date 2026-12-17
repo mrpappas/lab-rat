@@ -3,11 +3,11 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2021-05-11
+Filing_Date: 2021-05-12
 ---
 ## Filing Overview
 
-**Filing Date**: 2021-05-11  
+**Filing Date**: 2021-05-12  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Registrant**: Vector Acquisition Corporation  
 

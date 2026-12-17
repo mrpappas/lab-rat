@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-01-19
+---
 ### Filing Overview
 
 **Filing Date**: January 19, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 Linked Documents: 
 - [[1-19-22 8-K - SolAero Acquisition]]
 
@@ -27,5 +34,3 @@ Linked Documents:
 ---
 
 ![[2070cf32-d514-4cc6-adac-5bde6cbf2a29 (1).pdf]]
-
-#SECFiling #424B3

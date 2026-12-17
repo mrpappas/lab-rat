@@ -2,7 +2,7 @@
 tags:
   - SECFiling
   - Form8K
-Filing_Type: "[[Filing Definitions#8-K|Form 8-K]]"
+Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-11-09  
 ---
 

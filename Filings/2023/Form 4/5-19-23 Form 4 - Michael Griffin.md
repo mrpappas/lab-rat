@@ -12,12 +12,12 @@ Filing_Date: 2023-05-19
 **Insider Name**: [[Michael D. Griffin]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 05-19-2023  
-**Transaction Dates**: 03-01-2023 and 05-17-2023  
-**Transaction Types**: <span style="color:orangered">Transfer</span> and <span style="color:orangered">Sale</span>  
-**Number of Shares**: 50,689 (transfer) and 50,689 (sale)  
-**Transaction Prices**: $0.00 (transfer) and $4.40 (sale)  
-**Remaining Holdings**: 0 (indirect) and 88,779 (direct)  
-**Change in Holdings**: <span style="color:orangered">-100%</span> (indirect for sale)  
+**Transaction Date**: 2023-05-17  
+**Number of Shares**: 50,689  
+**Transaction Price**: $4.40  
+**Remaining Holdings**: 88,779  
+**Change in Holdings**: <span style="color:orangered">-36.34%</span>  
+**Transaction Type**: <span style="color:orangered">Sale</span> (after a transfer to own company on 2023-03-01)  
 
 ---
 ## Notes

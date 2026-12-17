@@ -14,7 +14,7 @@ Filing_Date: 2022-09-08
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2022-09-08  
 **Transaction Date**: 2022-09-06  
-**Transaction Type**: <span style="color:lime">Award</span>  
+**Transaction Type**: Award shares reported (some still to vest)  
 **Number of Shares**: 608,256  
 **Transaction Price**: $0  
 **Remaining Holdings**: 646,346  

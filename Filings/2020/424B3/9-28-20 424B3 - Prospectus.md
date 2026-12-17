@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2020-09-28
+---
 ### Filing Overview
 
 **Filing Date**: September 24, 2020  
-**Type of Filing**: [[Filing Definitions#Prospectus|Prospectus]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus]]
 
 ---
 ## Notes

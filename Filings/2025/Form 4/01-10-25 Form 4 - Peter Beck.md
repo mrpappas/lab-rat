@@ -2,7 +2,6 @@
 tags:
   - SECFiling
   - Form4
-  - InsiderSales
 Insider: "[[Peter Beck]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
 Filing_Date: 2025-01-10
@@ -13,11 +12,11 @@ Filing_Date: 2025-01-10
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
 **Filing Date**: 2025-01-10  
 **Transaction Date**: 2025-01-07  
-**Transaction Type**: <span style="color:yellow">Exchange</span>  
+**Transaction Type**: Exchange for preferred stock  
 **Number of Shares**: 50,951,250  
 **Transaction Price**: $0 (Exchange)  
-**Remaining Holdings**: 789,373 direct, 50,951,250 indirect
-**Change in Holdings**: n/a
+**Remaining Holdings**: 51,740,623 (789,373 common direct, 50,951,250 preferred through the Equatorial Trust)  
+**Change in Holdings**: None (swapped one for one)  
 
 
 

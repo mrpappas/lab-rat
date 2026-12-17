@@ -3,11 +3,11 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-01-20
+Filing_Date: 2022-01-21
 ---
 ## Filing Overview
 
-**Filing Date**: 2022-01-20  
+**Filing Date**: 2022-01-21  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Event Date**: 2022-01-20  
 

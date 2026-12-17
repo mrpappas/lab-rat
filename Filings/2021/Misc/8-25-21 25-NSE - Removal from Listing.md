@@ -3,13 +3,13 @@ tags:
   - SECFiling
   - Form25
 Filing_Type: "[[Filing Definitions#Form 25|Form 25]]"
-Filing_Date: 2021-08-24
+Filing_Date: 2021-08-25
 ---
 ## Filing Overview
 
 **Issuer**: Vector Acquisition Corp  
 **Exchange**: Nasdaq Stock Market LLC  
-**Filing Date**: 2021-08-24  
+**Filing Date**: 2021-08-25  
 **Type of Filing**: [[Filing Definitions#Form 25|Form 25]]  
 **Commission File Number**: 001-39560  
 

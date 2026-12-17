@@ -1,3 +1,10 @@
+---
+tags:
+  - SECFiling
+  - Form425
+Filing_Type: "[[Filing Definitions#Form 425|Form 425]]"
+Filing_Date: 2021-06-04
+---
 ### Filing Overview
 
 **Filing Date**: June 4, 2021  

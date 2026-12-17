@@ -3,12 +3,12 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2022-01-18
+Filing_Date: 2022-01-19
 partner: "[[SolAero Technologies]]"
 ---
 ## Filing Overview
 
-**Filing Date**: 2022-01-18  
+**Filing Date**: 2022-01-19  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Event Date**: 2022-01-18  
 

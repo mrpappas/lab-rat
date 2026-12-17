@@ -4,12 +4,12 @@ tags:
   - Form13G
 Filing_Party: BlueCrest Capital Management Limited, Michael Platt
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
-Filing_Date: 2020-09-30
+Filing_Date: 2020-10-02
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2020-09-30  
+**Filing Date**: 2020-10-02  
 **Type of Filing**: [[Filing Definitions#Schedule 13G|Schedule 13G]]  
 **Filing Party**: BlueCrest Capital Management Limited, Michael Platt  
 **Class of Securities**: Common Stock  

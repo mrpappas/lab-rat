@@ -3,12 +3,12 @@ tags:
   - SECFiling
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
-Filing_Date: 2021-08-12
+Filing_Date: 2021-08-13
 ---
 
 ## Filing Overview
 
-**Filing Date**: 2021-08-12  
+**Filing Date**: 2021-08-13  
 **Type of Filing**: [[Filing Definitions#8-K|8-K]]  
 **Event**: Update Regarding Litigation Related to the Merger  
 

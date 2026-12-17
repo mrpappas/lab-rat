@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-04-15
+---
 ### Filing Overview
 
 **Filing Date**: April 15, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]
 Linked Documents: 
 -  [[4-15-22 8-K - Annual Meeting of Stockholders]]
 
@@ -26,5 +33,3 @@ This supplement ensures that the Prospectus reflects governance updates and proc
 ---
 
 ![[ade1ae14-cdd4-4744-ae1e-db3111318488.pdf]]
-
-#SECFiling #424B3

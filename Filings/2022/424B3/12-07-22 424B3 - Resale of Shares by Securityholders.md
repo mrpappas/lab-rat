@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-12-07
+---
 ## Filing Overview
 
 **Filing Date**: November 25, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Purpose**: Registration of shares for resale by selling securityholders.  
 
 ---
@@ -28,5 +35,3 @@
 
 
 ![[598a9994-dd29-42c2-9ea2-785161bdfc14.pdf]]
-
-#SECFiling #424B3

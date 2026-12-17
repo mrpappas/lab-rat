@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-03-29
+---
 ### Filing Overview
 
 **Filing Date**: March 29, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement No. 13]]
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement No. 13]]
 Linked Documents:
 - [[3-29-22 8-KA - Amendment]]
 
@@ -27,5 +34,3 @@ This supplement aligns the prospectus with updated financial disclosures and ens
 ---
 
 ![[7832b511-80ad-4811-86a4-a589d6702668.pdf]]
-
-#SECFiling #424B3

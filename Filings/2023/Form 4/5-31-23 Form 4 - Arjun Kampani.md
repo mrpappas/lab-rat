@@ -5,13 +5,13 @@ tags:
   - InsiderSales
 Insider: "[[Arjun Kampani]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2023-05-30  
+Filing_Date: 2023-05-31
 ---
 ## Filing Overview
 
 **Insider Name**: [[Arjun Kampani]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 2023-05-30  
+**Filing Date**: 2023-05-31  
 **Transaction Date**: 2023-05-26  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 22,428  

@@ -5,13 +5,13 @@ tags:
   - InsiderAward
 Insider: "[[Nina Armagno]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2023-11-01  
+Filing_Date: 2023-11-02
 ---
 ## Filing Overview
 
 **Insider Name**: [[Nina Armagno]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 2023-11-01  
+**Filing Date**: 2023-11-02  
 **Transaction Date**: 2023-10-30  
 **Transaction Type**: <span style="color:lime">Award</span>  
 **Number of Shares**: 81,943  

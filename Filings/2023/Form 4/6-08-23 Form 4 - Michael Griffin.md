@@ -5,13 +5,13 @@ tags:
   - InsiderSales
 Insider: "[[Michael D. Griffin]]"
 Filing_Type: "[[Filing Definitions#Form 4|Form 4]]"
-Filing_Date: 2023-06-07  
+Filing_Date: 2023-06-08
 ---
 ## Filing Overview
 
 **Insider Name**: [[Michael D. Griffin]]  
 **Type of Filing**: [[Filing Definitions#Form 4|Form 4]]  
-**Filing Date**: 2023-06-07  
+**Filing Date**: 2023-06-08  
 **Transaction Date**: 2023-06-06  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 50,689  

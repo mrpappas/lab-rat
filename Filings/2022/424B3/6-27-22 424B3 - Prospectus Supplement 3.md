@@ -1,7 +1,14 @@
+---
+tags:
+  - SECFiling
+  - Form424B3
+Filing_Type: "[[Filing Definitions#424B3|424B3]]"
+Filing_Date: 2022-06-27
+---
 ## Filing Overview  
 
 **Filing Date**: June 27, 2022  
-**Type of Filing**: [[Filing Definitions#Prospectus Supplement|Prospectus Supplement]]  
+**Type of Filing**: [[Filing Definitions#424B3|Prospectus Supplement]]  
 **Linked Document**s: 
 -  [[6-27-22 8-K - Annual Meeting]] 
 -  [[5-04-22 EFFECT - 333-259797]]
@@ -30,5 +37,3 @@ This filing ensures the prospectus remains aligned with governance updates and v
 ---
 
 ![[50842b6f-4037-4c35-ae17-b5b6000523c8.pdf]]
-
-#SECFiling #424B3
