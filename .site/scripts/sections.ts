@@ -112,6 +112,9 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
   news: { name: "News", href: "news/", lists: [] },
 }
 
+/** Lists that are in the menu and the footer but are not a tab. Their pages have breadcrumbs instead. */
+export const NOT_TABS = new Set(["missions/"])
+
 /** Titles for lists whose note has another name in the vault. */
 export const TITLES: Record<string, string> = {
   "rocket-lab": "What is Rocket Lab?",
@@ -143,7 +146,7 @@ export function trail(slug: string): [string, string][] {
   const { section, up } = placeOf(slug)
   if (section === "home") return []
   const m = MENU[section]
-  if (m.href === at || m.lists.some(([to]) => to === at)) return []
+  if (m.href === at || m.lists.some(([to]) => to === at && !NOT_TABS.has(to))) return []
   const steps: [string, string][] = [["", "Home"], [m.href, m.name]]
   if (up && up !== m.href) steps.push([up, listName(up)])
   return steps
