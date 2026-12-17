@@ -7,6 +7,8 @@ Insider:
   - "[[Vinod Khosla]]"
 Filing_Type: "[[Filing Definitions#Schedule 13D|Schedule 13D]]"
 Filing_Date: 2025-02-18
+Shares_Owned: 50982669
+Percent_Owned: 10.2
 ---
 ## Filing Overview
 

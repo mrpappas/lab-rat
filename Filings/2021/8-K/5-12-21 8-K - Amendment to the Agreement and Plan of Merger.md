@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-05-12
+title: "Merger agreement amended"
+Headline: "The merger agreement was amended, with a new voting structure for Vector's shares."
+Event_Date: 2021-05-07
+Items: ["1.01", "7.01"]
+Attached:
+  - "2.1 Amendment No. 1 to the merger agreement"
 ---
 ## Filing Overview
 

@@ -5,6 +5,10 @@ tags:
 Insider: "[[Shaun O'Donnell]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-10-28
+title: "Shaun O'Donnell moves to Neutron development"
+Headline: "Shaun O'Donnell moved from running global operations to working on Neutron."
+Event_Date: 2022-10-25
+Items: ["5.02"]
 ---
 ## Filing Overview
 

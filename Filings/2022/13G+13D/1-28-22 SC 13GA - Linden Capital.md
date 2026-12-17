@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Linden Capital Partners]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2022-01-28
+Shares_Owned: 0
+Percent_Owned: 0
 ---
 
 ## Filing Overview

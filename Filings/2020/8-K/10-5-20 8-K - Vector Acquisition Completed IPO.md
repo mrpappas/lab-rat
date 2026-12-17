@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2020-10-05
+Headline: "Vector Acquisition raised $300 M in its IPO and placed it in trust to fund a future merger."
+Event_Date: 2020-09-29
+Items: ["8.01"]
+title: "Vector Acquisition completes its IPO"
 ---
 
 ## Filing Overview

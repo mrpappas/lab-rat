@@ -2,9 +2,11 @@
 tags:
   - SECFiling
   - Form13G
-Filing_Party: Integrated Core Strategies (US) LLC, Riverview Group LLC, ICS Opportunities, Ltd., Millennium Management LLC
+Filing_Party: "[[Millennium Management]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2020-10-01
+Shares_Owned: 2520000
+Percent_Owned: 8.4
 ---
 
 ## Filing Overview

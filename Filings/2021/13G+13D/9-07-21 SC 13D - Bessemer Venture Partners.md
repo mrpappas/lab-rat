@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Bessemer Venture Partners]]"
 Filing_Type: "[[Filing Definitions#Schedule 13D|Schedule 13D]]"
 Filing_Date: 2021-09-07
+Shares_Owned: 81450954
+Percent_Owned: 18.2
 ---
 ## Filing Overview
 

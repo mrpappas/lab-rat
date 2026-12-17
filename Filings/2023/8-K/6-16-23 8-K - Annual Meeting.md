@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-06-16
+title: "2023 annual meeting results"
+Headline: "Shareholders elected three directors and approved executive pay at the 2023 annual meeting."
+Event_Date: 2023-06-14
+Items: ["5.07"]
 ---
 ## Filing Overview
 

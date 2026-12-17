@@ -11,6 +11,7 @@ import YAML from "yaml"
 import { slugifyFilePath, type FilePath } from "../quartz/util/path"
 import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
+import { createFilings } from "./filings"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -411,6 +412,12 @@ for (const [from, to] of Object.entries(MOVED)) {
   else console.warn("MOVED points to a page that does not exist:", to)
 }
 
+const filings = createFilings(pages, {
+  url: newUrl,
+  portrait: (name) => portrait(name).replace(/^\./, ""),
+  files: files.filter((f) => !f.endsWith(".md")),
+  size: (f) => fs.statSync(path.join(vault, f)).size,
+})
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -430,6 +437,7 @@ for (const p of pages) {
   else if (p.src === "Interviews.md") body = withList(body, interviewList())
   else if (p.src === "News.md") body = withList(body, newsList())
   else if (earnings.applies(p)) body = earnings.build(p, body)
+  else if (filings.applies(p)) body = filings.build(p, data)
   else if (p.src.startsWith("News/")) {
     body = newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)

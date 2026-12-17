@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-08-31
+title: "Rocket Lab and Vector merger completed"
+Headline: "The full report on the completed merger, including $467 M raised from private investors."
+Event_Date: 2021-08-25
+Items: ["1.01", "2.01", "3.02", "3.03", "4.01", "5.01", "5.02", "5.03", "5.05", "5.06", "5.07"]
+Attached:
+  - "2.1 Merger agreement"
+  - "3.1 Certificate of incorporation"
 ---
 ## Filing Overview
 

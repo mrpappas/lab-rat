@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-08-13
+Headline: "Extra merger details were published in response to shareholder lawsuits. Both companies denied the claims."
+Event_Date: 2021-08-12
+Items: ["8.01"]
+title: "Extra merger details after lawsuits"
 ---
 
 ## Filing Overview

@@ -5,6 +5,13 @@ tags:
 Insider: "[[Frank Klein]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-09-10  
+Headline: "Rocket Lab named Frank Klein, formerly of Rivian and Magna Steyr, as Chief Operations Officer."
+Event_Date: 2024-09-06
+Items: ["5.02", "7.01"]
+Attached:
+  - "10.1 Employment agreement"
+  - "99.1 Press release"
+title: "Frank Klein hired"
 ---
 
 ## Filing Overview

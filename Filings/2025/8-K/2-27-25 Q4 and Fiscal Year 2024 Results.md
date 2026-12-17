@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2025-02-27  
+title: "2024 Q4 and full-year results"
+Headline: "Record revenue of $436.2 M for 2024, up 78%."
+Event_Date: 2025-02-27
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

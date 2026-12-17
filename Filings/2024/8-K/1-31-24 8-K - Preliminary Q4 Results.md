@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-01-31  
+title: "Early estimate of 2023 Q4 results"
+Headline: "Rocket Lab gave early estimates for the end of 2023, with Q4 revenue of $59 M to $61 M."
+Event_Date: 2024-01-31
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

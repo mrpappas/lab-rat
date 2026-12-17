@@ -23,7 +23,7 @@ Filing_Date: 2022-03-16
 
 ## Notes
 
-- On **March 14, 2022**, [[Khosla Ventures]] conducted a pro-rata distribution of **14,550,478 shares** of Rocket Lab USA, Inc. common stock across its affiliated entities:
+- On **March 14, 2022**, [[Khosla Ventures]] conducted a pro-rata distribution of **11,500,478 shares** of Rocket Lab USA, Inc. common stock across its affiliated entities:
   - **5,376,280 shares** distributed by [[Khosla Ventures]] Seed B, L.P..
   - **305,180 shares** distributed by [[Khosla Ventures]] Seed B (CF), L.P..
   - **5,819,018 shares** distributed by [[Khosla Ventures]] V, L.P..

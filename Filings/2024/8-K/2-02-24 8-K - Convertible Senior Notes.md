@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-02-02
+title: "Convertible notes offering"
+Headline: "Rocket Lab priced $300 M of convertible notes, up from the $275 M first planned."
+Event_Date: 2024-01-31
+Items: ["8.01"]
+Attached:
+  - "99.1 Press release, January 31"
+  - "99.2 Press release, February 1"
 ---
 
 ## Filing Overview

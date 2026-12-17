@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Future Fund]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2022-02-11
+Shares_Owned: 42364939
+Percent_Owned: 9.43
 ---
 
 ## Filing Overview

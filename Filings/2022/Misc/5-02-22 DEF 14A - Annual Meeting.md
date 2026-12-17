@@ -4,6 +4,7 @@ tags:
   - Schedule14A
 Filing_Type: "[[Filing Definitions#Schedule 14A|Schedule 14A]]"
 Filing_Date: 2022-05-02
+title: "2022 annual meeting: proxy statement"
 ---
 
 ## Filing Overview

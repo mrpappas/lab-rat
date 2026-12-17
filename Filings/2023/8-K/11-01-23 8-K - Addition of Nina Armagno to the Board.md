@@ -5,6 +5,12 @@ tags:
 Insider: "[[Nina Armagno]]"
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-11-01  
+title: "Nina Armagno joins the board"
+Headline: "Retired Space Force general Nina Armagno joined the board."
+Event_Date: 2023-10-30
+Items: ["5.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

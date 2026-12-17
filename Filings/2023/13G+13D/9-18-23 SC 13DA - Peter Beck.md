@@ -5,6 +5,8 @@ tags:
 Insider: "[[Peter Beck]]"
 Filing_Type: "[[Filing Definitions#Schedule 13D|Schedule 13D]]"
 Filing_Date: 2023-09-18  
+Shares_Owned: 50951250
+Percent_Owned: 10.5
 ---
 ## Filing Overview
 

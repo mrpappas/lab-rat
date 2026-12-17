@@ -54,13 +54,29 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - In the page itself, use the sections `## Summary`, `## Key events`, `## Links`, `## Webcast` (only if there is a video) and `## Transcript`. In the transcript, give each speaker a `### Name` heading and start the questions with `### Q&A Session`. An analyst's firm comes from the operator's introduction. To set it by hand, write `### Name (Firm)`.
 - Transcripts grouped by topic also work: topics as headings and speakers in bold, as in `2025 Q1`.
 
+## SEC filing pages
+
+- The website designs every page in `Filings/<year>/<type>` and the three lists (`SEC Filings (All)`, `SEC Filings (2025)`, `Insider Sales`) with `.site/scripts/filings.ts`. In the vault they stay plain notes and Dataview tables.
+- Start from an existing page of the same type. Keep the sections `## Filing Overview` (one `**Name**: value  ` per line), `## Notes` and `## Filing` (the PDF).
+- Name the file with the day the SEC received the filing: `MM-DD-YY Form 4 - Name`. `Filing_Date` is that same day, not the day it was signed or the end of the quarter.
+- Every page needs `Filing_Type` and `Filing_Date`, or it is left out of the lists. Pages about a person or fund also need `Insider` or `Filing_Party`.
+- The plain-English line for each type comes from its `**In short:**` line in `Filings/Filing Definitions.md`.
+- `title` is optional and replaces the automatic title. `Headline` is an optional one-sentence summary.
+- 8-K: add `Headline`, `Event_Date`, `Items` (the section numbers, such as `["5.02", "7.01"]`, without 9.01) and `Attached` (such as `99.1 Press release`).
+- 13D and 13G: add `Shares_Owned` and `Percent_Owned`, using the total for the whole group.
+- 10-Q and 10-K: the numbers come from the matching quarterly report page, found from `Reporting Period` or `Fiscal Year End`.
+- Form 4: `Transaction Type` must say what really happened. Use `Sale` only for code S in the filing. The others are `Award`, `Gift`, `Exchange`, `Transfer to own company`, `Distribution to fund investors`, `Received from fund`, `Award shares reported`, `Forfeited` and `No longer an insider`.
+- Form 4 numbers: `Number of Shares`, `Transaction Price` and `Remaining Holdings` each start with the total, with any detail in brackets. If there were several prices, give the average and add `Total Value`. The website works out the percentages itself.
+- Only tag a Form 4 `InsiderSales` if it is a sale.
+- A new year needs its own list page: copy `SEC Filings (2025).md` and change the year in its name and query.
+
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
 2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Redesign the quarterly report pages, before the SEC filing redesign. 2022 Q3 to 2026 Q3 are done. Last batch: 2021 Q2 to 2022 Q2 (the numbers from 2021 Q3 on are already in). Check every number against Rocket Lab's press release or SEC filing.
-5. Redesign the SEC filing pages. Do not add any new filings until the redesign is done. Then add SEC filings since May 23, 2025 (the last ones saved), then insider sales.
+5. Done (2026-12-16): redesign the SEC filing pages. Next, in this order: add SEC filings since May 23, 2025 (the last ones saved), then insider sales. Still missing: the 8-K filed 2021-08-20, and PDFs for six 424B3 and 425 pages.
 6. People and partners.
 7. Interviews since January 2, 2026.
 8. Later: a scheduled task that drafts updates for the owner to review.

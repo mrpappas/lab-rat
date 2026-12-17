@@ -5,6 +5,9 @@ tags:
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-03-29
 partner: "[[SolAero Technologies]]"
+title: "Update to the SolAero acquisition filing"
+Headline: "Rocket Lab confirmed that separate accounts for SolAero were not required."
+Event_Date: 2022-01-18
 ---
 ## Filing Overview
 

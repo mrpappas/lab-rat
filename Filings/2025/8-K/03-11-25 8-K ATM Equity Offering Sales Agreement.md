@@ -4,6 +4,14 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2025-03-11
+title: "$500 M share sale program"
+Headline: "Rocket Lab set up a program to sell up to $500 M of new shares at market prices."
+Event_Date: 2025-03-11
+Items: ["7.01", "8.01"]
+Attached:
+  - "1.1 Sales agreement"
+  - "5.1 Legal opinion"
+  - "99.1 Press release"
 ---
 
 ## Filing Overview

@@ -4,6 +4,13 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-08-30  
+title: "Rocket Lab becomes a public company"
+Headline: "Rocket Lab completed its merger with Vector Acquisition and began trading on Nasdaq as RKLB."
+Event_Date: 2021-08-24
+Items: ["3.03", "5.03"]
+Attached:
+  - "3.1 Certificate of incorporation"
+  - "3.2 Bylaws"
 ---
 
 ## Filing Overview

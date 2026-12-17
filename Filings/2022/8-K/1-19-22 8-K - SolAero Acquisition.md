@@ -5,6 +5,12 @@ tags:
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-01-19
 partner: "[[SolAero Technologies]]"
+title: "SolAero acquisition completed"
+Headline: "Rocket Lab completed its $80 M purchase of solar power company SolAero."
+Event_Date: 2022-01-18
+Items: ["2.01", "2.03", "7.01"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

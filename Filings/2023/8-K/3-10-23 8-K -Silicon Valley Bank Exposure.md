@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-03-10  
+Headline: "Rocket Lab had $38 M in Silicon Valley Bank when it closed, about 7.9% of its cash and securities."
+Event_Date: 2023-03-10
+Items: ["8.01"]
+title: "Silicon Valley Bank exposure"
 ---
 ## Filing Overview
 

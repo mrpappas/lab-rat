@@ -4,6 +4,10 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-04-15
+title: "2022 annual meeting date set"
+Headline: "Rocket Lab set June 23, 2022 for its annual meeting."
+Event_Date: 2022-04-15
+Items: ["8.01"]
 ---
 ## Filing Overview
 

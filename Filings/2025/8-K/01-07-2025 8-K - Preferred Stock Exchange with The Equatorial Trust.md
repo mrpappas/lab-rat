@@ -5,6 +5,12 @@ tags:
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2025-01-07  
 Insider: "[[Peter Beck]]"
+title: "Preferred stock exchange completed"
+Headline: "The swap of Peter Beck's 50,951,250 common shares for preferred shares was completed."
+Event_Date: 2025-01-07
+Items: ["3.03", "5.03"]
+Attached:
+  - "3.1 Certificate of designation"
 ---
 ## Filing Overview
 

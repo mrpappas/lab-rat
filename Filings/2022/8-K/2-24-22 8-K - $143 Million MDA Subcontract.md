@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-02-24
+title: "$143 M MDA subcontract"
+Headline: "Rocket Lab won $143 M of work building 17 spacecraft buses for Globalstar's satellites."
+Event_Date: 2022-02-24
+Items: ["7.01", "8.01"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

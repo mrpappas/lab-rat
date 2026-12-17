@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Khosla Ventures]]"
 Filing_Type: "[[Filing Definitions#Schedule 13D|Schedule 13D]]"
 Filing_Date: 2022-05-20
+Shares_Owned: 83874688
+Percent_Owned: 18.1
 ---
 
 ## Filing Overview

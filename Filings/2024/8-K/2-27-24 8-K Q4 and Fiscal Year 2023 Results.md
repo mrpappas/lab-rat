@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-02-27
+title: "2023 Q4 and full-year results"
+Headline: "Revenue for 2023 was $244.6 M, up 16%."
+Event_Date: 2024-02-27
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 
 ## Filing Overview

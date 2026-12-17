@@ -4,6 +4,7 @@ tags:
   - Form10K
 Filing_Type: "[[Filing Definitions#10-K|10-K]]"
 Filing_Date: 2024-04-24
+title: "2023 annual report to shareholders"
 ---
 ## Filing Overview
 

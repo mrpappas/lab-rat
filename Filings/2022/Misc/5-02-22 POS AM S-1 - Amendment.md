@@ -4,6 +4,7 @@ tags:
   - FormS1
 Filing_Type: "[[Filing Definitions#Form S-1|Form S-1]]"
 Filing_Date: 2022-05-02
+title: "Update to the registration of shares for resale"
 ---
 
 ## Filing Overview

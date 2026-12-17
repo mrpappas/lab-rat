@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-01-08  
+title: "First defense prime contract"
+Headline: "The Space Development Agency was named as the customer for Rocket Lab's $515 M contract to build 18 satellites."
+Event_Date: 2024-01-08
+Items: ["7.01"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

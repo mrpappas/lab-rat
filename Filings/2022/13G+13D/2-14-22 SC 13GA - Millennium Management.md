@@ -5,6 +5,8 @@ tags:
 Filing_Party: "[[Millennium Management]]"
 Filing_Type: "[[Filing Definitions#Schedule 13G|Schedule 13G]]"
 Filing_Date: 2022-02-14
+Shares_Owned: 653000
+Percent_Owned: 0.1
 ---
 
 ## Filing Overview

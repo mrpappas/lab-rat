@@ -4,6 +4,15 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-03-01  
+title: "Rocket Lab to go public by merging with Vector Acquisition"
+Headline: "Rocket Lab agreed to merge with Vector Acquisition and become a public company."
+Event_Date: 2021-03-01
+Items: ["1.01", "3.02", "7.01"]
+Attached:
+  - "2.1 Merger agreement"
+  - "99.1 Merger press release"
+  - "99.2 Neutron press release"
+  - "99.3 Investor presentation"
 ---
 
 ## Filing Overview

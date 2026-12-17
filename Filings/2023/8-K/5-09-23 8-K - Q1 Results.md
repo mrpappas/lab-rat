@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2023-05-09  
+title: "2023 Q1 results"
+Headline: "Revenue of $54.9 M, up from $40.7 M a year earlier."
+Event_Date: 2023-05-09
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

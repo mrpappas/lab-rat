@@ -4,6 +4,7 @@ tags:
   - FormS4
 Filing_Type: "[[Filing Definitions#Form S-4|Form S-4]]"
 Filing_Date: 2021-07-13
+title: "Registration of shares for the Vector merger, amended"
 ---
 
 ## Filing Overview

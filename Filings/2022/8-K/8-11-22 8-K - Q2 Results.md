@@ -4,6 +4,12 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2022-08-11
+title: "2022 Q2 results"
+Headline: "Revenue of $55.5 M, up 36% from the previous quarter."
+Event_Date: 2022-08-11
+Items: ["2.02"]
+Attached:
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

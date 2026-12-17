@@ -4,6 +4,14 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-12-13  
+title: "Agreement to buy SolAero Technologies"
+Headline: "Rocket Lab agreed to buy solar power company SolAero for $80 M."
+Event_Date: 2021-12-10
+Items: ["1.01", "7.01"]
+Attached:
+  - "2.1 Merger agreement"
+  - "99.1 Press release"
+  - "99.2 Investor presentation"
 ---
 
 ## Filing Overview

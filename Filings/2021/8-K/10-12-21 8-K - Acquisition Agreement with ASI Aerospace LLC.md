@@ -5,6 +5,13 @@ tags:
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2021-10-12  
 partner: "[[Advanced Solutions Inc]]"
+title: "ASI Aerospace acquisition"
+Headline: "Rocket Lab bought flight software company ASI Aerospace for $40 M, plus up to $5.5 M more."
+Event_Date: 2021-10-12
+Items: ["1.01", "7.01"]
+Attached:
+  - "10.1 Purchase agreement"
+  - "99.1 Press release"
 ---
 ## Filing Overview
 

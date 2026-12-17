@@ -15,7 +15,7 @@ Filing_Date: 2023-03-13
 **Transaction Date**: 03-09-2023  
 **Transaction Type**: <span style="color:orangered">Sale</span>  
 **Number of Shares**: 64,189  
-**Transaction Price**: $4.23 (weighted average)  
+**Transaction Price**: $4.234 (weighted average)  
 **Remaining Holdings**: 1,686,168  
 **Change in Holdings**: <span style="color:orangered">-3.7%</span>  
 

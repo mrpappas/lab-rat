@@ -4,6 +4,14 @@ tags:
   - Form8K
 Filing_Type: "[[Filing Definitions#8-K|8-K]]"
 Filing_Date: 2024-02-07  
+title: "Convertible notes sale completed"
+Headline: "Rocket Lab raised $355 M by selling convertible notes due in 2029."
+Event_Date: 2024-02-01
+Items: ["1.01", "2.03", "3.02", "7.01"]
+Attached:
+  - "4.1 Indenture"
+  - "10.1 Capped call confirmation"
+  - "99.1 Press release"
 ---
 
 ## Filing Overview
