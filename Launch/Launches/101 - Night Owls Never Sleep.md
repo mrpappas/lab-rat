@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 569 km | 38°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried Synspective's 14th radar satellite, and Rocket Lab broke its record for launches in a year."
 mission_link: https://rocketlabcorp.com/missions/launches/night-owls-never-sleep/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 101 - Night Owls Never Sleep

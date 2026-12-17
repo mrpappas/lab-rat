@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 520 km | 97°
 payload_mass: Unknown
 recovery: No Attempt Made
+headline: "Electron carried three HawkEye 360 satellites that find and map radio signals from space."
 mission_link: https://rocketlabcorp.com/missions/launches/hawkeye-360/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 098 - We're Not Hawking Around
@@ -20,7 +21,7 @@ mission_link: https://rocketlabcorp.com/missions/launches/hawkeye-360/
 
 "We're Not Hawking Around" was a dedicated Electron launch carrying three satellites for [[HawkEye 360]], a U.S. company that finds and maps radio signals from space.
 
-The three satellites fly in formation. Comparing the signal each one picks up shows where on Earth it came from. [News reports](https://raksha-anirveda.com/rocket-lab-launches-hawk-satellites/) identify them as HawkEye 360's Cluster 16.
+The three satellites fly in formation. Comparing the signal each one picks up shows where on Earth it came from. HawkEye 360 calls them Cluster 16, and [says](https://www.prnewswire.com/news-releases/hawkeye-360-successfully-launches-cluster-16-with-advanced-collection-and-downlink-capabilities-302917994.html) it made contact with all three after launch. Clusters 15 and 16 are its first satellites designed to collect signals and send data to the ground at the same time.
 
 It was the third Electron launch for HawkEye 360, after [[033 - Virginia is for Launch Lovers]] and [[067 - Get The Hawk Outta Here]]. The mission was Rocket Lab's 19th launch of 2026 and 98th launch overall.
 
@@ -62,3 +63,5 @@ from "News"
 where contains(mission, [[]])
 sort published desc
 ```
+
+![](https://x.com/RocketLab/status/2113543139462189240)

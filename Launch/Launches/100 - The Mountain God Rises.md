@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron flew for the 100th time, carrying a radar satellite for Japan's iQPS."
 mission_link: https://rocketlabcorp.com/missions/launches/iqps-the-mountain-god-rises/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 100 - The Mountain God Rises
