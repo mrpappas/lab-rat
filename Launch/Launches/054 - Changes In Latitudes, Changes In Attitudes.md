@@ -6,8 +6,7 @@ tags:
 mission_name: Changes In Latitudes, Changes In Attitudes
 launch_date: 2024-11-05 10:54
 outcome: ✅
-customer:
-  - "[[E-Space]]"
+customer: "[[E-Space|E-Space (Confidential)]]"
   - Confidential Customer
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
@@ -33,7 +32,7 @@ Electron carried one satellite for a commercial customer that Rocket Lab kept co
 | ------------------ | ------------------------------------------------------------------------------------------------------------------------------------------------ |
 | **Launch Date**    | 2024-11-05 10:54                                                                                                                                 |
 | **Outcome**        | ✅ Success                                                                                                                                        |
-| **Customer**       | [[E-Space]], Confidential Customer                                                                                                               |
+| **Customer**       | Confidential Customer (Likely [[E-Space]])                                                                                                               |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                                                |
 | **Vehicle**        | [[Electron]]                                                                                                                                     |
 | **Orbit Type**     | [[Orbits#SSO]]                                                                                                                                   |
