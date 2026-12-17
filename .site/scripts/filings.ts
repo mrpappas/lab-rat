@@ -474,7 +474,7 @@ export function createFilings(pages: Page[], site: Site) {
         html:
           `<div class="top"><span>Share of the company</span></div>${f.stake === null ? unknown : `<div class="num">${f.stake}%</div>`}` +
           (moved ? `<span class="change ${moved > 0 ? "good" : "bad"}">${arrow(moved > 0)} ${Math.abs(moved)} ${Math.abs(moved) === 1 ? "point" : "points"}</span>` : "") +
-          (last ? `<div class="was">${last.stake}% in ${a(url(last), `the last report, ${shortDay(last.date)}`)}</div>` : `<div class="was">First report saved from this investor</div>`),
+          (last ? `<div class="was">${last.stake}% in ${a(url(last), `the last report, ${shortDay(last.date)}`)}</div>` : `<div class="was">The first report here from this investor</div>`),
       },
       f.who ? whoTile(f.who, "Investor") : null,
       tile("Shares owned", f.shares === null ? unknown : num(big(f.shares)), f.shares !== null && f.shares >= 999_500 ? `${count(f.shares)} shares` : ""),
@@ -647,7 +647,7 @@ export function createFilings(pages: Page[], site: Site) {
     return (
       [
         `<div class="filed-by"><p>${f.amended ? "Amended " : ""}${f.kind.name}, filed ${longDay(f.date)} by ${f.who ? person(f.who, esc(f.by)) : esc(f.by)}</p></div>`,
-        `<div class="quarter-nav"><p>${step(row[i - 1], (s) => `← ${s}, ${shortDay(row[i - 1].date, row[i - 1].year !== f.year)}`) || "<span>First one saved</span>"}</p><p>${step(row[i + 1], (s) => `${s}, ${shortDay(row[i + 1].date, row[i + 1].year !== f.year)} →`) || "<span>Latest one saved</span>"}</p></div>`,
+        `<div class="quarter-nav"><p>${step(row[i - 1], (s) => `← ${s}, ${shortDay(row[i - 1].date, row[i - 1].year !== f.year)}`) || "<span>This is the first one</span>"}</p><p>${step(row[i + 1], (s) => `${s}, ${shortDay(row[i + 1].date, row[i + 1].year !== f.year)} →`) || "<span>This is the latest one</span>"}</p></div>`,
         lede ? `<p class="lede">${esc(lede)}</p>` : "",
         what ? `<p class="what"><b>${esc(f.kind.name)}:</b> ${esc(what)} ${a(site.url(DEFINITIONS), "All filing types")}</p>` : "",
         tiles ? `## Key facts\n\n${tiles}\n` : "",
@@ -662,9 +662,13 @@ export function createFilings(pages: Page[], site: Site) {
   }
 
   // ---------- lists ----------
+  /** The buttons at the top of a list. The first one stands out. */
+  type Go = [page: string, name: string, about: string]
+  const links = (...gos: Go[]) =>
+    `<div class="f-go">${gos.map(([page, name, about]) => a(listUrl(page), `<b>${esc(name)}</b><span>${esc(about)}</span>`)).join("")}</div>`
   const MORE = `<a href="https://investors.rocketlabcorp.com/financial-information/sec-filings">Rocket Lab’s investor page</a>`
   const newest = all.at(-1)
-  const fresh = newest ? `The newest filing saved here is from ${longDay(newest.date)}. For anything later, see ${MORE}.` : ""
+  const fresh = newest ? `The newest filing here is from ${longDay(newest.date)}. For anything later, see ${MORE}.` : ""
   const options = (xs: string[], every: string) => `<option value="">${every}</option>${xs.map((x) => `<option>${esc(x)}</option>`).join("")}`
   const tallies = (fs: Filing[], key: (f: Filing) => string) => {
     const m = new Map<string, number>()
@@ -710,12 +714,10 @@ export function createFilings(pages: Page[], site: Site) {
         row(f, f.kind.group, `<td class="nw wide-only">${shortDay(f.date)}</td><td>${a(url(f), esc(f.title))}<span class="narrow">${shortDay(f.date)}, ${f.kind.name}</span></td><td class="wide-only">${f.kind.name}</td><td class="wide-only">${f.who ? person(f.who, esc(tidyWho(f.who))) : esc(f.by.replace(/ USA, Inc\.$| Corporation$/, ""))}</td>`),
       )
       .join("")
-    const byYear = pages.map((p) => yearList(p.src)).filter((y) => y !== undefined).sort().reverse()
-    const nav = year ? a(listUrl("SEC Filings (All)"), "SEC filings from every year") : [...byYear.map((y) => a(listUrl(`SEC Filings (${y})`), y)), a(listUrl("Insider Sales"), "Insider sales")].join(", ")
     return (
-      `<p class="lede">The documents Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n<p class="what">${fresh} ${nav}, ${a(site.url(DEFINITIONS), "what each type means")}</p>\n\n` +
+      `<p class="lede">The documents Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n<p class="what">${fresh}</p>\n\n${links(["Insider Sales", "Insider sales", "Who sold, how much and when"], ...(year ? [["SEC Filings (All)", "All SEC filings", "Every year in one list"] as Go] : []), ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
       wrap(
-        (year ? "" : bars("Filings saved, by year", "", yearsOf(fs).map((y) => [y, years.get(y) ?? 0, String(years.get(y) ?? 0)]))) +
+        (year ? "" : bars("Filings by year", "Select a year to see only its filings.", yearsOf(fs).map((y) => [y, years.get(y) ?? 0, String(years.get(y) ?? 0)]))) +
           chips(order.map((g) => [g, g, groups.get(g) ?? 0]), fs.length) +
           controls(fs, "Everyone", !year) +
           `<table class="f-list"><thead><tr><th scope="col" class="wide-only">Filed</th><th scope="col">Filing</th><th scope="col" class="wide-only">Type</th><th scope="col" class="wide-only">Filed by</th></tr></thead><tbody>${body}</tbody></table>`,
@@ -773,7 +775,7 @@ export function createFilings(pages: Page[], site: Site) {
       ? ` Some insiders swapped shares for a stake in an exchange fund, which pools shares from many owners. The SEC forms use the sale code for these swaps, so other trackers may count them as sales. The dollar amounts on the chart leave them out: ${swaps.map((f) => a(url(f), `${esc(tidyWho(f.who))}, ${shortDay(f.when[0] ?? f.date)}`)).join(" and ")}.`
       : ""
     return (
-      `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n<p class="what">${fresh} ${a(listUrl("SEC Filings (All)"), "All SEC filings")}</p>\n\n` +
+      `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n<p class="what">${fresh}</p>\n\n${links(["SEC Filings (All)", "All SEC filings", "Announcements, reports and more"], ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
       wrap(
         bars(swaps.length ? "Shares sold or swapped, by year filed" : "Sold on the open market, by year filed", note, years, swaps.length ? ["Sold on the open market (the amount above each bar)", `Swapped into an exchange fund: ${swapYears}`] : undefined) +
           chips(names.map(([id, label]) => [id, label, n.get(id) ?? 0]), fs.length) +
@@ -791,6 +793,7 @@ export function createFilings(pages: Page[], site: Site) {
     build(p: Page, data: Record<string, any>) {
       if (of.has(p)) return build(p, data)
       const year = yearList(p.src)
+      if (p.src !== "Insider Sales.md") data.title = year ? `SEC Filings in ${year}` : "SEC Filings"
       return year ? everything(year) : LISTS[p.src]()
     },
   }
