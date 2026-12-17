@@ -126,7 +126,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ## Interview pages
 
-- Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published.
+- Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published. For TV it is the day it aired, which can be a few days before the YouTube upload.
 - The goal is a clean, easy collection of every time someone from Rocket Lab has spoken in public: TV, radio, podcasts, YouTube shows, investor conferences, stage talks, and Rocket Lab's own videos in which someone from the company speaks at length.
 - Earnings calls belong only on the quarterly report pages. Skip launch webcasts, short promotional videos, reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
 - `kind` sorts the list: `Talk` for conferences, panels, webinars and stage talks, `Rocket Lab` for the company's own videos, and nothing for an ordinary interview.
