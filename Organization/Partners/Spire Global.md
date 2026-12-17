@@ -24,7 +24,18 @@ sort launch_date desc
 
 ### Lemur-2
 
-(add Lemur-2 data here)
+Lemur-2 is the small satellite behind most of Spire's constellation. It listens to radio signals to follow ships and aircraft, and measures how navigation signals bend through the atmosphere to help forecast the weather.
+
+[Lemur on Spire's site](https://www.spire.com/spirepedia/lemur)
+[Spire at ESA](https://earth.esa.int/eogateway/missions/Spire)
+
+| Specification | Value                                                         |
+| ------------- | ------------------------------------------------------------- |
+| Size          | 3U CubeSat, 10 x 10 x 34.5 cm                                 |
+| Mass          | Up to 6 kg                                                    |
+| Power         | Deployable solar panels                                       |
+| Altitude      | 400 to 650 km                                                 |
+| Sensors       | AIS (ships), ADS-B (aircraft), GNSS radio occultation (weather) |
 
 ## News
 ```dataview

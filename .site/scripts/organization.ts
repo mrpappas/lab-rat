@@ -204,8 +204,81 @@ export function createOrganization(pages: Page[], site: Site) {
       ? `<ul class="o-items o-career">${rows.map((m) => `<li><span class="when">${esc(m[1])}</span><span>${rich(m[2][0].toUpperCase() + m[2].slice(1))}</span></li>`).join("")}</ul>`
       : text
   }
-  const section = (p: Page, s: { name: string; text: string }) =>
-    `## ${s.name}\n\n${/^career$/i.test(s.name) ? timeline(s.text) : site.clean(p, s.text)}\n`
+  // ---------- satellites and other hardware on partner pages ----------
+  /** A line that is only a link to a source: "[Data Sheet](https://...)" or "Datasheet: https://...". */
+  const sourceLine = (line: string) => {
+    const s = line.replace(/[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu, "").trim()
+    const named = s.match(/^\[([^\]]+)\]\((https?:[^)\s]+)\)$/)
+    if (named) return [named[1].trim(), named[2]]
+    const bare = s.match(/^(?:([^:|*[\]]{2,20}):\s*)?(https?:\/\/([^/\s]+)\S*)$/)
+    return bare
+      ? [/^source$/i.test(bare[1] ?? "source") ? bare[3].replace(/^www\./, "") : bare[1], bare[2]]
+      : undefined
+  }
+  const PICTURE = /^!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))(?:\|[^\]]*)?\]\]\s*$/i
+  /** One satellite: its text and sources beside its picture, and its numbers in a grid under them. */
+  function system(p: Page, body: string) {
+    const [intro, ...parts] = body.split(/^(?=####\s)/m)
+    const main = [intro]
+    const others: string[] = []
+    for (const part of parts) {
+      const own = part.match(/^####\s+(?:Summary|Specs|Specifications)\s*$/im)
+      if (own?.index === 0) main.push(part.slice(own[0].length))
+      else others.push(part)
+    }
+    const pictures: string[] = []
+    let lines = main.join("\n\n").split("\n")
+    lines = lines.filter((l) => !(PICTURE.test(l) && pictures.push(l.match(PICTURE)![1])))
+    // a table of two columns holds the numbers. Any other table stays as it is
+    const at = lines.findIndex((l) => /^\|\s*:?-{3,}[-\s:]*\|\s*:?-{3,}[-\s:]*\|\s*$/.test(l))
+    let specs: string[] = []
+    if (at > 0) {
+      let end = at
+      while (lines[end + 1]?.trim().startsWith("|")) end++
+      specs = lines.splice(at - 1, end - at + 2)
+    }
+    // a long list of sources reads better as a list
+    let sources = lines.map(sourceLine).filter((s) => s !== undefined)
+    if (sources.length > 3) sources = []
+    else lines = lines.filter((l) => !sourceLine(l))
+    const text = lines.join("\n").trim()
+    if (!text && !specs.length && !pictures.length && !sources.length && !others.length) return ""
+    const image = (name: string) => `![[${name}]]`
+    const html = [
+      `<div class="sat${pictures.length ? " pictured" : ""}">`,
+      `<div class="sat-text">`,
+      site.clean(p, text),
+      sources.length
+        ? `<div class="doc-links">${sources.map(([name, to]) => button(esc(name), to)).join("")}</div>`
+        : "",
+      `</div>`,
+      pictures.length ? `<div class="sat-pic">\n\n${site.clean(p, image(pictures[0]))}\n\n</div>` : "",
+      specs.length ? `<div class="sat-specs">\n\n${site.clean(p, specs.join("\n"))}\n\n</div>` : "",
+      ...pictures.slice(1).map((i) => `<div class="sat-more">\n\n${site.clean(p, image(i))}\n\n</div>`),
+      `</div>`,
+    ]
+    return [...html, ...others.map((o) => site.clean(p, o))].filter(Boolean).join("\n\n")
+  }
+  const SYSTEMS = /^(?:Space Systems|Payloads|Tanks|.*\b(?:Thrusters?|Engines?|Bus Platform)\b.*)$/i
+  /** Satellites are "###" headings, so launch pages can show one with "![[Synspective#StriX]]". */
+  function systems(p: Page, text: string) {
+    const blocks = text.split(/^(?=###\s)/m)
+    const intro = blocks[0].startsWith("### ") ? "" : blocks.shift()!
+    const named = blocks.map((b) => {
+      const cut = b.search(/\n|$/)
+      const body = system(p, b.slice(cut))
+      return body && `${site.clean(p, b.slice(0, cut))}\n\n${body}`
+    })
+    const start = blocks.length ? site.clean(p, intro) : system(p, intro)
+    return [start, ...named].filter((s) => s.trim()).join("\n\n")
+  }
+  const section = (p: Page, s: { name: string; text: string }) => {
+    if (p.src.startsWith(PARTNERS) && SYSTEMS.test(s.name)) {
+      const body = systems(p, s.text)
+      return body && `## ${s.name}\n\n${body}\n`
+    }
+    return `## ${s.name}\n\n${/^career$/i.test(s.name) ? timeline(s.text) : site.clean(p, s.text)}\n`
+  }
   const header = (text: string) => `<div class="filed-by"><p>${text}</p></div>`
   const top = (image: string, lede: string, buttons: string[]) =>
     `<div class="o-top">${image}<div>${lede ? `<p class="lede">${rich(lede)}</p>` : ""}${buttons.some(Boolean) ? `<div class="doc-links">${buttons.join("")}</div>` : ""}</div></div>`

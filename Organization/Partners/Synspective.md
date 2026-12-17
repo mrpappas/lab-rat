@@ -26,11 +26,11 @@ sort launch_date desc
 
 Synspective's StriX satellites are a series of small, innovative, and cost-effective [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Radar (SAR)]] satellites designed for high-resolution Earth observation. Developed in collaboration with the University of Tokyo, the Tokyo Institute of Technology, and the Japan Aerospace Exploration Agency (JAXA), the StriX series originated from Japan's ImPACT Program, aiming to enhance information-gathering capabilities for emergency response and other applications.
 
-[Synspective Strix](https://synspective.com/satellite/satellite-strix/)
+[StriX on Synspective's site](https://synspective.com/satellite/satellite-strix/)
 
 | Specs                | Value                                                                                                 |
 | -------------------- | ----------------------------------------------------------------------------------------------------- |
-| Mass                 | 100 kg                                                                                                |
+| **Mass**             | 100 kg                                                                                                |
 | **Size**             | 0.8m × 1.0m × 0.8m<br>(Before antenna deployment)<br>5.0m × 1.0m × 0.8m<br>(After antenna deployment) |
 | **Antenna Size**     | 5m × 0.8m                                                                                             |
 | **Propulsion**       | Yes                                                                                                   |
@@ -38,7 +38,7 @@ Synspective's StriX satellites are a series of small, innovative, and cost-effec
 | **Center Frequency** | 9.65 GHz (X-band)                                                                                     |
 | **Look Direction**   | Right and Left                                                                                        |
 | **PRF**              | Up to 7 kHz                                                                                           |
-| **Chirp Bandwith**   | Up to 300 MHz                                                                                         |
+| **Chirp Bandwidth** | Up to 300 MHz                                                                                         |
 | **RF Peak Power**    | 1kW                                                                                                   |
 | **Polarization**     | VV                                                                                                    |
 | **Off-Nadir Angle**  | 15 – 45 degrees                                                                                       |

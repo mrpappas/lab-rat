@@ -102,7 +102,7 @@ In hotfire testing the thruster has achieved 15,455 seconds of accumulated on ti
 | Inlet Pressures                  | 300 psia Nominal           |
 | O/F Ratio                        | 0.80 - 1.45                |
 | Specific Impulse                 | 328 s                      |
-| Chamber Pressure                 | 140 pisa                   |
+| Chamber Pressure                 | 140 psia                   |
 | Expansion Ratio                  | 300                        |
 | Longest Single Burn Demonstrated | 6000 s                     |
 | Start and Shutdown Time          | 100 ms                     |

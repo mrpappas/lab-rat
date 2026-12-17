@@ -36,9 +36,9 @@ The satellites feature the SpaceView-24 imaging system built by Harris Corp.'s E
 | Dynamic range, bits per pixel       | 12-bit (often 16-bit in products).                   |
 | Launch date                         | 2018–2022                                            |
 | Mass                                | 56 kg                                                |
-| Typ orbity                          | Sun-synchronous and mid-inclination                  |
+| Orbit type                          | Sun-synchronous and mid-inclination                  |
 | Orbit height                        | ~430–500 km                                          |
-| Nachylenie orbity                   | sun-synchronous (~98°) and mid-inclination (~42–53°) |
+| Inclination                         | sun-synchronous (~98°) and mid-inclination (~42–53°) |
 | Spectral range, panchromatic, in nm | 450–700                                              |
 | Sensor bands, multispectral, nm     | Blue: 450–520 nm; Green: 520–590 nm; Red: 590–700 nm |
 | Geolocation accuracy, m             | <10–20 m CE90                                        |

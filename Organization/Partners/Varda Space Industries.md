@@ -5,7 +5,7 @@ headline: "Makes medicines in orbit and brings them back to Earth. Rocket Lab bu
 partner_type:
   - Spacecraft customer
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> York Space Systems
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Varda Space Industries
 
 **Website:** https://www.varda.com/
 

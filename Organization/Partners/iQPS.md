@@ -34,13 +34,13 @@ QPS-SAR of the Institute for Q-shu Pioneers of Space, Inc. (iQPS) is a Japanese 
 | Mass             | ~100 kg                                |
 | Antenna Size     | 3.6 m<sup>2</sup>                      |
 | Propulsion       | Available                              |
-| Mission Life     | ?                                      |
+| Mission Life     | Unknown                                |
 | Center Frequency | 9.6 GHz (X-Band)                       |
 | Look Direction   | Left or Right in Direction of Movement |
 | Chirp Bandwidth  | ~600MHz                                |
 | RF Peak Power    | 2kW                                    |
 | Polarization     | HH or VV                               |
-| Off-Nadir Angel  | 15-50 degrees                          |
+| Off-Nadir Angle  | 15-50 degrees                          |
 
 
 ![[Pasted image 20250206205443.png]]
