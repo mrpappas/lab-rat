@@ -111,14 +111,8 @@ export function pageResources(
     }
   })
 
-  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  // static/contentIndex.json is emitted by the content-index plugin, which may be disabled.
-  // Resolve to an empty index instead of rejecting so consumers (search, explorer, graph, …)
-  // degrade gracefully rather than throwing uncaught errors on every page.
-  const contentIndexScript =
-    `const fetchData = fetch("${contentIndexPath}")` +
-    `.then(r => { if (!r.ok) throw new Error("HTTP " + r.status); return r.json() })` +
-    `.catch(e => { console.warn("[Quartz] Could not load ${contentIndexPath} (" + e.message + "); is configuration.contentIndex disabled?"); return {} });` +
+  // Quartz's own index of every page's text (10 MB) is not loaded: RKLB Wiki has its own search (scripts/search.ts).
+  const setupScript =
     // Absolute URL of static/ (plugin assets live in static/plugins/<to>). Resolved once on the
     // first page, so it stays valid across SPA navigations.
     `window.quartzStaticUrl = new URL(${JSON.stringify(joinSegments(baseDir, "static") + "/")}, location.href).href` +
@@ -142,7 +136,7 @@ export function pageResources(
         loadTime: "beforeDOMReady",
         contentType: "inline",
         spaPreserve: true,
-        script: contentIndexScript,
+        script: setupScript,
       },
       ...resolvedJs,
     ],

@@ -17,6 +17,7 @@ import { createFilings } from "./filings"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createLists } from "./lists"
+import { searchFiles } from "./search"
 import { createOrganization, imageOf } from "./organization"
 
 const vault = path.resolve(process.argv[2] ?? "..")
@@ -427,6 +428,7 @@ const organization = createOrganization(pages, {
   filed: filings.filed,
   holdings: filings.holdings,
 })
+const searchable: Parameters<typeof searchFiles>[0] = []
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -457,12 +459,15 @@ for (const p of pages) {
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
   // keep dates in tables on one line
   body = body.replace(/^\|.*$/gm, (row) => row.replace(/(?<=\| *)(\d{4}-\d\d-\d\d(?: \d\d:\d\d)?|[A-Z][a-z]+ \d{1,2}, \d{4})(?= *\|)/g, '<span class="nw">$1</span>'))
+  const when = data.date instanceof Date ? data.date.toISOString() : String(data.date ?? "")
+  searchable.push({ slug: slug(p.dest), title: data.title, date: (when.match(/^\d{4}-\d\d-\d\d/) ?? [""])[0], body: p.body })
   fs.writeFileSync(dest, `---\n${YAML.stringify(data)}---\n${fixLinks(body)}`)
   if (oldPages.has(p.src)) redirect(p.src, newUrl(p.dest))
 }
 
 for (const [file, title, body] of lists.extra()) {
   if (pages.some((p) => p.dest === file)) continue // a note with this address wins
+  searchable.push({ slug: slug(file), title, date: "", body: "" })
   fs.mkdirSync(path.join(out, path.dirname(file)), { recursive: true })
   fs.writeFileSync(path.join(out, file), `---\n${YAML.stringify({ title, cssclasses: ["undated"] })}---\n${body}\n`)
 }
@@ -478,6 +483,9 @@ for (const f of files.filter((f) => !f.endsWith(".md") && !IMAGE.test(f))) {
     fs.copyFileSync(path.join(vault, f), dest)
   }
 }
+
+fs.mkdirSync(path.join(out, "assets/search"), { recursive: true })
+for (const [name, data] of Object.entries(searchFiles(searchable))) fs.writeFileSync(path.join(out, "assets/search", name), JSON.stringify(data))
 
 let before = 0
 let after = 0

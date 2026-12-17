@@ -3,6 +3,7 @@ import { filterScript } from "./scripts/filings"
 import { launchListScript } from "./scripts/launch-lists"
 import { listScript } from "./scripts/lists"
 import { orgScript } from "./scripts/organization"
+import { searchScript } from "./scripts/search"
 
 const config = await loadQuartzConfig()
 
@@ -29,7 +30,7 @@ const frameScript = `document.addEventListener("nav", () => {
       return open.setAttribute("aria-expanded", String(on))
     }
     if (e.target.closest(".toc-top a")) e.target.closest("details").open = false
-    if (!e.target.closest(".bar") || e.target.closest("a, .search-button")) close()
+    if (!e.target.closest(".bar") || e.target.closest("a, [data-search]")) close()
   }
   const key = (e) => {
     if (e.key !== "Escape") return
@@ -93,7 +94,7 @@ const script = `document.addEventListener("nav", () => {
 
 config.plugins.transformers.push({
   name: "WikiExtras",
-  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script: frameScript }, { loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }, { loadTime: "afterDOMReady", contentType: "inline", script: listScript }] }),
+  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script: frameScript }, { loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }, { loadTime: "afterDOMReady", contentType: "inline", script: listScript }, { loadTime: "afterDOMReady", contentType: "inline", script: searchScript }] }),
 })
 
 export default config

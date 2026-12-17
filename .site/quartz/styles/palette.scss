@@ -41,9 +41,9 @@
   --lost-tint: #54292a;
 }
 
-/* Each section's color. A link preview (.popover) carries the section of the page it shows, not of the page it is on. */
+/* Each section's color. A link preview (.popover) carries the section of the page it shows, not of the page it is on. So does a search result (.hit). */
 @each $section, $color in ("home": "launch", "launches": "launch", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") {
-  :is(body, .popover)[data-section="#{$section}"] {
+  :is(body, .popover, .hit)[data-section="#{$section}"] {
     --fill: var(--c-#{$color});
     --accent: var(--a-#{$color});
     --secondary: var(--accent);
