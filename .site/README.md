@@ -8,6 +8,8 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/dataview.ts` runs the Dataview queries in the notes, so every table on the site is up to date each time it builds. If it meets a query it doesn't understand, it keeps the saved table and the build log names the page.
 - `scripts/earnings.ts` builds the quarterly report pages (number tiles, charts, guidance table, buttons and transcript) from each page's properties.
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
+- `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
+- `scripts/organization.ts` builds the People and Partners pages and lists. Share counts come from the newest SEC filing.
 - `quartz/styles/custom.scss` holds the colours and layout.
 - `quartz.config.yaml` holds the site settings.
 - `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.

@@ -1,6 +1,8 @@
 ---
 name: U.S. Army
 website: https://www.smdc.army.mil/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> U.S. Army
 

@@ -1,14 +1,13 @@
 ---
 name: Walter Holemans
 role: Engineering Fellow
-shares_owned: 
 joined: 2021-11-15
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Walter Holemans
 
 **Name:** Walter Holemans
 **Role:** Engineering Fellow
-**Shares Owned:** 
 **Joined:** 2021-11-15
 
 ![[Pasted image 20241127003859.png]]

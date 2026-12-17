@@ -2,15 +2,14 @@
 
 name: Ehson Mosleh
 role: Space Systems Chief Engineer
-shares_owned: 
 joined: 2020-08-01
 linkedin: https://www.linkedin.com/in/ehson-mosleh/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Ehson Mosleh
 
 **Name:** Ehson Mosleh
 **Role:** Space Systems Chief Engineer
-**Shares Owned:** 
 **Joined:** 2020-08-01
 **Linkedin:** https://www.linkedin.com/in/ehson-mosleh/
 

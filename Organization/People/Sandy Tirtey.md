@@ -1,15 +1,14 @@
 ---
 name: Sandy Tirtey
 role: Senior Director - Global Commercial Launch Services
-shares_owned: 
 joined: 2013-11-01
 linkedin: https://www.linkedin.com/in/sandy-tirtey-72b7632/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Sandy Tirtey
 
 **Name:** Sandy Tirtey
 **Role:** Senior Director - Global Commercial Launch Services
-**Shares Owned:** 
 **Joined:** 2013-11-01
 **Linkedin**: https://www.linkedin.com/in/sandy-tirtey-72b7632/
 

@@ -1,15 +1,14 @@
 ---
 name: Sven Strohband
 role: Director (Khosla Ventures)
-shares_owned: 324,341
 joined: 2013-10-01
 linkedin: https://www.linkedin.com/in/sven-strohband-348b841/
+left: 2024-06-12
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Sven Strohband
 
 **Name:** Sven Strohband
 **Role:** Director (Khosla Ventures)
-**Shares Owned:** 324,341
 **Joined:** 2013-10-01
 **Linkedin**: https://www.linkedin.com/in/sven-strohband-348b841/
 

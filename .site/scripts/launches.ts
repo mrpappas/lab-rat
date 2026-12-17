@@ -192,7 +192,7 @@ export function createLaunches(pages: Page[], site: Site) {
     }
     const payloadText = take(/^Payload/i)
       // "x5 [[Kinéis#Kinéis IoT]]" reads as "5 × Kinéis IoT"
-      .replace(/^x(\d+) *(?=\S)/gm, "$1 × ")
+      .replace(/^x(\d+) *(?=\S)/gim, "$1 × ")
       .replace(/(?<!!)\[\[([^\]|#]+)#([^\]|]+)\]\]/g, "[[$1#$2|$2]]")
     const wrong = take(/^What went wrong/i)
     const back = take(/^Return to flight/i)

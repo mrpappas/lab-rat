@@ -2,6 +2,8 @@
 
 name: CNES (France’s National Centre for Space Studies)
 website: https://cnes.fr/en
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> CNES
 

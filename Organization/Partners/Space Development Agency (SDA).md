@@ -1,6 +1,8 @@
 ---
 name: Space Development Agency (SDA)
 website: https://www.sda.mil/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Space Development Agency (SDA)
 

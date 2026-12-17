@@ -2,6 +2,8 @@
 
 name: NOAA (National Oceanic and Atmospheric Administration)
 website: https://www.noaa.gov/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> NOAA
 

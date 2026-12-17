@@ -1,15 +1,14 @@
 ---
 name: Shaun D'Mello
 role: Vice President - Neutron
-shares_owned: 
 joined: 2014-07-01
 linkedin: https://www.linkedin.com/in/shaundmello/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Shaun D'Mello
 
 **Name:** Shaun D'Mello
 **Role:** Vice President - Neutron
-**Shares Owned:** 
 **Joined:** 2014-07-01
 **Linkedin**: https://www.linkedin.com/in/shaundmello/
 

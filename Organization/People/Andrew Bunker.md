@@ -2,15 +2,14 @@
 
 name: Andrew Bunker
 role: Vice President - Government Operations and Business Strategy
-shares_owned: 
 joined: 2018-05-01
 linkedin: https://www.linkedin.com/in/andrew-r-bunker/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Andrew Bunker
 
 **Name:** Andrew Bunker
 **Role:** Vice President - Government Operations and Business Strategy
-**Shares Owned:** 
 **Joined:** 2018-05-01
 **Linkedin:** https://www.linkedin.com/in/andrew-r-bunker/
 

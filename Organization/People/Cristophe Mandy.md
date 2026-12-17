@@ -3,6 +3,7 @@ name: Cristophe Mandy
 role: Lead Systems Engineer - Space Systems
 joined: 2020-10-01
 linkedin: https://www.linkedin.com/in/cmandy/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Cristophe Mandy
 

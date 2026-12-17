@@ -2,15 +2,14 @@
 
 name: Amanda Rutenberg
 role: Deputy General Counsel
-shares_owned: 
 joined: 2022-06-01
 linkedin: https://www.linkedin.com/in/amanda-rutenberg-980805101/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Amanda Rutenberg
 
 **Name:** Amanda Rutenberg
 **Role:** Deputy General Counsel
-**Shares Owned:** 
 **Joined:** 2022-06-01
 **Linkedin:** https://www.linkedin.com/in/amanda-rutenberg-980805101/
 

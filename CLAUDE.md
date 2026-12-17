@@ -86,6 +86,20 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - For a failure, add `## What went wrong` and `## Return to flight`. Return to flight is a list with one dated step per line, such as `- 2023-10-25: What happened`. `041 - We Will Never Desert You` is the example.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
+## People and partner pages
+
+- The website designs every page in `Organization/People` and `Organization/Partners`, and the lists `People`, `Board of Directors` and `Partners`, with `.site/scripts/organization.ts`. In the vault they stay plain notes and Dataview tables.
+- Never type a share count on a person's page. The website reads it, with its date, from the newest Form 4 or Schedule 13D that lists the person under `Insider`. To correct a count, correct the filing page.
+- The site draws the number tiles, the shares chart, and the launches, interviews, filings and news lists by itself, from the links on those pages.
+- `headline` is the one- or two-sentence introduction. Without it, the site uses the first sentence of the page.
+- People: `role`, `joined`, `left`, `linkedin` and `bio` (a link to an official biography). `group` is `Executive` or `Leadership`. Directors have the tag `board-member`; keep the tag after they leave and fill in `left`, which moves them to the former directors.
+- Dates: write the 1st of the month if only the month is known, and January 1 if only the year is. The site then hides the day.
+- `shares_chart_from` starts the shares chart at a later date, for people whose first filings left out some of their shares. `shares_note` adds a sentence under the chart.
+- Partners: `name` (the full name), `website` and `partner_type`, a list of `Government`, `Supplier` or `Spacecraft customer`. "Launch customer" comes from the launch pages.
+- In a person's text, use `## Career` for a timeline, one line per job: `- **2011 to 2018**: MaxLinear, Chief Financial Officer`.
+- Only public, professional information about people. No home addresses, family details or other private facts.
+- The first picture on the page is the photo or logo.
+
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
@@ -99,7 +113,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
    - list pages that all work the same way, with filters like the ones on the SEC filing lists (launches, interviews, news, people, partners)
    - links across topics: a person to their interviews, filings and sales, and a launch to its customer and news
    - the Explorer on the left shows the vault's folders, which suits the owner more than a visitor
-7. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
+7. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`. Progress: the design, the three lists, the executives and everyone who has left are done (2026-12-17). Still to do: the other directors, the leadership team, then the partners.
 8. Interviews since January 2, 2026.
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.

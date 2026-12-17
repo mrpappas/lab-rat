@@ -13,6 +13,7 @@ import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { createFilings } from "./filings"
 import { createLaunches } from "./launches"
+import { createOrganization, imageOf } from "./organization"
 
 const vault = path.resolve(process.argv[2] ?? "..")
 const out = path.resolve("content")
@@ -421,6 +422,24 @@ const launchPages = createLaunches(pages, {
   url: newUrl,
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
 })
+const logos = new Map<string, string>() // file in assets/logos -> image in the vault
+const organization = createOrganization(pages, {
+  url: newUrl,
+  portrait: (name) => portrait(name).replace(/^\./, ""),
+  logo: (p) => {
+    const img = imagePath.get(imageOf(p)?.toLowerCase() ?? "")
+    if (!img) return ""
+    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    logos.set(file, img)
+    return `/assets/logos/${file}`
+  },
+  clean: (p, body) => clean({ ...p, body }),
+  launches,
+  interviews,
+  news: newsItems,
+  filed: filings.filed,
+  holdings: filings.holdings,
+})
 for (const p of pages) {
   const dest = path.join(out, p.dest)
   fs.mkdirSync(path.dirname(dest), { recursive: true })
@@ -429,7 +448,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = clean(p)
+  let body = organization.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -441,6 +460,7 @@ for (const p of pages) {
   else if (p.src === "News.md") body = withList(body, newsList())
   else if (earnings.applies(p)) body = earnings.build(p, body)
   else if (filings.applies(p)) body = filings.build(p, data)
+  else if (organization.applies(p)) body = organization.build(p, data)
   else if (p.src.startsWith("News/")) {
     body = newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
@@ -503,13 +523,35 @@ for (const l of flown) {
 }
 fs.mkdirSync(path.join(out, "assets/people"), { recursive: true })
 for (const [name, file] of portraits) {
-  const cached = path.join(cache, "face-" + file)
+  const cached = path.join(cache, "photo-" + file)
   if (!fs.existsSync(cached))
     await sharp(path.join(vault, imagePath.get(portraitOf(name)!.toLowerCase())!))
-      .resize(240, 240, { fit: "cover", position: "top" })
+      .resize(420, 420, { fit: "cover", position: "top" })
       .webp({ quality: 82 })
       .toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
+}
+fs.mkdirSync(path.join(out, "assets/logos"), { recursive: true })
+for (const [file, img] of logos) {
+  const cached = path.join(cache, "logo-" + file)
+  if (!fs.existsSync(cached)) {
+    // every logo gets the same shape, and its own background colour is spread to the edges
+    const whole = sharp(path.join(vault, img)).rotate().ensureAlpha()
+    const { data: px, info } = await whole.clone().raw().toBuffer({ resolveWithObject: true })
+    const at = (Math.min(4, info.height - 1) * info.width + Math.min(4, info.width - 1)) * 4
+    const [r, g, b, alpha] = [px[at], px[at + 1], px[at + 2], px[at + 3]]
+    const background = alpha > 200 ? { r, g, b } : { r: 255, g: 255, b: 255 }
+    const flat = await whole.flatten({ background }).png().toBuffer()
+    const edge = Math.min(info.width, info.height) > 60 ? 3 : 0 // drops a thin frame drawn round some logos
+    const inner = await sharp(flat).extract({ left: edge, top: edge, width: info.width - 2 * edge, height: info.height - 2 * edge }).png().toBuffer()
+    const cropped = await sharp(inner).trim({ background, threshold: 12 }).png().toBuffer().catch(() => inner)
+    await sharp(cropped)
+      .resize(460, 220, { fit: "contain", background })
+      .extend({ top: 40, bottom: 40, left: 40, right: 40, background })
+      .webp({ quality: 84 })
+      .toFile(cached)
+  }
+  fs.copyFileSync(cached, path.join(out, "assets/logos", file))
 }
 // Cloudflare reads at most 2,000 redirects. The exact old addresses go first, so any overflow drops the loose ones.
 const MAX_REDIRECTS = 2000
