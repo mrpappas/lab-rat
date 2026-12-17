@@ -128,7 +128,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 - Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published. For TV it is the day it aired, which can be a few days before the YouTube upload.
 - The goal is a clean, easy collection of every time someone from Rocket Lab has spoken in public: TV, radio, podcasts, YouTube shows, investor conferences, stage talks, and Rocket Lab's own videos in which someone from the company speaks at length.
-- Earnings calls belong only on the quarterly report pages. Skip launch webcasts, short promotional videos, reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
+- Earnings calls belong only on the quarterly report pages. Skip launch webcasts, shareholder meetings with only formal votes, short promotional videos, reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
 - `kind` sorts the list: `Talk` for conferences, panels, webinars and stage talks, `Rocket Lab` for the company's own videos, and nothing for an ordinary interview.
 - `length` is the running time in quotes, such as `"1:05:19"`, or `"57 min"` if only the minutes are known. `headline` is one plain sentence saying what it is about, shown in large letters at the top. Both are optional.
 - Without a transcript, put `>[!warning] No transcript available at this time` under `## Transcript`. Remove it when the transcript goes in. The list says "no transcript yet" by itself for any page under about 200 words.
@@ -155,7 +155,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026, in three parts:
    - done (2026-12-17): a list of every interview, checked by the owner. It is in the pull request from `interviews-2026-1`
-   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: up to May 8
+   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: up to July 11. The rest is listed in the pull request from `interviews-2026-2`
    - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
