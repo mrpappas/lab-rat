@@ -82,6 +82,12 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
-6. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
-7. Interviews since January 2, 2026.
-8. Later: a scheduled task that drafts updates for the owner to review.
+6. Navigation across the whole site. Do this before People and Partners, so those pages are built to fit it. Show the owner a mockup and wait for an OK first. Change the website code and leave the vault's folders and notes as they are. The ideas so far:
+   - a menu of the main sections on every page
+   - breadcrumbs that follow the topic, such as Home > Insider Sales > Adam Spice, instead of the folder
+   - list pages that all work the same way, with filters like the ones on the SEC filing lists (launches, interviews, news, people, partners)
+   - links across topics: a person to their interviews, filings and sales, and a launch to its customer and news
+   - the Explorer on the left shows the vault's folders, which suits the owner more than a visitor
+7. Redesign the People and Partners pages (`Organization/People`, `Organization/Partners`) and their list pages (`People.md`, `Partners.md`, `Board of Directors.md`). Show the owner a mockup and wait for an OK first. Then do it in small batches, bringing the pages up to date along the way: roles, who has left, share counts with the date they are from, and missing people or partners. Put the code in `.site/scripts/organization.ts`.
+8. Interviews since January 2, 2026.
+9. Last: a scheduled task that drafts updates for the owner to review.
