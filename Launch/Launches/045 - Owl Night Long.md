@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Owl Night Long
-launch_date: 2024-03-12 14:00
+launch_date: 2024-03-12 15:03
 outcome: ✅
 customer: "[[Synspective]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -36,7 +36,7 @@ Synspective is a satellite data solutions provider with its own constellation of
 
 | **Mission Name**   | Owl Night Long                                                                                           |
 | ------------------ | -------------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2024-03-12 14:00                                                                                         |
+| **Launch Date**    | 2024-03-12 15:03 UTC                                                                                     |
 | **Outcome**        | ✅ Success                                                                                                |
 | **Customer**       | [[Synspective]]                                                                                          |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                        |

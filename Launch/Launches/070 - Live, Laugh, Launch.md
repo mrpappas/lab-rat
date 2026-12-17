@@ -3,10 +3,10 @@ tags:
   - launch
   - electron
 mission_name: Live, Laugh, Launch
-launch_date: 2025-08-23 22:30
+launch_date: 2025-08-23 22:42
 outcome: ✅
 customer: "[[EchoStar|EchoStar (Confidential)]]"
-location: "[[Launch Complex 1]]"
+location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
 target_orbit: 650 km | 96°
@@ -27,7 +27,7 @@ mission_link: https://rocketlabcorp.com/missions/missions-launched/live-laugh-la
 
 | **Mission Name**   | Live, Laugh, Launch                                                                            |
 | ------------------ | ---------------------------------------------------------------------------------------------- |
-| **Launch Date**    | August 23 2025 22:30 UTC                                                                       |
+| **Launch Date**    | 2025-08-23 22:42 UTC                                                                           |
 | **Outcome**        | Success ✅                                                                                      |
 | **Customer**       | Confidential Customer (Likely [[EchoStar]])                                                    |
 | **Location**       | [[Launch Complex 1#Launch Pad A]]                                                              |

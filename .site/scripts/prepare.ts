@@ -4,6 +4,7 @@
  *
  *   npm run site
  */
+import { createHash } from "node:crypto"
 import fs from "node:fs"
 import path from "node:path"
 import sharp from "sharp"
@@ -11,6 +12,7 @@ import YAML from "yaml"
 import { slugifyFilePath, type FilePath } from "../quartz/util/path"
 import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
+import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
 import { createLaunches } from "./launches"
 import { createOrganization, imageOf } from "./organization"
@@ -179,6 +181,7 @@ const launches = pages
   })
   .sort((a, b) => a.no.localeCompare(b.no))
 const flown = launches.filter((l) => l.flown)
+const flights = flightNumbers(launches.map((l) => l.p), (p) => String(p.data.vehicle ?? "")) // "HASTE flight 10"
 // layout test only: FAKE_YEARS="2026:50,2027:100" repeats real flights into future years
 for (const f of (process.env.FAKE_YEARS ?? "").split(",").filter(Boolean)) {
   const [y, k] = f.split(":")
@@ -246,7 +249,7 @@ function launchList() {
       .toReversed()
       .map(
         (l) =>
-          `| ${l.patch ? `<img class="thumb" loading="lazy" alt="" src="./assets/patches/${l.no}.webp">` : ""} | [[${fileName(l.p)}\\|${+l.no}. ${l.name}]] | ${cell(list(l.p.data.customer).join(", "))} | ${l.date.slice(0, 10)} | ${cell(l.p.data.vehicle)} | ${cell([l.p.data.target_orbit, l.p.data.payload_mass].filter(Boolean).join(", ").replace(/\s*\|\s*/g, ", "))} | ${l.ok ? "✅" : "❌"} |`,
+          `| <img class="thumb" loading="lazy" alt="" src="./assets/patches/${l.no}.webp"> | [[${fileName(l.p)}\\|${+l.no}. ${l.name}]] | ${cell(list(l.p.data.customer).join(", "))} | ${l.date.slice(0, 10)} | ${cell(l.p.data.vehicle)} | ${cell([l.p.data.target_orbit, l.p.data.payload_mass].filter(Boolean).join(", ").replace(/\s*\|\s*/g, ", "))} | ${l.ok ? "✅" : "❌"} |`,
       )
       .join("\n")
   const pending = launches.filter((l) => !l.flown)
@@ -288,12 +291,10 @@ function home() {
   const years = byYear(flown, (l) => l.date).reverse()
   const most = Math.max(...years.map(([, ls]) => ls.length))
   const newest = years.at(-1)![0]
-  const meta = (l: (typeof flown)[0]) => `Flight ${+l.no}, ${l.vehicle}, ${longDate(l.date)}`
+  const meta = (l: (typeof flown)[0]) => `${flightName(flights.get(l.p)!)}, ${longDate(l.date)}`
   const readout = (l: (typeof flown)[0]) => `<b>${esc(l.name)}</b><span>${meta(l)}</span><span>${esc(l.customer)}</span>${l.ok ? "" : "<em>Launch failed</em>"}`
   const tile = (l: (typeof flown)[0]) =>
-    `<a data-no-popover="true" class="tile${l.ok ? "" : " lost"}" href="${href(l.p.dest)}" data-name="${esc(l.name)}" data-meta="${meta(l)}" data-customer="${esc(l.customer)}"${l.ok ? "" : ' data-lost="1"'} aria-label="${esc(`Flight ${+l.no}, ${l.name}${l.ok ? "" : ", launch failed"}`)}">${
-      l.patch ? `<img src="./assets/patches/${l.no}.webp" alt="">` : `<span class="nopatch">${+l.no}</span>`
-    }</a>`
+    `<a data-no-popover="true" class="tile${l.ok ? "" : " lost"}" href="${href(l.p.dest)}" data-name="${esc(l.name)}" data-meta="${meta(l)}" data-customer="${esc(l.customer)}"${l.ok ? "" : ' data-lost="1"'} aria-label="${esc(`${flightName(flights.get(l.p)!)}, ${l.name}${l.ok ? "" : ", launch failed"}`)}"><img src="./assets/patches/${l.no}.webp" alt=""></a>`
   const bars = years
     .map(([y, ls]) => {
       const lost = ls.filter((l) => !l.ok).length
@@ -424,6 +425,7 @@ const filings = createFilings(pages, {
 const launchPages = createLaunches(pages, {
   url: newUrl,
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
+  flights,
 })
 const logos = new Map<string, string>() // file in assets/logos -> image in the vault
 const organization = createOrganization(pages, {
@@ -437,7 +439,7 @@ const organization = createOrganization(pages, {
     return `/assets/logos/${file}`
   },
   clean: (p, body) => clean({ ...p, body }),
-  launches,
+  launches: launches.map((l) => ({ ...l, patch: l.patch ?? true })), // a launch without a patch has a badge in the same place
   interviews,
   news: newsItems,
   filed: filings.filed,
@@ -512,10 +514,11 @@ for (const f of images) {
   before += fs.statSync(src).size
   after += fs.statSync(cached).size
 }
-for (const l of flown) {
-  if (!l.patch) continue
-  const cached = path.join(cache, `patch-${l.no}.webp`)
-  if (!fs.existsSync(cached))
+for (const l of launches) {
+  const svg = l.patch ? "" : emblemSvg(flights.get(l.p)!)
+  const cached = path.join(cache, l.patch ? `patch-${l.no}.webp` : `badge-${createHash("md5").update(svg).digest("hex")}.webp`)
+  if (!fs.existsSync(cached) && !l.patch) await sharp(Buffer.from(svg)).webp({ quality: 88 }).toFile(cached)
+  else if (!fs.existsSync(cached) && l.patch)
     await sharp(path.join(vault, imagePath.get(l.patch[1].toLowerCase())!))
       .ensureAlpha()
       .trim()

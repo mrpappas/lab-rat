@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Beginning Of The Swarm
-launch_date: 2024-04-23 22:00
+launch_date: 2024-04-23 22:32
 outcome: ✅
 customer:
   - "[[NASA]]"
@@ -33,7 +33,7 @@ The secondary payload was NASA's ACS3, a technology demonstration of new materia
 
 | **Mission Name**    | Beginning Of The Swarm                                                                                    |
 | ------------------- | --------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2024-04-23 22:00                                                                                          |
+| **Launch Date**     | 2024-04-23 22:32 UTC                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                 |
 | **Customer**        | [[NASA]], [[KAIST]]                                                                                       |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                         |

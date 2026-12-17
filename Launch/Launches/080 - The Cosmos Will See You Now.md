@@ -8,7 +8,7 @@ outcome: "✅"
 customer: "[[Open Cosmos]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
-orbit_type: LEO
+orbit_type: "[[Orbits#LEO]]"
 target_orbit: 1050 km | 89°
 payload_mass: Unknown
 recovery: No Attempt

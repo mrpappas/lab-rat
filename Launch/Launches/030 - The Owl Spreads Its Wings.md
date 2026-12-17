@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: The Owl Spreads Its Wings
-launch_date: 2022-09-15 20:30
+launch_date: 2022-09-15 20:38
 outcome: ✅
 customer: "[[Synspective]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -29,7 +29,7 @@ The mission for Synspective marked a series of company milestones for Rocket Lab
 
 | **Mission Name**   | The Owl Spreads Its Wings                                                                                       |
 | ------------------ | --------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2022-09-15 20:30                                                                                                |
+| **Launch Date**    | 2022-09-15 20:38 UTC                                                                                            |
 | **Outcome**        | ✅ Success                                                                                                       |
 | **Customer**       | [[Synspective]]                                                                                                 |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                               |

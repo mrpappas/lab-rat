@@ -82,7 +82,9 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - `headline` is one plain sentence saying what the launch did. It is optional, and shown in large letters at the top.
 - The "Booster recovery" panel only shows when a recovery was really tried. Write `recovery` as the result with the method in brackets, such as `Success (Ocean Landing)`. Anything with the word "attempt" in it, such as `No Attempt`, and `n/a` hide the panel. Neutron is built to land its booster, so a Neutron launch always shows it.
 - `target_orbit` is written `643 km | 97°`. `Achieved Orbit` in the table is written `572 x 573 km \| 42.00°`, or `**Name**: 643 x 644 km \| 97.97°` for each satellite with `<br>` between them. Together they draw the "Orbit reached" chart.
-- The first image on the page is the mission patch. Without one, the page shows the flight number in a circle.
+- The first image on the page is the mission patch. Without one, the website draws a badge with the rocket and its own flight number, such as "HASTE 10", and uses it everywhere the patch would be (`.site/scripts/emblem.ts`). Adding a patch to the page replaces the badge.
+- Flight numbers belong to a rocket, so write "HASTE flight 10", not "flight 103". Rocket Lab counts HASTE flights as Electron launches too, so Electron's number includes them. Neutron has its own count.
+- `launch_date` is the moment of liftoff, not the opening of the launch window. Take it from the release that Rocket Lab puts out after the launch. If only others give the time, add "(unofficial)" to the table.
 - For a failure, add `## What went wrong` and `## Return to flight`. Return to flight is a list with one dated step per line, such as `- 2023-10-25: What happened`. `041 - We Will Never Desert You` is the example.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
@@ -118,6 +120,6 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)
-   - then fix the facts that contradict each other: launch times on 002, 030, 045, 047, 056, 057, 066, 067, 068, 070, 071 and 078; the pad on 065, 067 and 070; payload mass on 033 and 054; the tag on 013; the mission name on 057, 061 and 065; the link on 067
+   - done (2026-12-17): facts that contradicted each other. All launch times up to 095 were compared with a second source. The payload mass on 033 (90 kg) and the pads on 065, 067 and 070 are not stated by Rocket Lab
    - then batches of about 5: a headline, a summary in our own words, and whatever is missing (payload, orbit reached after 079, photos, news, video)
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103

@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: On Closer Inspection
-launch_date: 2024-02-19 14:52
+launch_date: 2024-02-18 14:52
 outcome: ✅
 customer: "[[Astroscale-Japan]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -31,7 +31,7 @@ To enable the rendezvous with a non-cooperative space object required a dedicate
 
 | **Mission Name** | On Closer Inspection                                                                                  |
 | ---------------- | ----------------------------------------------------------------------------------------------------- |
-| **Launch Date**  | 2024-02-19 14:52                                                                                      |
+| **Launch Date**  | 2024-02-18 14:52 UTC                                                                                  |
 | **Outcome**      | ✅ Success                                                                                             |
 | **Customer**     | [[Astroscale-Japan]]                                                                                  |
 | **Location**     | [[Launch Complex 1#Launch Pad B]]                                                                     |

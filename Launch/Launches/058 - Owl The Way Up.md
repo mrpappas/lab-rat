@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Owl The Way Up
-launch_date: 2024-12-21 14:16
+launch_date: 2024-12-21 14:17
 outcome: ✅
 customer: "[[Synspective]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
@@ -29,7 +29,7 @@ The “Owl The Way Up” mission launched from Rocket Lab [[Launch Complex 1]] i
 
 | **Mission Name**   | Owl The Way Up                                                                            |
 | ------------------ | ----------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2024-12-21 14:16                                                                          |
+| **Launch Date**    | 2024-12-21 14:17 UTC                                                                      |
 | **Outcome**        | ✅ Success                                                                                 |
 | **Customer**       | [[Synspective]]                                                                           |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                         |
