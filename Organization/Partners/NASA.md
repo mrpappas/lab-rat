@@ -1,6 +1,8 @@
 ---
 name: NASA
 website: https://www.nasa.gov/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> NASA
 

@@ -1,15 +1,14 @@
 ---
 name: Mike Whalen
 role: Vice President - Separation Systems
-shares_owned: 
 joined: 2021-11-15
 linkedin: https://www.linkedin.com/in/mike-whalen-230b24b/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Mike Whalen
 
 **Name:** Mike Whalen
 **Role:** Vice President - Separation Systems
-**Shares Owned:** 
 **Joined:** 2021-11-15
 **Linkedin**: https://www.linkedin.com/in/mike-whalen-230b24b/
 

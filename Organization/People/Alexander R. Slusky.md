@@ -2,19 +2,18 @@
 
 name: Alexander R. Slusky
 role: Board Member (Vector Capital)
-shares_owned: 119,889
-joined: 2020-09-24
+joined: 2021-08-01
 linkedin: https://www.linkedin.com/in/alex-slusky-02a7/
 tags:
   - board-member
+shares_chart_from: 2024-12-04
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Alexander R. Slusky
 
 #board-member
 **Name:** Alexander R. Slusky
 **Role:** Board Member (Vector Capital)
-**Shares Owned:** 119,889
-**Joined:** 2020-09-24
+**Joined:** 2021-08-01
 **Linkedin:** https://www.linkedin.com/in/alex-slusky-02a7/
 
 ![[Pasted image 20241126235832.png|300]]

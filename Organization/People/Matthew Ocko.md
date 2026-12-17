@@ -2,26 +2,28 @@
 
 name: Matthew Ocko
 role: Board Member (DCVC)
-shares_owned: 3,388,249
-joined: 2021-09-07
+joined: 2017-01-01
 linkedin: https://www.linkedin.com/in/mattocko/
-tags: 
- - board-member
+tags:
+  - board-member
+left: 2025-11-30
+headline: "On Rocket Lab's board from January 2017 to November 2025, for the venture capital firm DCVC."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Matthew Ocko
 
 #board-member
 **Name:** Matthew Ocko
 **Role:** Board Member (DCVC)
-**Shares Owned:** 3,388,249
-**Joined:** 2021-09-07
+**Joined:** 2017-01-01
 **Linkedin:** https://www.linkedin.com/in/mattocko/
 
 ![[Pasted image 20241126235532.png|300]]
 
->[!summary]
-**Mr. Ocko** has served as a member of Rocket Lab's board of directors since January 2017. Since 2010, Mr. Ocko has served as the Co-Founder and Co-Managing Partner of venture capital fund [[DCVC]]. Prior to co-founding [[DCVC]], Mr. Ocko was an investor at numerous firms, including VantagePoint Ventures, LLC, SOFTBANK Technology Ventures Corp (aka Mobius Venture Capital), Sevin Rosen Funds and Helix Investments. From 1984 – 1991, Mr. Ocko served as a member of the board of directors (in his capacity as co-founder) and Vice President of Research and Development of Da Vinci Systems, an e-mail software vendor. Mr. Ocko has a degree in Physics from Yale University. Mr. Ocko brings extensive experience in the venture capital industry, advising technology companies as both a director and executive.
-[Source](https://www.rocketlabusa.com/about/team/)
+Matthew Ocko co-founded the venture capital firm [[DCVC]] in 2010 and helps run it. He told the company on November 7, 2025 that he would leave the board on November 30. The filing says there was no disagreement.
+
+He was an investor at several other firms before that, including VantagePoint Ventures and Sevin Rosen Funds. From 1984 to 1991 he helped found and run Da Vinci Systems, an email software maker. He has a physics degree from Yale University.
+
+Sources: [[11-10-25 8-K - Q3 2025 Results and Matt Ocko Resignation|SEC filing]], [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
 
 ## 💼 SEC Filings
 ```dataview
@@ -38,7 +40,7 @@ where contains(insider, [[Matthew Ocko]])
 sort published desc
 ```
 
-## Former Organizations
+## Earlier investments and roles
 
 -  Zoom
 -  Uber
@@ -46,10 +48,6 @@ sort published desc
 -  D-Wave Systems
 -  Facebook
 
-#### SEC Filings
+## Notes
 
-[[11-18-24 Form 4 - Matthew Ocko]] 
-
-#### Notes
-
-Matthew Ocko does not hold any shares personally but plays manages and oversees the shares held by the DCVC funds.
+- The shares in his SEC filings belonged to DCVC's funds and to companies he controls.

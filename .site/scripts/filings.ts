@@ -787,8 +787,28 @@ export function createFilings(pages: Page[], site: Site) {
   }
 
   const LISTS: Record<string, () => string> = { "SEC Filings (All).md": () => everything(), "Insider Sales.md": insiders }
+  /** Every filing about a person, newest first, for their own page. */
+  const about = (name: string) => all.filter((f) => f.who === name || list(f.p.data.Insider).flat().some((i) => linked(i) === name)).toReversed()
+  const filed = (name: string) =>
+    about(name).map((f) => {
+      const own = f.kind.group === INSIDER
+      const d = did(f)
+      const text = own && f.shares !== null && (f.deal || f.kind === KINDS.f144) ? `${d.text}: ${count(f.shares)} shares` : own ? d.text : f.title
+      return { date: f.date, url: url(f), text, note: [f.value === null ? "" : money(f.value), f.kind.name].filter(Boolean).join(", ") }
+    })
+  /** What a person held after each filing that gives a total, oldest first. A filing without a total is skipped. */
+  const holdings = (name: string) =>
+    about(name)
+      .toReversed()
+      .flatMap((f) => {
+        const stake = f.kind === KINDS.d13 || f.kind === KINDS.g13
+        const left = stake ? f.shares : f.kind === KINDS.f4 ? f.left : null
+        return left === null ? [] : [{ date: f.date, url: url(f), form: f.kind.name, left, detail: bracket(f.facts.get("Remaining Holdings")) }]
+      })
   return {
     homeSales,
+    filed,
+    holdings,
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
     build(p: Page, data: Record<string, any>) {
       if (of.has(p)) return build(p, data)

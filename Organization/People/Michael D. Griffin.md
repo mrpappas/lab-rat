@@ -1,18 +1,16 @@
 ---
 name: Michael D. Griffin
 role: Director
-shares_owned:  unknown
 joined: 2020-08-01
 left: 2024-09-16
 linkedin: https://www.linkedin.com/in/michael-griffin-8209101b2/
 tags:
-
+shares_chart_from: 2024-06-14
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Michael D. Griffin
 
 **Name:** Michael D. Griffin
 **Role:** Director (former)
-**Shares Owned:** 
 **Joined:** 2024-09-16
 **Linkedin:** https://www.linkedin.com/in/michael-griffin-8209101b2/
 

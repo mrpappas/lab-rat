@@ -1,6 +1,8 @@
 ---
 name: Japan Aerospace Exporation Agency (JAXA)
 website: https://global.jaxa.jp/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> JAXA
 

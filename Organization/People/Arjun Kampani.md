@@ -1,28 +1,37 @@
 ---
-
 name: Arjun Kampani
-role: Senior Vice President - General Counsel and Corporate Secretary
-shares_owned: 574,883
+role: Senior Vice President, General Counsel and Corporate Secretary
+group: Executive
 joined: 2022-04-15
 linkedin: https://www.linkedin.com/in/arjunkampani/
+bio: https://www.rocketlabusa.com/about/team/
+headline: "Rocket Lab's top lawyer. He came from the engine maker Aerojet Rocketdyne and spent 10 years at General Dynamics."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Arjun Kampani
 
-**Name:** Arjun Kampani
-**Role:** Senior Vice President - General Counsel and Corporate Secretary
-**Shares Owned:** 574,883
-**Joined:** 2022-04-15
+**Name:** Arjun Kampani  
+**Role:** Senior Vice President, General Counsel and Corporate Secretary  
+**Joined:** 2022-04-15  
 **Linkedin:** https://www.linkedin.com/in/arjunkampani/
 
 ![[Pasted image 20241127002737.png|300]]
 
->[!summary]
-Arjun Kampani is Rocket Lab's Senior Vice President, General Counsel and Corporate Secretary, leading the Company's legal and regulatory affairs and guiding on all legal, governance, ethics, and compliance matters. 
->
-Mr Kampani has over two decades of experience advising and leading public and private businesses, including more than 18 years of experience in the aerospace industry. Mr Kampani joined Rocket Lab from Aerojet Rocketdyne where he served as Senior Vice President, General Counsel and Secretary, managing and advising on a broad range of issues including all aspects of corporate law, corporate governance, securities law, litigation, mergers and acquisitions, international transactions, and legal, ethics, and compliance issues. Prior to Aerojet Rocketdyne, Mr Kampani spent 10 years at General Dynamics Corporation where he was its top mergers and acquisitions lawyer, completing 30+ acquisitions and divestitures, before going on to serve as Vice President, General Counsel & Secretary for General Dynamics Land Systems, a $4 billion international business.
->
-Mr Kampani began his career in New York at an AM Law 100 firm, and his educational background includes a Juris Doctor from Case Western Reserve University School of Law and a Bachelor of Arts from the University of Michigan. He is also a member of the New York State Bar and California Bar.
-[Source](https://www.rocketlabusa.com/about/team/)
+Arjun Kampani leads legal and regulatory work at Rocket Lab, from contracts and acquisitions to ethics and compliance. He also signs many of the company's SEC filings.
+
+He has a law degree from Case Western Reserve University and a bachelor's degree from the University of Michigan.
+
+Source: [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+
+## Career
+
+- **Rocket Lab**: Senior Vice President, General Counsel and Corporate Secretary, since 2022
+- **Aerojet Rocketdyne**: Senior Vice President, General Counsel and Secretary
+- **General Dynamics**: 10 years, first as its lead lawyer for acquisitions, with more than 30 deals, then as General Counsel of its Land Systems business
+
+## Notes
+
+- In June 2026 he put 88,000 shares into an exchange fund. That is a swap, not a sale. Source: [[06-18-26 Form 4 - Arjun Kampani|SEC filing]]
+- He worked at Aerojet Rocketdyne during the same time period as [[Amanda Rutenberg]].
 
 ## 💼 SEC Filings
 ```dataview
@@ -32,6 +41,14 @@ where Insider = [[Arjun Kampani]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Arjun Kampani]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -39,14 +56,3 @@ from "News"
 where contains(insider, [[Arjun Kampani]])
 sort published desc
 ```
-
-## Former Organizations
-
--  Aerojet Rocketdyne
--  General Dynamics
--  Anteon
-
-
-## Notes
-
-- Worked at Aerojet Rocketdyne during the same time period as [[Amanda Rutenberg]]

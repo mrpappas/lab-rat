@@ -2,16 +2,15 @@
 
 name: Alek Derejian
 role: Vice President - New Zealand Operations
-shares_owned: 
-joined: 2020-10-1
+joined: 2020-10-01
 linkedin: https://www.linkedin.com/in/aderejian/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Alek Derejian
 
 **Name:** Alek Derejian
 **Role:** Vice President - New Zealand Operations
-**Shares Owned:** 
-**Joined:** 2020-10-1
+**Joined:** 2020-10-01
 **Linkedin:** https://www.linkedin.com/in/aderejian/
 
 ![[Pasted image 20241127002841.png|300]]

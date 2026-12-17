@@ -1,6 +1,8 @@
 ---
 name: U.S. Space Force
 website: https://www.spaceforce.mil/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> U.S. Space Force
 

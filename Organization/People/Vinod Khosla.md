@@ -1,16 +1,13 @@
 ---
 name: Vinod Khosla
-role: Director (Khosla Ventures)
-shares_owned: 21,323,617 (Indirect)
-joined: 2024-12-03
+role: "Founder of [[Khosla Ventures]], an early investor"
+joined: 
 linkedin: https://www.linkedin.com/in/vinod-khosla-65387416/
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Vinod Khosla
 
 **Name:** Vinod Khosla
-**Role:** Director (Khosla Ventures)
-**Shares Owned:** 21,323,617 (Indirect)  
-**Joined:** 2024-12-03
+**Role:** Founder of [[Khosla Ventures]], an early investor
 **Linkedin**: https://www.linkedin.com/in/vinod-khosla-65387416/
 
 ![[Pasted image 20241208020117.png|300]]
