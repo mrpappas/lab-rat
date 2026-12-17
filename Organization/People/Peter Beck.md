@@ -4,7 +4,7 @@ role: Founder, President and Chief Executive Officer, Chair of the Board
 group: Executive
 joined: 2006-01-01
 linkedin: https://www.linkedin.com/in/peter-beck-ab7b63b/
-bio: https://www.rocketlabusa.com/about/team/
+bio: https://rocketlabcorp.com/about/team/
 headline: "Founded Rocket Lab in New Zealand in 2006 and has run it ever since."
 shares_chart_from: 2024-12-05
 tags:
@@ -19,11 +19,11 @@ tags:
 
 ![[Pasted image 20241126235110.png|300]]
 
-Sir Peter Beck is an engineer who started Rocket Lab after working in precision engineering and composite materials. In 2009 the company's Atea-1 became the first privately built rocket from the Southern Hemisphere to reach space. He went on to lead the work on [[Electron]], with its 3D-printed engines and carbon fiber body, and on [[Launch Complex 1]] in New Zealand.
+Sir Peter Beck is an engineer who worked at the appliance maker Fisher & Paykel and then at a government research institute before he started Rocket Lab. In 2009 the company's Atea-1 became the first privately built rocket from the Southern Hemisphere to reach space. He went on to lead the work on [[Electron]], with its 3D-printed engines and carbon fiber body, and on [[Launch Complex 1]] in New Zealand.
 
-He was knighted for his work in aerospace, business and education, and holds the Gold Medal of the Royal Aeronautical Society.
+New Zealand knighted him in 2024 for his work in aerospace, business and education, and holds the Gold Medal of the Royal Aeronautical Society.
 
-Source: [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+Sources: [[04-06-26 DEF 14A - 2026 Annual Meeting|2026 proxy statement]], [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
 
 ## Notes
 

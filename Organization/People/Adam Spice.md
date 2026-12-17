@@ -4,7 +4,7 @@ role: Chief Financial Officer
 group: Executive
 joined: 2018-05-24
 linkedin: https://www.linkedin.com/in/adam-spice-086120/
-bio: https://www.rocketlabusa.com/about/team/
+bio: https://rocketlabcorp.com/about/team/
 headline: "Rocket Lab's finance chief since 2018. Before that, he was finance chief at the chipmaker MaxLinear for seven years."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Adam Spice
@@ -20,7 +20,7 @@ Adam Spice runs finance at Rocket Lab and speaks for the company on most earning
 
 He has a business degree from Brigham Young University and an MBA from the University of Texas at Austin.
 
-Sources: [[Rocket Lab appoints Adam Spice as Chief Financial Officer|Rocket Lab's announcement]], [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+Sources: [[Rocket Lab appoints Adam Spice as Chief Financial Officer|Rocket Lab's announcement]], [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
 
 ## Career
 

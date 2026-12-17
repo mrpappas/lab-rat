@@ -207,7 +207,7 @@ export function createOrganization(pages: Page[], site: Site) {
   const timeline = (text: string) => {
     const rows = [...text.matchAll(/^\s*-\s+\*\*([^*]+?):?\*\*:?\s*(.+)$/gm)]
     return rows.length
-      ? `<ul class="o-items o-career">${rows.map((m) => `<li><span class="when">${esc(m[1])}</span><span>${rich(m[2])}</span></li>`).join("")}</ul>`
+      ? `<ul class="o-items o-career">${rows.map((m) => `<li><span class="when">${esc(m[1])}</span><span>${rich(m[2][0].toUpperCase() + m[2].slice(1))}</span></li>`).join("")}</ul>`
       : text
   }
   const section = (p: Page, s: { name: string; text: string }) =>
@@ -352,6 +352,7 @@ export function createOrganization(pages: Page[], site: Site) {
             ? tile("SEC filings", count(filed.length), `Latest ${month(filed[0].date)}`)
             : "",
         ]),
+        p.data.role_note ? `<p class="small">${rich(String(p.data.role_note))}</p>` : "",
         about ? `## About\n\n${site.clean(p, about)}\n` : "",
         chart(p),
         items("Interviews", talks, "all % interviews"),
@@ -481,7 +482,7 @@ export function createOrganization(pages: Page[], site: Site) {
         ? `${on.slice(0, 4)} to ${off.slice(0, 4)}`
         : `Until ${off.slice(0, 4)}`
       : on
-        ? `Since ${on.slice(0, 4)}`
+        ? `${p.data.group === "Unconfirmed" ? "Joined" : "Since"} ${on.slice(0, 4)}`
         : ""
     const last = site.holdings(nameOf(p)).at(-1)
     const h = off || !last || stale(last) ? undefined : last
@@ -500,8 +501,9 @@ export function createOrganization(pages: Page[], site: Site) {
     const executives = lead(now.filter((p) => p.data.group === "Executive"))
     const board = now.filter((p) => onBoard(p) && !executives.includes(p))
     const team = now.filter((p) => p.data.group === "Leadership")
+    const unsure = now.filter((p) => p.data.group === "Unconfirmed")
     const former = people.filter((p) => left(p)).toSorted((x, y) => left(y).localeCompare(left(x)))
-    const other = now.filter((p) => ![...executives, ...board, ...team].includes(p))
+    const other = now.filter((p) => ![...executives, ...board, ...team, ...unsure].includes(p))
     return (
       `<p class="lede">The people who run Rocket Lab, sit on its board or helped build it.</p>\n\n<p class="what">Share counts come from each person’s newest SEC filing. They include stock awards that have not vested yet. ${a(site.url(filings().dest), "See every insider sale")}</p>\n\n` +
       wrap(
@@ -525,6 +527,11 @@ export function createOrganization(pages: Page[], site: Site) {
             "Leadership team",
             "o-people",
             team.map((p) => card(p, "Leadership")),
+          ) +
+          group(
+            "Current role not confirmed",
+            "o-people",
+            unsure.map((p) => card(p, "")),
           ) +
           group(
             "Former",

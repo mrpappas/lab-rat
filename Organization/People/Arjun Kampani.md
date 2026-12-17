@@ -2,16 +2,16 @@
 name: Arjun Kampani
 role: Senior Vice President, General Counsel and Corporate Secretary
 group: Executive
-joined: 2022-04-15
+joined: 2022-04-11
 linkedin: https://www.linkedin.com/in/arjunkampani/
-bio: https://www.rocketlabusa.com/about/team/
+bio: https://rocketlabcorp.com/about/team/
 headline: "Rocket Lab's top lawyer. He came from the engine maker Aerojet Rocketdyne and spent 10 years at General Dynamics."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Arjun Kampani
 
 **Name:** Arjun Kampani  
 **Role:** Senior Vice President, General Counsel and Corporate Secretary  
-**Joined:** 2022-04-15  
+**Joined:** 2022-04-11  
 **Linkedin:** https://www.linkedin.com/in/arjunkampani/
 
 ![[Pasted image 20241127002737.png|300]]
@@ -20,7 +20,7 @@ Arjun Kampani leads legal and regulatory work at Rocket Lab, from contracts and 
 
 He has a law degree from Case Western Reserve University and a bachelor's degree from the University of Michigan.
 
-Source: [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+Sources: [announcement of his appointment](https://www.businesswire.com/news/home/20220407006048/en), [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
 
 ## Career
 

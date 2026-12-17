@@ -1,23 +1,36 @@
 ---
 name: Sandy Tirtey
-role: Senior Director - Global Commercial Launch Services
+role: Senior Director, Global Commercial Launch Services
+group: Leadership
 joined: 2013-11-01
 linkedin: https://www.linkedin.com/in/sandy-tirtey-72b7632/
-group: Leadership
+bio: https://rocketlabcorp.com/about/team/
+headline: "Sells Electron launches to satellite companies around the world. He ran the countdown for Electron's first flights."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Sandy Tirtey
 
-**Name:** Sandy Tirtey
-**Role:** Senior Director - Global Commercial Launch Services
-**Joined:** 2013-11-01
-**Linkedin**: https://www.linkedin.com/in/sandy-tirtey-72b7632/
+**Name:** Sandy Tirtey  
+**Role:** Senior Director, Global Commercial Launch Services  
+**Joined:** 2013-11-01  
+**Linkedin:** https://www.linkedin.com/in/sandy-tirtey-72b7632/
 
 ![[Pasted image 20241127003711.png|300]]
 
->[!summary]
-Dr. Sandy Tirtey is Rocket Lab’s Director of Global Commercial Launch Services and the company’s Launch Director. Dr. Tirtey joined Rocket Lab in 2013 as Vehicle Team Lead, where he supervised the development and construction of the Electron launch vehicle. In 2015, Dr. Tirtey took on the role of Vice President of Vehicle Systems, before becoming Rocket Lab’s Launch Conductor in 2016. In this role, Dr. Tirtey led mission operators through the successful launches of ‘It’s A Test’ and ‘Still Testing’ in 2017 and 2018, respectively. Today, Dr. Tirtey is the Director of Global Commercial Launch Services and is based in Brisbane, Australia. In this role he supports small satellite operators globally to access orbit through frequent and reliable launch opportunities on the Electron launch vehicle.
-[Source](https://www.rocketlabusa.com/about/team/)
+Dr. Sandy Tirtey led the team that developed and built the first [[Electron]]. As Launch Conductor he directed the crews for [[001 - It's a Test|It's a Test]] in 2017 and [[002 - Still Testing|Still Testing]] in 2018.
 
+Source: [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
+
+## Career
+
+- **Rocket Lab**: Senior Director, Global Commercial Launch Services
+- **Rocket Lab, from 2016**: Launch Conductor
+- **Rocket Lab, from 2015**: Vice President of Vehicle Systems
+- **Rocket Lab, from 2013**: Vehicle Team Lead
+- **University of Queensland**: hypersonic flight research
+
+## Notes
+
+- At the University of Queensland he worked on [SCRAMSPACE](https://espace.library.uq.edu.au/view/UQ:708740), a hypersonic flight experiment. Rocket Lab's [[HASTE]] rocket now flies tests of that kind.
 
 ## 💼 SEC Filings
 ```dataview
@@ -27,6 +40,14 @@ where Insider = [[Sandy Tirtey]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Sandy Tirtey]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -34,10 +55,3 @@ from "News"
 where contains(insider, [[Sandy Tirtey]])
 sort published desc
 ```
-
-## Other Organizations
--  University of Queensland
-
-## Notes
-
-- Worked on [SCRAMSPACE](https://espace.library.uq.edu.au/view/UQ:708740) at University of Queensland, a hypersonic experiment feasibility study. Relevant to [[HASTE]]. 

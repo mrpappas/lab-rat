@@ -384,6 +384,7 @@ fs.mkdirSync(cache, { recursive: true })
 // ---------- redirects from the old Obsidian Publish addresses ----------
 /** Pages renamed or removed since the move: old vault path -> the page that replaced it. */
 const MOVED: Record<string, string> = {
+  "Organization/People/Cristophe Mandy.md": "Organization/People/Christophe Mandy.md",
   "Launch/Launches/086 - HASTE 8.md": "Launch/Launches/086 - Bubbles.md",
   "Interviews/Miles 0'Brien - Peter Beck Interview.md": "Interviews/Miles O'Brien - Peter Beck Interview.md",
   "News/Rocket Lab Brings Forward Earth Observation Launch for KAIST, Liftoff Scheduled for Tomorrow 1.md":
