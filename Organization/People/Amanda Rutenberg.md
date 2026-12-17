@@ -1,23 +1,35 @@
 ---
-
 name: Amanda Rutenberg
 role: Deputy General Counsel
+group: Unconfirmed
 joined: 2022-06-01
 linkedin: https://www.linkedin.com/in/amanda-rutenberg-980805101/
-group: Leadership
+bio: 
+headline: "Lawyer for Rocket Lab's government and commercial contracts, from Aerojet Rocketdyne."
+role_note: "Rocket Lab's team page did not list her when we checked on December 17, 2026, and we found no announcement of a departure. This is the last role we could confirm."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Amanda Rutenberg
 
-**Name:** Amanda Rutenberg
-**Role:** Deputy General Counsel
-**Joined:** 2022-06-01
+**Name:** Amanda Rutenberg  
+**Role:** Deputy General Counsel  
+**Joined:** 2022-06-01  
 **Linkedin:** https://www.linkedin.com/in/amanda-rutenberg-980805101/
 
 ![[Pasted image 20241127003749.png|300]]
 
->[!summary]
-Amanda Rutenberg is the Deputy General Counsel for Rocket Lab, responsible for supporting program teams and management on a full range of government and commercial contracting matters.  Ms. Rutenberg is a graduate of the George Washington University Law School, with almost 20 years of experience advising and leading businesses on a full range of litigation and government contracts matters.  Prior to joining Rocket Lab, Ms. Rutenberg spent over 7 years at Aerojet Rocketdyne, serving as the General Counsel of its Space business unit and managing the company’s significant litigation.  Ms. Rutenberg began her career in the government contracts and litigation practice groups at the law firms Seyfarth Shaw and Kirkland & Ellis.  She is licensed to practice in California and the District of Columbia.
-[Source](https://www.rocketlabusa.com/about/team/)
+Amanda Rutenberg has a law degree from George Washington University.
+
+Source: an earlier version of [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
+
+## Career
+
+- **Rocket Lab**: Deputy General Counsel, from 2022
+- **Aerojet Rocketdyne**: more than 7 years, as General Counsel of its Space business
+- **Kirkland & Ellis and Seyfarth Shaw**: government contracts and litigation
+
+## Notes
+
+- She worked at Aerojet Rocketdyne during the same time period as [[Arjun Kampani]].
 
 ## 💼 SEC Filings
 ```dataview
@@ -27,6 +39,14 @@ where Insider = [[Amanda Rutenberg]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Amanda Rutenberg]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -34,13 +54,3 @@ from "News"
 where contains(insider, [[Amanda Rutenberg]])
 sort published desc
 ```
-
-## Former Organizations
-
--  Aerojet Rocketdyne, Inc
--  Kirland & Ellis
--  The RAND Corporation
-
-## Notes
-
-- Worked at Aerojet Rocketdyne during the same time period as [[Arjun Kampani]]

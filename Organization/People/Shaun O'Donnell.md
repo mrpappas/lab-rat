@@ -1,25 +1,36 @@
 ---
 name: Shaun O'Donnell
-role: Chief Engineer - Special Projects
+role: Chief Engineer, Special Projects
+group: Leadership
 joined: 2007-09-01
 linkedin: https://www.linkedin.com/in/shaun-o-donnell-30b22a4a/
-group: Leadership
+bio: https://rocketlabcorp.com/about/team/
+headline: "One of Rocket Lab's earliest engineers, there since 2007. He works on technical decisions across rockets and spacecraft."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Shaun O'Donnell
 
-**Name:** Shaun O'Donnell
-**Role:** Chief Engineer - Special Projects
-**Joined:** 2007-09-01
-**Linkedin**: https://www.linkedin.com/in/shaun-o-donnell-30b22a4a/
+**Name:** Shaun O'Donnell  
+**Role:** Chief Engineer, Special Projects  
+**Joined:** 2007-09-01  
+**Linkedin:** https://www.linkedin.com/in/shaun-o-donnell-30b22a4a/
 
 ![[Pasted image 20241127002707.png|300]]
 
->[!summary]
-In his role as Chief Engineer - Special Projects, Shaun O'Donnell oversees technical decision-making and development processes across launch and space systems globally. Shaun has been with the company since 2007 leading the development of a number of complex space systems. Previously, Shaun was the head of the Guidance Navigation and Control (GNC) division at Rocket Lab and had broad responsibility over all electronic and software systems on board Electron. Shaun was also responsible for all avionics and software systems on early Rocket Lab systems including Atea 1, Instant Eyes and VLM projects. Shaun has also served as Executive Vice President - Global Operations.   
->
-Shaun holds an Electrical and Electronic Engineering degree from the University of Auckland.
-[Source](https://www.rocketlabusa.com/about/team/)
+Shaun O'Donnell was responsible for the avionics and software on Rocket Lab's early projects, including the Atea-1 rocket. He later ran the guidance, navigation and control team and looked after the electronics and software on [[Electron]].
 
+He has an electrical and electronic engineering degree from the University of Auckland.
+
+Source: [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
+
+## Career
+
+- **Rocket Lab**: Chief Engineer, Special Projects
+- **Rocket Lab, earlier**: Executive Vice President of Global Operations
+- **Rocket Lab, earlier**: head of Guidance, Navigation and Control
+
+## Notes
+
+- He moved to this job on October 25, 2022 to work on [[Neutron]] and other big projects. He stopped being an executive officer then, so he no longer reports his shares to the SEC. Source: [[10-28-22 8-K - Shaun O'Donnell Transitions to Chief Engineer for Neutron Development|SEC filing]]
 
 ## 💼 SEC Filings
 ```dataview
@@ -29,6 +40,14 @@ where Insider = [[Shaun O'Donnell]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Shaun O'Donnell]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -36,7 +55,3 @@ from "News"
 where contains(insider, [[Shaun O'Donnell]])
 sort published desc
 ```
-
-## Other Organizations
-
-- Novitas Technology Development LTD

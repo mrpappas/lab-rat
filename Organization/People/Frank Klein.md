@@ -4,7 +4,7 @@ role: Chief Operations Officer
 group: Executive
 joined: 2024-09-16
 linkedin: https://www.linkedin.com/in/frank-klein-950b8a194/
-bio: https://www.rocketlabusa.com/about/team/
+bio: https://rocketlabcorp.com/about/team/
 headline: "Runs Rocket Lab's factories. He spent about 30 years building cars at Mercedes-Benz, Magna Steyr and Rivian."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Frank Klein

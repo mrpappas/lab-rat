@@ -3,21 +3,31 @@ name: Nina Armagno
 role: Independent Director
 joined: 2023-11-01
 linkedin: https://www.linkedin.com/in/nina-armagno-471a351a9/
+bio: https://rocketlabcorp.com/about/team/
+headline: "Retired U.S. Space Force lieutenant general, and the only U.S. Air Force officer to have commanded both the Eastern and Western launch ranges."
 tags:
- - board-member
+  - board-member
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Nina Armagno
 
-**Name:** Nina Armagno
-**Role:** Independent Director
-**Joined:** 2023-11-01
-**Linkedin**: https://www.linkedin.com/in/nina-armagno-471a351a9/
+**Name:** Nina Armagno  
+**Role:** Independent Director  
+**Joined:** 2023-11-01  
+**Linkedin:** https://www.linkedin.com/in/nina-armagno-471a351a9/
 
 ![[Pasted image 20241126235158.png|300]]
 
->[!summary]
-**Lt. Gen. Armagno** joined the Rocket Lab Board in November 2023 as an independent director after serving more than 35 years in leadership positions for the [[U.S. Air Force]] and [[U.S. Space Force]]. During her service in the U.S. Armed Forces, she served as the Director of Plans & Policy for the U.S. Strategic Command and as the Director for Space Programs at the Office of the Assistant Secretary for Acquisition for the Air Force. She was the first lieutenant general officer appointed to, and Director of Staff for, the [[U.S. Space Force]] where she established the first new military branch in 72 years, before retiring from active duty in July 2023. She had previously commanded the 30th and 45th Space Wings, the 21st Operations Group, and the 6th Space Warning Squadron. Since 2021, Lt. Gen. Armagno has served as a member of the Council on Foreign Relations, a non-profit organization specializing in U.S. foreign policy and international relations. She holds a B.S. from the U.S. Air Force Academy, an M.A. from Chapman University, and an M.S. in National Security Studies from the National War College. She has received numerous awards including a Defense Distinguished Service Medal, two Air Force Distinguished Service Medals, two Defense Superior Service Medals, and three Legions of Merit.
-[Source](https://www.rocketlabusa.com/about/team/)
+Lt. Gen. Nina Armagno served for more than 35 years in the [[U.S. Air Force]] and [[U.S. Space Force]]. At Rocket Lab she sits on the nominating and corporate governance committee and the government security committee.
+
+She is a director of First Command Financial Services and advises several defense companies, including Lockheed Martin and [[ULA (United Launch Alliance)]]. She has a biology degree from the U.S. Air Force Academy and master's degrees from Chapman University and the National War College.
+
+Source: [[04-06-26 DEF 14A - 2026 Annual Meeting|2026 proxy statement]]
+
+## Career
+
+- **2020 to 2023**: U.S. Space Force, Director of Staff at headquarters
+- **2018 to 2020**: U.S. Air Force, Director of Space Programs in the office that buys its space systems
+- **Until 2018**: U.S. Strategic Command, Director of Plans and Policy
 
 ## 💼 SEC Filings
 ```dataview
@@ -27,6 +37,14 @@ where Insider = [[Nina Armagno]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Nina Armagno]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -34,15 +52,3 @@ from "News"
 where contains(insider, [[Nina Armagno]])
 sort published desc
 ```
-
-## Other Organizations
-
--  Intelsat
--  [[ULA (United Launch Alliance)]] 
--  VirnetX
--  Council on Foreign Relations
--  [[U.S. Space Force]]
--  [[U.S. Air Force]]
--  U.S. Strategic Command
--  Office of the Secretary of Defense
--  U.S. House of Representatives (Legislative Fellow)

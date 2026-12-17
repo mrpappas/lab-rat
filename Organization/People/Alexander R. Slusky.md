@@ -1,26 +1,38 @@
 ---
-
 name: Alexander R. Slusky
-role: Board Member (Vector Capital)
+role: Director
 joined: 2021-08-01
 linkedin: https://www.linkedin.com/in/alex-slusky-02a7/
+bio: https://rocketlabcorp.com/about/team/
+headline: "Founder of the investment firm Vector Capital, whose listed company Vector Acquisition merged with Rocket Lab in 2021."
+shares_chart_from: 2024-12-04
 tags:
   - board-member
-shares_chart_from: 2024-12-04
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Alexander R. Slusky
 
-#board-member
-**Name:** Alexander R. Slusky
-**Role:** Board Member (Vector Capital)
-**Joined:** 2021-08-01
+**Name:** Alexander R. Slusky  
+**Role:** Director  
+**Joined:** 2021-08-01  
 **Linkedin:** https://www.linkedin.com/in/alex-slusky-02a7/
 
 ![[Pasted image 20241126235832.png|300]]
 
->[!summary]
-**Mr. Slusky** has served as a member of Rocket Lab's board of directors since 2021. Since its inception in 1997, Mr. Slusky has served as Director, Chief Executive Officer and Chairman of Vector Capital. Mr. Slusky also serves as the Chief Executive Officer and Chairman of Vector II, Vector III and Vector IV. He has also served as a director of Cambium Networks Corp., a wireless technology company, since March 2020 and served as a director of Technicolor SA, a manufacturer of digital media solutions, from July 2013 until 2016. From 1995 until 1997, Mr. Slusky led the technology equity practice at Ziff Brothers Investments, managing a portfolio of public and private technology investments which later became Vector Capital I. From 1992 until 1995, Mr. Slusky held various roles, most recently as a partner, at New Enterprise Associates, a venture capital firm where he focused on venture investments in software, communications, and digital media. Mr. Slusky has a degree in Economics from Harvard University and an MBA from Harvard Business School.
-[Source](https://www.rocketlabusa.com/about/team/)
+Alex Slusky chaired Vector Acquisition Corporation, the company that took Rocket Lab public in August 2021, and joined Rocket Lab's board with the merger. He also sits on the board of Cambium Networks.
+
+He has an economics degree and an MBA from Harvard.
+
+Source: [[04-06-26 DEF 14A - 2026 Annual Meeting|2026 proxy statement]]
+
+## Career
+
+- **1997 to now**: Vector Capital, founding partner and managing director
+- **1995 to 1997**: Ziff Brothers Investments, led technology investing, which later became Vector Capital
+- **1992 to 1995**: New Enterprise Associates, investor
+
+## Notes
+
+- Most of the shares in his filings are held by Abalone Cove LLLP. Source: [[06-05-26 Form 4 - Alexander R. Slusky|SEC filing]]
 
 ## 💼 SEC Filings
 ```dataview
@@ -30,6 +42,14 @@ where Insider = [[Alexander R. Slusky]]
 sort Filing_Date desc
 ```
 
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Alexander R. Slusky]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -37,12 +57,3 @@ from "News"
 where contains(insider, [[Alexander R. Slusky]])
 sort published desc
 ```
-
-
-
-## Former Organizations
-
--  Vector Capital
--  Ziff Brothers Investments
--  New Enterprise Associates
--  McKinsey & Company

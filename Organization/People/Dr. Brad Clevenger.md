@@ -4,7 +4,7 @@ role: President, Rocket Lab USA
 group: Executive
 joined: 2022-08-01
 linkedin: https://www.linkedin.com/in/brad-clevenger-0147293/
-bio: https://www.rocketlabusa.com/about/team/
+bio: https://rocketlabcorp.com/about/team/
 headline: "Runs Rocket Lab USA, the American arm of the company. He came with SolAero, the solar cell maker Rocket Lab bought in 2022."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Dr. Brad Clevenger
@@ -20,7 +20,7 @@ Brad Clevenger led the satellite side of Rocket Lab as Vice President of Space S
 
 He has a chemistry degree from the University of Florida and a doctorate in analytical chemistry from the University of Texas at Austin.
 
-Sources: [[04-06-26 Form 3 - Brad Clevenger|SEC filing]], [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+Sources: [[04-06-26 Form 3 - Brad Clevenger|SEC filing]], [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
 
 ## Career
 

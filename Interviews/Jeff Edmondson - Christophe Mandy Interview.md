@@ -1,12 +1,12 @@
 ---
-insider: "[[Cristophe Mandy]]"
+insider: "[[Christophe Mandy]]"
 source: Jeff Edmondson Beyond the Forecast
 link: https://www.youtube.com/watch?v=OCOnk3T1mIo
 date: 2025-12-25
 ---
 🏠 > [[Interviews]] > December 25 2025
 
-**Insider**: [[Cristophe Mandy]]
+**Insider**: [[Christophe Mandy]]
 **Source**: [Jeff Edmondson Beyond the Forecast](https://www.youtube.com/watch?v=OCOnk3T1mIo)
 **Date**: December 25 2025
 
@@ -24,20 +24,20 @@ So the magnetosphere on Earth is where we see how Earth's magnetic sphere, how t
 
 We're going to talk with the systems engineer from Rocket Lab about the ESCAPADE spacecraft on this episode. It'll be really fun. So, without further ado, let's get in.
 
-Joining me now, we have a very special guest from Rocket Lab here, Kristoff Mandy, the systems engineer with Rocket Lab is joining me right now. We're going to talk about the ESCAPADE spacecraft that's on its way to Mars. Welcome to Beyond the Forecast.
+Joining me now, we have a very special guest from Rocket Lab here, Christophe Mandy, the systems engineer with Rocket Lab is joining me right now. We're going to talk about the ESCAPADE spacecraft that's on its way to Mars. Welcome to Beyond the Forecast.
 
-**Kristoff Mandy (Rocket Lab) (1:20):** Thank you. It's nice to meet you.
+**Christophe Mandy (Rocket Lab) (1:20):** Thank you. It's nice to meet you.
 
 **Host (1:21):** Yes, thank you. And just before we get into engineering this spacecraft, a spacecraft that's going to Mars, tell me a little bit about history about yourself. Is this your first time ever building a spacecraft?
 
-**Kristoff Mandy (Rocket Lab) (1:32):** Uh, not exactly. So, my name is Kristoff Mandy. I'm the chief engineer for the uh ESCAPADE program at Rocket Lab. And um so I it was my first real mission coming into Rocket Lab. I supported another couple of missions we've done in the past including CAPSTONE which is uh a beautiful spacecraft we sent to the moon and but prior to that I was actually working in manufacturing. I came to the US to work in aerospace but it took a little bit before I could get into the industry.
+**Christophe Mandy (Rocket Lab) (1:32):** Uh, not exactly. So, my name is Christophe Mandy. I'm the chief engineer for the uh ESCAPADE program at Rocket Lab. And um so I it was my first real mission coming into Rocket Lab. I supported another couple of missions we've done in the past including CAPSTONE which is uh a beautiful spacecraft we sent to the moon and but prior to that I was actually working in manufacturing. I came to the US to work in aerospace but it took a little bit before I could get into the industry.
 
 
 ### Kristoff’s Role: Systems Engineering and Trade Decisions (2:01)
 
 **Host:** Okay, that's fascinating. So tell me about the ESCAPADE spacecraft. What was your role with designing constructing this? Because this has been going on for a couple years now.
 
-**Kristoff Mandy (Rocket Lab) (2:11):** That's right. So uh we started working on ESCAPADE in 2021 at Rocket Lab in January. Um and my job was to be the lead system engineer.
+**Christophe Mandy (Rocket Lab) (2:11):** That's right. So uh we started working on ESCAPADE in 2021 at Rocket Lab in January. Um and my job was to be the lead system engineer.
 
 So uh I am responsible for all of the technical decisions on the program itself. Uh the way we think about it is that uh on the one hand a system engineer is responsible for requirements and interface documents and um documentation in general and on the other hand uh we're also the node of communication for uh interdisciplinary issues.
 
@@ -48,11 +48,11 @@ So, if say the thermal team uh decides that they need heaters to work for a coup
 
 **Host:** Gotcha. So this is this mission is not just one spacecraft that's going to Mars. It's multiple. So we have two going to Mars. How many were built in total?
 
-**Kristoff Mandy (Rocket Lab) (3:25):** We did just build two. Okay. Uh which is already big enough. We also had some test artifacts but yeah it is two spacecraft going to Mars. Uh two beautiful spacecrafts which is already hard enough on the team.
+**Christophe Mandy (Rocket Lab) (3:25):** We did just build two. Okay. Uh which is already big enough. We also had some test artifacts but yeah it is two spacecraft going to Mars. Uh two beautiful spacecrafts which is already hard enough on the team.
 
 **Host (3:36):** I I don't even know how you to because you have to be precise on both.
 
-**Kristoff Mandy (Rocket Lab) (3:41):** Yeah. I mean so what is really unique from the Rocket Lab perspective is that um so these are two spacecraft going to Mars but they're on a very tight budget and schedule.
+**Christophe Mandy (Rocket Lab) (3:41):** Yeah. I mean so what is really unique from the Rocket Lab perspective is that um so these are two spacecraft going to Mars but they're on a very tight budget and schedule.
 
 Whereas a typical Mars mission would be a billion dollars or more these days. Um we were part of a SIMPLEx program for which there is a cost cap and that cost cap is at $55 million uh for the entire program. So that's not what comes to Rocket Lab but that's what goes to uh the the um the entity that is actually organizing the mission and that's Berkeley.
 
@@ -63,7 +63,7 @@ And so we are a supplier to Berkeley. We made their satellite and uh and we had 
 
 **Host:** And uh so two identical spacecraft but also you had some for testing. So how does that kind of work out? It's not a whole another spacecraft but you take parts to do some stress testing on that. Is that how it works?
 
-**Kristoff Mandy (Rocket Lab) (4:39):** Yeah. So um so there's two ways to think about this.
+**Christophe Mandy (Rocket Lab) (4:39):** Yeah. So um so there's two ways to think about this.
 
 So on the one hand um you know we uh when you build a satellite it goes through a range of tests. Classically once the satellite is assembled you take it through what is known as environment testing and that's where we test the radio emissions at the limit just to see if there's any issues there and then we vibe it. So that's uh get you know vibrating it on a table to shake it um to simulate the launch loads.
 
@@ -71,7 +71,7 @@ And then we do what is known as a TVAC campaign which is a thermal vacuum chambe
 
 **Host (5:20):** I see.
 
-**Kristoff Mandy (Rocket Lab) (5:20):** Um and and so we do that with the actual satellite but before we do that with the satellite very often you'll create uh what is known as a test article which will run through the same campaign um but usually a little bit stronger. So we'll have higher vibration loads. We'll go to higher and lower temperatures um to ensure that the design itself is going to work and that is known as a qualification article.
+**Christophe Mandy (Rocket Lab) (5:20):** Um and and so we do that with the actual satellite but before we do that with the satellite very often you'll create uh what is known as a test article which will run through the same campaign um but usually a little bit stronger. So we'll have higher vibration loads. We'll go to higher and lower temperatures um to ensure that the design itself is going to work and that is known as a qualification article.
 
 And so we'll make a qualification article which is as close as possible to the actual spacecraft two of the same spacecraft. And then um even at the subsystem level we might do this.
 
@@ -84,7 +84,7 @@ So there's there's you know there's in total um about five spacecraft worth of c
 
 **Host:** Wow, that's incredible. And flying through space is not just flying in an orbit around the Earth. You're leaving Earth's orbit. You're leaving uh anything that you'd be doing with the moon of Earth, you're going all the way to Mars. So, that's a pretty hostile environment, especially when the sun is still getting past solar maximum. There's a lot of solar storms. So, there's a lot of things to consider when a spacecraft is sitting there all by itself on the way to Mars.
 
-**Kristoff Mandy (Rocket Lab) (6:42):** That's right. Um it's so it's hard enough to make a satellite in general. Uh but interplanetaries are especially challenging because as you point out we start around Earth which means we have to survive the Earth environments which uh in the context of this mission are kind of hot like it's much hotter around Earth than it is at Mars.
+**Christophe Mandy (Rocket Lab) (6:42):** That's right. Um it's so it's hard enough to make a satellite in general. Uh but interplanetaries are especially challenging because as you point out we start around Earth which means we have to survive the Earth environments which uh in the context of this mission are kind of hot like it's much hotter around Earth than it is at Mars.
 
 And then we have to make our way all the way to Mars where uh you know our communication link is much weaker because it's so far, where the power is lower because the uh the density uh of light that you get from the sun is lower, and where it's much harder to um to react to any issues because of the travel time of light.
 
@@ -95,7 +95,7 @@ And so our our satellites have to be capable of not just surviving the usual Ear
 
 **Host:** Uh, one thing that's about this that's interesting to me with this whole mission is the flight path and how long it's taking. So it was launched back on November 13th. It's going to loiter at L2 near Earth basically for a year. So why is it going to stay near us for a year before it makes that push towards Mars?
 
-**Kristoff Mandy (Rocket Lab) (7:44):** Yeah. So the um the optimal trajectory to Mars uh happens every 26 months when the the Earth and Mars uh orbits, orbital planes kind of align and when you can do um you know either a Hohmann transfer or Hohmann maneuver to get from Earth to Mars.
+**Christophe Mandy (Rocket Lab) (7:44):** Yeah. So the um the optimal trajectory to Mars uh happens every 26 months when the the Earth and Mars uh orbits, orbital planes kind of align and when you can do um you know either a Hohmann transfer or Hohmann maneuver to get from Earth to Mars.
 
 And and that happened last uh September and the next one is in November next year. And so originally we were planning to launch last September but uh there were delays with the launch vehicle and uh ultimately uh we missed the launch window and so uh the you know the the  simplest solution is then to wait for the next launch window.
 
@@ -105,13 +105,13 @@ The the satellites are intended to measure um primarily solar activity, but it's
 
 **Host (8:59):** Yeah, I didn't think of that. That's interesting because I thought, okay, they're just going to sit there and have on standby. But you're actually doing some science while we're waiting to go to Mars.
 
-**Kristoff Mandy (Rocket Lab) (9:08):** That's right. So, we're on an orbit that we term a loiter orbit. Uh it's kind of shaped like a kidney bean if you're looking at it in the right frame of reference.
+**Christophe Mandy (Rocket Lab) (9:08):** That's right. So, we're on an orbit that we term a loiter orbit. Uh it's kind of shaped like a kidney bean if you're looking at it in the right frame of reference.
 
 And um it sort of rotates around one of the Lagrange points. Uh so the Earth-sun Lagrange Point 2, which is where James Webb is parked. So, we're sort of rotating around uh that point, coming back to Earth just as the orbits align, and then we'll be able to do our trans Mars injection maneuver, which is the the biggest maneuver we do on the satellites uh to get us on the way to Mars.
 
 **Host (9:40):** And that'll be happening when roughly.
 
-**Kristoff Mandy (Rocket Lab) (9:42):** Yeah, it's early November of 2026.
+**Christophe Mandy (Rocket Lab) (9:42):** Yeah, it's early November of 2026.
 
 
 ### “Ruthless” Build vs Buy: Lead Times, Margin Stack-Up, and Vertical Integration (9:51)
@@ -120,7 +120,7 @@ And um it sort of rotates around one of the Lagrange points. Uh so the Earth-sun
 
 You guys kind of vertically integrate a lot of the things, not maybe everything or a lot of things, but a good chunk of this spacecraft like reaction wheels, propulsion tanks. So tell me kind of the anatomy of this these two satellites that are going to Mars. What did you guys develop and do at Rocket Lab?
 
-**Kristoff Mandy (Rocket Lab) (10:28):** Yeah, so Rocket Lab has been really good. Um, I like to think that we're ruthless about build versus buy decisions. So if it makes sense to build it in house, we do so.
+**Christophe Mandy (Rocket Lab) (10:28):** Yeah, so Rocket Lab has been really good. Um, I like to think that we're ruthless about build versus buy decisions. So if it makes sense to build it in house, we do so.
 
 And the reason you want you want to do it in house kind of fall in three categories. So sometimes um it's just more economical to do so. That's that's rare. It does happen but you know if it costs money to a supplier to make then it's also going to cost us money to make. And if a supplier wants to make margin we'll also want to make margin. So that does happen but it's not that frequent.
 
@@ -138,14 +138,14 @@ Since we make uh rockets, we're we're pretty good at the propulsion side of thin
 
 **Host (12:29):** So that probably really helps too because as you're building this thing and designing the spacecraft, you're thinking, "Oh, wait. This we got to make sure that this radio system works correctly or the star system works like this, but who who built it? Oh, wait. We know who built it. Let's just email them because they work down the street or they work on the other side of the Pacific." So that's probably very helpful in terms of collaboration and communication.
 
-**Kristoff Mandy (Rocket Lab) (12:47):** That's exactly right. And so, you know, whenever we run tests and have an issue, uh, the person we need to ask a question to or, uh, you know, bring in to to help us fix it is right there somewhere.
+**Christophe Mandy (Rocket Lab) (12:47):** That's exactly right. And so, you know, whenever we run tests and have an issue, uh, the person we need to ask a question to or, uh, you know, bring in to to help us fix it is right there somewhere.
 
 
 ### Mission Duration: Earth Loiter + Cruise + MOI + Conjunction + Science Phase (12:56)
 
 **Host:** Yeah, that's very helpful. Uh, so another thing that I wanted to bring up is the once you get to um once you get to Mars or on that way to Mars, kind of what's the long-term goal there? How long is this mission going to be?
 
-**Kristoff Mandy (Rocket Lab) (13:12):** Yeah. So, it'll take a while to get to Mars. So, we have one year in Earth orbit until we we do that uh TMI, which is the trans Mars injection. Then, it takes about 11 months to get to Mars.
+**Christophe Mandy (Rocket Lab) (13:12):** Yeah. So, it'll take a while to get to Mars. So, we have one year in Earth orbit until we we do that uh TMI, which is the trans Mars injection. Then, it takes about 11 months to get to Mars.
 
 Uh and then we get to Mars and do uh the second biggest burn which is called the Mars orbit insertion. And so at that point um so it's already been one year and 11 months and um we'll actually wait a little bit about 7 months because um the Mars is going to pass behind the sun and when that happens it's it's basically impossible to communicate with the satellites. So we're waiting for that to happen. It's a conjunction.
 
@@ -157,7 +157,7 @@ So the the spacecraft you know if everything goes correctly and they last a litt
 
 We could use the spacecraft not only to study about Mars magnetosphere and the solar wind interaction from the sun but maybe for future missions that could go to Mars too for simple communication or other um kind of crutches and aids to help with the science of those too.
 
-**Kristoff Mandy (Rocket Lab) (14:47):** That's right. Um yeah absolutely. So they can be a communications relay if needed.
+**Christophe Mandy (Rocket Lab) (14:47):** That's right. Um yeah absolutely. So they can be a communications relay if needed.
 
 Uh and you know one of the so the one of the drivers of the science is is an assessment of the history of the Martian environment and weather and in particular um it there are signs of there having been water at the surface of Mars which is no longer the case.
 
@@ -174,7 +174,7 @@ The sun has this 11-year cycle uh during which it increases and decreases in act
 
 **Host:** During your time uh engineering and building this spacecraft, were there any big challenges or things that your you and your team had to overcome? And how did you do that? Tell me about that.
 
-**Kristoff Mandy (Rocket Lab) (16:16):** Yeah, I mean there were many and you know the the drivers of the challenges are what I mentioned up front which is the the lower cost and faster timeline.
+**Christophe Mandy (Rocket Lab) (16:16):** Yeah, I mean there were many and you know the the drivers of the challenges are what I mentioned up front which is the the lower cost and faster timeline.
 
 Um and you know I think maybe one of the the best examples of uh the kind of challenges we faced in the way we address them is to bring up our tanks.
 
@@ -201,7 +201,7 @@ And so we came up with a method of testing the satellites with mass simulant tan
 
 **Host:** Wow, that's interesting. So, if you add a tank at towards late in the game after you've kind of designed everything else, is it also a factor of where that weight of fuel is going to sit with your are reaction wheels and everything that kind of controls the spacecraft? Is that an issue?
 
-**Kristoff Mandy (Rocket Lab) (19:10):** Uh partly. So you know you you care about the center of mass and you care about the [unclear] which is what you bring up.
+**Christophe Mandy (Rocket Lab) (19:10):** Uh partly. So you know you you care about the center of mass and you care about the [unclear] which is what you bring up.
 
 Um but those are set basically once you know most of your satellite is fuel. There's not much you can do about where the center of mass is going to be. You can move your reaction wheels up and down. You can move your components here and there but the center of mass isn't going to move that much. It does to some extent but not that much.
 
@@ -222,7 +222,7 @@ And if you push that to the extreme you end up with the design we have which is 
 
 ### “Two Decks + Struts” as a Lever: Tank Access and Thermal Zoning (20:42)
 
-**Kristoff Mandy (Rocket Lab):** And so so you know taking uh taking the design from the box type thing to the two decks with struts type thing is good engineering and it's something that Rocket Lab would do but I'm sure many other companies would do.
+**Christophe Mandy (Rocket Lab):** And so so you know taking uh taking the design from the box type thing to the two decks with struts type thing is good engineering and it's something that Rocket Lab would do but I'm sure many other companies would do.
 
 But one of our strengths is to see that design and harness it to do much more. So, one of the examples of that is what I described, which is we figure out a way to have that basic structure, the decks supported by struts and make it so that you could easily open and close the decks to replace the tanks.
 
@@ -245,17 +245,17 @@ But we only got there by looking at our our satellite realizing that it was goin
 
 **Host:** You describe it make it so simple but it's a very complex thing.
 
-**Kristoff Mandy (Rocket Lab) (23:22):** I guess so I I hope I was able to describe it simple.
+**Christophe Mandy (Rocket Lab) (23:22):** I guess so I I hope I was able to describe it simple.
 
 **Host (23:26):** Thank you. So um we're going to be keep an eye on this mission as it's on its way to Mars. Not there. Not it's on its way yet but that's going to be happening here as we go into the next year. So exciting stuff.
 
 We might have to check in with you and see how this mission is going as it goes on into the future.
 
-**Kristoff Mandy (Rocket Lab) (23:41):** Yeah, I mean we're definitely very excited. It's been amazing to see the satellites operating in space. It's what we built them for. So, it's a huge reward to see them work and we're definitely looking forward to the trajectory to Mars.
+**Christophe Mandy (Rocket Lab) (23:41):** Yeah, I mean we're definitely very excited. It's been amazing to see the satellites operating in space. It's what we built them for. So, it's a huge reward to see them work and we're definitely looking forward to the trajectory to Mars.
 
 **Host (23:51):** Well, thank you very much, Chris, for joining me here on Beyond the Forecast. And good luck to you guys at Rocket Lab for your future uh missions and spacecraft.
 
-**Kristoff Mandy (Rocket Lab) (23:58):** Thank you very much. It was great meeting you.
+**Christophe Mandy (Rocket Lab) (23:58):** Thank you very much. It was great meeting you.
 
 **Host (23:59):** All right. Thank you. All right. We'll be back with more on Beyond the Forecast here in just a bit.
 
