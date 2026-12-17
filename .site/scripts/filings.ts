@@ -157,6 +157,8 @@ const DEALS: [RegExp, Deal][] = [
   [/no longer an insider/i, { id: "other", chip: "other", did: "No longer an insider", title: (w) => `${w} is no longer an insider`, lede: "Filed to say that these reports will stop.", way: 0 }],
   [/distribution to fund/i, { id: "dist", chip: "dist", did: "Passed to fund investors", title: (w, n) => `${w} passed on ${n} shares`, lede: "The fund handed shares to its own investors. It was not a sale, and no money changed hands.", way: -1 }],
   [/received from fund/i, { id: "received", chip: "award", did: "Received from a fund", title: (w, n) => `${w} received ${n} shares`, lede: "These shares came from a fund that was passing its holding on to its partners.", way: 1 }],
+  [/transfer to family trust/i, { id: "trust", chip: "other", did: "Moved to a family trust", title: (w, n) => `${w} moved ${n} shares to a trust`, lede: "The shares moved to a family trust. It was not a sale.", way: 0 }],
+  [/exchange fund/i, { id: "fund", chip: "other", did: "Put into a fund", title: (w, n) => `${w} put ${n} shares into a fund`, lede: "The shares were swapped for a stake in an exchange fund.", way: -1 }],
   [/transfer to own company|^transfer/i, { id: "moved", chip: "other", did: "Moved to own company", title: (w, n) => `${w} moved ${n} shares`, lede: "The shares moved to a company the insider controls. It was not a sale.", way: 0 }],
   [/exchange/i, { id: "swap", chip: "other", did: "Exchanged", title: (w, n) => `${w} exchanged ${n} shares`, lede: "One kind of share was swapped for another. It was not a sale.", way: 0 }],
   [/gift/i, { id: "gift", chip: "other", did: "Gave away", title: (w, n) => `${w} gave away ${n} shares`, lede: "The shares were a gift. It was not a sale.", way: -1 }],
@@ -401,12 +403,14 @@ export function createFilings(pages: Page[], site: Site) {
   function form4Tiles(f: Filing) {
     const d = f.deal!
     const on = dayList(f.when)
-    const before = f.left !== null && f.shares !== null ? f.left - d.way * f.shares : null
+    // "Holdings Before" is only needed when a sale and another change are in the same filing
+    const given = first(f.facts.get("Holdings Before"))
+    const before = given ?? (f.left !== null && f.shares !== null ? f.left - d.way * f.shares : null)
     const share = before && f.shares !== null ? (f.shares / before) * 100 : null
     const pct = share === null ? "" : share >= 1000 ? count(Math.round(share)) : share.toFixed(1)
     const down = d.way < 0
     const bar =
-      d.way && before !== null && f.left !== null && f.shares !== null && before >= 0
+      d.way && given === null && before !== null && f.left !== null && f.shares !== null && before >= 0
         ? (() => {
             const whole = Math.max(before, f.left)
             const part = Math.max(1, Math.min(100, (f.shares / whole) * 100)).toFixed(1)
@@ -439,7 +443,9 @@ export function createFilings(pages: Page[], site: Site) {
         ? null
         : sold
           ? tile("Price per share", f.price === null ? unknown : num(`$${f.price.toFixed(2)}`), bracket(price))
-          : tile("Price paid", num("$0"), "No money changed hands"),
+          : d.id === "fund" && f.price
+            ? tile("Value per share", num(`$${f.price.toFixed(2)}`), "Used for the swap")
+            : tile("Price paid", num("$0"), "No money changed hands"),
       f.left === null ? (f.shares === null ? null : tile("Holdings left", unknown)) : tile(down ? "Holdings left" : "Holdings now", num(big(f.left)), `${f.left >= 999_500 ? `${count(f.left)} shares. ` : ""}${bracket(f.facts.get("Remaining Holdings")).replace(/^Direct( ownership)?$/i, "Held directly").replace(/^Indirect( ownership)?$/i, "Held indirectly")}`.replace(/\. $/, "")),
       sold || !f.when[0] ? null : tile("Reported", words(longDay(f.date)), later(f.when.at(-1), f.date)),
     ])
@@ -467,7 +473,7 @@ export function createFilings(pages: Page[], site: Site) {
         lead: true,
         html:
           `<div class="top"><span>Share of the company</span></div>${f.stake === null ? unknown : `<div class="num">${f.stake}%</div>`}` +
-          (moved ? `<span class="change ${moved > 0 ? "good" : "bad"}">${arrow(moved > 0)} ${Math.abs(moved)} points</span>` : "") +
+          (moved ? `<span class="change ${moved > 0 ? "good" : "bad"}">${arrow(moved > 0)} ${Math.abs(moved)} ${Math.abs(moved) === 1 ? "point" : "points"}</span>` : "") +
           (last ? `<div class="was">${last.stake}% in ${a(url(last), `the last report, ${shortDay(last.date)}`)}</div>` : `<div class="was">First report saved from this investor</div>`),
       },
       f.who ? whoTile(f.who, "Investor") : null,
