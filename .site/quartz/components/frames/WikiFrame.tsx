@@ -150,7 +150,7 @@ export const WikiFrame: PageFrame = {
 
     return (
       <>
-        <Bar section={section} tools={<div class="tools">{left.map((C) => <C {...componentData} />)}</div>} />
+        <Bar section={section} tools={<div class="tools"><button type="button" class="find" data-search aria-label="Search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15.5 15.5 5 5M10.5 17a6.500 6.500 0 1 1 0-13 6.500 6.500 0 0 1 0 13z" fill="none" stroke="currentColor" stroke-width="2.2" /></svg><span>Search</span><kbd>/</kbd></button>{left.map((C) => <C {...componentData} />)}</div>} />
         {lists.length > 0 && (
           <nav class="tabs" aria-label={`In ${MENU[section as keyof typeof MENU].name}`}>
             <div class="w">{lists.map(([to, label]) => <a href={url(to)} aria-current={to === here ? "page" : undefined} data-no-popover="true">{label}</a>)}</div>

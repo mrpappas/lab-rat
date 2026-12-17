@@ -53,6 +53,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - A hardware, mission, location, contract or funding page ends with "In the archive": every page that links to it, sorted by kind. A page without text of its own, such as `Neutron.md`, is built from news, filings, quarterly reports and interviews until someone writes it. Its text then comes first.
 - `headline` on `Rocket Lab.md` replaces the introduction of "What is Rocket Lab?".
 - Every list must work at phone width without scrolling sideways.
+- Search shows what kind of page each result is, its date, and the sentence that was found, and opens the page there. It downloads nothing until someone opens it. Never load the text of the whole archive on every page.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
 - A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
 - Old addresses keep working. Ask the owner before removing a page or changing an address.
@@ -133,7 +134,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
    - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
    - done (2026-12-17): the lists (interviews, news, quarterly reports, presentations, missions, locations, funding), the Investors page, the pages that were empty (Neutron, Rocket Lab, Resources), and the four latest things at the top of the home page (`.site/scripts/lists.ts`)
-   - search that shows the kind of page and the date, and opens a transcript at the right passage
+   - done (2026-12-17): search that shows the kind of page and the date, and opens a transcript at the right passage (`.site/scripts/search.ts`)
    - folder pages, tag pages and yearly SEC lists forward to the main list, and Subsidiaries becomes part of Acquisitions
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026.

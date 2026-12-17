@@ -19,37 +19,11 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
       <script
         dangerouslySetInnerHTML={{
           __html: `
-          if (typeof fetchData !== "undefined") {
-            fetchData.then(function(index) {
-              var basePath = document.body.dataset.basepath || "";
-              if (basePath.length > 1 && basePath.endsWith("/")) {
-                basePath = basePath.slice(0, -1);
-              }
-              var pathname = window.location.pathname;
-              var hasBasePrefix = basePath.length > 1 && pathname.startsWith(basePath);
-              if (hasBasePrefix) {
-                pathname = pathname.slice(basePath.length);
-              }
-              if (pathname.startsWith("/")) {
-                pathname = pathname.slice(1);
-              }
-              if (pathname.endsWith("/")) {
-                pathname = pathname.slice(0, -1);
-              }
-              if (pathname.endsWith(".html")) {
-                pathname = pathname.slice(0, -5);
-              }
-              if (pathname.endsWith("/index")) {
-                pathname = pathname.slice(0, -6);
-              }
-              var lowered = pathname.toLowerCase();
-              if (lowered !== pathname && index[lowered] != null) {
-                var prefix = hasBasePrefix ? basePath : "";
-                var target = prefix + (prefix.endsWith("/") ? "" : "/") + lowered;
-                window.location.replace(target);
-              }
-            });
-          }
+          // old links sometimes have capital letters: try the address in small letters
+          (function () {
+            var low = location.pathname.toLowerCase().replace(/(\\/index)?\\.html$/, "")
+            if (low !== location.pathname) fetch(low, { method: "HEAD" }).then(function (r) { if (r.ok) location.replace(low + location.search + location.hash) })
+          })()
           `,
         }}
       />
