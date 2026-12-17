@@ -2,6 +2,8 @@
 
 name: National Reconnaissance Office (NRO)
 website: https://www.nro.gov/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> National Reconnaissance Office (NRO)
 

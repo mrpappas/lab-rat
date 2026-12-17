@@ -1,30 +1,33 @@
 ---
-
 name: Frank Klein
 role: Chief Operations Officer
-shares_owned: 1,417,644
-joined: 2024-09-10
+group: Executive
+joined: 2024-09-16
 linkedin: https://www.linkedin.com/in/frank-klein-950b8a194/
+bio: https://www.rocketlabusa.com/about/team/
+headline: "Runs Rocket Lab's factories. He spent about 30 years building cars at Mercedes-Benz, Magna Steyr and Rivian."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Frank Klein
 
-**Name:** Frank Klein
-**Role:** Chief Operations Officer
-**Shares Owned:** 1,417,644
-**Joined:** 2024-09-10
+**Name:** Frank Klein  
+**Role:** Chief Operations Officer  
+**Joined:** 2024-09-16  
 **Linkedin:** https://www.linkedin.com/in/frank-klein-950b8a194/
 
 ![[Pasted image 20241127001649.png|300]]
 
->[!summary]
-As Chief Operations Officer, Frank Klein leads Rocket Lab’s efforts to scale manufacturing of its spacecraft, launch vehicles, and spacecraft components across multiple sites to meet growing customer demand.
->
-Prior to joining the Rocket Lab team, Mr. Klein served Daimler AG (now Mercedes-Benz Group) for 27 years where he led various business divisions including Vehicle Research, Trucks, Cars, and Van manufacturing. While Vice President of Mercedes-Benz Vans Operations, Mr Klein managed global production across 12 production sites, heading up logistics, industrial engineering, and the division’s quality department, with responsibility for more than 14,000 employees globally.
->
-Mr Klein also served as President of Magna Steyr AG, the automotive industry’s largest independent contract manufacturer with an annual turnover of more than US$6 billion, where he led operations across three continents and 13,000 employees globally. Most recently Mr Klein served as COO at Rivian Automative, where he helped to transform Rivian from a low volume automotive start-up to a high volume premium electric vehicle manufacture while responsible for 9,000+ employees.
->
-Mr Klein holds a Masters’ Degree in Electrical and Industrial Engineering from Baden-Wuerttemberg Cooperative State University Stuttgart and a bachelor's degree in Business Administration from FernUniversität in Hagen.
-[Source](https://www.rocketlabusa.com/about/team/)
+Frank Klein is in charge of making more rockets, spacecraft and satellite parts across Rocket Lab's sites. His appointment was announced on September 10, 2024, and took effect on September 16.
+
+He has a master's degree in electrical and industrial engineering from Baden-Wuerttemberg Cooperative State University in Stuttgart and a business degree from the FernUniversität in Hagen.
+
+Sources: [[Rocket Lab Appoints Chief Operations Officer to Support Company Growth|Rocket Lab's announcement]], [[9-10-24 8-K - Frank Klein Hired|SEC filing]]
+
+## Career
+
+- **Rocket Lab**: Chief Operations Officer, since 2024
+- **Rivian**: Chief Operations Officer, responsible for more than 9,000 employees
+- **Magna Steyr**: President of the contract car maker, with operations on three continents
+- **Daimler (now Mercedes-Benz Group)**: 27 years, ending as head of operations for Mercedes-Benz Vans, with 12 factories and more than 14,000 employees
 
 ## 💼 SEC Filings
 ```dataview
@@ -33,6 +36,15 @@ from "Filings"
 where Insider = [[Frank Klein]]
 sort Filing_Date desc
 ```
+
+## 🎙️ Interviews
+```dataview
+table date as "Date", source as "Source"
+from "Interviews"
+where contains(insider, [[Frank Klein]])
+sort date desc
+```
+
 ## 📰 News
 ```dataview
 table title as "Title", published as "Published"
@@ -40,10 +52,3 @@ from "News"
 where contains(insider, [[Frank Klein]])
 sort published desc
 ```
-
-
-## Former Organizations
-
--  Rivian
--  Magna International
--  Daimler AG

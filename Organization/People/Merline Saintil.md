@@ -2,19 +2,18 @@
 
 name: Merline Saintil
 role: Lead Independent Director
-shares_owned: 432,275
-joined: 2021-09-07
+joined: 2021-06-01
 linkedin: https://www.linkedin.com/in/msaintil/
 tags: 
  - board-member
+shares_chart_from: 2022-09-08
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Merline Saintil
 
 #board-member
 **Name:** Merline Saintil
 **Role:** Lead Independent Director
-**Shares Owned:** 432,275
-**Joined:** 2021-09-07
+**Joined:** 2021-06-01
 **Linkedin:** https://www.linkedin.com/in/msaintil/
 
 ![[Pasted image 20241126235757.png|300]]

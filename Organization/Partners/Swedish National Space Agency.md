@@ -2,6 +2,8 @@
 
 name: Swedish National Space Agency
 website: https://www.rymdstyrelsen.se/en/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Swedish National Space Agency
 

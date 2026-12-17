@@ -1,27 +1,34 @@
 ---
 name: Peter Beck
 role: Founder, President and Chief Executive Officer, Chair of the Board
-shares_owned: 789,373 (direct), 50,951,250 (indirect)
+group: Executive
 joined: 2006-01-01
 linkedin: https://www.linkedin.com/in/peter-beck-ab7b63b/
+bio: https://www.rocketlabusa.com/about/team/
+headline: "Founded Rocket Lab in New Zealand in 2006 and has run it ever since."
+shares_chart_from: 2024-12-05
 tags:
- - board-member
+  - board-member
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Peter Beck
 
-**Name:** Peter Beck
-**Role:** Founder, President and Chief Executive Officer, Chair of the Board
-**Shares Owned:** 789,373 (direct), 50,951,250 (indirect)
-**Joined:** 2023-11-01
-**Linkedin**: https://www.linkedin.com/in/peter-beck-ab7b63b/
+**Name:** Peter Beck  
+**Role:** Founder, President and Chief Executive Officer, Chair of the Board  
+**Joined:** 2006-01-01  
+**Linkedin:** https://www.linkedin.com/in/peter-beck-ab7b63b/
 
 ![[Pasted image 20241126235110.png|300]]
 
->[!summary]
-**Sir Peter Beck** is the founder, President, and CEO of Rocket Lab. Since founding the company in 2006, he has transformed it into a global leader in rocket, satellite, and spacecraft development. Under his leadership, Rocket Lab pioneered innovations like 3D-printed and electric-pump-fed rocket engines, as well as carbon composite fuel tanks. He also spearheaded the creation of [[Launch Complex 1]] in New Zealand, enabling international aerospace collaboration.
->
-An award-winning engineer, Sir Peter has been honored with numerous accolades, including the Gold Medal from the Royal Aeronautical Society and a knighthood for his contributions to aerospace, business, and education. Prior to Rocket Lab, he worked in precision engineering and advanced composites research. Sir Peter’s passion for rockets began early, culminating in the 2009 launch of Atea-1, the first privately-developed rocket to reach space from the Southern Hemisphere.
+Sir Peter Beck is an engineer who started Rocket Lab after working in precision engineering and composite materials. In 2009 the company's Atea-1 became the first privately built rocket from the Southern Hemisphere to reach space. He went on to lead the work on [[Electron]], with its 3D-printed engines and carbon fiber body, and on [[Launch Complex 1]] in New Zealand.
 
+He was knighted for his work in aerospace, business and education, and holds the Gold Medal of the Royal Aeronautical Society.
+
+Source: [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+
+## Notes
+
+- Most of his holding is preferred shares in the Equatorial Trust, his family trust. Each one can be turned into a common share. Source: [[07-08-26 Form 4 - Peter Beck|SEC filing]]
+- In March 2026 he gave up 392,155 stock awards that had not vested. Source: [[03-30-26 8-K - Peter Beck Cuts His Pay|SEC filing]]
 
 ## 💼 SEC Filings
 ```dataview
@@ -46,5 +53,3 @@ from "News"
 where contains(insider, [[Peter Beck]])
 sort published desc
 ```
-
-

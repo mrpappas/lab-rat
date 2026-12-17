@@ -2,6 +2,8 @@
 
 name: EUMETSAT (European Organisation for the Exploitation of Meteorological Satellites)
 website:
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> EUMETSAT
 

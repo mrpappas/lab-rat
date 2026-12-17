@@ -2,7 +2,6 @@
 
 name: Edward H. Frank
 role: Independent Director
-shares_owned: 146,044
 joined: 2022-09-06
 linkedin: https://www.linkedin.com/in/edfrank/
 tags:
@@ -13,7 +12,6 @@ tags:
 #board-member
 **Name:** Edward H. Frank
 **Role:** Independent Director
-**Shares Owned:** 146,044
 **Joined:** 2022-09-06
 **Linkedin:** https://www.linkedin.com/in/edfrank/
 

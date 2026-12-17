@@ -1,6 +1,8 @@
 ---
 name: ESA (European Space Agency)
 website: https://www.esa.int/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> ESA
 

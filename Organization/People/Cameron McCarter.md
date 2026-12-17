@@ -2,15 +2,14 @@
 
 name: Cameron McCarter
 role: Vice President - Global Supply Chain
-shares_owned: 
 joined: 2024-06-01
 linkedin: https://www.linkedin.com/in/cammccarter/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Cameron McCarter
 
 **Name:** Cameron McCarter
 **Role:** Vice President - Global Supply Chain
-**Shares Owned:** 
 **Joined:** 2024-06-01
 **Linkedin:** https://www.linkedin.com/in/cammccarter/
 

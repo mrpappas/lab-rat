@@ -2,15 +2,14 @@
 
 name: Connie Lundgren
 role: Vice President - People & Culture
-shares_owned: 
 joined: 2024-02-01
 linkedin: https://www.linkedin.com/in/connie-lundgren/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Connie Lundgren
 
 **Name:** Connie Lundgren
 **Role:** Vice President - People & Culture
-**Shares Owned:** 
 **Joined:** 2024-02-01
 **Linkedin:** https://www.linkedin.com/in/connie-lundgren/
 

@@ -2,6 +2,8 @@
 
 name: U.S. Air Force
 website: https://www.airforce.com/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> U.S. Air Force
 

@@ -1,9 +1,9 @@
 ---
 name: Brian Rogers
 role: Vice President – Global Launch Services
-shares_owned: 
 joined: 2021-04-01
 linkedin: https://www.linkedin.com/in/brian-rogers-244443111/
+group: Leadership
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Brian Rogers
 

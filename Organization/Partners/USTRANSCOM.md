@@ -2,6 +2,8 @@
 
 name: USTRANSCOM (United States Transportation Command)
 website: https://www.ustranscom.mil/
+partner_type:
+  - Government
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> USTRANSCOM
 

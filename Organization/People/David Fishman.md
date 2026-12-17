@@ -1,8 +1,7 @@
 ---
 
 name: David Fishman
-role: 
-shares_owned: 
+role: "President of [[Vector Acquisition Corporation (VACQ)]]"
 joined: 
 left: 
 linkedin: 
@@ -10,8 +9,7 @@ linkedin:
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> David Fishman
 
 **Name:** David Fishman
-**Role:** None
-**Shares Owned:** 
+**Role:** President of [[Vector Acquisition Corporation (VACQ)]]
 **Joined:** None
 **Left:** None
 **Linkedin:** None

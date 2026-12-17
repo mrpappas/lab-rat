@@ -1,7 +1,6 @@
 ---
 name: Warren Butler
-role: 
-shares_owned: 
+role: "Director of the company that manages the Equatorial Trust"
 joined: 
 linkedin: 
 ---
