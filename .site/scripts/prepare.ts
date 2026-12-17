@@ -237,6 +237,25 @@ const byYear = <T,>(xs: T[], date: (x: T) => unknown) => {
 }
 const cell = (v: unknown) => String(v ?? "").replace(/\r?\n/g, " ").replace(/(?<!\\)\|/g, "\\|")
 
+/** "← older" and "newer →" for a page in a list that is sorted newest first. The frame puts it under the title. */
+const neighbours = (p: Page, row: Page[], name: (p: Page) => string) => {
+  const i = row.indexOf(p)
+  if (i < 0) return ""
+  const link = (q: Page | undefined, text: (s: string) => string) => (q ? `<a href="${"/" + encodeURI(slug(q.dest))}">${esc(text(name(q)))}</a>` : "")
+  return `<div class="quarter-nav"><p>${link(row[i + 1], (s) => `← ${s}`)}</p><p>${link(row[i - 1], (s) => `${s} →`)}</p></div>\n\n`
+}
+const newsTitle = (p: Page) => String(p.data.title ?? fileName(p)).trim()
+function interviewPage(p: Page, body: string) {
+  const who = list(p.data.insider).join(", ")
+  const source = String(p.data.source ?? "")
+  const by = [who, source && `with ${p.data.link ? `[${source.replace(/[[\]]/g, "")}](${p.data.link})` : source}`].filter(Boolean).join(" ")
+  body = body
+    .replace(/^.*🏠.*\n/, "")
+    .replace(/^\*\*(Insiders?|Source|Date)\s*(:\*\*|\*\*\s*:).*\n?/gm, "")
+    .trimStart()
+  return `<div class="filed-by">\n\n${[by, longDate(p.data.date)].filter(Boolean).join(", ")}\n\n</div>\n\n${neighbours(p, interviews, fileName)}${body}`
+}
+
 // ---------- section lists, rebuilt from each page's metadata ----------
 const interviewList = () =>
   byYear(interviews, (p) => p.data.date)
@@ -444,8 +463,9 @@ for (const p of pages) {
   else if (earnings.applies(p)) body = earnings.build(p, body)
   else if (filings.applies(p)) body = filings.build(p, data)
   else if (organization.applies(p)) body = organization.build(p, data)
+  else if (p.src.startsWith("Interviews/")) body = interviewPage(p, body)
   else if (p.src.startsWith("News/")) {
-    body = newsPage(p, body)
+    body = neighbours(p, newsItems, newsTitle) + newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
   }
   // pages without a real date would otherwise show the build date

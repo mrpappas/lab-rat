@@ -13,6 +13,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists. Share counts come from the newest SEC filing.
 - `scripts/sections.ts` says which section every page belongs to. The menu, breadcrumbs and colours follow it.
+- `quartz/components/frames/WikiFrame.tsx` draws the menu, title band, breadcrumbs, previous and next, and footer around every page, with `quartz/styles/frame.scss`.
 - `quartz/styles/palette.scss` holds every colour. `quartz/styles/custom.scss` holds the layout.
 - `quartz.config.yaml` holds the site settings.
 - `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.

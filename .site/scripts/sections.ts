@@ -57,3 +57,92 @@ export function placeOf(slug: string): Place {
   const rule = RULES.find(([test]) => test.test(s))
   return rule ? { section: rule[1], up: rule[2], kind: rule[3] } : { section: "home", kind: "Page" }
 }
+
+/** The menu: each section, where its name leads, and its lists as [address, name, what's in it]. */
+export const MENU: Record<Exclude<Section, "home">, { name: string; href: string; lists: [string, string, string][] }> = {
+  launches: {
+    name: "Launches",
+    href: "launches",
+    lists: [
+      ["launches", "All launches", "Every flight, with filters"],
+      ["launch/launches-by-year", "By year", "Each year against the last"],
+      ["launch/launches-by-quarter", "By quarter", "How the pace has changed"],
+      ["launch/launches-trailing", "Last 12 months", "A running total"],
+      ["missions/", "Missions", "Spacecraft programs, such as ESCAPADE"],
+    ],
+  },
+  hardware: {
+    name: "Hardware",
+    href: "hardware/",
+    lists: [
+      ["hardware/", "All hardware", "Everything Rocket Lab builds"],
+      ["hardware/launch-vehicles/electron", "Electron", "The rocket flying today"],
+      ["hardware/launch-vehicles/haste", "HASTE", "Electron for hypersonic tests"],
+      ["hardware/launch-vehicles/neutron", "Neutron", "The larger rocket in development"],
+      ["hardware/#spacecraft", "Spacecraft", "Photon, Pioneer, Explorer and more"],
+      ["hardware/#propulsion", "Engines", "Rutherford, Curie and Archimedes"],
+      ["hardware/#payloads", "Satellite parts", "Sensors, radios, wheels and solar"],
+      ["hardware/#software", "Software", "Flight and ground software"],
+    ],
+  },
+  company: {
+    name: "Company",
+    href: "rocket-lab",
+    lists: [
+      ["rocket-lab", "What is Rocket Lab?", "Start here if you are new"],
+      ["people", "People", "Executives, board and founders"],
+      ["partners", "Partners", "Customers, agencies and suppliers"],
+      ["contracts--and--vehicles/", "Contracts", "Government programs it can bid on"],
+      ["acquisitions", "Acquisitions", "Companies Rocket Lab has bought"],
+      ["locations/", "Locations", "Launch sites and factories"],
+      ["resources", "Explainers", "Orbits, risk classes and reading"],
+    ],
+  },
+  investors: {
+    name: "Investors",
+    href: "financial/",
+    lists: [
+      ["financial/", "Overview", "The latest of everything below"],
+      ["earnings-calls", "Quarterly reports", "Results, charts and call transcripts"],
+      ["sec-filings-(all)", "SEC filings", "Every document since 2020"],
+      ["insider-sales", "Insider sales", "Who sold, how much and when"],
+      ["financial/quarterly-reports/investor-presentations", "Presentations", "Slides by quarter"],
+      ["financial/capital-raises/", "Funding", "Early investors and share sales"],
+    ],
+  },
+  interviews: { name: "Interviews", href: "interviews/", lists: [] },
+  news: { name: "News", href: "news/", lists: [] },
+}
+
+/** Titles for lists whose note has another name in the vault. */
+export const TITLES: Record<string, string> = {
+  "rocket-lab": "What is Rocket Lab?",
+  "earnings-calls": "Quarterly reports",
+  "sec-filings-(all)": "SEC filings",
+  "insider-sales": "Insider sales",
+  "board-of-directors": "Board of directors",
+  "contracts--and--vehicles/": "Contracts",
+  "financial/quarterly-reports/investor-presentations": "Investor presentations",
+  "financial/": "Investors",
+  "financial/capital-raises/": "Funding and early investors",
+  resources: "Explainers",
+}
+
+/** "missions/index" -> "missions/" */
+export const addressOf = (slug: string) => slug.toLowerCase().replace(/(^|\/)index$/, "$1")
+const listName = (address: string) => {
+  for (const m of Object.values(MENU)) for (const [to, name] of m.lists) if (to === address) return name === "All launches" || name === "All hardware" ? m.name : name
+  return TITLES[address] ?? ({ "interviews/": "Interviews", "news/": "News", "misc/mynaric-news-archive/": "Mynaric news archive" } as Record<string, string>)[address] ?? ""
+}
+
+/** The links above a page's title, from the top down. Lists in the menu need none, because their tab is marked. */
+export function trail(slug: string): [string, string][] {
+  const at = addressOf(slug)
+  const { section, up } = placeOf(slug)
+  if (section === "home") return []
+  const m = MENU[section]
+  if (m.href === at || m.lists.some(([to]) => to === at)) return []
+  const steps: [string, string][] = [["", "Home"], [m.href, m.name]]
+  if (up && up !== m.href) steps.push([up, listName(up)])
+  return steps
+}

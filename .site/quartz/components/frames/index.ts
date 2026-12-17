@@ -2,6 +2,7 @@ import { PageFrame } from "./types"
 import { DefaultFrame } from "./DefaultFrame"
 import { FullWidthFrame } from "./FullWidthFrame"
 import { MinimalFrame } from "./MinimalFrame"
+import { WikiFrame } from "./WikiFrame"
 import { frameRegistry } from "./registry"
 
 export type { PageFrame, PageFrameProps } from "./types"
@@ -32,7 +33,7 @@ const warnedUnknownFrames = new Set<string>()
  */
 export function resolveFrame(name: string | undefined): PageFrame {
   if (!name || name === "default") {
-    return DefaultFrame
+    return WikiFrame // every page of RKLB Wiki
   }
 
   // Check plugin-registered frames first

@@ -185,12 +185,6 @@ export function createLaunchLists(site: Site) {
   }
 
   // ---------- pages ----------
-  const tabs = (here: Src) =>
-    `<nav class="ll-tabs" aria-label="Launch lists">${(Object.keys(PAGES) as Src[])
-      .map((src) => [src, site.pages.find((p) => p.src === src)] as const)
-      .filter(([, p]) => p)
-      .map(([src, p]) => `<a data-no-popover="true" href="${site.url(p!.dest)}"${src === here ? ` aria-current="page"` : ""}>${PAGES[src]}</a>`)
-      .join("")}</nav>`
   const soon = coming.length ? `<p class="what"><b>Not flown yet:</b> ${coming.map((l) => `<a href="${url(l)}">${esc(l.name)}</a>`).join(", ")}</p>` : ""
   /** Lines in the note about one launch, such as why it is listed in a certain quarter. They start with a link to it. */
   const remarks = (p: Page) => (p.body.match(/^\[\[\d{3} - .*$/gm) ?? []).map((s) => `<p class="small">\n\n${s}\n\n</p>`).join("\n\n")
@@ -206,7 +200,7 @@ export function createLaunchLists(site: Site) {
         "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
         "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
       }
-      return [tabs(src), ...body[src]()].filter(Boolean).join("\n\n") + "\n"
+      return [...body[src]()].filter(Boolean).join("\n\n") + "\n"
     },
   }
 }

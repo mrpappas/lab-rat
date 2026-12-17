@@ -1,5 +1,5 @@
 import { siteBasePath } from "../../util/basePath"
-import { i18n } from "../../i18n"
+import { MENU } from "../../../scripts/sections"
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "../types"
 
 const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
@@ -8,9 +8,14 @@ const NotFound: QuartzComponent = ({ cfg, ctx }: QuartzComponentProps) => {
 
   return (
     <article class="popover-hint">
-      <h1>404</h1>
-      <p>{i18n(cfg.locale).pages.error.notFound}</p>
-      <a href={baseDir}>{i18n(cfg.locale).pages.error.home}</a>
+      <p class="lede">The address may have changed. Search for it, or start from one of the sections.</p>
+      <div class="cards">
+        {Object.values(MENU).map((m) => (
+          <a href={baseDir + encodeURI(m.href)}>
+            <b>{m.name}</b>
+          </a>
+        ))}
+      </div>
       <script
         dangerouslySetInnerHTML={{
           __html: `
