@@ -16,25 +16,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 510 km | 94.8°
 payload_mass: 80 kg
 recovery: No Attempt
+headline: "Electron carried four satellites for BlackSky, Unseenlabs and the U.S. Air Force."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/to-be-announced/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  008 - Look Ma, No Hands
  
 >[!success] Mission Success
 
-Rocket Lab's eighth mission lifted-off on 19 August UTC from [[Launch Complex 1]] in New Zealand, carrying a total of four satellites aboard an Electron launch vehicle.
+Electron carried the first satellite for [[Unseenlabs]], a French company that tracks ships from space, including those that don't want to be found, such as pirates and illegal fishing boats.
 
-On board were satellites destined to begin a new constellation for UNSEENLABS, as well as more rideshare payloads for Spaceflight, consisting of a spacecraft for [[BlackSky]] and the United States Air Force Space Command.
-
-The mission launched a CubeSat that formed the cornerstone of a new maritime surveillance constellation for French company UNSEENLABS. The constellation aims to deliver precise, reliable, and secure maritime data, enabling organizations to monitor their own vessels and observe those that present risks, such as pirates and illegal vessels.
-
-Mission management and rideshare aggregator, Spaceflight, also manifested three satellites on its second rideshare mission with Rocket Lab. Among the rideshare payloads was BlackSky’s Global-4 Earth-imaging satellite. The satellite joined BlackSky Global-3, which was launched to low Earth orbit on an Electron vehicle in June 2019. BlackSky’s constellation delivers rapid-revisit satellite imagery to assist with monitoring economic activity such as crop development and herd migration, or surveying damage following natural disasters.
-
-The final spacecraft manifested on the mission were two experimental satellites for the United States Air Force Space Command, designed to test new technologies including propulsion, power, communications, and drag capabilities for potential applications on future spacecraft.
-
-
-#electron #launch #success
-
+[[Spaceflight]], a company that arranges launches for others, booked the other three. One was an Earth observation satellite for [[BlackSky]]. The other two were for the [[U.S. Air Force]], to test new engines, power systems and radios.
 
 | **Mission Name** | Look Ma, No Hands                                                                             |
 | ---------------- | --------------------------------------------------------------------------------------------- |
@@ -51,6 +42,12 @@ The final spacecraft manifested on the mission were two experimental satellites 
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Launch-Media-Kit-Flight-eight.pdf)   |
 
 ![[Pasted image 20250406131836.png|300]]
+
+## Payload
+
+- x1 ship-tracking satellite for [[Unseenlabs]]
+- x1 Global-4, an Earth observation satellite for [[BlackSky]]
+- x2 test satellites for the [[U.S. Air Force]]
 
 ## Launch Video
 

@@ -16,17 +16,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 385 x 400 km | 97°
 payload_mass: 77 kg
 recovery: Controlled (Atmosphere Test)
+headline: "Electron carried seven satellites, and its booster was guided back through the atmosphere for the first time."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/running-out-of-fingers/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  010 - Running Out Of Fingers
 
 >[!success] Mission Success
 
-Onboard this rideshare mission were six spacecraft comprised of 5cm PocketQube microsatellites from satellite manufacturer and mission management provider Alba Orbital. The final payload on board was procured by satellite rideshare and mission management provider Spaceflight for ALE Co., Ltd (ALE), a Tokyo-based company creating microsatellites that simulate meteor particles. 
+For the first time, Electron's first stage steered itself on the way down and sent back data until it hit the ocean. Rocket Lab wanted to learn whether a booster could survive the fall, as a first step toward using one again.
 
-‘Running Out Of Fingers’ also included the first guided, full telemetry re-entry of the Electron launch vehicle’s first stage as part of Rocket Lab’s plans to re-use and re-fly rocket boosters in future missions. Recovery instrumentation on-board this flight included guidance and navigation hardware, including S-band telemetry and on-board flight computer systems, to live-gather data during the first stage’s atmospheric re-entry, as well as a reaction control system to orient the booster.
-
-#electron #launch #success
+On top were six tiny satellites, based on 5 cm cubes, from [[Alba Orbital]]. The seventh was for [[ALE]], a company in Tokyo that wants to make shooting stars on demand. [[Spaceflight]] booked its place.
 
 | **Mission Name** | Running Out Of Fingers                                                                                    |
 | ---------------- | --------------------------------------------------------------------------------------------------------- |
@@ -43,6 +42,11 @@ Onboard this rideshare mission were six spacecraft comprised of 5cm PocketQube m
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F10-Running-Out-of-Fingers-Presskit.pdf)         |
 
 ![[Pasted image 20250406132111.png|300]]
+
+## Payload
+
+- x6 tiny satellites from [[Alba Orbital]]
+- x1 satellite for [[ALE]], booked through [[Spaceflight]]
 
 ## Launch Video
 <div class="responsive-video">

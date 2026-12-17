@@ -12,15 +12,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Likely
+headline: "Electron carried a radar satellite for Japan's iQPS and closed a record year of 21 launches."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/the-wisdom-god-guides/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> The Wisdom God Guides
 
 >[!success] Mission Success
 
-'The Wisdom God Guides’ Electron launch for [[iQPS]] lifted off from Rocket Lab [[Launch Complex 1]] in New Zealand on December 21, 2025 to deploy QPS-SAR-15, nicknamed SUKUNAMI-I for the Japanese god of great wisdom, to a 575km circular Earth orbit.
+Electron carried QPS-SAR-15 for [[iQPS]], a Japanese Earth observation company. The radar satellite is nicknamed SUKUNAMI-I, after a Japanese god of wisdom.
 
-The mission was Rocket Lab’s sixth launch for iQPS in 2025 alone (and seventh launch overall) to deploy the company’s constellation, highlighting the streamlined operational benefits and control over schedule that Rocket Lab’s launch service provides satellite operators. Rocket Lab is the primary launcher for iQPS’ commercial synthetic aperture radar (SAR) constellation, which is being developed and deployed at a rapid pace to provide high resolution and near-real time SAR imagery to its global users. A further five launches on Electron for iQPS are planned from 2026. 
+It was Rocket Lab's sixth launch for iQPS in 2025 and seventh overall. It was also the last of 21 launches in 2025, a company record at the time, and none of them failed.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720331051233/)
 

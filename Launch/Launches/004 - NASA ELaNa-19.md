@@ -13,17 +13,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 85°
 payload_mass: 78 kg
 recovery: No Attempt
+headline: "Electron carried 13 small satellites on its first launch for NASA."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/elana-19/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  004 - NASA ELaNa-19
  
 >[!success] Mission Success
 
-The ELaNa-19 mission for NASA (Educational Launch of Nanosatellites 19) was Rocket Lab’s fourth Electron launch and the company’s first mission for NASA. The mission saw Rocket Lab’s Electron launch vehicle loft 13 CubeSats to low Earth orbit.
+This was Rocket Lab's first launch for [[NASA]], and the first under a NASA program that buys launches from new, small rocket companies.
 
-The launch was significant for the small satellite industry as it was the first time NASA CubeSats will enjoyed a dedicated ride to orbit on a commercial launch vehicle, thanks to NASA’s forward-leaning Venture Class Launch Services (VCLS) initiative. 
-
-#electron #launch #success
+Small research satellites usually share a big rocket and go wherever its main customer is going. This time, 13 of them had a rocket to themselves. Several were built by universities.
 
 | **Mission Name** | NASA ELaNa-19                                                                                    |
 | ---------------- | ------------------------------------------------------------------------------------------------ |
@@ -40,6 +39,10 @@ The launch was significant for the small satellite industry as it was the first 
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/NASA-ELANA19-Presskit-December2019.pdf) |
 
 ![[Pasted image 20250406130112.png|300]]
+
+## Payload
+
+13 small satellites for [[NASA]], listed under Notes
 
 ## Launch Video
 

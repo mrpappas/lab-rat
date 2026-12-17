@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 572 km | 38°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried the 12th radar satellite for Japan's Synspective."
 mission_link: https://rocketlabcorp.com/missions/launches/owl-by-the-dozen/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 096 - Owl By The Dozen

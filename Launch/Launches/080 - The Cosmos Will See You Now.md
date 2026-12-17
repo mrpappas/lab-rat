@@ -12,19 +12,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 1050 km | 89°
 payload_mass: Unknown
 recovery: No Attempt
+headline: "Electron carried two satellites for Open Cosmos, a first-time customer, to an unusually high orbit."
 mission_link: https://rocketlabcorp.com/missions/launches/the-cosmos-will-see-you-now/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> The Cosmos Will See You Now
 
 >[!success] Mission Success
 
-"The Cosmos Will See You Now" was a dedicated launch on Electron for Open Cosmos, a pan-European space technology company.
+This was the first dedicated launch for [[Open Cosmos]], a European space company. Electron placed its two satellites in a circular orbit 1,050 km up, about twice as high as on most Electron missions.
 
-The mission deployed two satellites into a 1,050 km circular Earth orbit for Open Cosmos, a first-time dedicated launch customer. This higher-altitude deployment showcased Electron’s wide payload trajectory range, maintaining its reputation as a versatile and dependable small satellite and spacecraft launch vehicle that meets diverse mission requirements.
+It was Rocket Lab's first launch of 2026.
 
-The mission was Rocket Lab's first launch of 2026 and 80th launch overall.
-
-[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720331607423/) 
+[📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720331607423/)
 
 | **Mission Name** | The Cosmos Will See You Now                                              |
 | ---------------- | ------------------------------------------------------------------------ |
@@ -45,7 +44,7 @@ The mission was Rocket Lab's first launch of 2026 and 80th launch overall.
 
 ## Payload
 
->[!warning] Coming Soon
+Two [[Open Cosmos]] satellites
 
 ## Launch Video
 

@@ -12,22 +12,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 520 km | 97.45°
 payload_mass: Unknown
 recovery: Not Attempt Likely
+headline: "Electron carried four satellites for HawkEye 360, which finds and maps radio signals from space."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/get-the-hawk-outta-here/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  067 - Get The Hawk Outta Here
  
 >[!success] Mission Success
 
-‘Get The Hawk Outta Here’ launched from Rocket Lab Launch Complex 1 at 17:28 UTC on June 26th for customer [[HawkEye 360]], a radio frequency geospatial analytics provider based in Virginia.
+Electron carried four satellites for [[HawkEye 360]], a U.S. company that finds and maps radio signals. Three of them, called Cluster 12, fly in formation to work out where a signal comes from. The fourth, Kestrel-0A, is an experimental satellite for trying out new technology.
 
-The mission deployed four satellites for HawkEye 360: a trio of microsats to collect and geolocate radio frequency signals from around the world, and Kestrel-0A, an experimental satellite designed to evaluate emerging capabilities and future technology enhancements. The three satellites comprising HawkEye 360’s Cluster 12 will operate in a dawn-to-dusk polar orbit — filling a critical coverage gap and enhancing the company’s ability to extract RF intelligence in regions of strategic interest.
-
-‘Get The Hawk Outta Here’ was the second of three missions on Electron in a multi-launch contract to build out [HawkEye 360’s constellation](https://www.eoportal.org/satellite-missions/hawkeye-360). The first mission in January 2023, [[033 - Virginia is for Launch Lovers]], deployed [HawkEye’s Cluster 6 satellites](https://www.he360.com/launches/cluster-6-launch/) to orbit on Electron’s inaugural launch from Rocket Lab [[Launch Complex 2]] in Virginia.
-
-All of HawkEye 360’s satellites launched on Electron are deployed from Rocket Lab’s own Lightband satellite separation system.
+It was the second of three launches in HawkEye 360's order, after [[033 - Virginia is for Launch Lovers]]. Rocket Lab moved it ahead of another mission that needed more checks, and announced it only two days before liftoff.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720327142787/)
-
 
 | **Mission Name**    | Get The Hawk Outta Here                                                                                                                                        |
 | ------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------- |

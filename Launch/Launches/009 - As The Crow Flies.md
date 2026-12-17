@@ -13,22 +13,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 1200 km | 87.9°
 payload_mass: 20 kg
 recovery: No Attempt
+headline: "Electron carried one test satellite for Astro Digital to an unusually high orbit."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/as-the-crow-flies/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  009 - As The Crow Flies
  
 >[!success] Mission Success
 
-This mission lifted-off at 14:22 NZDT, 17th October 2019, from Rocket Lab's [[Launch Complex 1]] on New Zealand’s Māhia Peninsula. Encapsulated in Electron’s fairing was a single spacecraft for Astro Digital, a California-based satellite manufacturer and operator.
+Electron carried Palisade, a test satellite from the California company [[Astro Digital]]. It had its own engine, a new radio system and new flight software. The target was an orbit 1,200 km up, more than twice as high as on earlier Electron missions.
 
-Astro Digital provides customers with complete space-based systems and mission support services for applications such as Earth observation, satellite communications, and technology demonstration.
-
-This mission flew a Palisade technology demonstration satellite, a 16U CubeSat bus with on-board propulsion system, a next generation Astro Digital developed communications system, and software developed by Advanced Solutions Inc. including an advanced version of ASI’s MAX Flight Software.
-
-The mission was named ‘As The Crow Flies’ in a nod to Astro Digital’s Corvus Platform, which provides flexible and cost-effective solutions across a wide range of applications and mission profiles on bus variants ranging from 6U and 16U CubeSats to ESPA Class. Corvus is also a widely-distributed genus of birds which includes crows.
-
-
-#electron #launch #success
+The name refers to Corvus, Astro Digital's line of satellites. *Corvus* is also the Latin name for crows and their relatives.
 
 | **Mission Name** | As The Crow Flies                                                                                             |
 | ---------------- | ------------------------------------------------------------------------------------------------------------- |
@@ -45,6 +39,10 @@ The mission was named ‘As The Crow Flies’ in a nod to Astro Digital’s Corv
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/MED19-003-Launch-Media-Kit-Flight-nine-complete.pdf) |
 
 ![[Pasted image 20250406131951.png|300]]
+
+## Payload
+
+x1 Palisade, a technology test satellite from [[Astro Digital]]
 
 ## Launch Video
 

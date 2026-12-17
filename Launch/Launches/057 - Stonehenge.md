@@ -14,17 +14,18 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: unknown
 recovery: n/a
+headline: "HASTE's third flight, about which Rocket Lab has said very little."
 mission_link: 
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  057 - Stonehenge
 
 >[!Success] Mission Success
 
-Rocket Lab launched the "Stonehenge" (HASTE) mission, a suborbital test of the Electron rocket, on December 14, 2024, at 1:00 AM (UTC) from Launch Complex 2 at NASA's Wallops Flight Facility in Virginia. Due to the nature of the mission, very little official information is available.
+HASTE flew from [[Launch Complex 2]] in Virginia. Rocket Lab has published almost nothing about the flight.
 
-This mission provided hypersonic test launch capabilities under the Multi-Service Advanced Capability Hypersonics Test Bed (MACH-TB) project, which aims to increase hypersonic flight testing for the United States in support of technology maturation. The project was awarded by Naval Surface Warfare Center (NSWC) Crane through the Strategic and Spectrum Missions Advanced Resilient Trusted Systems (S2MARTS) Other Transaction Authority (OTA) vehicle on behalf of the U.S. Department of Defense Test Resource Management Center (TRMC).
+Rocket Lab's page for the [[MACH-TB]] program says one of its tests flew in December 2024, which matches this launch. MACH-TB is a U.S. Department of Defense project that tests hypersonic technology on commercial rockets.
 
-#haste #launch #success
+The name and liftoff time come from [launch trackers](https://spacelaunchnow.me/launch/haste-stonehenge).
 
 | **Mission Name** | Stonehenge                              |
 | ---------------- | --------------------------------------- |
@@ -39,6 +40,10 @@ This mission provided hypersonic test launch capabilities under the Multi-Servic
 | **Recovery**     | n/a                                     |
 | **Mission Link** | None                                    |
 | **Press Kit**    | 🚫 No Press Kit Issued for this Mission |
+
+## Payload
+
+Rocket Lab has not said what was on board.
 
 ## Launch Video
 

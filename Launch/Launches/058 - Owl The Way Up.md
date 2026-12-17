@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 574 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Synspective and closed a record year of 16 launches."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-the-way-up/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  058 - Owl The Way Up
 
 >[!Success] Mission Success
 
-The “Owl The Way Up” mission launched from Rocket Lab [[Launch Complex 1]] in Mahia, New Zealand to deploy a single StriX satellite to orbit for [[Synspective]]. The mission was the sixth in a total of 16 launches booked on [[Electron]] for Synspective, a Japanese Earth observation company operating a constellation of synthetic aperture radar (SAR) satellites designed to deliver imagery that can detect millimetre-level changes to the Earth’s surface from space. Rocket Lab first launched for Synspective in December 2020 and has been the sole launch provider for Synspective’s constellation to date.
+Electron carried one StriX radar satellite for [[Synspective]], a Japanese Earth observation company. By comparing radar images taken at different times, the satellites can show the ground moving by just a few millimeters.
+
+It was Rocket Lab's sixth launch for Synspective, and its last of 2024. The year's 16 launches were a company record at the time.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720322675410/)
-
-<div tabindex="0"></div>
-
-#electron #launch #success
 
 | **Mission Name**   | Owl The Way Up                                                                            |
 | ------------------ | ----------------------------------------------------------------------------------------- |

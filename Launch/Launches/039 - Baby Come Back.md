@@ -18,29 +18,22 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 1000 km | 99.45°
 payload_mass: 86 kg
 recovery: Success (Ocean Landing)
+headline: "Electron carried seven satellites for NASA, Telesat and Spire, and its booster was recovered from the ocean."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/baby-come-back/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  039 - Baby Come Back
  
 >[!success] Mission Success
 
-Rocket Lab's 39th [[Electron]] mission, called "Baby Come Back", deployed seven satellites to space. The rocket's first stage splashed down in the ocean and was recovered.
+Three customers shared this launch:
 
-'Baby Come Back' launched from [[Launch Complex 1#Launch Pad B|Pad B]] at [[Launch Complex 1]] in Mahia, New Zealand.
+- **[[NASA]]:** four small satellites for a mission called [Starling](https://www.nasa.gov/smallspacecraft/what-is-starling/). It tests whether a group of satellites can fly, talk and make decisions together without help from the ground. [[CesiumAstro]] made the radios that connect them.
+- **Telesat:** one test satellite, LEO 3, for its planned internet network. It was built by the [[UTIAS Space Flight Laboratory]] in Canada, which also booked the launch.
+- **[[Spire Global]]:** two satellites that collect data for weather forecasts.
 
-The ‘Baby Come Back’ mission was a rideshare mission that carried satellites for multiple customers, including: 
-
-[[NASA]]:  NASA’s [Starling mission](https://www.nasa.gov/smallspacecraft/what-is-starling/) is a four CubeSat mission designed to test technologies to enable future “swarm” missions. Spacecraft swarms refer to multiple spacecraft autonomously coordinating their activities to achieve certain goals. Starling will demonstrate technologies for in-space network communications, onboard relative navigation between spacecraft, autonomous maneuver planning, and execution, and distributed spacecraft autonomy - an experiment for small spacecraft to autonomously react to observations, paving the way for future science missions.
-
-[[CesiumAstro]]: as a partner in the above mentioned Starling mission, providing [[CesiumAstro#🛰️ Space Systems#CommPack Cross-Link Communications Payload|CommPack Cross-Link Communications Payloads]] for each of the four cubesats. 
-
-[[UTIAS Space Flight Laboratory]]:  Space Flight Laboratory (SFL) selected Rocket Lab to launch Telesat’s LEO 3 demonstration satellite that will provide continuity for customer and ecosystem vendor testing campaigns following the decommissioning of Telesat’s Phase 1 LEO satellite.
-
-[[Spire Global]] Global:  Spire launched two 3U satellites carrying Global Navigation Satellite System Radio Occultation (GNSS-RO) payloads to replenish its fully deployed constellation of more than 100 multipurpose satellites. Spire’s satellites observe the Earth in real time using radio frequency technology. The data acquired by Spire’s GNSS-RO payloads provide global weather intelligence that can be assimilated into weather models to improve the accuracy of forecasts. Spire is the largest producer of GNSS-RO weather data, collecting over 20,000 RO profiles a day.
+Electron's first stage came down by parachute, landed in the ocean and was lifted onto a ship.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720309411224/)
-
-#electron #launch #success
 
 | **Mission Name**    | Baby Come Back                                                                                                                                                                                                                                                                                        |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

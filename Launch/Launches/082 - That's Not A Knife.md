@@ -12,19 +12,16 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
+headline: "HASTE carried DART AE, an Australian test aircraft built to fly at several times the speed of sound."
 mission_link: https://rocketlabcorp.com/missions/launches/thats-not-a-knife/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> That's Not A Knife
 
 >[!success] Mission Success
 
-'That's Not A Knife' was Rocket Lab's latest hypersonic test mission for the Defense Innovation Unit (DIU) on its HASTE launch vehicle.
+HASTE carried DART AE, a small aircraft built by the Australian company [[Hypersonix]]. It is powered by a scramjet, an engine that uses the aircraft's own speed to squeeze in the air it burns.
 
-The mission launched February 27, 2026 from Rocket Lab Launch Complex 2 within the Virginia Spaceport Authority’s Mid-Atlantic Regional Spaceport on Wallops Island, Virginia.
-
-‘That’s Not A Knife” deployed DART AE, a scramjet-powered aircraft developed by Australian aerospace engineering firm Hypersonix. 
-
-This HASTE launch reflects Rocket Lab’s investment in restoring the nation’s hypersonic test capabilities through its commercial speed, innovation, and execution - a critical priority for the Department of War. By lowering cost barriers and increasing the test launch tempo for the United States and its allies, HASTE gives testers unprecedented control over flight profiles and environments up to Mach 20 – a commercial capability that remains unmatched globally and expands and secures U.S. space superiority.
+The test was for the Defense Innovation Unit, the part of the U.S. military that works with commercial technology companies. It was the second HASTE launch for the unit in three months, after [[075 - Prometheus Run]], and the seventh HASTE flight overall.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332005293/)
 

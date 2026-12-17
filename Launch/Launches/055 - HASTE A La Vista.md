@@ -46,6 +46,10 @@ Another Electron lifted off from New Zealand less than 24 hours later, with [[05
 
 ![[Pasted image 20250406151012.png|300]]
 
+## Payload
+
+Rocket Lab has not said what was on board.
+
 ## Launch Video
 
 🚫 No Official Livestream

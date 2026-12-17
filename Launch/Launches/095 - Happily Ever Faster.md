@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 500 km | 36°
 payload_mass: 138 kg
 recovery: No Attempt Made
+headline: "Electron carried a BlackSky satellite that sent back its first image less than 20 hours after launch."
 mission_link: https://rocketlabcorp.com/missions/launches/happily-ever-faster/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 095 - Happily Ever Faster

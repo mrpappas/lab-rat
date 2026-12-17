@@ -13,15 +13,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Japan's iQPS, the last of four launches ordered in 2024."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/the-harvest-goddess-thrives-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 069 - The Harvest Goddess Thrives
 
 >[!success] Mission Success
 
-‘The Harvest Goddess Thrives’ was the fifth mission on Electron for multi-launch customer Japan-based Earth imaging company, Institute for Q-shu Pioneers of Space, Inc. ([[iQPS]]).
+Electron carried QPS-SAR-12 for [[iQPS]], a Japanese Earth observation company. The radar satellite is nicknamed KUSHINADA-I, after a Japanese goddess of harvest and prosperity.
 
-The mission deployed [[iQPS#QPS-SAR|QPS-SAR-12]], nicknamed KUSHINADA-I for the Japanese goddess of harvest and prosperity, to a 575km circular Earth orbit to join the rest of the QPS-SAR constellation in providing high resolution synthetic aperture radar images and Earth monitoring services globally.
+It was Rocket Lab's fifth launch for iQPS, and the fourth in 2025.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720328159446/)
 

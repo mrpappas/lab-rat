@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 543 km | 43°
 payload_mass: 100 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's fifth launch with Rocket Lab."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-for-one-one-for-owl/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  051 - Owl For One, One For Owl
 
 >[!Success] Mission Success
 
-Rocket Lab launched a dedicated mission for [[Synspective]], a Japanese Earth observation company deploying a constellation of synthetic aperture radar (SAR) satellites designed to deliver imagery that can detect millimetre-level changes to the Earth’s surface from space. 
+Electron carried StriX-4, a radar satellite for [[Synspective]], a Japanese Earth observation company. The mission names play on owls because *Strix* is the Latin name for a group of owls.
 
-The “Owl for One, One for Owl” mission was our 5th launch for [[Synspective]] and our 51st launch overall.
+Rocket Lab also supplied a custom nose cone, shaped to fit around the satellite. It was the fifth of 16 launches that Synspective had booked.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720319229250/)
-
-#electron #launch #success
 
 | **Mission Name**   | Owl For One, One For Owl                                                                                     |
 | ------------------ | ------------------------------------------------------------------------------------------------------------ |

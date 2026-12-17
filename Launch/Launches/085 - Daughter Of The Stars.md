@@ -12,17 +12,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 510 km | 97°
 payload_mass: 50 kg
 recovery: No Attempt Made
+headline: "Electron launched the European Space Agency's first two Celeste navigation test satellites."
 mission_link: https://rocketlabcorp.com/missions/launches/daughter-of-the-stars/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 085 - Daughter Of The Stars
 
 >[!success] Mission Success
 
-Rocket Lab successfully launched a dedicated Electron mission for the European Space Agency (ESA) for the first time, to deploy the first pair of satellites for a future European navigation mission in low Earth orbit named 'Celeste'. 
+This was Rocket Lab's first dedicated launch for the European Space Agency ([[ESA]]). Electron carried the first two satellites of Celeste, a mission that tests navigation from low Earth orbit. One was built by Thales Alenia Space and the other by GMV.
 
-Rocket Lab launched two 'Celeste' IOD spacecraft for ESA, provided by European satellite prime contractors Thales Alenia Space and GMV, from Rocket Lab Launch Complex 1 in New Zealand.
-
-The spacecraft were deployed to a 510km low Earth orbit as part of a mission to test a new approach of providing location, direction, and timing services from satellites in low orbit – otherwise called LEO-PNT (Low Earth Orbit Positioning, Navigation, and Timing). ESA’s Celeste demonstration mission will assess how a low Earth orbit fleet of satellites can work in combination with the Galileo and EGNOS constellations in higher orbits that provide Europe’s own global navigation system.
+Navigation satellites such as Europe's Galileo fly much higher. ESA wants to learn how a group of satellites closer to Earth could work alongside them to give better position and time signals.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720332709131/)
 
@@ -60,7 +59,7 @@ The spacecraft were deployed to a 510km low Earth orbit as part of a mission to 
 
 ## News
 
-https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-85th-mission-and-first-dedicated-launch-for-european-space-agency/
+[Rocket Lab's announcement](https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-85th-mission-and-first-dedicated-launch-for-european-space-agency/)
 
 ---
 

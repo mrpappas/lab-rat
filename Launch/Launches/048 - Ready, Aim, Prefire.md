@@ -14,23 +14,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 525 km | 97.5°
 payload_mass: 15 kg
 recovery: No Attempt
+headline: "Electron carried the first of two NASA satellites that measure heat escaping from the poles."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/ready-aim-prefire/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  048 - Ready, Aim, Prefire
  
 >[!Success] Mission Success
 
-Ready, Aim, PREFIRE was the first of two back-to-back Electron launches to deploy NASA’s [PREFIRE](https://prefire.ssec.wisc.edu/) (Polar Radiant Energy in the Far-InfraRed Experiment) mission.
+This was the first of two launches for [[NASA]]'s [PREFIRE](https://prefire.ssec.wisc.edu/) mission. Electron launched the second satellite 11 days later on [[049 - PREFIRE and ICE]].
 
-The two dedicated missions will each deploy one satellite to a 525km circular orbit from Rocket Lab Launch Complex 1 in Mahia, New Zealand. The first mission – named ‘Ready, Aim, PREFIRE’ – successfully launches on May 25, 2024. The launch date of the second mission – named ‘PREFIRE And Ice’ – will be scheduled to take place within three weeks of the successful deployment of the first PREFIRE mission.
-
-NASA’s PREFIRE mission is a climate change-focused mission that that will systematically measure the heat, in the form of infrared and far-infrared wavelengths, lost from Earth’s polar regions for the first time. Extreme storms, flooding, and coastal erosion are examples of weather outcomes that are influenced by climate conditions in the Arctic and Antarctica. Once deployed to their separate orbits, the two PREFIRE satellites will criss-cross over the Arctic and Antarctica measuring thermal infrared radiation – the same type of energy emitted from a heat lamp – that will make climate models more accurate and help predict changes caused by global warming. PREFIRE consists of two 6U CubeSats with a baseline mission length of 10 months.
-
-The missions will be Rocket Lab’s 48th and 49th Electron launches overall and its sixth and seventh launches of 2024.
+Each satellite is the size of a shoebox. From separate orbits, the two cross the Arctic and Antarctic and measure the heat that leaves Earth there. That makes climate models more accurate. The mission was planned to last ten months.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720316727356/)
-
-#electron #launch #success
 
 | **Mission Name**   | Ready, Aim, PREFIRE                                                                               |
 | ------------------ | ------------------------------------------------------------------------------------------------- |
@@ -49,6 +44,10 @@ The missions will be Rocket Lab’s 48th and 49th Electron launches overall and 
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-PREFIRE-presskit-Web.pdf)          |
 
 ![[Pasted image 20250406142303.png|300]]
+
+## Payload
+
+x1 PREFIRE satellite, a shoebox-size CubeSat for [[NASA]]
 
 ## Launch Video
 

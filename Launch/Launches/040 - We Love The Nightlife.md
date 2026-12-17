@@ -14,22 +14,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 640 km | 53°
 payload_mass: 165 kg
 recovery: Success (Ocean Landing)
+headline: "Electron flew with a used engine for the first time, carrying a radar satellite for Capella Space."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-3/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  040 - We Love The Nightlife
 
 >[!success] Mission Success
 
-The ‘We Love the Nightlife’ mission launched from Rocket Lab [[Launch Complex 1]] on August 24, 2023 on New Zealand’s Mahia Peninsula for American space tech company Capella Space (Capella), a leading provider of commercial Synthetic Aperture Radar (SAR) imagery.
+One of Electron's nine first-stage [[Rutherford]] engines had already been to space and back. It was the first time Rocket Lab had flown a used engine, a step toward making Electron reusable. The first stage came down by parachute and landed in the Pacific Ocean, where a ship was waiting to pick it up.
 
-‘We Love the Nightlife’ was Rocket Lab’s third launch for Capella following the successful “Stronger Together” mission launched in March 2023 from Rocket Lab Launch Complex 2 in Virginia, USA, and the “I Can’t Believe It’s Not Optical” mission in August 2020 from Launch Complex 1, which deployed the first satellite in Capella’s SAR constellation.
-
-The mission was also a recovery mission, with Electron's first stage brought back to Earth under a parachute for a splashdown in the Pacific Ocean for retrieval. **For the first time, Rocket Lab also launched with a pre-flown Rutherford engine** - a significant milestone in the program to evolve Electron into a reusable rocket.
+The satellite was the first of a new type, called Acadia, for [[Capella Space]]. The U.S. company takes radar pictures of the ground, which work at night and through cloud. It was Rocket Lab's third launch for Capella.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720309925613/)
-
->[!summary] Mission Notes
->- This marks the first launch of an Electron Rocket with a previously flown [[Rutherford|Rutherford Engine]] 
 
 | **Mission Name**   | We Love The Nightlife                                                                                |
 | ------------------ | ---------------------------------------------------------------------------------------------------- |

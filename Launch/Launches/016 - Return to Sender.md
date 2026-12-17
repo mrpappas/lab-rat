@@ -19,22 +19,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 500 km | 97.3°
 payload_mass: 200 kg
 recovery: Success (Ocean Landing)
+headline: "Electron carried 30 satellites, and Rocket Lab recovered a booster from the ocean for the first time."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/flight-16/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  016 - Return to Sender
  
 >[!success] Mission Success
 
-Rocket Lab’s 16th Electron launch 'Return to Sender' successfully launched November 20, 02:20 UTC from Rocket Lab Launch Complex 1 in New Zealand.
+For the first time, Electron's first stage came down by parachute, landed gently in the ocean and was picked up by a ship. Rocket Lab wanted to study it and find out whether boosters could fly again.
 
-The Electron launch vehicle lofted 30 satellites to a sun-synchronous orbit at 500 km altitude for a range of customers, including [[TriSept]], [[Unseenlabs]], [[Swarm]], Auckland Programme for Space Systems, and global gaming software company [[Valve]]. 
-
-This mission also included Rocket Lab's first attempt to bring Electron’s first stage back to Earth under a parachute system for a controlled water landing before collection by a recovery vessel - a major milestone in Rocket Lab’s pursuit to make Electron a reusable rocket to support an increased launch cadence for small satellites.
+On top were 30 small satellites for [[TriSept]], [[Unseenlabs]], [[Swarm]] and the [[The University of Auckland|University of Auckland]]. It was the most Electron had carried so far. The gaming company [[Valve]] was also a customer.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72157716860025163/)
-
-
-#electron #launch #rideshare #success
 
 | **Mission Name** | Return to Sender                                                                                   |
 | ---------------- | -------------------------------------------------------------------------------------------------- |
@@ -52,6 +48,10 @@ This mission also included Rocket Lab's first attempt to bring Electron’s firs
 
 ![[Pasted image 20250406132803.png|300]]
 
+
+## Payload
+
+30 small satellites for [[TriSept]], [[Unseenlabs]], [[Swarm]] and the [[The University of Auckland|University of Auckland]], plus an item for [[Valve]]
 
 ## Launch Video
 

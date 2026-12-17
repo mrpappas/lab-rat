@@ -13,22 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: n/a
+headline: "Electron carried a radar satellite for Japan's iQPS, the company's third launch with Rocket Lab."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-sea-god-sees/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>   <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  064 - The Sea God Sees
 
 >[!success] Mission Success
 
-'The Sea God Sees' was Rocket Lab's third mission for Institute for Q-shu Pioneers of Space, Inc. ([[iQPS]]), an Earth-imaging company from Japan.
+Electron carried QPS-SAR-10 for [[iQPS]], a Japanese Earth observation company. The radar satellite is nicknamed WADATSUMI-I, after the Japanese god of the sea.
 
-'The Sea God Sees’ launched from Rocket Lab Launch Complex 1 in New Zealand on May 17, 2025. The mission deployed a single [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Radar (SAR)]] imaging satellite called QPS-SAR-10 (nicknamed “WADATSUMI-I” for the Japanese god of the sea) to a 575km circular Earth orbit, from where the satellite will join the rest of the iQPS constellation in providing high resolution images and Earth monitoring services globally.
-
-The mission was the third overall Electron launch for iQPS and the second in a line-up of eight dedicated missions across 2025 and 2026 to deploy iQPS’s constellation. 
+It was the second of eight launches that iQPS had booked for 2025 and 2026.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720326183963/)
-
-
-#electron #launch
 
 | **Mission Name**   | The Sea God Sees                                                                                 |
 | ------------------ | ------------------------------------------------------------------------------------------------ |

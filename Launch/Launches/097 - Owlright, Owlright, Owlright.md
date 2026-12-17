@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 559 km | 37°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried Synspective's 13th radar satellite, one week after the 12th."
 mission_link: https://rocketlabcorp.com/missions/launches/owlright-owlright-owlright/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 097 - Owlright, Owlright, Owlright

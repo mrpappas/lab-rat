@@ -13,20 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 470 km | 59°
 payload_mass: 138 kg
 recovery: No attempt
+headline: "Electron carried BlackSky's first Gen-3 satellite, with a much sharper camera."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/fasten-your-space-belts/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  060 - Fasten Your Space Belts
 
 >[!success] Mission Success
 
-‘Fasten Your Space Belts’ was Rocket Lab’s first of multiple new missions for [[BlackSky]]. The mission introduced their newest 35cm high-resolution Gen-3 satellites to orbit, allowing them to greatly enhance and optimize their geospatial intelligence capabilities.
-Like earlier Black Sky launches on [[Electron]], this mission was supported by a Rocket Lab manufactured [[Motorized Lightband]] separation systems for the satellite to attach to and deploy from Electron once in space.
-'Fasten Your Space Belts' was the ninth launch for BlackSky since 2019, making Rocket Lab the most prolific launch provider for BlackSky’s constellation to date.
+Electron carried the first of [[BlackSky]]'s Gen-3 Earth observation satellites. Their cameras can show details as small as 35 cm across.
+
+It was Rocket Lab's ninth launch for BlackSky since 2019, and came ten days after the launch before it. The satellite separated from the rocket using Rocket Lab's own [[Motorized Lightband]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720323914590/)
-
-
-#electron #launch #success
 
 | **Mission Name**   | Fasten Your Space Belts                                                                                     |
 | ------------------ | ----------------------------------------------------------------------------------------------------------- |

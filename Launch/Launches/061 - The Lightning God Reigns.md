@@ -13,21 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No attempt
+headline: "Electron carried a radar satellite for Japan's iQPS, the first of eight booked launches."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-lightning-god-reigns
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  061 - The Lightning God Reigns
 
 >[!success] Mission Success
 
-“The Lightning God Reigns” launched from Rocket Lab’s private orbital launch site, Rocket Lab Launch Complex 1, in New Zealand on March 15, 2025 at 1:00 p.m. NZDT (00:00 UTC)
+Electron carried QPS-SAR-9 for [[iQPS]], a Japanese Earth observation company. The radar satellite is nicknamed SUSANOO-I.
 
-The mission launched a single [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Radar (SAR)]] imaging satellite to a 575km circular Earth orbit for iQPS called QPS-SAR-9 (nicknamed “SUSANOO-I”). The spacecraft joined iQPS’ growing Earth-imaging constellation that delivers high-resolution monitoring from specific locations every 10 minutes. 
-
-‘The Lightning God Reigns’ was the first of eight upcoming launches for iQPS across 2025 and 2026 to build out iQPS‘s constellation, and follows the Company’s [[042 - The Moon God Awakens|earlier successful mission]] for iQPS launched in December 2023. Each upcoming mission includes a Rocket Lab Motorized Lightband, used to separate and deploy the satellite from Electron once in space.
+It was the first of eight launches booked for 2025 and 2026. Rocket Lab had launched for iQPS once before, on [[042 - The Moon God Awakens]] in December 2023.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720324421002)
-
-#electron #launch 
 
 | **Mission Name**   | The Lightning God Reigns                                                                                    |
 | ------------------ | ----------------------------------------------------------------------------------------------------------- |

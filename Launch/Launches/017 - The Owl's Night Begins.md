@@ -13,22 +13,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 500 km | 97.3°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron carried the first radar satellite for Japan's Synspective."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-begins-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  017 - The Owl's Night Begins
  
 >[!success] Mission Success
 
-Rocket Lab's 17th mission was a dedicated launch for Japanese Earth-imaging company Synspective.
+Electron carried StriX-α, the first satellite for [[Synspective]], a Japanese Earth observation company. It planned a group of more than 30 radar satellites that would watch Asia's big cities every day, for city planning, for checking buildings and roads, and for disaster response.
 
-The mission was named ‘The Owl’s Night Begins’ in a nod to Synspective’s StriX family of synthetic aperture radar (SAR) spacecraft developed to be able to image millimetre-level changes to the Earth’s surface from space, independent of weather conditions on Earth and at any time of the day or night. Strix is also the genus of owls.
-
-The StriX-α satellite onboard this mission was the first of a series of spacecraft deployments for Synspective’s planned constellation of more than 30 SAR small satellites to collate data of metropolitan centers across Asia on a daily basis that can be used for urban development planning, construction and infrastructure monitoring, and disaster response.
+The mission name is a play on the satellite's. *Strix* is the Latin name for a group of owls.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/with/72177720301776244)
-
-
-#electron #launch #success
 
 | **Mission Name**   | The Owl's Night Begins                                                                                     |
 | ------------------ | ---------------------------------------------------------------------------------------------------------- |

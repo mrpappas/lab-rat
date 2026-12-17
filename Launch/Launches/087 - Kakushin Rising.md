@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 540 km | 97.5°
 payload_mass: ~29 kg
 recovery: No Attempt Made
+headline: "Electron carried eight small Japanese satellites for the space agency JAXA."
 mission_link: https://rocketlabcorp.com/missions/launches/kakushin-rising/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 087 - Kakushin Rising

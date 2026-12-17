@@ -15,21 +15,17 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 400 km | 82.9°
 payload_mass: 13 kg
 recovery: No Attempt
+headline: "Electron reached orbit for the first time, on only its second flight."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/still-testing/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  002 - Still Testing
  
 >[!success] Mission Success
 
-The Still Testing mission was Rocket Lab's first orbital launch of the Electron vehicle. Electron lifted-off at 14:43 NZDT from Rocket Lab Launch Complex 1 on the Māhia Peninsula in New Zealand on 21 January 2018. The launch marked the beginning of a new era in commercial access to space.
+This was still a test flight, but it carried real satellites: one Earth observation satellite for [[Planet Labs]] and two weather and ship-tracking satellites for [[Spire Global]]. Electron released them eight and a half minutes after liftoff.
 
-Still Testing carried a Dove Pioneer Earth-imaging satellite for [[Planet Labs]], as well as two Lemur-2 satellites for weather and ship tracking company [[Spire Global]].
+The flight also tried out a small extra stage with its own engine, which [[Rocket Lab successfully circularizes orbit with new Electron kick stage|Rocket Lab revealed two days later]]. It has placed satellites precisely in their orbits ever since.
 
-
-#electron #launch #success
-
-| Field            | Details                                                                                 |
-| ---------------- | --------------------------------------------------------------------------------------- |
 | **Mission Name** | Still Testing                                                                           |
 | **Launch Date**  | 2018-01-21 01:43 UTC                                                                    |
 | **Outcome**      | ✅ Success                                                                               |
@@ -44,6 +40,11 @@ Still Testing carried a Dove Pioneer Earth-imaging satellite for [[Planet Labs]]
 
 ![[Pasted image 20250406125944.png|300]]
 
+
+## Payload
+
+- x1 Dove satellite for [[Planet Labs]]
+- x2 Lemur-2 satellites for [[Spire Global]]
 
 ## Launch Video
 

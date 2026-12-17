@@ -13,21 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 550 km | 40.5°
 payload_mass: 90 kg
 recovery: No Attempt
+headline: "Electron launched from the United States for the first time, with three satellites for HawkEye 360."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  033 - Virginia is for Launch Lovers
 
 >[!success] Mission Success
 
-The “Virginia is for Launch Lovers” mission was Rocket Lab's **first [[Electron]] launch from[[ Launch Complex 2]]** at Virginia Space’s Mid-Atlantic Regional Spaceport within [[NASA]]’s [[Wallops Flight Facility]] – a launch pad developed to support Electron missions from U.S. soil for government and commercial customers.
+After 32 launches from New Zealand, this was the first from [[Launch Complex 2]] in Virginia. Rocket Lab built that pad for customers who need to launch from American soil, such as the U.S. government.
 
-The mission deployed three satellites for [[HawkEye 360]], a radio frequency geospatial analytics company, to a 550km low Earth orbit at 18:00 ET on January 24, 2023.
-
-Launch Complex 2 supplements Rocket Lab’s existing site, Launch Complex 1 in New Zealand, from which 32 Electron missions have already launched. This extensive launch heritage already makes Electron the most frequently launched small orbital rocket globally, and now with two launch complexes combined, Rocket Lab can support more than 130 launch opportunities every year, delivering unmatched flexibility for rapid, responsive launch for government and commercial satellite operators. The launch pad and production complex for Rocket Lab’s large reusable Neutron launch vehicle will also be located at the Mid-Atlantic Regional Spaceport, streamlining operations across small and large launch.
+Electron carried three satellites for [[HawkEye 360]], a U.S. company that finds and maps radio signals from space.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302855243/)
-
-#electron #launch #success
 
 | **Mission Name**    | Virginia is for Launch Lovers                                                                                     |
 | ------------------- | ----------------------------------------------------------------------------------------------------------------- |

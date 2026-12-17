@@ -13,17 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 1200 km | 90°
 payload_mass: 50 kg
 recovery: No Attempt
+headline: "Electron carried a communications satellite for Germany's OHB Group to an unusually high orbit."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/another-one-leaves-the-crust/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  018 - Another One Leaves the Crust
  
 >[!success] Mission Success
 
-This mission launched a single communication microsatellite for OHB Group that will enable specific frequencies to support future services from orbit. The launch was Rocket Lab’s 18th Electron mission and was procured for OHB Group through OHB Cosmos International Launch Service GmbH, the launch service division of OHB Group. OHB Cosmos is responsible for launching the spacecraft built by the Group's satellite manufacturers based in Germany, Sweden, and Czech Republic.
+Electron carried one small communications satellite, GMS-T, for [[OHB Group]], a European space company based in Germany. Rocket Lab launched it just six months after the contract was signed.
+
+The target was a circular orbit 1,200 km up, about 700 km higher than usual. To get there, the engine on Electron's upper stage burned for longer than it ever had before.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720302069738/)
-
-#electron #launch #success
 
 | **Mission Name**   | Another One Leaves The Crust                                                                                          |
 | ------------------ | --------------------------------------------------------------------------------------------------------------------- |
@@ -41,6 +42,10 @@ This mission launched a single communication microsatellite for OHB Group that w
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Another-One-Leaves-The-Crust-Press-Kit2.pdf)      |
 
 ![[Pasted image 20250406133042.png|300]]
+
+## Payload
+
+x1 GMS-T, a 50 kg communications satellite for [[OHB Group]]
 
 ## Launch Video
 

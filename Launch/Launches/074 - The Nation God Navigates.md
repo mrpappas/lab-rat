@@ -12,15 +12,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Likely
+headline: "Electron carried a radar satellite for Japan's iQPS, the company's sixth launch with Rocket Lab."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/the-nation-god-navigates/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 074 - The Nation God Navigates
 
 >[!success] Mission Success
 
-"The Nation God Navigates” launched from Rocket Lab Launch Complex 1 in New Zealand at 19:51 UTC on November 5, 2025, deploying QPS-SAR-14, nicknamed YACHIHOKO-I for the Japanese god of nation-building, to a 575km circular Earth orbit. This satellite joins the rest of the QPS-SAR constellation in providing high resolution synthetic aperture radar (SAR) images and Earth monitoring services globally. iQPS aims to build a constellation of 36 SAR satellites that will provide near-real-time images of Earth every 10 minutes.
+Electron carried QPS-SAR-14 for [[iQPS]], a Japanese Earth observation company. The radar satellite is nicknamed YACHIHOKO-I, after a Japanese god of nation-building.
 
-"The Nation God Navigates" was the sixth mission deployed on Electron for iQPS, making Rocket Lab the go-to provider for their constellation.
+iQPS plans a group of 36 radar satellites that can take a new picture of a place about every ten minutes.
 
 | **Mission Name**   | The Nation God Navigates                                                                                   |
 | ------------------ | ---------------------------------------------------------------------------------------------------------- |

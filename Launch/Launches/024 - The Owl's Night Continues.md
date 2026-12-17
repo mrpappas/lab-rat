@@ -13,19 +13,18 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 561 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Synspective on the first launch from a new pad."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-continues/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  024 - The Owl's Night Continues
  
 >[!success] Mission Success
 
-‘The Owl’s Night Continues’ was the first of three dedicated Electron missions for [[Synspective]], with two scheduled to launch in 2022 and a third in 2023. Each mission will deploy a single [[Synspective#🛰️ Space Systems#StriX|StriX]] satellite, growing [[Synspective]]’s [[📦 Payload Types#Synthetic Aperture Radar (SAR)|Synthetic Aperture Rader (SAR)]] constellation developed to deliver imagery that can detect millimetre-level changes to the Earth’s surface from space, independent of weather conditions on Earth and at any time of the day or night.
+Electron carried StriX-β, the second radar satellite for [[Synspective]], a Japanese Earth observation company. It followed [[017 - The Owl's Night Begins]] and was the first of three more launches that Synspective had booked.
 
-‘The Owl’s Night Continues’ mission follows on from Rocket Lab’s first launch for Synspective in December 2020. That mission, named ‘The Owl’s Night Begins’, saw Rocket Lab’s Electron launch vehicle deploy the StriX-α satellite – the first spacecraft in Synspective’s planned constellation of more than 30 SAR satellites designed to collate data of metropolitan centers on a daily basis to support urban development planning, construction and infrastructure monitoring, and disaster response.
+This was also the first launch from Pad B, the second pad at [[Launch Complex 1]]. With two pads, Rocket Lab can prepare two rockets at once.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720301776244/)
-
-#electron #launch #success
 
 | **Mission Name**    | The Owl's Night Continues                                                                                      |
 | ------------------- | -------------------------------------------------------------------------------------------------------------- |

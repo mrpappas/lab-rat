@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: Unknown
 payload_mass: Unknown
 recovery: No Attempt Made
+headline: "Electron launched a Rocket Lab spacecraft for the U.S. Space Force less than 17 hours after getting the order."
 mission_link: https://rocketlabcorp.com/missions/launches/victus-haze/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 090 - VICTUS HAZE

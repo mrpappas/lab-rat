@@ -12,19 +12,16 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 583 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried Synspective's seventh radar satellite, the first of a new generation."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/owl-new-world/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 073 - Owl New World
 
 >[!success] Mission Success
 
-"Owl New World" was Rocket Lab's next dedicated Electron launch for Synspective, a leading Synthetic Aperture Radar (SAR) satellite data and analytics company from Japan.
+Electron carried one StriX radar satellite for [[Synspective]], a Japanese Earth observation company. It was the seventh StriX, and the first of a new generation of the satellite.
 
-"Owl New World" launched from Rocket Lab Launch Complex 1 in New Zealand on October 14, UTC / October 15, NZDT. The mission deployed a single StriX satellite to a 583km low Earth orbit to join Synspective's SAR constellation providing high-frequency, high-resolution Earth observation data for disaster response and management, national security, and environmental monitoring.
-
-“Owl New World” was Rocket Lab’s seventh launch for Synspective and the first in a series of 21 upcoming missions to deploy the company’s Earth-imaging constellation before the end of the decade. Electron has already successfully deployed six StriX satellites across six dedicated missions as the constellation’s sole launch provider to date.
-
-The mission was Rocket Lab’s 15th launch this year and 73rd launch overall.
+It was also the first of 21 launches that Synspective had booked through the end of the decade. A second contract, for ten of them, was signed two weeks earlier. Rocket Lab called the 21 launches the largest Electron order from one customer so far.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720329660661/)
 

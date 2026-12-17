@@ -13,17 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 643 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
+headline: "Electron carried five Kinéis satellites, less than 24 hours after a HASTE launch from Virginia."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/ice-ais-baby/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  056 - Ice AIS Baby
 
 >[!Success] Mission Success
 
-The “Ice AIS Baby” mission launched successfully on November 25th NZDT, 2024. Lift-off took place from Rocket Lab’s private orbital launch site, [[Launch Complex 1]], in New Zealand. The mission was the third of five dedicated [[Electron]] launches booked by [[Kinéis]] in a multi-launch contract that will see Rocket Lab deploy an entire constellation of 25 IoT satellites.  The first two missions were successfully launched by Electron in June and September 2024. 
+Electron carried five satellites for [[Kinéis]], a French company that connects small devices from space. It was the third of five launches for a network of 25 satellites.
+
+It lifted off 21 hours and 55 minutes after [[055 - HASTE A La Vista]] flew from Virginia. That was Rocket Lab's fastest turnaround between launches at the time. The company had now put 203 satellites in orbit.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720322166233/)
-
-#electron #launch #success
 
 | **Mission Name**    | Ice AIS Baby                                                                                                                                                                                              |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

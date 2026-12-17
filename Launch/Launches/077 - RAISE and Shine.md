@@ -12,24 +12,20 @@ orbit_type: "[[Orbits#SSO]]"
 target_orbit: 540 km | 97.5°
 payload_mass: ~110 kg
 recovery: No Attempt Likely
+headline: "Electron carried RAISE-4 for JAXA, which had lost the satellite before it in a 2022 launch failure."
 mission_link: https://rocketlabcorp.com/missions/missions-launched/raise-and-shine/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Raise and Shine
 
 >[!success] Mission Success
 
-"RAISE And Shine" was the first of two dedicated Electron launches with the Japan Aerospace Exploration Agency ([[JAXA]]).
+This was Rocket Lab's first launch contracted directly with Japan's space agency, [[JAXA]]. Electron carried RAISE-4, one satellite that tests eight technologies from Japanese companies, universities and research institutes.
 
-"RAISE And Shine" successfully launched from Rocket Lab Launch Complex 1 in New Zealand on December 14th, 2025 NZT. This mission deployed the Agency's RApid Innovative payload demonstration SatellitE-4 (RAISE-4) spacecraft, a single satellite that will demonstrate eight technologies developed by private companies, universities, and research institutions throughout Japan.
+RAISE-4 followed RAISE-3, which was [lost in October 2022](https://www.youtube.com/watch?v=RSPLGsMTXA8) when JAXA's own Epsilon rocket failed about seven minutes into its flight. With the next version of Epsilon still in development, JAXA rebuilt the satellite and booked Electron.
 
-The mission was Rocket Lab's first dedicated Electron launch directly contracted with JAXA, emphasizing Electron's importance to reliable global space access for both domestic and allied international space agencies.
+JAXA's second Electron launch was [[087 - Kakushin Rising]].
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720330921889/)
-
->[!summary] Mission Context
-On October 12, 2022, JAXA launched the Epsilon-6 rocket carrying RAISE-3 and several other small satellites. Approximately 7 minutes into the flight, a failure occurred in the second stage's Reaction Control System (RCS) ([News Report](https://www.youtube.com/watch?v=RSPLGsMTXA8)), preventing the rocket from maintaining the correct attitude for orbit insertion. JAXA was forced to send a destruct command, resulting in the total loss of the [RAISE-3 satellite](https://space.skyrocket.de/doc_sdat/raise-3.htm) and all its experimental payloads.
->
-The "Phoenix" Mission Rather than waiting years for the next [Epsilon vehicle](https://en.wikipedia.org/wiki/Epsilon_(rocket)) (the under-development Epsilon S), JAXA initiated a recovery plan to re-fly the lost experiments as quickly as possible. They authorized the "Innovative Satellite Technology Demonstration-4" program to rebuild the satellite bus (now RAISE-4) and re-manufacture the lost payloads.
 
 | **Mission Name**   | Raise and Shine                                                                          |
 | ------------------ | ---------------------------------------------------------------------------------------- |

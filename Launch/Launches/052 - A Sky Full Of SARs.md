@@ -13,20 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 615 km | 53°
 payload_mass: 165 kg
 recovery: No Attempt
+headline: "Electron carried a radar satellite for Capella Space, 11 months after losing one."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/a-sky-full-of-sars/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  052 - A Sky Full Of SARs
  
 >[!Success] Mission Success
 
-Rocket Lab launched a dedicated mission for [[Capella Space]], a provider of SAR imagery data and solutions for government and commercial applications.
+Electron carried Acadia-3, a radar satellite for the U.S. company [[Capella Space]]. Radar can take pictures of the ground at night and through cloud.
 
-‘A Sky Full of SARs’ was Rocket Lab’s fifth launch overall for [[Capella Space]] across multiple launch contracts beginning from 2020. The mission deployed Capella’s Acadia-3 SAR satellite, a synthetic aperture radar satellite for Earth imagery and observation, to a mid-inclination 615km circular orbit to add to Capella’s existing SAR satellite constellation in low Earth orbit. 
+It was Rocket Lab's fifth launch for Capella since 2020, and the first since [[041 - We Will Never Desert You]] failed in September 2023.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720319376772/)
-
-
-#electron #launch #success
 
 | **Mission Name**   | A Sky Full Of SARs                                                                                |
 | ------------------ | ------------------------------------------------------------------------------------------------- |

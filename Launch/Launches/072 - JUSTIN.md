@@ -12,13 +12,16 @@ orbit_type: n/a
 target_orbit: Suborbital
 payload_mass: unknown
 recovery: n/a
+headline: "HASTE's fifth flight, for a customer Rocket Lab has not named, eight days after the fourth."
 mission_link:
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 072 - JUSTIN
 
 >[!success] Mission Success
 
-Rocket Lab successfully launched its HASTE launch vehicle from Launch Complex 2 on Wallops Island, Virginia for an undisclosed customer. The mission was Rocket Lab's 5th HASTE launch overall.
+HASTE flew from [[Launch Complex 2]] in Virginia for a customer that Rocket Lab did not name. It came just eight days after [[071 - JENNA]], the fourth HASTE flight.
+
+The liftoff time comes from [NASASpaceflight](https://www.nasaspaceflight.com/2025/09/launch-roundup-092925/), not from Rocket Lab.
 
 | **Mission Name** | JUSTIN                                  |
 | ---------------- | --------------------------------------- |
@@ -35,6 +38,10 @@ Rocket Lab successfully launched its HASTE launch vehicle from Launch Complex 2 
 | **Press Kit**    | 🚫 No Press Kit Issued for this mission |
 
 <!-- Mission Patch Here -->
+
+## Payload
+
+Rocket Lab has not said what was on board.
 
 ## Launch Video
 

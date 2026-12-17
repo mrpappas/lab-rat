@@ -12,6 +12,7 @@ orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
+headline: "HASTE's ninth flight, for a customer Rocket Lab has not named."
 mission_link: https://rocketlabcorp.com/missions/launches/haste-9/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 089 - Curveball

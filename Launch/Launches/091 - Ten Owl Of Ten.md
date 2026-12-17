@@ -12,6 +12,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 552 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Made
+headline: "Electron carried a radar satellite for Synspective, the Japanese company's tenth launch with Rocket Lab."
 mission_link: https://rocketlabcorp.com/missions/launches/tenowloften/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 091 - Ten Owl Of Ten

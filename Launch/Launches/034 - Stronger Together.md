@@ -13,22 +13,18 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 600 km | 44°
 payload_mass: 224 kg
 recovery: No Attempt
+headline: "Electron carried two radar satellites for Capella Space on its second launch from Virginia."
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/stronger-together/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  034 - Stronger Together
  
 >[!success] Mission Success
 
-The “Stronger Together” mission was Rocket Lab’s second Electron mission from its dedicated launch pad at Rocket Lab Launch Complex 2 (LC-2) on Wallops Island, Virginia.
+Electron carried the last two of eight Whitney radar satellites for [[Capella Space]]. The U.S. company takes radar pictures of the ground, which work at night and through cloud.
 
-The launch was a dedicated mission for Capella Space, a leading U.S. satellite manufacturer and Earth observation company. “Stronger Together” will deliver to orbit two more Synthetic Aperture Radar (SAR) satellites that enable Capella Space to deliver the highest quality, highest resolution SAR imagery commercially available with the fastest order-to delivery time, empowering organizations across the public and private sector to make informed, accurate decisions.
-
-“Stronger Together” was Capella Space’s second launch with Rocket Lab on Electron and its first from Rocket Lab Launch Complex 2 in Virginia. Supporting Rocket Lab’s vertical integration strategy, Rocket Lab also supplied Capella Space with two of Rocket Lab’s own Motorized Lightbands; separation systems designed to separate the Capella satellites from Electron once in orbit.
+It was Capella's second launch with Rocket Lab, after [[014 - I Can't Believe It's Not Optical]]. The satellites separated from the rocket using Rocket Lab's own [[Motorized Lightband]]s.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720306688906/)
-
->[!summary] Mission Notes
->- The payload for this mission, two Capella SAR satellites, are the last two of the 8-satellite 'Whitney' sub-constellation
 
 | **Mission Name**    | Stronger Together                                                                                 |
 | ------------------- | ------------------------------------------------------------------------------------------------- |
@@ -47,6 +43,10 @@ The launch was a dedicated mission for Capella Space, a leading U.S. satellite m
 
 
 ![[Pasted image 20250406140658.png|300]]
+
+## Payload
+
+x2 Whitney radar satellites for [[Capella Space]]
 
 ## Launch Video
 
