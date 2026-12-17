@@ -14,7 +14,7 @@
 | [Third Quarter 2024 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2024/q3/FINAL_Q3-2024-Earnings-Presentation.pdf)             | 12-Nov-24 |
 | [Second Quarter 2024 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2024/q2/FINAL-Rocket-Lab-Q2-2024-Earnings-Presentation.pdf) | 08-Aug-24 |
 | [First Quarter 2024 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2024/q1/FINAL_Rocket-Lab-Q1-2024-presentation.pdf)           | 06-May-24 |
-| [Fourth Quarter 2023 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2024/q1/FINAL_Rocket-Lab-Q1-2024-presentation.pdf)          | 31-Mar-24 |
+| [Fourth Quarter 2023 Financial Results Presentation](https://investors.rocketlabcorp.com/static-files/f4062822-f8f6-47f4-99c2-58296c742465)                           | 27-Feb-24 |
 | [Third Quarter 2023 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2023/q3/FINAL_Rocket-Lab-Q3-2023-presentation_pdf_1.pdf)     | 08-Nov-23 |
 | [Second Quarter 2023 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2023/q2/Rocket-Lab-Q2-2023-presentation_Final.pdf)          | 08-Aug-23 |
 | [First Quarter 2023 Financial Results Presentation](https://s28.q4cdn.com/737637457/files/doc_financials/2023/q1/FINAL_Rocket-Lab-Q1-2023-presentation.pdf)           | 09-May-23 |
