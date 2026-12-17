@@ -217,12 +217,21 @@ function revenueChart(ps: Page[], before: Page | undefined) {
 }
 
 function marginChart(ps: Page[]) {
-  const lines = [M.marginAdj, M.margin].map((m) => ({ m, vals: ps.map((p) => num(p, m.key)) }))
+  // one very low early quarter would squash the rest of the line flat, so leave it off and say so
+  const tooLow = (p: Page) =>
+    p !== ps.at(-1) && Math.min(num(p, M.margin.key) ?? 0, num(p, M.marginAdj.key) ?? 0) < -50
+  const lines = [M.marginAdj, M.margin].map((m) => ({
+    m,
+    vals: ps.map((p) => (tooLow(p) ? null : num(p, m.key))),
+  }))
+  const left = ps.filter(tooLow)
+  const note = left.length
+    ? `<p class="small">Too low to show: ${left.map((p) => `${quarterOf(p)}, at ${show(num(p, M.margin.key)!, "percent")} GAAP and ${show(num(p, M.marginAdj.key)!, "percent")} non-GAAP`).join("; ")}.</p>`
+    : ""
   const all = lines.flatMap((l) => l.vals).filter((v) => v !== null)
-  const low = Math.floor(Math.min(...all) / 10) * 10
-  const high = Math.max(low + 20, Math.ceil(Math.max(...all) / 10) * 10)
-  const s = high - low > 50 ? 20 : 10
-  const top = low + Math.ceil((high - low) / s) * s
+  const s = Math.max(10, step(Math.max(...all) - Math.min(...all)))
+  const low = Math.floor(Math.min(...all) / s) * s
+  const top = Math.max(low + 2 * s, Math.ceil(Math.max(...all) / s) * s)
   const y = (v: number) => BASE - ((v - low) / (top - low)) * (BASE - TOP)
   const gap = ps.length > 1 ? 248 / (ps.length - 1) : 0
   const x = (i: number) => 48 + i * gap
@@ -261,7 +270,10 @@ function marginChart(ps: Page[]) {
     })
     .join("")
   const ticks = Array.from({ length: Math.round((top - low) / s) + 1 }, (_, i) => low + i * s)
-  return `<svg viewBox="0 0 380 218" role="img" aria-label="Line chart of GAAP and non-GAAP gross margin. The numbers are in the table below.">${grid(ticks, y, 304)}${drawn}${dates(ps, x)}</svg>`
+  return (
+    `<svg viewBox="0 0 380 218" role="img" aria-label="Line chart of GAAP and non-GAAP gross margin. The numbers are in the table below.">${grid(ticks, y, 304)}${drawn}${dates(ps, x)}</svg>` +
+    note
+  )
 }
 
 function trends(ps: Page[], before: Page | undefined) {
@@ -342,17 +354,18 @@ const GUIDED: Guided[] = [
     kind: "loss",
   },
 ]
-/** "270 to 290" -> [270, 290] */
+/** "270 to 290" -> [270, 290], and a single number "13" -> [13, 13] */
 function range(p: Page | undefined, key: string): [number, number] | null {
-  const m = String(p?.data[key] ?? "").match(/^\s*(-?[\d.]+)\s*(?:to|-|–)\s*(-?[\d.]+)\s*$/)
-  return m ? [+m[1], +m[2]] : null
+  const m = String(p?.data[key] ?? "").match(/^\s*(-?[\d.]+)\s*(?:(?:to|–)\s*(-?[\d.]+)\s*)?$/)
+  return m ? [+m[1], +(m[2] ?? m[1])] : null
 }
-const showRange = ([lo, hi]: [number, number], unit: Guided["unit"]) =>
-  unit === "money"
-    ? `$${lo}–${hi} M`
-    : lo < 0
-      ? `−${-lo}% to ${hi < 0 ? "−" : ""}${Math.abs(hi)}%`
-      : `${lo}–${hi}%`
+const showRange = ([lo, hi]: [number, number], unit: Guided["unit"]) => {
+  const one = (n: number) =>
+    `${n < 0 ? "−" : ""}${unit === "money" ? "$" : ""}${Math.abs(n)}${unit === "money" ? " M" : "%"}`
+  if (lo === hi) return one(lo)
+  if (lo < 0) return `${one(lo)} to ${one(hi)}`
+  return unit === "money" ? `$${lo}–${hi} M` : `${lo}–${hi}%`
+}
 
 function verdict(kind: Guided["kind"], v: number, [lo, hi]: [number, number]): [string, string] {
   // guidance is given in whole numbers, so a result that rounds to the top of the range is at the top, not above it
@@ -415,11 +428,17 @@ function buttons(section: string) {
           .trim() || "Financial statement"
     found.push([name, m[2] ?? m[3]])
   }
+  // a filing saved in the vault: "[[page|💰 Financial Statement 10-Q]]"
+  const saved = [...section.matchAll(/\[\[([^\]|]+)\|[^\]]*?(10-[QK]|8-K)\]\]/g)].map(
+    (m) => `[[${m[1]}|${m[2]}]]`,
+  )
   const first = (n: string) => (n === "Press release" ? 0 : n === "Presentation" ? 1 : 2)
   found.sort((a, b) => first(a[0]) - first(b[0]))
-  return found.length
-    ? `<div class="doc-links">${found.map(([n, u]) => `<a data-no-popover="true" href="${esc(u)}">${esc(n)}</a>`).join("")}</div>`
-    : ""
+  if (!found.length && !saved.length) return ""
+  const outside = found
+    .map(([n, u]) => `<a data-no-popover="true" href="${esc(u)}">${esc(n)}</a>`)
+    .join("")
+  return `<div class="doc-links">${outside}${saved.length ? `\n\n${saved.join("\n")}\n\n` : ""}</div>`
 }
 
 // ---------- transcript ----------

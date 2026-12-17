@@ -238,7 +238,9 @@ body[data-slug="index"] article .panel .quarters a:hover { color: #ffffff !impor
 }
 article p.lede { font-size: 1.3rem; line-height: 1.4; font-weight: 560; color: var(--dark); text-wrap: pretty; max-width: none; margin: 0; }
 .doc-links { display: flex; flex-wrap: wrap; gap: 8px; margin: 1.25rem 0 0;
-  a, a.external { box-sizing: border-box; display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.4rem 1rem; border-radius: 5px; background: var(--fill); color: #16130f; font-weight: 620; line-height: 1.3; text-decoration: none; }
+  p { display: contents; }
+  br { display: none; }
+  a, a.external, a.internal { box-sizing: border-box; display: inline-flex; align-items: center; gap: 0.5rem; min-height: 44px; padding: 0.4rem 1rem; border-radius: 5px; background: var(--fill); color: #16130f; font-weight: 620; line-height: 1.3; text-decoration: none; }
   a:hover { background: #16130f; color: #fff; }
   a svg, a svg path { fill: currentColor !important; margin: 0; }
 }
