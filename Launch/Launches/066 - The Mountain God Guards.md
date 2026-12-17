@@ -3,13 +3,13 @@ tags:
  - electron
  - launch
 mission_name: The Mountain God Guards
-launch_date: 2025-06-11 15:15
+launch_date: 2025-06-11 15:31
 outcome: "✅"
 customer: "[[iQPS]]"
 contract: "[[iQPS Four Launch Contract 2024]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
-orbit_type: "[[LEO]]"
+orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt Made
@@ -31,7 +31,7 @@ Rocket Lab has now deployed four Electron missions for iQPS with 100% mission su
 
 | **Mission Name**   | The Mountain God Guards                                                                                             |
 | ------------------ | ------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2025-06-11 15:15 UTC                                                                                                |
+| **Launch Date**    | 2025-06-11 15:31 UTC                                                                                                |
 | **Outcome**        | ✅ Success                                                                                                           |
 | **Customer**       | [[iQPS]]                                                                                                            |
 | **Contract**       | [[iQPS Four Launch Contract 2024]]                                                                                  |

@@ -83,6 +83,8 @@ SORT launch_date DESC
 
 ### Q4 2025
 
+[[072 - JUSTIN|JUSTIN]] launched on the evening of September 30 in Virginia, which was already October 1 in UTC. It is listed here, but Rocket Lab counts it in Q3.
+
 ```dataview
 TABLE WITHOUT ID
   file.link as "Launch",

@@ -13,7 +13,7 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: n/a
-mission_link:
+mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-sea-god-sees/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>   <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  064 - The Sea God Sees
 

@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Live And Let Fly
-launch_date: 2024-03-21 06:40
+launch_date: 2024-03-21 07:25
 outcome: ✅
 customer: "[[National Reconnaissance Office (NRO)]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
@@ -33,7 +33,7 @@ The ‘Live And Let Fly’ launch service was acquired using NRO’s Rapid Acqui
 
 | **Mission Name**    | Live And Let Fly                                                                                                                                          |
 | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2024-03-21 06:40                                                                                                                                          |
+| **Launch Date**     | 2024-03-21 07:25 UTC                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                 |
 | **Customer**        | [[National Reconnaissance Office (NRO)]]                                                                                                                  |
 | **Location**        | [[Launch Complex 2#Launch Pad 0C]]                                                                                                                        |

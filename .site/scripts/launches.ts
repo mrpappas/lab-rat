@@ -3,9 +3,10 @@
  * Every page in Launch/Launches gets this design. What each property does is listed in CLAUDE.md.
  */
 import path from "node:path"
+import { flightName, type Flight } from "./emblem"
 
 type Page = { src: string; data: Record<string, any>; body: string }
-type Site = { url: (dest: string) => string; patches: Map<string, string> }
+type Site = { url: (dest: string) => string; patches: Map<string, string>; flights: Map<any, Flight> }
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
@@ -44,10 +45,9 @@ export function createLaunches(pages: Page[], site: Site) {
     })
   type Launch = (typeof all)[0]
   const link = (l: Launch | undefined, text: string) => (l ? `[[${fileName(l.p)}|${text}]]` : "")
-  const emblem = (l: Launch) =>
-    l.patch && l.flown
-      ? `<img src="/assets/patches/${String(l.no).padStart(3, "0")}.webp" alt="" loading="lazy">`
-      : `<span class="nopatch">${l.no}</span>`
+  const flight = (l: Launch) => site.flights.get(l.p)!
+  /** The patch, or the badge that prepare.ts puts in its place. */
+  const emblem = (l: Launch, alt = "") => `<img src="/assets/patches/${String(l.no).padStart(3, "0")}.webp" alt="${esc(alt)}" loading="lazy">`
 
   // ---------- key facts ----------
   const tile = (name: string, html: string, cls = "") =>
@@ -67,7 +67,7 @@ export function createLaunches(pages: Page[], site: Site) {
   }
   function outcome(l: Launch) {
     const unofficial = /unofficial/i.test((l.rows.get("outcome") ?? "") + (l.rows.get("launch date") ?? ""))
-    return `<div class="tile-num lead${l.flown && !l.ok ? " lost" : ""}"><div class="top"><span>Outcome</span>${unofficial ? `<span class="tag">Not confirmed by Rocket Lab</span>` : ""}</div><div class="num">${l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet"}</div><div class="day">${dated(l)}</div><div class="was">${when(l)}</div></div>`
+    return `<div class="tile-num lead${l.ok ? " won" : l.flown ? " lost" : ""}"><div class="top"><span>Outcome</span>${unofficial ? `<span class="tag">Not confirmed by Rocket Lab</span>` : ""}</div><div class="num">${l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet"}</div><div class="day">${dated(l)}</div><div class="was">${when(l)}</div></div>`
   }
   const customer = (l: Launch) => {
     const known = l.customers.filter((c) => c.includes("[["))
@@ -130,9 +130,10 @@ export function createLaunches(pages: Page[], site: Site) {
     if (!l.flown) return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle || "Not known"}\n\n</div>`, wide)
     const year = all.filter((x) => x.year === l.year && x.flown)
     const i = year.indexOf(l) + 1
-    const kin = all.filter((x) => x.haste && x.no <= l.no).length
+    const own = flight(l)
+    const overall = all.indexOf(l) + 1
     const dots = year.map((x) => `<a data-no-popover="true" href="${site.url(x.p.src)}" class="${x === l ? "on" : ""}${x.ok ? "" : " lost"}" title="${esc(`${x.no}. ${x.name}`)}" aria-label="${esc(`${x.no}. ${x.name}`)}"></a>`).join("")
-    return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle}\n\n</div><div class="was">${l.haste ? `${ordinal(kin)} HASTE flight and ` : ""}${ordinal(l.no)} Rocket Lab launch overall</div><div class="dots">${dots}</div><div class="was">${ordinal(i)} of ${year.length} launches in ${l.year}${l.year === all.findLast((x) => x.flown)!.year ? " so far" : ""}</div>`, wide)
+    return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle}\n\n</div><div class="was">${own.rocket && own.n !== overall ? `${ordinal(own.n)} ${own.rocket} flight and ` : ""}${ordinal(overall)} Rocket Lab launch overall</div><div class="dots">${dots}</div><div class="was">${ordinal(i)} of ${year.length} launches in ${l.year}${l.year === all.findLast((x) => x.flown)!.year ? " so far" : ""}</div>`, wide)
   }
 
   // ---------- orbit ----------
@@ -224,7 +225,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const line = `${plain(String(l.p.data.vehicle ?? "")) || "Rocket Lab"} launch${by.length === 1 ? ` for ${/^(U\.S\.|National|Missile|University)/.test(by[0]) ? "the " : ""}${by[0]}` : by.length ? ` for ${by.length} customers` : ""}, ${dated(l)}`
     return (
       [
-        `<div class="flown-by"><p>${esc(line)}</p><div class="emblem">${l.patch ? `\n\n![[${l.patch}]]\n\n` : `<span class="nopatch"><small>Flight</small>${l.no}</span>`}</div></div>`,
+        `<div class="flown-by"><p>${esc(line)}</p><div class="emblem">${l.patch ? `\n\n![[${l.patch}]]\n\n` : emblem(l, `No mission patch. This badge shows ${flightName(flight(l))}.`)}</div></div>`,
         `<div class="quarter-nav">\n\n${link(all[i - 1], `← ${all[i - 1]?.no}. ${all[i - 1]?.name}`) || "<span>First launch</span>"}\n\n${link(next, `${next?.no}. ${next?.name} →`) || "<span>Latest launch</span>"}\n\n</div>`,
         p.data.headline ? `<p class="lede">${esc(String(p.data.headline).replace(/'/g, "’"))}</p>` : "",
         go ? `<div class="doc-links">${go}</div>` : "",

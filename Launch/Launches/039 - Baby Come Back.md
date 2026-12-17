@@ -24,11 +24,11 @@ mission_link: https://www.rocketlabusa.com/missions/missions-launched/baby-come-
  
 >[!success] Mission Success
 
-Rocket Lab's 39th [[Electron]] mission, called "Baby Come Back" will deploy seven satellites to space and include an attempt to recover the rocket's first stage after it splashes down in the ocean.
+Rocket Lab's 39th [[Electron]] mission, called "Baby Come Back", deployed seven satellites to space. The rocket's first stage splashed down in the ocean and was recovered.
 
-'Baby Come Back' will launch from [[Launch Complex 1#Launch Pad B (LC-1B)|Pad B]] at [[Launch Complex 1]] in Mahia, New Zealand.
+'Baby Come Back' launched from [[Launch Complex 1#Launch Pad B|Pad B]] at [[Launch Complex 1]] in Mahia, New Zealand.
 
-The ‘Baby Come Back’ mission is a rideshare mission and will carry satellites for multiple customers, including: 
+The ‘Baby Come Back’ mission was a rideshare mission that carried satellites for multiple customers, including: 
 
 [[NASA]]:  NASA’s [Starling mission](https://www.nasa.gov/smallspacecraft/what-is-starling/) is a four CubeSat mission designed to test technologies to enable future “swarm” missions. Spacecraft swarms refer to multiple spacecraft autonomously coordinating their activities to achieve certain goals. Starling will demonstrate technologies for in-space network communications, onboard relative navigation between spacecraft, autonomous maneuver planning, and execution, and distributed spacecraft autonomy - an experiment for small spacecraft to autonomously react to observations, paving the way for future science missions.
 
@@ -36,7 +36,7 @@ The ‘Baby Come Back’ mission is a rideshare mission and will carry satellite
 
 [[UTIAS Space Flight Laboratory]]:  Space Flight Laboratory (SFL) selected Rocket Lab to launch Telesat’s LEO 3 demonstration satellite that will provide continuity for customer and ecosystem vendor testing campaigns following the decommissioning of Telesat’s Phase 1 LEO satellite.
 
-[[Spire Global]] Global:  Spire will launch two 3U satellites carrying Global Navigation Satellite System Radio Occultation (GNSS-RO) payloads to replenish its fully deployed constellation of more than 100 multipurpose satellites. Spire’s satellites observe the Earth in real time using radio frequency technology. The data acquired by Spire’s GNSS-RO payloads provide global weather intelligence that can be assimilated into weather models to improve the accuracy of forecasts. Spire is the largest producer of GNSS-RO weather data, collecting over 20,000 RO profiles a day.
+[[Spire Global]] Global:  Spire launched two 3U satellites carrying Global Navigation Satellite System Radio Occultation (GNSS-RO) payloads to replenish its fully deployed constellation of more than 100 multipurpose satellites. Spire’s satellites observe the Earth in real time using radio frequency technology. The data acquired by Spire’s GNSS-RO payloads provide global weather intelligence that can be assimilated into weather models to improve the accuracy of forecasts. Spire is the largest producer of GNSS-RO weather data, collecting over 20,000 RO profiles a day.
 
 [📸 Mission Photo Album](https://www.flickr.com/photos/rocketlab/albums/72177720309411224/)
 

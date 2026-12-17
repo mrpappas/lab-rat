@@ -3,7 +3,7 @@ tags:
   - launch
   - electron
 mission_name: Don't Be Such A Square
-launch_date: 2025-12-18 05:00
+launch_date: 2025-12-18 05:03
 outcome: ✅
 customer:
   - "[[U.S. Space Force]]"
@@ -14,13 +14,13 @@ orbit_type: "[[Orbits#LEO]]"
 target_orbit: 550 km | 45°
 payload_mass: Unknown
 recovery: No Attempt Likely
-mission_link:
+mission_link: https://rocketlabcorp.com/missions/missions-launched/dont-be-such-a-square/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> Don't Be Such A Square
 
 >[!success] Mission Success
 
-"Don't Be Such A Square" will launch the Space Test Program [[STP-S30]] mission for the [[U.S. Space Force]] Space Systems Command from [[Launch Complex 2]] on Wallops Island, Virginia.
+"Don't Be Such A Square" launched the Space Test Program [[STP-S30]] mission for the [[U.S. Space Force]] Space Systems Command from [[Launch Complex 2]] on Wallops Island, Virginia.
 
 The STP-S30 mission will deploy the first DiskSats to space: a disk-shaped spacecraft platform developed by The Aerospace Corporation (Aerospace) and funded by NASA that offers an alternative approach to small satellites. Electron will deliver the constellation of four DiskSats to a 550km low Earth orbit where Aerospace will test their maneuverability, launch dispenser mechanism and orbit-changing capabilities using electric propulsion - key features in flexible, responsive space operations.
 
@@ -33,9 +33,9 @@ The STP-S30 mission will deploy the first DiskSats to space: a disk-shaped space
 >- Mission Profile: one pair will fly at low altitude, and the other will demonstrate high-altitude operations to showcase DiskSat’s maneuverability
 >- Payloads are named: DiscSat A, DiscSat B, DiscSat C, and DiscSat D
 
-| **Mission Name**    | AVALANCHE (STP-S30)                                                                                                                                              |
+| **Mission Name**    | Don't Be Such A Square (AVALANCHE, STP-S30)                                                                                                                      |
 | ------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **Launch Date**     | 2025-12-18 05:00 UTC                                                                                                                                             |
+| **Launch Date**     | 2025-12-18 05:03 UTC                                                                                                                                             |
 | **Outcome**         | ✅ Success                                                                                                                                                        |
 | **Customer**        | [[U.S. Space Force]], [[The Aerospace Corporation]]                                                                                                              |
 | **Location**        | [[Launch Complex 2#Launch Pad 0C]]                                                                                                                               |

@@ -5,7 +5,7 @@ tags:
   - launch
   - success
 mission_name: Stonehenge
-launch_date: 2024-12-13 00:00
+launch_date: 2024-12-14 01:00
 outcome: ✅
 customer: "Unknown*"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
@@ -26,9 +26,9 @@ This mission provided hypersonic test launch capabilities under the Multi-Servic
 
 #haste #launch #success
 
-| **Mission Name** | Stonehendge                             |
+| **Mission Name** | Stonehenge                              |
 | ---------------- | --------------------------------------- |
-| **Launch Date**  | 2024-12-13 00:00                        |
+| **Launch Date**  | 2024-12-14 01:00 UTC (unofficial)       |
 | **Outcome**      | ✅ Success                               |
 | **Customer**     | Unknown*                                |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]      |

@@ -3,7 +3,7 @@ tags:
  - launch
  - HASTE
 mission_name: JENNA
-launch_date: 2025-09-22 07:45
+launch_date: 2025-09-23 00:00
 outcome: "✅"
 customer: "Confidential Customer"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
@@ -18,11 +18,11 @@ mission_link:
 
 >[!success] Mission Success
 
-Rocket Lab successfully launched the JENNA mission, a suborbital flight under its Hypersonic Accelerator Suborbital Test (HASTE) program, from Wallops Island, Virginia, on September 22, 2025, around 7:45 PM EDT. The purpose of the mission was to conduct hypersonic testing, with specifics for this government/military flight being classified. The JENNA launch was a suborbital flight of Rocket Lab’s Electron rocket. 
+Rocket Lab successfully launched the JENNA mission, a suborbital flight under its Hypersonic Accelerator Suborbital Test (HASTE) program, from Wallops Island, Virginia, on September 22, 2025, at about 8:00 PM EDT ([NASASpaceflight](https://www.nasaspaceflight.com/2025/09/launch-roundup-092225/)). The purpose of the mission was to conduct hypersonic testing, with specifics for this government/military flight being classified. The JENNA launch was a suborbital flight of Rocket Lab’s Electron rocket. 
 
 | **Mission Name** | JENNA                                   |
 | ---------------- | --------------------------------------- |
-| **Launch Date**  | 2025-09-22                              |
+| **Launch Date**  | 2025-09-23 00:00 UTC (unofficial)       |
 | **Outcome**      | ✅ Success                               |
 | **Customer**     | Unknown                                 |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]      |

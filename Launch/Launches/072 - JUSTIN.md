@@ -3,7 +3,7 @@ tags:
   - launch
   - HASTE
 mission_name: JUSTIN
-launch_date: 2025-09-30 20:28
+launch_date: 2025-10-01 00:28
 outcome: ✅
 customer: Confidential Customer
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
@@ -22,7 +22,7 @@ Rocket Lab successfully launched its HASTE launch vehicle from Launch Complex 2 
 
 | **Mission Name** | JUSTIN                                  |
 | ---------------- | --------------------------------------- |
-| **Launch Date**  | 2025-09-30                              |
+| **Launch Date**  | 2025-10-01 00:28 UTC (unofficial)       |
 | **Outcome**      | ✅ Success                               |
 | **Customer**     | Unknown                                 |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]      |

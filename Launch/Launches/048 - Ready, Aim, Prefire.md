@@ -4,7 +4,7 @@ tags:
   - launch
   - success
 mission_name: Ready, Aim, PREFIRE
-launch_date: 2024-05-25 07:15
+launch_date: 2024-05-25 07:41
 outcome: ✅
 customer: "[[NASA]]"
 contract: "[[VADR]]"
@@ -34,7 +34,7 @@ The missions will be Rocket Lab’s 48th and 49th Electron launches overall and 
 
 | **Mission Name**   | Ready, Aim, PREFIRE                                                                               |
 | ------------------ | ------------------------------------------------------------------------------------------------- |
-| **Launch Date**    | 2024-05-25 07:15                                                                                  |
+| **Launch Date**    | 2024-05-25 07:41 UTC                                                                              |
 | **Outcome**        | ✅ Success                                                                                         |
 | **Customer**       | [[NASA]]                                                                                          |
 | Contract           | [[VADR]]                                                                                          |

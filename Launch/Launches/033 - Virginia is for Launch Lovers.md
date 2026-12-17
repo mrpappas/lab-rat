@@ -11,7 +11,7 @@ location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
 target_orbit: 550 km | 40.5°
-payload_mass: 40 kg
+payload_mass: 90 kg
 recovery: No Attempt
 mission_link: https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-2/
 ---
