@@ -70,6 +70,16 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
   a[aria-current] { color: #fff; border-color: var(--fill); }
 }
 
+/* the same tabs under the title, on the lists themselves */
+.page-tabs { display: flex; flex-wrap: wrap; gap: 0 1.6rem; margin: -0.75rem 0 1.6rem; border-bottom: 1px solid var(--lightgray);
+  a { display: inline-flex; align-items: center; min-height: 50px; margin-bottom: -1px; border-bottom: 4px solid transparent; color: var(--darkgray); font-size: 1.12rem; font-weight: 650; }
+  a:hover { border-color: var(--lightgray); }
+  a[aria-current] { color: var(--dark); border-color: var(--accent); }
+  @media #{$phone} { justify-content: space-between; gap: 0 0.6rem; a { font-size: 0.96rem; font-stretch: 90%; }
+    &.many { justify-content: flex-start; gap: 0 1.1rem; a { min-height: 44px; } }
+  }
+}
+
 /* title band. Also the top of a link preview, so nothing here may depend on the page around it. */
 .band { background: var(--band); color: #fff; border-top: 1px solid #303036; border-bottom: 6px solid var(--fill);
   > .w { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0 2rem; align-items: center; padding-top: 1.7rem; padding-bottom: 1.8rem; }

@@ -137,8 +137,8 @@ export const WikiFrame: PageFrame = {
     const dated = !by && series && !own.includes("undated") ? longDay(fileData.frontmatter?.date) : ""
     const here = lists.some(([to]) => to === at) ? at : place.up
     const tabs = here && NOT_TABS.has(here) ? [] : lists.filter(([to]) => !NOT_TABS.has(to))
-    // on the launch lists the tabs are under the title, where they are easier to see
-    const under = section === "launches" && tabs.some(([to]) => to === at)
+    // on the lists themselves the tabs are under the title, where they are easier to see
+    const under = tabs.some(([to]) => to === at)
     const Tabs = () => <>{tabs.map(([to, label]) => <a href={url(to)} aria-current={to === here ? "page" : undefined} data-no-popover="true">{label}</a>)}</>
     const name = (a: Element) => toString(a).replace(/^←\s*|\s*→$/g, "")
 
@@ -179,7 +179,7 @@ export const WikiFrame: PageFrame = {
           </div>
         )}
         <main class="w">
-          {under && <nav class="ll-tabs" aria-label="Launch lists"><Tabs /></nav>}
+          {under && <nav class={`page-tabs${tabs.length > 4 ? " many" : ""}`} aria-label={`In ${MENU[section as keyof typeof MENU].name}`}><Tabs /></nav>}
           <Near />
           <div class={showToc ? "with-toc" : ""}>
             <div class="center">
