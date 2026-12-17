@@ -582,8 +582,10 @@ for (const p of pages) for (let d = path.dirname(p.dest); d !== "."; d = path.di
 for (const d of parents) if (!withPage.has(d)) forwards.push([newUrl(d + "/index.md").replace(/\/$/, ""), "/" + encodeURI(forwardOf(slug(d + "/index.md").replace(/\/index$/, "")))])
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
-redirects.push(...forwarded, "/tags/* /news/ 301", ...looseRedirects)
+redirects.push(...forwarded, ...looseRedirects)
 redirects.splice(MAX_REDIRECTS)
+// A rule with a * must stay last: Cloudflare allows only 100 rules after the first one, and refuses to publish the site otherwise.
+redirects.push("/tags/* /news/ 301")
 fs.writeFileSync("redirects.txt", redirects.join("\n") + "\n")
 const mb = (x: number) => (x / 2 ** 20).toFixed(0) + " MB"
 console.log(`${pages.length} pages, ${flown.length} flights, ${images.length} images (${mb(before)} -> ${mb(after)}), ${redirects.length} redirects`)
