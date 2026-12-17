@@ -69,7 +69,7 @@ plugins:
     enableCheckbox: true
   order: 40
 - source: '@quartz-community/table-of-contents'
-  enabled: true
+  enabled: false
   order: 50
   layout:
     position: right
@@ -123,12 +123,12 @@ plugins:
 - source: '@quartz-community/tag-page'
   enabled: true
 - source: '@quartz-community/explorer'
-  enabled: true
+  enabled: false
   layout:
     position: left
     priority: 50
 - source: '@quartz-community/graph'
-  enabled: true
+  enabled: false
   layout:
     position: right
     priority: 10
@@ -142,19 +142,19 @@ plugins:
     groupOptions:
       grow: true
 - source: '@quartz-community/backlinks'
-  enabled: true
+  enabled: false
   layout:
     position: right
     priority: 50
     condition: not-index
 - source: '@quartz-community/article-title'
-  enabled: true
+  enabled: false
   layout:
     position: beforeBody
     priority: 10
     condition: not-index
 - source: '@quartz-community/content-meta'
-  enabled: true
+  enabled: false
   layout:
     position: beforeBody
     priority: 20
@@ -167,7 +167,7 @@ plugins:
     position: beforeBody
     priority: 30
 - source: '@quartz-community/page-title'
-  enabled: true
+  enabled: false
   layout:
     position: left
     priority: 10
@@ -184,7 +184,7 @@ plugins:
     priority: 35
     group: toolbar
 - source: '@quartz-community/breadcrumbs'
-  enabled: true
+  enabled: false
   layout:
     position: beforeBody
     priority: 5
@@ -198,7 +198,7 @@ plugins:
     position: afterBody
     priority: 10
 - source: '@quartz-community/footer'
-  enabled: true
+  enabled: false
   options:
     links:
       GitHub: https://github.com/mrpappas/lab-rat
@@ -210,7 +210,7 @@ plugins:
 - source: '@quartz-community/recent-notes'
   enabled: false
 - source: '@quartz-community/spacer'
-  enabled: true
+  enabled: false
   options: {}
   order: 25
   layout:
@@ -261,11 +261,7 @@ layout:
       direction: row
       gap: 0.5rem
   byPageType:
-    '404':
-      positions:
-        beforeBody: []
-        left: []
-        right: []
+    '404': {}
     content: {}
     folder:
       exclude:

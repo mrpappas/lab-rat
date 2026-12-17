@@ -5,6 +5,57 @@ import { orgScript } from "./scripts/organization"
 
 const config = await loadQuartzConfig()
 
+/** The menu on every page, and the mark in "On this page". Without it, the footer still links every list. */
+const frameScript = `document.addEventListener("nav", () => {
+  const root = document.documentElement
+  const buttons = [...document.querySelectorAll("#menu button")]
+  const open = document.querySelector(".menu-open")
+  const close = () => {
+    for (const b of buttons) b.setAttribute("aria-expanded", "false")
+    open?.setAttribute("aria-expanded", "false")
+    root.classList.remove("menu-is-open")
+  }
+  close()
+  const click = (e) => {
+    const b = e.target.closest("#menu button")
+    if (b) {
+      const was = b.getAttribute("aria-expanded") === "true"
+      close()
+      return b.setAttribute("aria-expanded", String(!was))
+    }
+    if (e.target.closest(".menu-open")) {
+      const on = root.classList.toggle("menu-is-open")
+      return open.setAttribute("aria-expanded", String(on))
+    }
+    if (e.target.closest(".toc-top a")) e.target.closest("details").open = false
+    if (!e.target.closest(".bar") || e.target.closest("a, .search-button")) close()
+  }
+  const key = (e) => {
+    if (e.key !== "Escape") return
+    const on = buttons.find((b) => b.getAttribute("aria-expanded") === "true")
+    close()
+    on?.focus()
+  }
+  document.addEventListener("click", click)
+  document.addEventListener("keydown", key)
+  // on a phone, show the tab you are on
+  const tab = document.querySelector(".tabs [aria-current]")
+  if (tab) tab.parentElement.scrollLeft = tab.offsetLeft - (tab.parentElement.clientWidth - tab.offsetWidth) / 2
+  const links = [...document.querySelectorAll(".toc-side a")]
+  const heads = links.map((a) => document.getElementById(decodeURIComponent(a.hash.slice(1))))
+  const mark = () => {
+    let on = 0
+    heads.forEach((h, i) => { if (h && h.getBoundingClientRect().top < 140) on = i })
+    links.forEach((a, i) => a.classList.toggle("here", i === on))
+  }
+  if (links.length) { mark(); window.addEventListener("scroll", mark, { passive: true }) }
+  window.addCleanup(() => {
+    document.removeEventListener("click", click)
+    document.removeEventListener("keydown", key)
+    window.removeEventListener("scroll", mark)
+  })
+})`
+
 const script = `document.addEventListener("nav", () => {
   // Home page: pick a year, hover or tab to a patch to read about that flight.
   const hero = document.querySelector(".hero")
@@ -41,7 +92,7 @@ const script = `document.addEventListener("nav", () => {
 
 config.plugins.transformers.push({
   name: "WikiExtras",
-  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }] }),
+  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script: frameScript }, { loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }] }),
 })
 
 export default config

@@ -129,7 +129,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
 6. Navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. In separate pull requests:
    - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
-   - the top menu, tabs, title band, breadcrumbs, previous and next, and footer
+   - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
    - the lists (interviews, news, quarterly reports, missions, locations, funding) and the pages that were empty (Neutron, Rocket Lab, Resources), and the latest news at the top of the home page
    - search that shows the kind of page and the date, and opens a transcript at the right passage
    - folder pages, tag pages and yearly SEC lists forward to the main list, and Subsidiaries becomes part of Acquisitions
