@@ -1,5 +1,6 @@
 import { loadQuartzConfig, loadQuartzLayout } from "./quartz/plugins/loader/config-loader"
 import { filterScript } from "./scripts/filings"
+import { launchListScript } from "./scripts/launch-lists"
 import { orgScript } from "./scripts/organization"
 
 const config = await loadQuartzConfig()
@@ -40,7 +41,7 @@ const script = `document.addEventListener("nav", () => {
 
 config.plugins.transformers.push({
   name: "WikiExtras",
-  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }] }),
+  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }] }),
 })
 
 export default config
