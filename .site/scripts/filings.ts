@@ -735,14 +735,15 @@ export function createFilings(pages: Page[], site: Site) {
   const soldIn = (y: string) => openSales.filter((f) => f.year === y).reduce((s, f) => s + f.value!, 0)
   const inMillions = (v: number) => (v ? `$${(v / 1e6).toFixed(1)} M` : "$0")
 
-  /** An insider sales panel: a bar for each year and the newest sales. The owner took it off the home page on 2026-12-17 "for now". To bring it back, show homeSales() in a `panel s-filings full` in prepare.ts. */
+  /** The insider sales half of the SEC filings panel on the home page: a bar for each year. */
   function homeSales() {
     const ys = yearsOf(openSales)
     const most = Math.max(...ys.map(soldIn), 1)
     const page = `.${listUrl("Insider Sales")}`
+    const short = (v: number) => (v >= 10e6 ? `$${Math.round(v / 1e6)} M` : inMillions(v))
     return (
-      `<div class="sales-years">${ys.map((y) => `<a href="${page}" data-list-year="${y}" aria-label="${y}: ${inMillions(soldIn(y))}"><span>${inMillions(soldIn(y))}</span><i style="--h:${(soldIn(y) / most).toFixed(3)}"></i><b>${y}</b></a>`).join("")}</div>` +
-      `<ul class="items">${openSales.slice(0, 4).map((f) => `<li><a href=".${url(f)}">${esc(tidyWho(f.who))} sold ${money(f.value!)}</a><span>${count(f.shares!)} shares, filed ${shortDay(f.date)}</span></li>`).join("")}<li><a href="${page}">See every insider sale, award and gift</a></li></ul>`
+      `<h3><a href="${page}">Insider sales</a></h3><p class="by">Sold on the open market, by year filed</p>` +
+      `<div class="sales-years">${ys.map((y) => `<a href="${page}" data-no-popover="true" data-list-year="${y}" aria-label="${y}: ${inMillions(soldIn(y))}"><span>${short(soldIn(y))}</span><i style="--h:${(soldIn(y) / most).toFixed(3)}"></i><b>${y}</b></a>`).join("")}</div>`
     )
   }
 
