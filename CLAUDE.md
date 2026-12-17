@@ -134,7 +134,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Without a transcript, put `>[!warning] No transcript available at this time` under `## Transcript`. Remove it when the transcript goes in. The list says "no transcript yet" by itself for any page under about 200 words.
 - The website (`.site/scripts/interviews.ts`) turns the "Backup Link" line into a button, and draws the header and the list.
 - After each earnings call, Peter Beck and Adam Spice answer questions from shareholders in one group call that several channels post. Make one page for it, name the other uploads on it, and link it from the quarterly report with `[[page|🎙️ Shareholder questions]]` under `## Links`.
-- Transcript: a `### Topic (12:34)` heading for each subject, and `**Name (Role) (12:34):**` before each turn. The time is the one in the video.
+- Transcript: a `### Topic (12:34)` heading for each subject, and `**Name (Role) (12:34):**` before each turn. The time is the one in the video. When several hosts ask questions, name one only where the conversation makes clear who is speaking, and write `Host` otherwise.
 - Transcripts start from the raw text the owner attaches. Fix punctuation, misheard names and terms (such as Neutron, Archimedes, HASTE, Mynaric) and who is speaking. Filler words can go. Never summarize, shorten, reorder or add anything. Write `[unclear]` where the words can't be made out.
 - Work through a long transcript in parts, then compare the finished text with the raw text by script, and look at every place where words are missing or new.
 - Never commit the raw text.
@@ -155,8 +155,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026, in three parts:
    - done (2026-12-17): a list of every interview, checked by the owner. It is in the pull request from `interviews-2026-1`
-   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: all of them up to December 7, in the pull requests from `interviews-2026-3`, `-4` and `-5`, except three: Der Spiegel (waiting for the text from the owner), and Payload Off World and TraderTV Live (no full recording found)
-   - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches
+   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: all of them up to December 7, in the pull requests from `interviews-2026-3`, `-4` and `-5`, except Der Spiegel (waiting for the text from the owner). Payload Off World and TraderTV Live get no page, because no full recording was found. They are named under "Recordings we're looking for" in `Interviews.md`. A second CNBC video of November 13 (1:06 long) waits for the owner to check whether it is a cut from the morning interview
+   - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches. Done so far: Iridium Acquisition Update, Neutron Update, Sourcery (Building a Multi-Generational Space Company), Dave G Investing (Rocket Lab's New Era), Sharesies and Scott O Q3 2026
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.
    - the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)

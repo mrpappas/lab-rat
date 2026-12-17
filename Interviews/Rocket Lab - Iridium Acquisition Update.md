@@ -21,19 +21,19 @@ headline: "Peter Beck, Adam Spice and Iridium CEO Matt Desch explain why Rocket 
 
 ## Transcript
 
-The company being bought is [[Iridium]]. The transcript is the one filed with the SEC, which also has the [slides](https://www.sec.gov/Archives/edgar/data/1418819/000110465926078904/tm2619278d3_425.htm). On the same day, Rocket Lab also posted a [3-minute message from Peter Beck](https://www.youtube.com/watch?v=K3KtOZeORW8).
+The company being bought is [[Iridium]]. The transcript is the one Iridium filed with the SEC, which also has the [slides](https://www.sec.gov/Archives/edgar/data/1418819/000110465926078904/tm2619278d3_425.htm). On the same day, Rocket Lab also posted a [3-minute message from Peter Beck](https://www.youtube.com/watch?v=K3KtOZeORW8).
 
-### Introduction
+### Introduction (0:02)
 
-**Peter Beck (Rocket Lab CEO):** Hi and welcome to the Rocket Lab Investor Update. My name's Peter Beck, I'm the CEO of Rocket Lab.
+**Peter Beck (Rocket Lab CEO) (0:02):** Hi and welcome to the Rocket Lab Investor Update. My name's Peter Beck, I'm the CEO of Rocket Lab.
 
 It's a very exciting time for us, we're going to talk today about Rocket Lab's acquisition of Iridium.
 
 The lawyers always make me say this stuff, so there's a whole bunch of legal stuff here, please read that in your own time and we'll get on with it.
 
-### What a Space Business Needs
+### What a Space Business Needs (0:21)
 
-**Peter Beck (Rocket Lab CEO):** First, I want to introduce you to the space application equation.
+**Peter Beck (Rocket Lab CEO) (0:21):** First, I want to introduce you to the space application equation.
 
 Now look, we've talked a very long time about Rocket Lab entering applications and the things we might or we might not do.
 
@@ -49,9 +49,9 @@ And then finally, it's a long time to build and establish a business model, esta
 
 But we think we've found a little bit of a shortcut here.
 
-### Buying Iridium
+### Buying Iridium (1:11)
 
-**Peter Beck (Rocket Lab CEO):** So I'm really excited today to announce that Rocket Lab is acquiring Iridium Communications.
+**Peter Beck (Rocket Lab CEO) (1:11):** So I'm really excited today to announce that Rocket Lab is acquiring Iridium Communications.
 
 This will be one of the most transformative deals in the space industry.
 
@@ -59,9 +59,9 @@ It combines Rocket Lab's launch capability and satellite manufacturing with Irid
 
 Rocket Lab will become a fully integrated, self-launching space superpower, delivering critical communications capability to millions of users worldwide.
 
-### The Iridium Network
+### The Iridium Network (1:37)
 
-**Peter Beck (Rocket Lab CEO):** So for those of you who aren't familiar with the Iridium network, it's a truly unique global network. It delivers continuous, pole-to-pole, global communication coverage to every ocean, every mountain and every airway in the entire planet.
+**Peter Beck (Rocket Lab CEO) (1:37):** So for those of you who aren't familiar with the Iridium network, it's a truly unique global network. It delivers continuous, pole-to-pole, global communication coverage to every ocean, every mountain and every airway in the entire planet.
 
 Iridium is critical to the people and the systems that just can't lose signal. Pilots, mariners, first responders, governments. Critical infrastructure and remote sensors operating at the ends of the Earth enabled by L-band spectrum.
 
@@ -69,13 +69,13 @@ Rare, finite and valuable low-frequency signals that deliver reliable, always-on
 
 Now Iridium are the original space pioneers. Which is great because that gives us an incredibly strong foundation to build upon.
 
-The Iridium Constellation has 66 fully operational satellites in their constellation with 14 on-orbit spares. And of course we've talked about their extremely valuable L-band spectrum.
+The Iridium Constellation has 66 fully operational satellites with 14 on-orbit spares. And of course we've talked about their extremely valuable L-band spectrum.
 
 They have over $800 million of annual revenue. Of course extremely profitable. Over 2 and a half million users. 1,000 team members. Last but not least, they are the trusted supplier and partner for mission critical services on Earth today.
 
-### Why the Two Companies Fit Together
+### Why the Two Companies Fit Together (2:52)
 
-**Peter Beck (Rocket Lab CEO):** So this is why we think this is the ultimate combination of all of us.
+**Peter Beck (Rocket Lab CEO) (2:52):** So this is why we think this is the ultimate combination of all of us for growth.
 
 And the equation that comes to mind is not 1 plus 1 equals 2. It's 1 plus 1 equals 3.
 
@@ -87,9 +87,9 @@ And a very strong cash flow. This is not a cash losing business.
 
 And then finally, the reason why this equals 3 is the result of this is it creates a self-launching company that can deliver new constellations and new services to the world.
 
-### Why Spectrum Matters
+### Why Spectrum Matters (3:38)
 
-**Peter Beck (Rocket Lab CEO):** So I want to spend a little bit of time talking about spectrum. Because that word is used a lot and I'm not sure everybody truly understands the importance. But if you want to do large scale communications globally, you must have spectrum. And for us, this deal really enables us to accelerate our entry into this market.
+**Peter Beck (Rocket Lab CEO) (3:38):** So I want to spend a little bit of time talking about spectrum. Because that word is used a lot and I'm not sure everybody truly understands the importance. But if you want to do large scale communications globally, you must have spectrum. And for us, this deal really enables us to accelerate our entry into this market.
 
 Spectrum is a very, very scarce resource that you can't just pick up on the corner one day.
 
@@ -99,9 +99,9 @@ And L-band is important because if you want to do safety critical comms, you nee
 
 So following on for that, if you want to do big things in space, you need spectrum. And as you can see, the others on this list have arrived at the same conclusion as us.
 
-### A Rocket Lab Kind of Deal
+### A Rocket Lab Kind of Deal (4:31)
 
-**Peter Beck (Rocket Lab CEO):** One of the things that Rocket Lab is known for is really smart deals. And this is the quintessential Rocket Lab deal. We're not investing in hopes and dreams. We're not pushing all the chips into the center of the table. We're doing another really smart deal.
+**Peter Beck (Rocket Lab CEO) (4:31):** One of the things that Rocket Lab is known for is really smart deals. And this is the quintessential Rocket Lab deal. We're not investing in hopes and dreams. We're not pushing all the chips into the center of the table. We're doing another really smart deal.
 
 We're buying capability that ensures that it's accretive to the bottom line. This is a highly profitable business. If you look at the customer base and what this business does, it's all about mission success. And that's what we're about too.
 
@@ -111,13 +111,13 @@ This represents an accelerated entry into a giant new TAM for Rocket Lab. Our fu
 
 But it is not the finish line.
 
-Rather than simply continuing Iridium's journey, we will build upon it and scale it into untapped markets and pioneer new space-based services.
+Rather than simply continuing Iridium's network, we will build upon it and scale it into untapped markets and pioneer new space-based services.
 
 So you've heard from me about why this is such a transformative deal for Rocket Lab. But I want to throw it over to Matt, the CEO of Iridium, to hear his words about why it's such a great deal for Iridium, too.
 
-### Iridium's View
+### Iridium's View (5:38)
 
-**Matt Desch (Iridium CEO):** Thank you, Peter.
+**Matt Desch (Iridium CEO) (5:38):** Thank you, Peter.
 
 This is an exciting day in the long and productive history of Iridium, where over the years we've built one of the most successful and important service platforms in space.
 
@@ -141,9 +141,9 @@ It's a great day and we can't wait to be part of this.
 
 Now over to you, Adam.
 
-### Terms of the Deal
+### Terms of the Deal (7:56)
 
-**Adam Spice (Rocket Lab CFO):** Thanks Matt.
+**Adam Spice (Rocket Lab CFO) (7:56):** Thanks Matt.
 
 Now turning to the key transaction terms for this transformational acquisition.
 
@@ -161,9 +161,9 @@ This financing strategy ensures we maintain financial flexibility to continue ex
 
 The transaction has been unanimously approved by the boards of directors of both Iridium and Rocket Lab and is expected to close in 2027, subject to customary closing conditions, including approval by Iridium stockholders and regulatory approvals.
 
-### Effect on Rocket Lab's Finances
+### Effect on Rocket Lab's Finances (9:55)
 
-**Adam Spice (Rocket Lab CFO):** Now, turning to the financial impact of this acquisition.
+**Adam Spice (Rocket Lab CFO) (9:55):** Now, turning to the financial impact of this acquisition.
 
 In Fiscal year 2025, Iridium generated $871 million dollars in revenue and delivered 57 percent operating earnings before interest, taxes, depreciation and amortization margins.
 
@@ -173,9 +173,9 @@ This acquisition fundamentally enhances our business model, by combining our str
 
 Now I'll hand it back to Pete to wrap things up.
 
-### Closing
+### Closing (10:49)
 
-**Peter Beck (Rocket Lab CEO):** Thanks, Adam.
+**Peter Beck (Rocket Lab CEO) (10:49):** Thanks, Adam.
 
 And finally, as you can see, our future in space has just been accelerated and unlocked.
 
