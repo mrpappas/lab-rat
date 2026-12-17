@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: UBS Global Industrials and Transportation Conference 2025
 link: https://www.youtube.com/watch?v=7_JGmNRKuY8
 date: 2024-12-05
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> December 5 2024
 

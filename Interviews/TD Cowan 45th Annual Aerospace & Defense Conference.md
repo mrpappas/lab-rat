@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: TD Cowan 45th Annual Aerospace & Defense Conference
 link: https://www.youtube.com/watch?v=vtsljmAn8Hw
 date: 2024-02-14
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> February 14 2024
 

@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Australian Youth Aerospace Association
 link: https://www.youtube.com/watch?v=3jOy_Ws3QJY
 date: 2020-07-09
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> July 9 2020
 

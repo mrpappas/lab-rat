@@ -5,6 +5,7 @@ insider:
 source: Rocket Lab - SDA Beta Award Update
 link: https://www.youtube.com/watch?v=p_4DzLsa6nA
 date: 2024-01-08
+kind: Rocket Lab
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> January 8 2024
 

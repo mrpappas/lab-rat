@@ -35,6 +35,7 @@ article a:hover { text-decoration-color: currentColor; }
 .callout { border-radius: 4px; border-width: 0; }
 iframe.external-embed, iframe.pdf { width: 100%; border-radius: 4px; }
 .responsive-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 4px; }
+.responsive-video iframe:is([src*="iheart.com"], [src*="omny.fm"]) { aspect-ratio: auto; height: 200px; } /* sound only */
 iframe.external-embed.youtube { aspect-ratio: 16 / 9; height: auto; }
 
 /* tables: narrow letters so the long lists fit */
@@ -612,6 +613,9 @@ article ul.a-rows { list-style: none; max-width: none; margin: 0; padding: 0; .l
   .note { text-align: right; }
   .face { display: grid; place-items: center; width: 48px; height: 48px; margin: 0; border-radius: 50%; object-fit: cover; font-style: normal; }
 }
+article p.aside { max-width: none; margin: 0.6rem 0 0; color: var(--gray); }
+article p.lede + .responsive-video, article div:has(> p.lede) + div > .responsive-video { margin-top: 1rem; }
+article p.no-words { max-width: none; padding: 0.9rem 1.1rem; border-radius: 6px; background: var(--tile); color: var(--darkgray); }
 .transclude .in-archive { display: none; }
 .q-bars { a, a.internal { text-decoration: none; }
   a { flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; justify-content: flex-end; color: var(--gray); font-size: 0.95rem; font-weight: 450; line-height: 1.3; text-align: center; white-space: nowrap; font-variant-numeric: tabular-nums; }

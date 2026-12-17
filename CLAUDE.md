@@ -127,7 +127,13 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Interview pages
 
 - Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published.
-- An interview is a conversation with someone from Rocket Lab: TV, radio, podcasts, YouTube shows, investor conferences and stage talks. Earnings calls belong on the quarterly report pages. Skip reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
+- The goal is a clean, easy collection of every time someone from Rocket Lab has spoken in public: TV, radio, podcasts, YouTube shows, investor conferences, stage talks, and Rocket Lab's own videos in which someone from the company speaks at length.
+- Earnings calls belong only on the quarterly report pages. Skip launch webcasts, short promotional videos, reposts, short clips of a longer interview, AI-voiced videos and articles that only quote one.
+- `kind` sorts the list: `Talk` for conferences, panels, webinars and stage talks, `Rocket Lab` for the company's own videos, and nothing for an ordinary interview.
+- `length` is the running time in quotes, such as `"1:05:19"`, or `"57 min"` if only the minutes are known. `headline` is one plain sentence saying what it is about, shown in large letters at the top. Both are optional.
+- Without a transcript, put `>[!warning] No transcript available at this time` under `## Transcript`. Remove it when the transcript goes in. The list says "no transcript yet" by itself for any page under about 200 words.
+- The website (`.site/scripts/interviews.ts`) turns the "Backup Link" line into a button, and draws the header and the list.
+- After each earnings call, Peter Beck and Adam Spice answer questions from shareholders in one group call that several channels post. Make one page for it, name the other uploads on it, and link it from the quarterly report with `[[page|🎙️ Shareholder questions]]` under `## Links`.
 - Transcript: a `### Topic (12:34)` heading for each subject, and `**Name (Role) (12:34):**` before each turn. The time is the one in the video.
 - Transcripts start from the raw text the owner attaches. Fix punctuation, misheard names and terms (such as Neutron, Archimedes, HASTE, Mynaric) and who is speaking. Filler words can go. Never summarize, shorten, reorder or add anything. Write `[unclear]` where the words can't be made out.
 - Work through a long transcript in parts, then compare the finished text with the raw text by script, and look at every place where words are missing or new.
@@ -148,8 +154,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - done (2026-12-17): folder pages, tag pages and yearly SEC lists forward to the main page on the same topic, and Subsidiaries is part of Acquisitions (`forwardOf`, `TAGS` and `REPLACED` in `.site/scripts/sections.ts`)
 7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Six people have the group `Unconfirmed`.
 8. Interviews since January 2, 2026, in three parts:
-   - a list of every interview, for the owner to check before any page is made
-   - a page for each one, without a transcript, about 5 to 10 in a pull request
+   - done (2026-12-17): a list of every interview, checked by the owner. It is in the pull request from `interviews-2026-1`
+   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: up to May 8
    - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches
 9. Last: a scheduled task that drafts updates for the owner to review.
 10. Redesign the launch pages (`Launch/Launches`), to be finished before step 9. The owner approved the mockup on 2026-12-17.

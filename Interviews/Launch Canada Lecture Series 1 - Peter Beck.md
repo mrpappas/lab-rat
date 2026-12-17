@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Launch Canada Lecture Series
 link: https://www.youtube.com/watch?v=MGEWn3c04oU
 date: 2020-05-19
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> May 19 2020
 

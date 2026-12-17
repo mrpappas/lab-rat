@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Space Generation Fusion Forum 2021
 link: https://www.youtube.com/watch?v=sUZ6aOZLSf0
 date: 2021-08-07
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> August 7 2021
 

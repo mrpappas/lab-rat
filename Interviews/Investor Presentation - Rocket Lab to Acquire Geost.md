@@ -5,6 +5,7 @@ insider:
 source: Rocket Lab
 link: https://www.youtube.com/watch?v=urkihNB3PJo
 date: 2025-05-27
+kind: Rocket Lab
 ---
 🏠 > [[Interviews]] > May 27 2025
 

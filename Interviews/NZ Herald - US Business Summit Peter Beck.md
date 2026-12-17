@@ -4,6 +4,7 @@ source: NZ Herald
 event: US Business Summit
 link: https://www.youtube.com/watch?v=K3a4qq-6FZ4
 date: 2022-05-01
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> May 01 2022
 

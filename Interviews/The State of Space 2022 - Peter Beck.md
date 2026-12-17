@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Rocket Lab
 link: https://www.youtube.com/watch?v=N9DQlmMQwHk
 date: 2022-02-15
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> February 15 2022
 

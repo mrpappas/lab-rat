@@ -4,6 +4,7 @@
  * It also adds "In the archive" to pages such as Neutron or Launch Complex 3: everything that links to them, sorted by kind.
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
+import { KINDS, hasTranscript, kindOf as kindOfTalk, lengthOf } from "./interviews"
 import { TITLES, addressOf, placeOf } from "./sections"
 
 export type Page = { src: string; dest: string; data: Record<string, any>; body: string }
@@ -88,8 +89,8 @@ export function createLists(site: Site) {
   const rowsOf = (xs: [string, string, string][]) => `<ul class="a-rows">${xs.map(([when, what, note]) => `<li><span class="when">${when}</span><div>${what}</div><span class="note">${note}</span></li>`).join("")}</ul>`
 
   const interviews = () =>
-    lede("Interviews, conferences and company talks, with transcripts. To find something that was said, use the search at the top of the page.") +
-    "\n\n" +
+    lede("Talks by the people of Rocket Lab: interviews, conferences and the company's own updates, most of them with a full transcript.") +
+    `\n\n<p class="aside">To find something that was said, use the search at the top of the page. Earnings calls are with the ${go("earnings-calls", "quarterly reports")}.</p>\n\n` +
     filtered(
       site.interviews.map((p) => {
         const who = list(p.data.insider).map(plain)
@@ -99,12 +100,13 @@ export function createLists(site: Site) {
         return {
           date: String(p.data.date).slice(0, 10),
           who,
+          kind: kindOfTalk(p),
           words: `${title} ${who.join(" ")} ${source}`,
-          html: `${face ? `<img class="face" loading="lazy" alt="" src="${face}">` : `<i class="face none" aria-hidden="true">${esc((who[0] ?? source ?? title).slice(0, 1))}</i>`}<div>${a(p, title)}<span>${esc([who.join(", "), title.includes(source) ? "" : source].filter(Boolean).join(" · "))}</span></div><span class="when">${day(p.data.date)}</span>`,
+          html: `${face ? `<img class="face" loading="lazy" alt="" src="${face}">` : `<i class="face none" aria-hidden="true">${esc((who[0] ?? source ?? title).slice(0, 1))}</i>`}<div>${a(p, title)}<span>${esc([who.join(", "), title.includes(source) ? "" : source, lengthOf(p), hasTranscript(p) ? "" : "no transcript yet"].filter(Boolean).join(" · "))}</span></div><span class="when">${day(p.data.date)}</span>`,
         }
       }),
-      ["interview", "interviews"],
-      { people: true, faces: true },
+      ["recording", "recordings"],
+      { kinds: KINDS, people: true, faces: true },
     )
 
   const kindOf = (p: Page) => {

@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: Morgan Stanley 12th Annual Laguna Conference
 link: https://www.youtube.com/watch?v=DJfOqUBYZSY
 date: 2024-09-12
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> September 12 2024
 

@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Spark Speaker Video
 link: https://www.youtube.com/watch?v=8ZMSG386dQw
 date: 2012-05-06
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> May 6 2012
 

@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: TED
 link: https://www.youtube.com/watch?v=DhnBn_c9f8Q
 date: 2019-12-09
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> December 9 2019
 

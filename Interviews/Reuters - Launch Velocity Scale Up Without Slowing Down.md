@@ -3,6 +3,7 @@ insider: "[[Brian Rogers]]"
 source: Reuters
 link: https://vimeo.com/1145559104/09ef2a7170
 date: 2025-12-10
+kind: Talk
 ---
 🏠 > [[Interviews]] > December 10 2025
 

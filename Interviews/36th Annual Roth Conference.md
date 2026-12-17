@@ -3,6 +3,7 @@ insider: "[[Adam Spice]]"
 source: 36th Annual Roth Conference
 link: https://www.youtube.com/watch?v=qHHv7QPe5Fg
 date: 2024-03-19
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> March 19 2024
 

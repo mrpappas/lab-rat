@@ -3,6 +3,7 @@ insider: "[[Peter Beck]]"
 source: Spark Innovator Conference 2015
 link: https://www.youtube.com/watch?v=ILAu-yGuLIQ
 date: 2015-09-15
+kind: Talk
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Interviews]] <span style="color: LightSlateGray">></span> September 15 2015
 
