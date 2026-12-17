@@ -403,11 +403,16 @@ const MOVED: Record<string, string> = {
 const oldUrl = (src: string) =>
   "/" + src.replace(/\.md$/, "").split("/").map((s) => encodeURIComponent(s).replace(/%20/g, "+")).join("/")
 const newUrl = (dest: string) => "/" + encodeURI(slug(dest).replace(/(^|\/)index$/, "$1"))
+/** Pages that were on Obsidian Publish when the site moved. Newer pages never had an old address, so they need no redirect. */
+const oldPages = new Set(fs.readFileSync("old-pages.txt", "utf8").split("\n").filter(Boolean))
 const redirects: string[] = []
+const redirected = new Set<string>()
 const looseRedirects: string[] = [] // the same addresses with a plain "&" or ",", as some apps rewrite them
 const redirect = (src: string, to: string) => {
   const from = oldUrl(src)
-  if (from === to) return
+  // Cloudflare refuses to publish a list that has the same address twice
+  if (from === to || redirected.has(from)) return
+  redirected.add(from)
   redirects.push(`${from} ${to} 301`)
   const loose = from.replace(/%2C/g, ",").replace(/%26/g, "&")
   if (loose !== from) looseRedirects.push(`${loose} ${to} 301`)
@@ -453,7 +458,7 @@ for (const p of pages) {
   // keep dates in tables on one line
   body = body.replace(/^\|.*$/gm, (row) => row.replace(/(?<=\| *)(\d{4}-\d\d-\d\d(?: \d\d:\d\d)?|[A-Z][a-z]+ \d{1,2}, \d{4})(?= *\|)/g, '<span class="nw">$1</span>'))
   fs.writeFileSync(dest, `---\n${YAML.stringify(data)}---\n${fixLinks(body)}`)
-  redirect(p.src, newUrl(p.dest))
+  if (oldPages.has(p.src)) redirect(p.src, newUrl(p.dest))
 }
 
 for (const f of files.filter((f) => !f.endsWith(".md") && !IMAGE.test(f))) {
