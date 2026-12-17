@@ -44,7 +44,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 - Decide as a visitor would: someone new to Rocket Lab, a shareholder checking in, or a space fan after details. Fewer clicks and less to work out wins. It is an archive, so no hype and no investing advice.
 - There are six sections: Launches, Hardware, Company, Investors, Interviews and News. Every page belongs to exactly one, and to one list inside it. The map is `.site/scripts/sections.ts`. A new kind of page is added there, and the menu, tabs, breadcrumbs, colors and search follow.
-- On every page: the top menu with search, the tabs of the section (on the four launch lists they are under the title, where they are easier to see), the title band, and a footer that lists everything. There is no sidebar, no graph and no list of backlinks.
+- On every page: the top menu with search, the tabs of the section (under the title on the lists themselves, and in a strip above it on single pages), the title band, and a footer that lists everything. There is no sidebar, no graph and no list of backlinks.
 - Up: breadcrumbs follow the topic, such as Home / Investors / Insider sales, never the vault's folders. Lists that are in the menu have tabs instead of breadcrumbs. Missions is the exception: it is in the Launches menu but is not a tab (`NOT_TABS` in `sections.ts`).
 - Across: launches, quarterly reports, filings, interviews and news have "previous, all, next" under the title and at the end of the page.
 - Over: related pages are shown in the page, sorted by kind.
