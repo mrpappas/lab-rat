@@ -16,6 +16,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 ## How we work
 
 - Make changes on a new branch and open a pull request. The owner reviews and merges it. Never push to `main`.
+- Open every pull request into `main`, never on top of another branch. A pull request built on another one is merged into that branch, not into `main`, so its work never reaches the website (this happened to hardware 2 to 5 on 2026-12-18).
 - Pull the latest `main` before starting, since the owner also edits on their computer.
 - Before each pull request, run `npm ci` and `npm run site` in `.site`, and check that it builds and the new pages look right.
 - Work in small batches (about 5 launches at a time) so they can be reviewed properly.
@@ -156,36 +157,39 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ## Plan (one section per chat)
 
-1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. Every release from December 8 to 17, 2026 was added on 2026-12-18 (the pull requests from `news-iridium-closing` and `news-december-2026`).
-3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
-4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
-5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
-6. Done (2026-12-17): navigation across the whole site, and new colors. The owner approved the mockup on 2026-12-17. Still to do: text for the pages that have none, listed in the pull request from `nav-6-polish`.
-   - done (2026-12-17): these rules, the colors in one place, and link previews in the colors of the page they show
-   - done (2026-12-17): the top menu, tabs, title band, breadcrumbs, previous and next, and footer (`.site/quartz/components/frames/WikiFrame.tsx` and `.site/quartz/styles/frame.scss`)
-   - done (2026-12-17): the lists (interviews, news, quarterly reports, presentations, missions, locations, funding), the Investors page, the pages that were empty (Neutron, Rocket Lab, Resources), and the four latest things at the top of the home page (`.site/scripts/lists.ts`)
-   - done (2026-12-17): search that shows the kind of page and the date, and opens a transcript at the right passage (`.site/scripts/search.ts`)
-   - done (2026-12-17): folder pages, tag pages and yearly SEC lists forward to the main page on the same topic, and Subsidiaries is part of Acquisitions (`forwardOf`, `TAGS` and `REPLACED` in `.site/scripts/sections.ts`)
-7. Done (2026-12-17): redesign of the People and Partners pages and lists. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/. Partners: every page has an introduction, and the ones that changed owner or name were updated. The longer texts of the launch customers were not all checked. Five people have the group `Unconfirmed` (Lars Hoffman has left; the date is unknown).
-8. Interviews since January 2, 2026, in three parts:
-   - done (2026-12-17): a list of every interview, checked by the owner. It is in the pull request from `interviews-2026-1`
-   - a page for each one, without a transcript, about 5 to 10 in a pull request, oldest first. Made so far: all of them up to December 7, in the pull requests from `interviews-2026-3`, `-4` and `-5`, except Der Spiegel (waiting for the text from the owner). Payload Off World and TraderTV Live get no page, because no full recording was found. They are named under "Recordings we're looking for" in `Interviews.md`. A second CNBC video of November 13 (1:06 long) gets no page: the owner checked, and it is a cut from the morning interview (`CNBC - Fastest Commercial Rocket to Reach 100 Launches`)
-   - the transcripts, about 3 to 5 at a time, from the raw text the owner attaches. Done so far: Iridium Acquisition Update, Neutron Update, Sourcery (Building a Multi-Generational Space Company), Dave G Investing (Rocket Lab's New Era, Q1 2026 and Q2 2026), Sharesies, Scott O Q3 2026, Relentless, Vince is Bullish (Inside Mynaric), The Angry Astronaut, MTS, Fun of Investing, the Rocket Lab factory tour, LA Times Studios (Who Owns Space) and the Payload webinar (in the pull request from `transcripts-2026-3`), and both Sourcery tours, both Business with Madison interviews and Prof G Markets (in the pull request from `transcripts-2026-4`), and Fox Business (both), Stocktwits, Planetary Radio and Bloomberg Surveillance (in the pull request from `transcripts-2026-5`), and Bloomberg Technology (Iridium), BBC Talking Business, Bloomberg Talks, CNN Quest Means Business, Cheddar, Novaspace, NZ Herald (Ryan Bridge) and TBPN (in the pull request from `transcripts-2026-6`), and two CNBC interviews, Space Boom (April 17) and Fastest Commercial Rocket to Reach 100 Launches, now linked to their YouTube uploads (in the pull request from `transcripts-2026-7`). The 21st Annual Needham conference, from the Stock Analysis transcript (in the pull request from `transcripts-2026-8`). Der Spiegel waits for the text from the owner
-9. Last: a scheduled task that drafts updates for the owner to review.
-10. Done (2026-12-17): redesign the launch pages (`Launch/Launches`). The owner approved the mockup on 2026-12-17.
-   - done (2026-12-17): the design, with 041, 055, 062 and 103 as the first finished pages (the pull request from `launch-pages-redesign`)
-   - done (2026-12-17): the four launch lists
-   - done (2026-12-17): facts that contradicted each other. All launch times up to 095 were compared with a second source. The payload mass on 033 (90 kg) and the pads on 065, 067 and 070 are not stated by Rocket Lab
-   - done (2026-12-17): a headline, a summary in our own words and a payload section on every page
-   - still missing, to fill in when a source turns up: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102
-   - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103
-11. Website clean-up (2026-12-18): outside links open in a new tab, a plainer home page headline, the note on the filing lists, "Earlier roles" on the People list, a simpler "What is Rocket Lab?", old rocketlabusa.com links replaced where a matching page exists, and one design for the companies Rocket Lab owns, with a page for each. The filing pages for the 8-K and S-8 of December 17, 2026 on the Iridium closing were added with its news release (the pull request from `news-iridium-closing`). Still to do: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany, and the old links that have no match (listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`).
-12. Hardware, to be finished before step 9. Neutron is left out: it will be done separately.
-   - a new Hardware list that matches the rest of the site
-   - a new design for the hardware pages, so the specifications and information already in them are easier to find and read
-   - the payload figures filled in where an official source gives them
-   - a page for any hardware on Rocket Lab's website that the archive does not have yet
-   - made (2026-12-18), in pull requests to merge in order: the design (`hardware-1-design`), rockets, engines and spacecraft (`hardware-2-vehicles`), Heimdall, Phoenix and StarLite (`hardware-3-payloads`; Rocket Lab publishes no numbers for them), satellite parts and software (`hardware-4-parts`), and new pages for IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms and Composite Structures (`hardware-5-new`). Archimedes is left out with Neutron
-   - still missing: pictures for Phoenix, StarLite, the solar cells, Substrates & Panels, IMM-α, ST-HP, Gauss, Hawk, Robotics, Composite Structures, MAX GDS, InterMission and Maestro (Rocket Lab's site can't be downloaded from here), and a photo of Electron for the top of its page
-13. Done (2026-12-18): the redirect helper (the pull request from `redirect-helper`). Old addresses no longer count against Cloudflare's 2,000 rules: only 68 stay in `_redirects`
+### Next, in this order
+
+1. **Upcoming launches.** Find a clean way to show the launches Rocket Lab has announced but not flown yet. Rocket Lab lists them under "Upcoming Missions" at https://rocketlabcorp.com/missions/launches/. On 2026-12-18 it named ten: LOXSAT (NASA and Eta Space, "2026"), Aspera (NASA, "2026"), TSIS-2 (NASA, "NET 2027"), HASTE for Lockheed Martin ("NET February 2027"), PolSIR 1 and PolSIR 2 (NASA, "NET June 2027"), Geospace Dynamics Constellation (NASA, "TBC"), and three HASTE missions with no date: Anduril, MACH-TB, and RSLP for the U.S. Space Force from Launch Complex 4. Agree these with the owner, with a mockup, before building:
+   - Where they live. A launch page is named `NNN - Name`, but the flight number, and often the name, is only known on launch day, so a planned launch would change address when it flies. Choices: a page per mission in `Missions` that the launch page links to once it flies, or one "Upcoming" list kept in a single note.
+   - How the dates are written. Rocket Lab gives "2026", "NET June 2027", "TBC" or "Undisclosed", but `launch_date` needs a real date and time, so the announced window needs its own property.
+   - How the list stays true. Dates slip and missions are renamed or dropped, so each entry needs its source and the date it was last checked.
+   - Where it shows: probably the launch lists and the home page.
+   - What exists already: a launch page with `outcome: ⌛` says "Not flown yet", and the launch lists name such pages in a "Not flown yet" line (`.site/scripts/launch-lists.ts`). No page uses it today. `Missions/LOXSAT.md` and `Missions/Aspera.md` exist, and still link to rocketlabusa.com.
+2. **Last: automation.** A scheduled task that drafts updates for the owner to review.
+
+### Loose ends, waiting for a source or the owner
+
+- News: the releases since 2026-02-27, and any from January and February 2026. December 8 to 17, 2026 are done.
+- Earnings: the call transcripts for 2025 Q4 and 2026 Q1, Q2 and Q3.
+- Interview transcripts, 3 to 5 at a time, from the raw text the owner attaches. Still without one: NewstalkZB (Morgan Connaughton on the Launch Cap), the 16th Annual Wells Fargo Industrials & Materials Conference, CNBC (Rocket Lab CEO on the Deal to Buy Iridium), Herald NOW Business (CEO of the Year) and NewstalkZB (Mike Hosking on Competing With Musk and Bezos). Der Spiegel waits for the text from the owner. Interview pages exist up to December 7, 2026.
+- No interview page on purpose: Payload Off World and TraderTV Live (no full recording; named under "Recordings we're looking for" in `Interviews.md`), and the second CNBC video of November 13 (1:06 long), which the owner found is a cut from `CNBC - Fastest Commercial Rocket to Reach 100 Launches`.
+- Launch pages: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102. Patches for 005, 011, 057, 071, 072, 086, 089 and 103. Rocket Lab does not state the payload mass on 033 (90 kg) or the pads on 065, 067 and 070.
+- Hardware: pictures for Phoenix, StarLite, the solar cells, Substrates & Panels, IMM-α, ST-HP, Gauss, Hawk, Robotics, Composite Structures, MAX GDS, InterMission and Maestro (Rocket Lab's site can't be downloaded from here), and a photo of Electron for the top of its page. Neutron and Archimedes get their own redesign later.
+- Company: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany. Five people have the group `Unconfirmed` (Lars Hoffman has left; the date is unknown). The longer texts of the launch customers were not all checked.
+- Text for the pages that have none, listed in the pull request from `nav-6-polish`.
+- Old links that have no match, listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`.
+
+### Done
+
+- 2026-12-16: rklb.wiki moved from Obsidian Publish to the new site.
+- 2026-12-16: launches 086 to 103 and their news releases.
+- 2026-12-16: earnings for 2025 Q4 and 2026 Q1 to Q3, and the redesign of every quarterly report from 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
+- 2026-12-16: the redesign of the SEC filing pages, and every filing up to 2026-12-15, plus the 8-K and S-8 of December 17. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
+- 2026-12-17: navigation and the "Flight deck" colors across the whole site: the menu, tabs, title band, breadcrumbs, previous and next, footer, lists, search, and forwarding for folder, tag and yearly SEC pages.
+- 2026-12-17: the People and Partners redesign. People were checked against the 2026 proxy statement, SEC filings and https://rocketlabcorp.com/about/team/.
+- 2026-12-17: the launch pages and the four launch lists. Every launch time up to 095 was compared with a second source, and every page has a headline, a summary and a payload section.
+- 2026-12-17 and 18: a page for every 2026 interview up to December 7, from a list the owner checked, and transcripts for all but the five above.
+- 2026-12-18: clean-up: outside links open in a new tab, a plainer home page headline, the note on the filing lists, "Earlier roles" on the People list, a simpler "What is Rocket Lab?", old rocketlabusa.com links replaced where a matching page exists, and one design for the companies Rocket Lab owns.
+- 2026-12-18: the Hardware list and pages redesigned, numbers checked against Rocket Lab's pages and data sheets, and new pages for IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms and Composite Structures.
+- 2026-12-18: the redirect helper. Only 68 forwarding rules stay in `_redirects`.
+- 2026-12-18: the launches chart on the home page no longer covers the top menu.
