@@ -1,6 +1,6 @@
 /**
  * Builds the lists and landing pages that have no table of their own in the vault, or only a plain one:
- * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Funding, Missions, Explainers and "What is Rocket Lab?".
+ * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Funding, Explainers and "What is Rocket Lab?".
  * It also adds "In the archive" to pages such as Neutron or Launch Complex 3: everything that links to them, sorted by kind.
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
@@ -251,14 +251,6 @@ export function createLists(site: Site) {
     ].join("\n\n")
 
   // ---------- company ----------
-  const missions = () =>
-    [
-      lede("Programs that Rocket Lab builds spacecraft or parts for. Some of them flew on other companies’ rockets."),
-      `<ul class="a-rows">${inDir("Missions")
-        .sort((x, y) => fileName(x).localeCompare(fileName(y)))
-        .map((p) => `<li class="two"><div>${a(p, fileName(p))}</div><span class="with">${list(p.data.customer).map((c) => { const q = byName.get(target(c)); return q ? a(q, plain(c)) : esc(plain(c)) }).join(", ")}</span></li>`)
-        .join("")}</ul>`,
-    ].join("\n\n")
   const explainers = () => {
     const xs = pages.filter((p) => place(p).kind === "Explainer")
     return [lede("Short pages that explain the terms used across the archive."), cards(xs.map((p) => card(url(p.dest), titleOf(p))))].join("\n\n")
@@ -377,7 +369,6 @@ export function createLists(site: Site) {
     "Misc/Mynaric News Archive.md": mynaric,
     "Earnings Calls.md": earnings,
     "Financial/Quarterly Reports/Investor Presentations.md": presentations,
-    "Missions.md": missions,
     [UPCOMING]: upcoming,
     "Resources.md": explainers,
     "Rocket Lab.md": start,

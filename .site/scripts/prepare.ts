@@ -18,6 +18,7 @@ import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
 import { createLocations } from "./locations"
+import { createMissions } from "./missions"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
@@ -429,6 +430,7 @@ const lists = createLists({
   filings,
 })
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
+const missions = createMissions(pages, { url: newUrl })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
 const hardware = createHardware(pages, {
   url: newUrl,
@@ -527,6 +529,8 @@ for (const p of pages) {
     // every location ends with "In the archive". Its launches are already there as patches, and the places near it as cards
     if (locations.isItem(p)) body = lists.grow(p, body, true, ["Launches", "Locations"])
   }
+  // a mission page ends with "In the archive" too; the list does not
+  else if (missions.applies(p)) body = p.src === "Missions.md" ? missions.build(p, body, data) : lists.grow(p, missions.build(p, body, data))
   else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
