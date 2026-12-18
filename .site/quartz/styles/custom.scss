@@ -87,13 +87,13 @@ body[data-slug="index"] {
   .n { order: 0; }
   button { grid-template-rows: minmax(0, 1fr) auto; }
   .n { position: static; }
-  .bar { position: relative; display: block; align-self: end; width: 100%; background: var(--lightgray); border-radius: 3px 3px 0 0; }
-  .bar i { position: absolute; inset: auto 0 0; background: repeating-linear-gradient(45deg, var(--light) 0 3px, transparent 3px 6px); }
+  .year-bar { position: relative; display: block; align-self: end; width: 100%; background: var(--lightgray); border-radius: 3px 3px 0 0; }
+  .year-bar i { position: absolute; inset: auto 0 0; background: repeating-linear-gradient(45deg, var(--light) 0 3px, transparent 3px 6px); }
   .y { border-top: 2px solid var(--gray); padding-top: 4px; }
-  button:hover .bar { background: var(--gray); }
-  button[aria-pressed="true"] { color: var(--dark); font-weight: 700; .bar { background: var(--c-launch); } }
+  button:hover .year-bar { background: var(--gray); }
+  button[aria-pressed="true"] { color: var(--dark); font-weight: 700; .year-bar { background: var(--c-launch); } }
 }
-.years button { display: flex; flex-direction: column; justify-content: flex-end; .bar { flex: none; height: calc(var(--h) * (100% - 3.4rem)); } }
+.years button { display: flex; flex-direction: column; justify-content: flex-end; .year-bar { flex: none; height: calc(var(--h) * (100% - 3.4rem)); } }
 
 .fleet { margin-top: 1.75rem; &[hidden] { display: none; } }
 .fleet-head { display: grid; grid-template-columns: auto auto minmax(0, 1fr); gap: 0 1.1rem; align-items: baseline; border-top: 2px solid var(--c-launch); padding-top: 0.9rem; min-height: 5.8rem; align-content: start;

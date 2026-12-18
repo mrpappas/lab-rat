@@ -278,7 +278,7 @@ function home() {
   const bars = years
     .map(([y, ls]) => {
       const lost = ls.filter((l) => !l.ok).length
-      return `<button type="button" data-year="${y}" aria-pressed="${y === newest}" aria-label="${y}: ${ls.length} launches${lost ? `, ${lost} failed` : ""}"><span class="n">${ls.length}</span><span class="bar" style="--h:${(ls.length / most).toFixed(3)}">${lost ? `<i style="height:${((lost / ls.length) * 100).toFixed(1)}%"></i>` : ""}</span><span class="y"><span>${y.slice(0, 2)}</span>${y.slice(2)}</span></button>`
+      return `<button type="button" data-year="${y}" aria-pressed="${y === newest}" aria-label="${y}: ${ls.length} launches${lost ? `, ${lost} failed` : ""}"><span class="n">${ls.length}</span><span class="year-bar" style="--h:${(ls.length / most).toFixed(3)}">${lost ? `<i style="height:${((lost / ls.length) * 100).toFixed(1)}%"></i>` : ""}</span><span class="y"><span>${y.slice(0, 2)}</span>${y.slice(2)}</span></button>`
     })
     .join("")
   // Patches share a fixed area, so a busy year gets smaller patches instead of a taller page.
