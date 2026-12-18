@@ -5,6 +5,7 @@
  * The plain-English line for each type is the "In short" line in Filings/Filing Definitions.md.
  * The optional properties are listed in CLAUDE.md. A fact that is missing is left out or shown as "Not confirmed".
  */
+import { createHash } from "node:crypto"
 import path from "node:path"
 import type { Card, CardTile } from "./share-card"
 
@@ -509,6 +510,41 @@ export function createFilings(pages: Page[], site: Site) {
   }
   const cards: Card[] = []
 
+  /**
+   * Short links for sharing, such as rklb.wiki/s/k7m2xq9, on the site's own domain (no outside shortener).
+   * The code is worked out from the filing's SEC number, so it never changes, even if the page is renamed or moved,
+   * and nothing needs to be stored. Only letters and digits that can't be mistaken for each other are used.
+   * The redirect helper forwards each one to the page (scripts/prepare.ts adds them to its list).
+   */
+  const SHORT_ABC = "23456789abcdefghjkmnpqrstuvwxyz"
+  const shortCode = (key: string, length: number) => {
+    let n = BigInt("0x" + createHash("sha256").update(key).digest("hex"))
+    let code = ""
+    for (let i = 0; i < length; i++) {
+      code += SHORT_ABC[Number(n % 31n)]
+      n /= 31n
+    }
+    return code
+  }
+  const shortKey = (f: Filing) => f.pdfs.map((x) => path.posix.basename(x).match(/^\d{10}-\d\d-\d{6}/)?.[0]).find(Boolean) ?? f.p.src
+  const shorts = new Map<Filing, string>()
+  {
+    const shareable = all.filter((f) => f.kind === KINDS.f4 || f.kind === KINDS.f144).sort((x, y) => x.date.localeCompare(y.date) || x.p.src.localeCompare(y.p.src))
+    const taken = new Map<string, Filing>()
+    for (const f of shareable) {
+      // 7 characters make a clash very unlikely (about 1 in 10,000 with 2,000 filings). If two ever clash,
+      // the later one gets a longer code and the build log says so.
+      let length = 7
+      let code = shortCode(shortKey(f), length)
+      while (taken.has(code)) {
+        console.warn(`short link ${code} is used by ${taken.get(code)!.p.src}, so ${f.p.src} gets a longer one`)
+        code = shortCode(shortKey(f), ++length)
+      }
+      taken.set(code, f)
+      shorts.set(f, code)
+    }
+  }
+
   function form144Tiles(f: Filing) {
     return grid([
       {
@@ -706,7 +742,7 @@ export function createFilings(pages: Page[], site: Site) {
       if (lede) data.socialDescription = lede
     }
     const share = card
-      ? `<div class="f-share"><button type="button" class="share-btn" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(lede ? `${f.title}. ${lede}` : f.title)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
+      ? `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(f) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(lede ? `${f.title}. ${lede}` : f.title)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
       : ""
     // a link to another filing shows that filing's title instead of its file name
     const notes = [f.notes, f.rest].filter(Boolean).join("\n\n").replace(/\[\[([^\]|#]+)\]\]/g, (link, to: string) => {
@@ -886,6 +922,8 @@ export function createFilings(pages: Page[], site: Site) {
     titleOf: (p: Page) => of.get(p)?.title ?? nameOf(p),
     holdings,
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
+    /** The short links: [code, address of the page]. */
+    shortLinks: () => [...shorts].map(([f, code]) => [code, url(f)] as [string, string]),
     /** The share pictures to draw, once every page is built (scripts/share-card.ts). */
     cards: () => cards,
     build(p: Page, data: Record<string, any>) {
@@ -919,7 +957,8 @@ export const filterScript = `document.addEventListener("nav", () => {
     if (btn.dataset.ready) continue
     btn.dataset.ready = "1"
     const box = btn.parentElement
-    const page = location.origin + location.pathname
+    // the short link on this site's own domain (rklb.wiki/s/...), which forwards to this page
+    const page = btn.dataset.shareLink && btn.dataset.shareLink !== "/s/" ? location.origin + btn.dataset.shareLink : location.origin + location.pathname
     const text = btn.dataset.shareText
     const img = btn.dataset.shareImg
     const name = btn.dataset.shareName

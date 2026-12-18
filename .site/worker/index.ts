@@ -17,7 +17,8 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url)
     const key = keyOf(url.pathname)
-    let to = table[key]
+    // short links (/s/k7m2xq9) are all lowercase, so a retyped or auto-capitalised one still works
+    let to = table[key] ?? (/^\/s\//i.test(key) ? table[key.toLowerCase()] : undefined)
     // every tag worth a page of its own is in the table; the rest were only used on press releases
     if (!to && key.startsWith("/tags/")) to = "/news/"
     if (to) {
