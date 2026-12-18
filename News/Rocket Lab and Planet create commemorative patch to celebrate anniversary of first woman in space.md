@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab and Planet create commemorative patch to celebrate anniversary of first woman in space  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-and-planet-create-commemorative-patch-to-celebrate-anniversary-of-first-woman-in-space/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-and-planet-create-commemorative-patch-to-celebrate-anniversary-of-first-woman-in-space/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-06-15
@@ -9,7 +9,7 @@ description: "*Rocket Lab and Planet create commemorative patch to celebrate ann
 ---
 >[!summary]
 **Title:** Rocket Lab and Planet create commemorative patch to celebrate anniversary of first woman in space  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-and-planet-create-commemorative-patch-to-celebrate-anniversary-of-first-woman-in-space/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-and-planet-create-commemorative-patch-to-celebrate-anniversary-of-first-woman-in-space/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-06-15
 **Description:** *Rocket Lab and Planet create commemorative patch to celebrate anniversary of first woman in space*
@@ -18,7 +18,7 @@ description: "*Rocket Lab and Planet create commemorative patch to celebrate ann
 
 San Francisco and Huntington Beach, 15 June 2018:
 
-[Rocket Lab](https://www.rocketlabusa.com/) and [Planet](https://www.planet.com/) have teamed up to create a commemorative patch to mark the 55th anniversary of the first woman in space – Valentina Tereshkova. Proceeds from all patch sales will be donated to [the Brooke Owens Fellowship Program](http://www.brookeowensfellowship.org/), which provides paid internships and executive mentorship for exceptional undergraduate women in aerospace.
+[Rocket Lab](https://rocketlabcorp.com/) and [Planet](https://www.planet.com/) have teamed up to create a commemorative patch to mark the 55th anniversary of the first woman in space – Valentina Tereshkova. Proceeds from all patch sales will be donated to [the Brooke Owens Fellowship Program](http://www.brookeowensfellowship.org/), which provides paid internships and executive mentorship for exceptional undergraduate women in aerospace.
 
 The original patch was worn by Tereshkova when she was launched to space in 1963, spending three days orbiting Earth 48 times in her space capsule, Vostok 6. Tereshkova was the first person to wear a mission emblem on her spacesuit, although it was hidden from view. The limited-edition Rocket Lab and Planet patch features a dove and the same color scheme as the original patch, with the addition of the Pleiades constellation, also known as the Seven Sisters, to represent women in space.
 

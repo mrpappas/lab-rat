@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Welcomes Two New Independent Board Members "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-welcomes-two-new-independent-board-members/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-welcomes-two-new-independent-board-members/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-06-04
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #board-member
 **Title:** Rocket Lab Welcomes Two New Independent Board Members 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-welcomes-two-new-independent-board-members/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-welcomes-two-new-independent-board-members/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-06-04
 **Description:** Seasoned technology leaders Merline Saintil and Jon A. Olson join Rocket Lab Board of Directors as the company prepares for Nasdaq listing

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab appoints Lars Hoffman as Senior Vice President – Global Launch Services "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-lars-hoffman-as-senior-vice-president-global-launch-services/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-lars-hoffman-as-senior-vice-president-global-launch-services/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-01-08
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** Rocket Lab appoints Lars Hoffman as Senior Vice President – Global Launch Services 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-lars-hoffman-as-senior-vice-president-global-launch-services/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-lars-hoffman-as-senior-vice-president-global-launch-services/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-01-08
 **Description:** *Rocket Lab appoints Lars Hoffman as Senior Vice President – Global Launch Services*

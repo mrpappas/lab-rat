@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Celebrates CHIPS Act Funding Preliminary Agreement in Albuquerque "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-07-16
@@ -13,12 +13,12 @@ tags:
 >[!summary]
 #solar #award
 **Title:** Rocket Lab Celebrates CHIPS Act Funding Preliminary Agreement in Albuquerque 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-07-16
 **Description:** Long Beach, Calif. July 16, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, welcomed government and community leaders at its space-grade solar cells manufacturing facility in Albuquerque, New Mexico, on Monday, July 15, 2024, to celebrate Rocket Lab’s signed preliminary agreement under the U.S. CHIPS and Science Act.
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/
+Source: https://rocketlabcorp.com/updates/rocket-lab-celebrates-chips-act-funding-preliminary-agreement-in-albuquerque/
 
 Long Beach, Calif. July 16, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, welcomed government and community leaders at its space-grade solar cells manufacturing facility in Albuquerque, New Mexico, on Monday, July 15, 2024, to celebrate Rocket Lab’s signed preliminary agreement under the U.S. CHIPS and Science Act.
 
@@ -42,7 +42,7 @@ Long Beach, Calif. July 16, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rock
 
  “This investment demonstrates that Albuquerque is a prime location for developing cutting-edge technology,” said City of Albuquerque Economic Development Director Max Gruner. “We have state-of-the-art research facilities, educational institutions, and a skilled workforce to support this growth.”
 
- Learn more: [Rocket Lab Signs Preliminary Terms to Receive up to $23.9M in Funding Under the CHIPS Act to Expand Production of Semiconductors that Power Spacecraft](https://www.rocketlabusa.com/updates/rocket-lab-signs-preliminary-terms-to-receive-up-to-23-9m-in-funding-under-the-chips-act-to-expand-production-of-semiconductors-that-power-spacecraft/) ###
+ Learn more: [Rocket Lab Signs Preliminary Terms to Receive up to $23.9M in Funding Under the CHIPS Act to Expand Production of Semiconductors that Power Spacecraft](https://rocketlabcorp.com/updates/rocket-lab-signs-preliminary-terms-to-receive-up-to-23-9m-in-funding-under-the-chips-act-to-expand-production-of-semiconductors-that-power-spacecraft/) ###
 
 ---
 

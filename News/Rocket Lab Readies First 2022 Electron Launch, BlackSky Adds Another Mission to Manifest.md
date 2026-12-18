@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Readies First 2022 Electron Launch, BlackSky Adds Another Mission to Manifest "
-source: https://www.rocketlabusa.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
+source: https://rocketlabcorp.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-18
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Readies First 2022 Electron Launch, BlackSky Adds Another Mission to Manifest 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-18
 **Description:** This 24th Electron launch is the latest in a multi-launch deal with Spaceflight Inc. for BlackSky, which has secured an additional dedicated mission on Rocket Lab’s 2022 launch manifest following multiple successful missions last year.

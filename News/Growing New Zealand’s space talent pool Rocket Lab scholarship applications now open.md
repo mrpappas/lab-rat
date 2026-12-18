@@ -1,7 +1,7 @@
 ---
 
 title: "Growing New Zealand’s space talent pool: Rocket Lab scholarship applications now open "
-source: "https://www.rocketlabusa.com/updates/growing-new-zealands-space-talent-pool-rocket-lab-scholarship-applications-now-open/"
+source: "https://rocketlabcorp.com/updates/growing-new-zealands-space-talent-pool-rocket-lab-scholarship-applications-now-open/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-09-18
@@ -9,7 +9,7 @@ description: "Auckland, New Zealand. 18 September 2018."
 ---
 >[!summary]
 **Title:** Growing New Zealand’s space talent pool: Rocket Lab scholarship applications now open 
-**Source:** https://www.rocketlabusa.com/updates/growing-new-zealands-space-talent-pool-rocket-lab-scholarship-applications-now-open/
+**Source:** https://rocketlabcorp.com/updates/growing-new-zealands-space-talent-pool-rocket-lab-scholarship-applications-now-open/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-09-18
 **Description:** Auckland, New Zealand. 18 September 2018.
@@ -36,4 +36,4 @@ Applications for the Rocket Lab scholarship close on 30 October 2018 for the 201
 
 For more information, and to apply, please visit:
 
-https://www.rocketlabusa.com/careers/scholarships/
+https://rocketlabcorp.com/careers/scholarships/

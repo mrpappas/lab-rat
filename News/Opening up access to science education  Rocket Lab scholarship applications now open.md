@@ -1,7 +1,7 @@
 ---
 
 title: "Opening up access to science education:  Rocket Lab scholarship applications now open "
-source: "https://www.rocketlabusa.com/updates/opening-up-access-to-science-education-rocket-lab-scholarship-applications-now-open/"
+source: "https://rocketlabcorp.com/updates/opening-up-access-to-science-education-rocket-lab-scholarship-applications-now-open/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-07-28
@@ -9,7 +9,7 @@ description: "Hawke’s Bay students interested in becoming innovators, scientis
 ---
 >[!summary]
 **Title:** Opening up access to science education:  Rocket Lab scholarship applications now open 
-**Source:** https://www.rocketlabusa.com/updates/opening-up-access-to-science-education-rocket-lab-scholarship-applications-now-open/
+**Source:** https://rocketlabcorp.com/updates/opening-up-access-to-science-education-rocket-lab-scholarship-applications-now-open/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-07-28
 **Description:** Hawke’s Bay students interested in becoming innovators, scientists, and engineers, are being offered the opportunity to pursue STEM education thanks to Rocket Lab’s 2019 tertiary scholarship.
@@ -28,7 +28,7 @@ Peter Beck, founder and CEO of Rocket Lab, says it has been great to see the two
 
 The Rocket Lab Scholarship was founded in 2017 to directly support the community surrounding Rocket Lab’s Launch Complex 1 on the Māhia Peninsula. It is designed to foster continued excellence and innovation amongst New Zealand’s next generation of science, technology, mathematics and engineering leaders. Applications for the annual scholarship open in term three each year at rocketlabusa.com.
 
-TO APPLY, CLICK HERE: [https://www.rocketlabusa.com/careers/scholarships/](https://www.rocketlabusa.com/careers/scholarships/)
+TO APPLY, CLICK HERE: [https://rocketlabcorp.com/careers/scholarships/](https://rocketlabcorp.com/careers/scholarships/)
 
 IMPORTANT DATES
 

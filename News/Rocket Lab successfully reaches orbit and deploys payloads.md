@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab successfully reaches orbit and deploys payloads "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/
 author:
   - "[[Rocket Lab]]"
 published: 2018-01-21
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully reaches orbit and deploys payloads 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-reaches-orbit-and-deploys-payloads-january-21-2018/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-01-21
 **Description:** *Huntington Beach, California and Auckland, New Zealand January 21 2018:*

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Confirms Next Electron Launch Window Opens for BlackSky April 1, 2022 UTC; Provides Update on Effect to Prior Q1 Revenue Guidance "
-source: https://www.rocketlabusa.com/updates/rocket-lab-confirms-next-electron-launch-window-opens-for-blacksky-april-1-2022-utc-provides-update-on-effect-to-prior-q1-revenue-guidance/
+source: https://rocketlabcorp.com/updates/rocket-lab-confirms-next-electron-launch-window-opens-for-blacksky-april-1-2022-utc-provides-update-on-effect-to-prior-q1-revenue-guidance/
 author:
   - "[[Rocket Lab]]"
 published: 2022-03-24
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Confirms Next Electron Launch Window Opens for BlackSky April 1, 2022 UTC; Provides Update on Effect to Prior Q1 Revenue Guidance 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-confirms-next-electron-launch-window-opens-for-blacksky-april-1-2022-utc-provides-update-on-effect-to-prior-q1-revenue-guidance/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-confirms-next-electron-launch-window-opens-for-blacksky-april-1-2022-utc-provides-update-on-effect-to-prior-q1-revenue-guidance/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-03-24
 **Description:** *Rocket Lab Confirms Next Electron Launch Window Opens for BlackSky April 1, 2022 UTC; Provides Update on Effect to Prior Q1 Revenue Guidance*

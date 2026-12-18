@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Announces Third Quarter 2024 Financial Results, Posts 55% Year-on-Year Growth and Guides to Record Revenue in Q4 "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-12
@@ -10,12 +10,12 @@ description: "*Long Beach, California. November 12, 2024* – Rocket Lab USA, In
 ---
 >[!summary]
 **Title:** Rocket Lab Announces Third Quarter 2024 Financial Results, Posts 55% Year-on-Year Growth and Guides to Record Revenue in Q4 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-11-12
 **Description:** *Long Beach, California. November 12, 2024* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab”, “the Company”, “we,” “us,” or “our”), a global leader in launch services and space systems, today shared the financial results for fiscal third quarter, ended September 30, 2024.
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/
 
 **Long Beach, California. November 12, 2024** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab”, “the Company”, “we,” “us,” or “our”), a global leader in launch services and space systems, today shared the financial results for fiscal third quarter, ended September 30, 2024.
 
@@ -69,10 +69,10 @@ The live webcast and a replay of the webcast will be available on Rocket Lab’s
 
 Adam Spice
 
-[investors@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/)
+[investors@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/)
 
 **\+ Rocket Lab Media Contact**
 
 Murielle Baker
 
-[media@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/)
+[media@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2024-financial-results-posts-55-year-on-year-growth-and-guides-to-record-revenue-in-q4/)

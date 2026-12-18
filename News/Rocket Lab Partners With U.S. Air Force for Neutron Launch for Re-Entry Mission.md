@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Partners With U.S. Air Force for Neutron Launch for Re-Entry Mission"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-partners-with-u-s-air-force-for-neutron-launch-for-re-entry-mission/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-partners-with-u-s-air-force-for-neutron-launch-for-re-entry-mission/"
 author: "[[Rocket Lab]]"
 published: 2025-05-08
 customer: [[U.S. Air Force]]

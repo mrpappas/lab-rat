@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Brings Forward Launch for Earth Imaging Company Synspective "
-source: https://www.rocketlabusa.com/updates/rocket-lab-brings-forward-launch-for-earth-imaging-company-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-brings-forward-launch-for-earth-imaging-company-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2022-02-09
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Brings Forward Launch for Earth Imaging Company Synspective 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-brings-forward-launch-for-earth-imaging-company-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-brings-forward-launch-for-earth-imaging-company-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-02-09
 **Description:** The mission is the first of three upcoming dedicated Electron launches for Synspective and demonstrates Rocket Lab’s flexible and responsive launch capability.

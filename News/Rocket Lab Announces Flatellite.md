@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Announces Flatellite: A New Satellite Designed for Mass Manufacture and Tailored for Large Constellations"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-flatellite-a-new-satellite-designed-for-mass-manufacture-and-tailored-for-large-constellations/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-flatellite-a-new-satellite-designed-for-mass-manufacture-and-tailored-for-large-constellations/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-27
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Rocket Lab Announces Flatellite: A New Satellite Designed for Mass Manufacture and Tailored for Large Constellations 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-flatellite-a-new-satellite-designed-for-mass-manufacture-and-tailored-for-large-constellations/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-flatellite-a-new-satellite-designed-for-mass-manufacture-and-tailored-for-large-constellations/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-02-27
 
@@ -33,10 +33,10 @@ Flatellite is the culmination of a very deliberate and strategic approach, throu
 
 - Payload Flexibility: Ideal for high operational duty cycle telecommunications, as well as remote sensing applications.
 - High Launch Efficiency: Stackable design maximizes the number of satellites launched per mission, with seamless integration with Neutron.
-- High Performance, Reliable Yet Cost-Effective: Provides reliable, long-life performance, including high-power capability, while remaining cost effective due to rapid mass production enabled by extensive vertical integration with flight proven [components](https://www.rocketlabusa.com/space-systems/satellite-components/).
+- High Performance, Reliable Yet Cost-Effective: Provides reliable, long-life performance, including high-power capability, while remaining cost effective due to rapid mass production enabled by extensive vertical integration with flight proven [components](https://rocketlabcorp.com/space-systems/satellite-components/).
 - Secure Software: Incorporates Rocket Lab’s cyber-secure MAX Constellation flight software and InterMission ground software for enhanced cyber security to meet the needs of national security customers and other security conscious application operators.
 
-Flatellite joins [Rocket Lab’s family of four standard high-performance spacecraft models](https://www.rocketlabusa.com/space-systems/spacecraft/) that enable commercial, science, exploration, and defense missions, all of which are manufactured the Company’s Spacecraft Production Complex and headquarters in Long Beach, California. Rocket Lab currently has more than 40 spacecraft in backlog spanning a range of complex missions for commercial, civil and national security customers.
+Flatellite joins [Rocket Lab’s family of four standard high-performance spacecraft models](https://rocketlabcorp.com/space-systems/spacecraft/) that enable commercial, science, exploration, and defense missions, all of which are manufactured the Company’s Spacecraft Production Complex and headquarters in Long Beach, California. Rocket Lab currently has more than 40 spacecraft in backlog spanning a range of complex missions for commercial, civil and national security customers.
 
 ---
 

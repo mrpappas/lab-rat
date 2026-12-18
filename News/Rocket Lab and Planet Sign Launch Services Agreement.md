@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab and Planet Sign Launch Services Agreement "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-and-planet-sign-launch-services-agreement/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-and-planet-sign-launch-services-agreement/"
 author:
   - "[[Rocket Lab]]"
 published: 2016-08-18
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab and Planet Sign Launch Services Agreement 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-and-planet-sign-launch-services-agreement/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-and-planet-sign-launch-services-agreement/
 **Author:** [[Rocket Lab]]
 **Published:** 2016-08-18
 **Description:** Planet and Rocket Lab have signed a Launch Services Agreement for at least three dedicated launches on Rocket Lab’s Electron launch vehicle.

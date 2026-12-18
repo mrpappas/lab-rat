@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Announces Redemption of All Outstanding Warrants "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-22
@@ -10,7 +10,7 @@ description: "*Rocket Lab Announces Redemption of All Outstanding Warrants*"
 ---
 >[!summary]
 **Title:** Rocket Lab Announces Redemption of All Outstanding Warrants 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-22
 **Description:** *Rocket Lab Announces Redemption of All Outstanding Warrants*

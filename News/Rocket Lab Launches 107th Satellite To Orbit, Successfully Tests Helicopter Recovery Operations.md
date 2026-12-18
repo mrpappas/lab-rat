@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Launches 107th Satellite To Orbit, Successfully Tests Helicopter Recovery Operations "
-source: https://www.rocketlabusa.com/updates/rocket-lab-launches-107th-satellite-to-orbit-successfully-tests-helicopter-recovery-operations/
+source: https://rocketlabcorp.com/updates/rocket-lab-launches-107th-satellite-to-orbit-successfully-tests-helicopter-recovery-operations/
 author:
   - "[[Rocket Lab]]"
 published: 2021-11-18
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch #reusability
 **Title:** Rocket Lab Launches 107th Satellite To Orbit, Successfully Tests Helicopter Recovery Operations 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launches-107th-satellite-to-orbit-successfully-tests-helicopter-recovery-operations/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launches-107th-satellite-to-orbit-successfully-tests-helicopter-recovery-operations/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-11-18
 **Description:** Mahia, New Zealand. 18 November 2021 – Rocket Lab (Nasdaq: RKLB[https://investors.rocketlabusa.com/]), a leading launch and space systems company, has successfully deployed two satellites to orbit for real-time geospatial monitoring company BlackSky (NYSE: BKSY[https://ir.blacksky.com/]). Rocket Lab also successfully introduced helicopter operations to a recovery mission for the first time, using a helicopter to observe and track the Electron rocket’s first stage as it descended to Earth under parachute as part of the company’s program to make Electron the world’s first reusable...

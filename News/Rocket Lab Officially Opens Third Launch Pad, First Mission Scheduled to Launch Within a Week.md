@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-02-24
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-02-24
 **Description:** Located at Launch Complex 1 in New Zealand, the world’s first and only private orbital launch site, the new pad will enable Rocket Lab to double launch cadence
@@ -26,7 +26,7 @@ tags:
 
 Pad B is based within Rocket Lab Launch Complex 1, the world’s first private orbital launch site, located in Mahia, New Zealand. The new pad is Rocket Lab’s third for the Company’s Electron launch vehicle and joins the existing Pad A at Launch Complex 1 and a third launch pad at Rocket Lab Launch Complex 2 in Virginia, USA. With two operational pads within the same launch complex, Rocket Lab doubles the launch capacity of its Electron launch vehicle.
 
-Launch Complex 1 Pad B will support the upcoming launch of a dedicated Electron mission for Japanese Earth-imaging company Synspective. Lift-off is currently scheduled for no earlier than February 28 UTC / March 1 NZT. Full detail about the mission can be [found here](https://www.rocketlabusa.com/missions/next-mission/).
+Launch Complex 1 Pad B will support the upcoming launch of a dedicated Electron mission for Japanese Earth-imaging company Synspective. Lift-off is currently scheduled for no earlier than February 28 UTC / March 1 NZT. Full detail about the mission can be [found here](https://rocketlabcorp.com/missions/next-mission/).
 
 With two launch pads and private range assets at Launch Complex 1, concurrent launch campaigns are now possible from the site. This enables resilient access to space by accommodating tailored customer requirements or late changes to a spacecraft while keeping Rocket Lab’s manifest on schedule. Operating two pads also eliminates pad recycle time, ensuring a launch pad is always available for a rapid-response mission. Launching from a private launch complex, Rocket Lab is also able to avoid the lofty range fees and overheads typically associated with shared launch sites, resulting in a cost-effective launch service for satellite operators.
 
@@ -52,13 +52,13 @@ Located within Launch Complex 1 are Rocket Lab’s private range control facilit
 
 Murielle Baker
 
-[media @ rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/)
+[media @ rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-officially-opens-third-launch-pad-first-mission-scheduled-to-launch-within-a-week/)
 
 +64 27 538 9040
 
 **\+ Rocket Lab Images and Video for Download**
 
-[www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/](https://www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/)
+[www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/](https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/)
 
 ---
 

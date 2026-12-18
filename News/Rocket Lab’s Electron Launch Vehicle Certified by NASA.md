@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab’s Electron Launch Vehicle Certified by NASA  "
-source: "https://www.rocketlabusa.com/updates/rocket-labs-electron-launch-vehicle-certified-by-nasa/"
+source: "https://rocketlabcorp.com/updates/rocket-labs-electron-launch-vehicle-certified-by-nasa/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-03-17
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab’s Electron Launch Vehicle Certified by NASA  
-**Source:** https://www.rocketlabusa.com/updates/rocket-labs-electron-launch-vehicle-certified-by-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-labs-electron-launch-vehicle-certified-by-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-03-17
 **Description:** *Rocket Lab’s Electron Launch Vehicle Certified by NASA *

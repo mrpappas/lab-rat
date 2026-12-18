@@ -1,6 +1,6 @@
 ---
 title: "'It's a Test' - Live News Updates "
-source: https://www.rocketlabusa.com/updates/live-news-updates/
+source: https://rocketlabcorp.com/updates/live-news-updates/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-23
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** 'It's a Test' - Live News Updates 
-**Source:** https://www.rocketlabusa.com/updates/live-news-updates/
+**Source:** https://rocketlabcorp.com/updates/live-news-updates/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-23
 **Description:** *Rocket Lab Testing Update - 23 May 2017 (NZST)*

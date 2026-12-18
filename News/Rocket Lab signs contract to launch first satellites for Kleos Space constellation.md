@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab signs contract to launch first satellites for Kleos Space constellation "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-signs-contract-to-launch-first-satellites-for-kleos-space-constellation/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-signs-contract-to-launch-first-satellites-for-kleos-space-constellation/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-09-19
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab signs contract to launch first satellites for Kleos Space constellation 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-contract-to-launch-first-satellites-for-kleos-space-constellation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-contract-to-launch-first-satellites-for-kleos-space-constellation/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-09-19
 **Description:** *Luxembourg and Huntington Beach, California. 19 September 2018.* US orbital launch provider Rocket Lab has signed a contract with Luxembourg-based satellite technology company Kleos Space to launch scouting mission satellites that will geolocate maritime radio to guard borders, protect assets and save lives.

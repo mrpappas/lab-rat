@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Granted Air Force Research Lab Award to Showcase Digital Engineering with New Archimedes Rocket Engine "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-12
@@ -15,13 +15,13 @@ tags:
 >[!summary]
 #neutron #award
 **Title:** Rocket Lab Granted Air Force Research Lab Award to Showcase Digital Engineering with New Archimedes Rocket Engine 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-11-12
 **Description:** The federal defense contract will see Rocket Lab collaborate with AFRL on advanced digital engineering processes for the Archimedes engine, a critical integration for National Security Space Launch.
 **Customer:** [[U.S. Air Force]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine/
 
 *The federal defense contract will see Rocket Lab collaborate with AFRL on advanced digital engineering processes for the Archimedes engine, a critical integration for National Security Space Launch.*
 

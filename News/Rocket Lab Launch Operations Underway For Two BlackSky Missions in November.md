@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Launch Operations Underway For Two BlackSky Missions in November  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-launch-operations-underway-for-two-blacksky-missions-in-november/
+source: https://rocketlabcorp.com/updates/rocket-lab-launch-operations-underway-for-two-blacksky-missions-in-november/
 author:
   - "[[Rocket Lab]]"
 published: 2021-10-11
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Launch Operations Underway For Two BlackSky Missions in November  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launch-operations-underway-for-two-blacksky-missions-in-november/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launch-operations-underway-for-two-blacksky-missions-in-november/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-10-11
 **Description:** The launches, Rocket Lab’s 22nd and 23rd Electron missions, are part of a multi-launch deal that represents the largest number of satellites BlackSky has committed to a single launch provider.

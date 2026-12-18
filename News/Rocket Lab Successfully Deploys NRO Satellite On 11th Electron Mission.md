@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Successfully Deploys NRO Satellite On 11th Electron Mission
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-deploys-nro-satellite-on-11th-electron-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-deploys-nro-satellite-on-11th-electron-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2020-01-31
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Deploys NRO Satellite On 11th Electron Mission
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-deploys-nro-satellite-on-11th-electron-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-deploys-nro-satellite-on-11th-electron-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-01-31
 **Description:** Mahia Peninsula, 31 January 2020 -* *Rocket Lab, a space technology company and global leader in dedicated small satellite launch, has successfully deployed a payload to orbit for the National Reconnaissance Office (NRO) in the company’s 11th Electron mission.

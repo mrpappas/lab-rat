@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch U.S. Space Force Mission from Launch Complex 1 in New Zealand "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-u-s-space-force-mission-from-launch-complex-1-in-new-zealand/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-u-s-space-force-mission-from-launch-complex-1-in-new-zealand/
 author:
   - "[[Rocket Lab]]"
 published: 2021-07-27
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to Launch U.S. Space Force Mission from Launch Complex 1 in New Zealand 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-u-s-space-force-mission-from-launch-complex-1-in-new-zealand/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-u-s-space-force-mission-from-launch-complex-1-in-new-zealand/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-07-27
 **Description:** *Rocket Lab to Launch U.S. Space Force Mission from Launch Complex 1 in New Zealand*

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selected to Provide Venture Class Launch Services for NASA "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-27
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab Selected to Provide Venture Class Launch Services for NASA 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-27
 **Description:** *Rocket Lab Selected to Provide Venture Class Launch Services for NASA *

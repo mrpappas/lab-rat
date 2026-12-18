@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-wins-24m-u-s-space-force-contract-to-develop-neutron-upper-stage/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-wins-24m-u-s-space-force-contract-to-develop-neutron-upper-stage/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-09-27
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #neutron #contract
 **Title:** Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-wins-24m-u-s-space-force-contract-to-develop-neutron-upper-stage/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-wins-24m-u-s-space-force-contract-to-develop-neutron-upper-stage/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-09-27
 **Description:** The agreement will fund the development of Neutron’s upper stage launch system in support of national security and defense requirements.

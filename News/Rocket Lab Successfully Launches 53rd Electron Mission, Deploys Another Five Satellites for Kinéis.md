@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 53rd Electron Mission, Deploys Another Five Satellites for Kinéis "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
 author:
   - "[[Rocket Lab]]"
 published: 2024-09-21
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches 53rd Electron Mission, Deploys Another Five Satellites for Kinéis 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-09-21
 **Description:** Mahia, New Zealand. September 21, 2024. – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today successfully launched its 53rd Electron mission and deployed five satellites to Low Earth Orbit for French Internet-of-Things (IoT) company Kinéis.
 **Customer:** [[Kinéis]]
 **Mission:** [[053 - Kinéis Killed the RadIOT Star]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/
 
 Mahia, New Zealand. September 21, 2024. – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today successfully launched its 53<sup>rd</sup> Electron mission and deployed five satellites to Low Earth Orbit for French Internet-of-Things (IoT) company Kinéis.
 
@@ -41,11 +41,11 @@ Launch webcast: https://www.youtube.com/live/beVTGh\_PrA0
 
 **Lindsay McLaurin**
 
-[media@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/)
+[media@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-53rd-electron-mission-deploys-another-five-satellites-for-kineis/)
 
 **\+ About Rocket Lab**
 
-Founded in 2006, Rocket Lab is an end-to-end space company with an established track record of mission success. We deliver reliable launch services, satellite manufacture, spacecraft components, and on-orbit management solutions that make it faster, easier, and more affordable to access space. Headquartered in Long Beach, California, Rocket Lab designs and manufactures the Electron small orbital launch vehicle, a family of flight-proven spacecraft, and the Company is developing the large Neutron launch vehicle for constellation deployment. Since its first orbital launch in January 2018, Rocket Lab’s Electron launch vehicle has become the second most frequently launched U.S. rocket annually and has delivered 197 satellites to orbit for private and public sector organizations, enabling operations in national security, scientific research, space debris mitigation, Earth observation, climate monitoring, and communications. Rocket Lab’s Photon spacecraft platform has been selected to support NASA missions to the Moon and Mars, as well as the first private commercial mission to Venus. Rocket Lab has three launch pads at two launch sites, including two launch pads at a private orbital launch site located in New Zealand and a third launch pad in Virginia. To learn more, visit [www.rocketlabusa.com](https://www.rocketlabusa.com/).
+Founded in 2006, Rocket Lab is an end-to-end space company with an established track record of mission success. We deliver reliable launch services, satellite manufacture, spacecraft components, and on-orbit management solutions that make it faster, easier, and more affordable to access space. Headquartered in Long Beach, California, Rocket Lab designs and manufactures the Electron small orbital launch vehicle, a family of flight-proven spacecraft, and the Company is developing the large Neutron launch vehicle for constellation deployment. Since its first orbital launch in January 2018, Rocket Lab’s Electron launch vehicle has become the second most frequently launched U.S. rocket annually and has delivered 197 satellites to orbit for private and public sector organizations, enabling operations in national security, scientific research, space debris mitigation, Earth observation, climate monitoring, and communications. Rocket Lab’s Photon spacecraft platform has been selected to support NASA missions to the Moon and Mars, as well as the first private commercial mission to Venus. Rocket Lab has three launch pads at two launch sites, including two launch pads at a private orbital launch site located in New Zealand and a third launch pad in Virginia. To learn more, visit [www.rocketlabusa.com](https://rocketlabcorp.com/).
 
 **\+ Forward Looking Statements**
 

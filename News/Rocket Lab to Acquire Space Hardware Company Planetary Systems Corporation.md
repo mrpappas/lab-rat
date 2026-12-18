@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab to Acquire Space Hardware Company Planetary Systems Corporation "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-space-hardware-company-planetary-systems-corporation/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-acquire-space-hardware-company-planetary-systems-corporation/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-11-15
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #acquisition #space-systems
 **Title:** Rocket Lab to Acquire Space Hardware Company Planetary Systems Corporation 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-space-hardware-company-planetary-systems-corporation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-acquire-space-hardware-company-planetary-systems-corporation/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-11-15
 **Description:** The Acquisition Bolsters Rocket Lab’s Space Systems Business and End-to-End Space Solutions Offering across Launch, Spacecraft, and Space Hardware and Manufacture

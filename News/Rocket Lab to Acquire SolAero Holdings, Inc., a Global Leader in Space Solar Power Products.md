@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-13
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #solar #acquisition
 **Title:** Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-13
 **Description:** *Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products*

@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Launches Next Batch of Satellites for Kinéis Constellation
-source: https://www.rocketlabusa.com/updates/rocket-lab-launches-next-batch-of-satellites-for-kineis-constellation/
+source: https://rocketlabcorp.com/updates/rocket-lab-launches-next-batch-of-satellites-for-kineis-constellation/
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-08
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 > #electron #launch
 Title: "Rocket Lab Launches Next Batch of Satellites for Kinéis Constellation"
-Source: "https://www.rocketlabusa.com/updates/rocket-lab-launches-next-batch-of-satellites-for-kineis-constellation/"
+Source: "https://rocketlabcorp.com/updates/rocket-lab-launches-next-batch-of-satellites-for-kineis-constellation/"
 Author: Rocket Lab
 Published: 2025-02-08
 Customer: [[Kinéis]]

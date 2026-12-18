@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Breaks Ground on Neutron Production Complex in Wallops, Virginia "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-breaks-ground-on-neutron-production-complex-in-wallops-virginia/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-breaks-ground-on-neutron-production-complex-in-wallops-virginia/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-04-11
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #neutron
 **Title:** Rocket Lab Breaks Ground on Neutron Production Complex in Wallops, Virginia 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-breaks-ground-on-neutron-production-complex-in-wallops-virginia/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-breaks-ground-on-neutron-production-complex-in-wallops-virginia/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-04-11
 **Description:** *Rocket Lab Breaks Ground on Neutron Production Complex in Wallops, Virginia*

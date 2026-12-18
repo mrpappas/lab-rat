@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Reveals Neutron Launch Vehicle’s Advanced Architecture "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-reveals-neutron-launch-vehicles-advanced-architecture/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-reveals-neutron-launch-vehicles-advanced-architecture/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-02
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #neutron
 **Title:** Rocket Lab Reveals Neutron Launch Vehicle’s Advanced Architecture 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-reveals-neutron-launch-vehicles-advanced-architecture/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-reveals-neutron-launch-vehicles-advanced-architecture/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-02
 **Description:** *Live streamed web event reveals detailed Neutron rocket architecture for the first time:*

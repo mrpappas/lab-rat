@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Opens Launch Complex 2, Confirms U.S. Air Force Payload as First Electron Mission from U.S. Soil "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-opens-launch-complex-2-confirms-u-s-air-force-payload-as-first-electron-mission-from-u-s-soil/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-opens-launch-complex-2-confirms-u-s-air-force-payload-as-first-electron-mission-from-u-s-soil/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-12-12
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Opens Launch Complex 2, Confirms U.S. Air Force Payload as First Electron Mission from U.S. Soil 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-opens-launch-complex-2-confirms-u-s-air-force-payload-as-first-electron-mission-from-u-s-soil/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-opens-launch-complex-2-confirms-u-s-air-force-payload-as-first-electron-mission-from-u-s-soil/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-12-12
 **Description:** Scheduled for lift-off in Q2 2020, the mission will be Rocket Lab’s first launch from U.S. soil

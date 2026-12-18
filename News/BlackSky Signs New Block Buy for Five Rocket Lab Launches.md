@@ -1,7 +1,7 @@
 ---
 
 title: BlackSky Signs New Block Buy for Five Rocket Lab Launches  
-source: https://www.rocketlabusa.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
+source: https://rocketlabcorp.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
 author:
   - "[[Rocket Lab]]"
 published: 2023-08-08
@@ -15,13 +15,13 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** BlackSky Signs New Block Buy for Five Rocket Lab Launches
-**Source:** https://www.rocketlabusa.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
+**Source:** https://rocketlabcorp.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-08-08
 **Description:** *BlackSky purchases another five Electron launches, bringing the total number of Rocket Lab missions contracted by the commercial satellite constellation operator to eleven *
 **Customer:** [[BlackSky]]
 
-Source: https://www.rocketlabusa.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
+Source: https://rocketlabcorp.com/updates/blacksky-signs-new-block-buy-for-five-rocket-lab-launches/
 
 ***BlackSky purchases another five Electron launches, bringing the total number of Rocket Lab missions contracted by the commercial satellite constellation operator to eleven*** 
 

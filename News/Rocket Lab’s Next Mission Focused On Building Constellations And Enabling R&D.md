@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab’s Next Mission Focused On Building Constellations And Enabling R&D "
-source: https://www.rocketlabusa.com/updates/rocket-labs-next-mission-focused-on-building-constellations-and-enabling-r-and-d/
+source: https://rocketlabcorp.com/updates/rocket-labs-next-mission-focused-on-building-constellations-and-enabling-r-and-d/
 author:
   - "[[Rocket Lab]]"
 published: 2019-07-22
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab’s Next Mission Focused On Building Constellations And Enabling R&D 
-**Source:** https://www.rocketlabusa.com/updates/rocket-labs-next-mission-focused-on-building-constellations-and-enabling-r-and-d/
+**Source:** https://rocketlabcorp.com/updates/rocket-labs-next-mission-focused-on-building-constellations-and-enabling-r-and-d/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-07-22
 **Description:** *The rideshare mission will loft another Earth-imaging satellite for BlackSky’s constellation, a satellite for a new maritime tracking constellation, and two United States Air Force research satellites *

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Opens Engine Development Center in Long Beach  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-10-04
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #archimedes #rutherford
 **Title:** Rocket Lab Opens Engine Development Center in Long Beach  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-opens-engine-development-center-in-long-beach/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-10-04
 **Description:** The new advanced manufacturing and development center enables high-rate production of the Rutherford and Archimedes rocket engines

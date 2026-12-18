@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Successfully Launches Mission for Global Wildfire Detection Company OroraTech
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
 author: "[[Rocket Lab]]"
 published: 2025-03-26
 customer: "[[OroraTech]]"
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches Mission for Global Wildfire Detection Company OroraTech
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-mission-for-global-wildfire-detection-company-ororatech/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-26
 **Customer:** [[OroraTech]]

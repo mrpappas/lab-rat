@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab VP – Propulsion named NZ Young Engineer of Year "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-vp-propulsion-named-nz-young-engineer-of-year/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-vp-propulsion-named-nz-young-engineer-of-year/"
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-07
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** Rocket Lab VP – Propulsion named NZ Young Engineer of Year 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-vp-propulsion-named-nz-young-engineer-of-year/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-vp-propulsion-named-nz-young-engineer-of-year/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-07
 **Description:** This evening in Wellington I had the pleasure of seeing Lachlan Matchett named New Zealand Young Engineer of the Year.

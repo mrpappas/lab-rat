@@ -1,6 +1,6 @@
 ---
 title: "The Federal Aviation Administration Approves Rocket Lab To Resume Launches    "
-source: https://www.rocketlabusa.com/updates/the-federal-aviation-administration-approves-rocket-lab-to-resume-launches/
+source: https://rocketlabcorp.com/updates/the-federal-aviation-administration-approves-rocket-lab-to-resume-launches/
 author:
   - "[[Rocket Lab]]"
 published: 2021-06-02
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #anomaly #electron
 **Title:** The Federal Aviation Administration Approves Rocket Lab To Resume Launches    
-**Source:** https://www.rocketlabusa.com/updates/the-federal-aviation-administration-approves-rocket-lab-to-resume-launches/
+**Source:** https://rocketlabcorp.com/updates/the-federal-aviation-administration-approves-rocket-lab-to-resume-launches/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-06-02
 **Description:** *Long Beach, California. 02 June, 2021* – Rocket Lab, the leading launch and space systems company, announced today it has received authorization from the Federal Aviation Administration (FAA) to resume launches. The approval comes fewer than three weeks after Rocket Lab experienced an anomaly during its 20th launch, resulting in the loss of the mission.

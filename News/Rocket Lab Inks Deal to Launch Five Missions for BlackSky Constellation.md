@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Inks Deal to Launch Five Missions for BlackSky Constellation  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-inks-deal-to-launch-five-missions-for-blacksky-constellation/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-inks-deal-to-launch-five-missions-for-blacksky-constellation/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-03-25
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab Inks Deal to Launch Five Missions for BlackSky Constellation  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-inks-deal-to-launch-five-missions-for-blacksky-constellation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-inks-deal-to-launch-five-missions-for-blacksky-constellation/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-03-25
 **Description:** The deployment of nine of BlackSky’s latest-generation small sats across five Electron missions represents the largest number of satellites BlackSky has committed to a single launch provider to date.
@@ -47,11 +47,11 @@ ENDS 
 
 **Images and video content:** 
 
-[www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/](https://www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/) 
+[www.rocketlabusa.com/about-us/updates/link-to-rocket-lab-imagery-and-video/](https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/) 
 
 **About Rocket Lab** 
 
-As a global leader in launch and space systems, Rocket Lab is transforming space access. Founded in 2006, Rocket Lab provides end-to-end mission services that provide frequent and reliable access to space for civil, defense, and commercial markets. Headquartered in Long Beach, California, Rocket Lab designs and manufactures the Electron and Neutron launch vehicles and Photon satellite platform. Since its first orbital launch in January 2018, Rocket Lab’s Electron launch vehicle has become the second most frequently launched U.S. rocket annually and has delivered 104 satellites to orbit for private and public sector organizations, enabling operations in national security, scientific research, space debris mitigation, Earth observation, climate monitoring, and communications. Rocket Lab operates two launch sites, including the world’s only private orbital launch site located in New Zealand, and a second launch site in Virginia, USA. To learn more, visit [www.rocketlabusa.com](https://www.rocketlabusa.com/).   
+As a global leader in launch and space systems, Rocket Lab is transforming space access. Founded in 2006, Rocket Lab provides end-to-end mission services that provide frequent and reliable access to space for civil, defense, and commercial markets. Headquartered in Long Beach, California, Rocket Lab designs and manufactures the Electron and Neutron launch vehicles and Photon satellite platform. Since its first orbital launch in January 2018, Rocket Lab’s Electron launch vehicle has become the second most frequently launched U.S. rocket annually and has delivered 104 satellites to orbit for private and public sector organizations, enabling operations in national security, scientific research, space debris mitigation, Earth observation, climate monitoring, and communications. Rocket Lab operates two launch sites, including the world’s only private orbital launch site located in New Zealand, and a second launch site in Virginia, USA. To learn more, visit [www.rocketlabusa.com](https://rocketlabcorp.com/).   
 
 **About BlackSky** 
 

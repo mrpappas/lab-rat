@@ -1,7 +1,7 @@
 ---
 
 title: "Former Lockheed Martin Chief Financial Officer Joins Rocket Lab Board of Directors "
-source: "https://www.rocketlabusa.com/updates/new-blog-post-18/"
+source: "https://rocketlabcorp.com/updates/new-blog-post-18/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-08-22
@@ -11,13 +11,13 @@ insider: "[[Kenneth R. Possenriede]]"
 ---
 >[!summary]
 **Title:** Former Lockheed Martin Chief Financial Officer Joins Rocket Lab Board of Directors 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-18/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-18/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-08-22
 **Description:** Former Lockheed Martin Chief Financial Officer Joins Rocket Lab Board of Directors
 **Insider:** [[Kenneth R. Possenriede]]
 
-**Source**: https://www.rocketlabusa.com/updates/new-blog-post-18/
+**Source**: https://rocketlabcorp.com/updates/new-blog-post-18/
 ## Former Lockheed Martin Chief Financial Officer Joins Rocket Lab Board of Directors
 
 *Long Beach, Calif. August 22, 2024*– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced that [[Kenneth R. Possenriede]] has been appointed to the Company’s Board of Directors.

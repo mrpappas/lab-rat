@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Signs Exclusive License Agreement to Manufacture Space Radio Technology from Johns Hopkins University Applied Physics Laboratory "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-signs-exclusive-license-agreement-to-manufacture-space-radio-technology-from-johns-hopkins-university-applied-physics-laboratory/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-signs-exclusive-license-agreement-to-manufacture-space-radio-technology-from-johns-hopkins-university-applied-physics-laboratory/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-11-18
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Signs Exclusive License Agreement to Manufacture Space Radio Technology from Johns Hopkins University Applied Physics Laboratory 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-exclusive-license-agreement-to-manufacture-space-radio-technology-from-johns-hopkins-university-applied-physics-laboratory/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-exclusive-license-agreement-to-manufacture-space-radio-technology-from-johns-hopkins-university-applied-physics-laboratory/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-11-18
 **Description:** *Long Beach, California. November 18, 2021* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has entered into an exclusive license agreement with the Johns Hopkins University Applied Physics Laboratory (APL) to commercialize near and deep space capable small spacecraft telemetry and control radio technology. The Frontier-S by Rocket Lab software defined radio (SDR) enables affordable communications and radio navigation for planetary and other missions beyond low Earth orbit (LEO), as well a...

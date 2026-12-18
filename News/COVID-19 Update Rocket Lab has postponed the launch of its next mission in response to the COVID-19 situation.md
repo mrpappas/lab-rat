@@ -1,7 +1,7 @@
 ---
 
 title: "COVID-19 Update: Rocket Lab has postponed the launch of its next mission in response to the COVID-19 situation. "
-source: "https://www.rocketlabusa.com/updates/covid-19-update-rocket-lab-has-postponed-the-launch-of-its-next-mission-in-response-to-the-covid-19-situation/"
+source: "https://rocketlabcorp.com/updates/covid-19-update-rocket-lab-has-postponed-the-launch-of-its-next-mission-in-response-to-the-covid-19-situation/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-03-24
@@ -9,7 +9,7 @@ description: "*COVID-19 Update: Rocket Lab has postponed the launch of its next 
 ---
 >[!summary]
 **Title:** COVID-19 Update: Rocket Lab has postponed the launch of its next mission in response to the COVID-19 situation. 
-**Source:** https://www.rocketlabusa.com/updates/covid-19-update-rocket-lab-has-postponed-the-launch-of-its-next-mission-in-response-to-the-covid-19-situation/
+**Source:** https://rocketlabcorp.com/updates/covid-19-update-rocket-lab-has-postponed-the-launch-of-its-next-mission-in-response-to-the-covid-19-situation/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-03-24
 **Description:** *COVID-19 Update: Rocket Lab has postponed the launch of its next mission in response to the COVID-19 situation.*

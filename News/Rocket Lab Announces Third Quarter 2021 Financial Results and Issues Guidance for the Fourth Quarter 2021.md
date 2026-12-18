@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Announces Third Quarter 2021 Financial Results and Issues Guidance for the Fourth Quarter 2021 "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2021-financial-results-and-issues-guidance-for-the-fourth-quarter-2021/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2021-financial-results-and-issues-guidance-for-the-fourth-quarter-2021/"
 author:
   - "[[Rocket Lab]]"
 mission: 
@@ -14,7 +14,7 @@ description: "*Q3 2021 Financial Results Highlights*"
 ---
 >[!summary]
 **Title:** Rocket Lab Announces Third Quarter 2021 Financial Results and Issues Guidance for the Fourth Quarter 2021 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-third-quarter-2021-financial-results-and-issues-guidance-for-the-fourth-quarter-2021/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-third-quarter-2021-financial-results-and-issues-guidance-for-the-fourth-quarter-2021/
 **Author:** [[Rocket Lab]]
 **Mission:** [[LOXSAT]]
 **Customer:** [[Eta Space]]

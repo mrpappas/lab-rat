@@ -1,7 +1,7 @@
 ---
 
 title: Rocket Lab to Establish Space Structures Complex in Baltimore County to Supply Advanced Composite Products Internally and to Broader Space Industry  
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
 author:
   - "[[Rocket Lab]]"
 published: 2023-11-17
@@ -13,13 +13,13 @@ tags:
 >[!summary]
 #structures
 **Title:** Rocket Lab to Establish Space Structures Complex in Baltimore County to Supply Advanced Composite Products Internally and to Broader Space Industry
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-11-17
 **Description:** *Rocket Lab to Establish Space Structures Complex in Baltimore County to Supply Advanced Composite Products Internally and to Broader Space Industry*
 **Location:** [[Space Structures Complex - Middle River]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-establish-space-structures-complex-in-baltimore-county-to-supply-advanced-composite-products-internally-and-to-broader-space-industry/
 
 **Rocket Lab to Establish Space Structures Complex in Baltimore County to Supply Advanced Composite Products Internally and to Broader Space Industry**
 

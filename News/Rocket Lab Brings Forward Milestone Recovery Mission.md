@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Brings Forward Milestone Recovery Mission    "
-source: https://www.rocketlabusa.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2023-08-23
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Brings Forward Milestone Recovery Mission    
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-08-23
 **Description:** *Rocket Lab Brings Forward Milestone Recovery Mission *
 **Customer:** [[Capella Space]]
 **Mission:** [[040 - We Love The Nightlife]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
+Source: https://rocketlabcorp.com/updates/rocket-lab-brings-forward-milestone-recovery-mission/
 
 **Rocket Lab Brings Forward Milestone Recovery Mission**   
 
@@ -41,7 +41,7 @@ The 'We Love the Nightlife' mission was previously scheduled for launch earlier 
 
 ‘We Love The Nightlife’ will deliver the first of Capella’s next generation ‘Acadia’ Earth observation satellites. The mission will be Rocket Lab’s third launch for Capella following the successful ‘Stronger Together’ mission launched in March 2023 from Rocket Lab Launch Complex 2 in Virginia, and the ‘I Can’t Believe It’s Not Optical’ mission in August 2020 from Launch Complex 1 in New Zealand, which deployed the first satellite in Capella’s SAR constellation.
 
-The launch will be live streamed at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream). For real time updates on launch day, follow Rocket Lab on Twitter @RocketLab. Images and videos will be available for download on Flickr: [https://flic.kr/s/aHBqjANcH8](https://flic.kr/s/aHBqjANcH8)
+The launch will be live streamed at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/). For real time updates on launch day, follow Rocket Lab on Twitter @RocketLab. Images and videos will be available for download on Flickr: [https://flic.kr/s/aHBqjANcH8](https://flic.kr/s/aHBqjANcH8)
 
 **Launch window opens:**
 

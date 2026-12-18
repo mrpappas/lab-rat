@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Signs Multi-Launch Contract with iQPS for Four Electron Missions
-source: https://www.rocketlabusa.com/updates/rocket-lab-signs-multi-launch-contract-with-iqps-for-four-electron-missions/
+source: https://rocketlabcorp.com/updates/rocket-lab-signs-multi-launch-contract-with-iqps-for-four-electron-missions/
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-03
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 >#electron #contract
 >**Title**: "Rocket Lab Signs Multi-Launch Contract with iQPS for Four Electron Missions"
-**Source**: "https://www.rocketlabusa.com/updates/rocket-lab-signs-multi-launch-contract-with-iqps-for-four-electron-missions/"
+**Source**: "https://rocketlabcorp.com/updates/rocket-lab-signs-multi-launch-contract-with-iqps-for-four-electron-missions/"
 **Author**: [[Rocket Lab]]
 **Published**: 2025-02-03
 **Customer**: [[iQPS]]

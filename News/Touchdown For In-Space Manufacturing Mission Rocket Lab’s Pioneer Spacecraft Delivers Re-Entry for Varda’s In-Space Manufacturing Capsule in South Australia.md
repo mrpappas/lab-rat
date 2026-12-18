@@ -1,6 +1,6 @@
 ---
 title: "Touchdown For In-Space Manufacturing Mission: Rocket Lab’s Pioneer Spacecraft Delivers Re-Entry for Varda’s In-Space Manufacturing Capsule in South Australia | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/touchdown-for-in-space-manufacturing-mission-rocket-labs-pioneer-spacecraft-delivers-re-entry-for-vardas-in-space-manufacturing-capsule-in-south-australia/"
+source: "https://rocketlabcorp.com/updates/touchdown-for-in-space-manufacturing-mission-rocket-labs-pioneer-spacecraft-delivers-re-entry-for-vardas-in-space-manufacturing-capsule-in-south-australia/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-28
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Touchdown For In-Space Manufacturing Mission Rocket Lab’s Pioneer Spacecraft Delivers Re-Entry for Varda’s In-Space Manufacturing Capsule in South Australia
-**Source:** https://www.rocketlabusa.com/updates/touchdown-for-in-space-manufacturing-mission-rocket-labs-pioneer-spacecraft-delivers-re-entry-for-vardas-in-space-manufacturing-capsule-in-south-australia/
+**Source:** https://rocketlabcorp.com/updates/touchdown-for-in-space-manufacturing-mission-rocket-labs-pioneer-spacecraft-delivers-re-entry-for-vardas-in-space-manufacturing-capsule-in-south-australia/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-02-28
 **Customer**: [[Varda Space Industries]]

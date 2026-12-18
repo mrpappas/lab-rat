@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Makes its Defense Prime Debut with $0.5 Billion Contract to Design and Build Satellite Constellation for Space Development Agency "
-source: https://www.rocketlabusa.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
+source: https://rocketlabcorp.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
 author:
   - "[[Rocket Lab]]"
 published: 2024-01-08
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Makes its Defense Prime Debut with $0.5 Billion Contract to Design and Build Satellite Constellation for Space Development Agency 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-01-08
 **Description:** *As the prime contractor, Rocket Lab will design, build, test, and operate the Tranche 2 Transport Layer-Beta satellites for SDA’s Proliferated Warfighter Space Architecture (PWSA)*
 **Customer:** [[Space Development Agency (SDA)]]
 **Mission:** [[SDA Tranche 2 - Transport Layer]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
+Source: https://rocketlabcorp.com/updates/rocket-lab-makes-its-defense-prime-debut-with-0-5-billion-contract-to-design-and-build-satellite-constellation-for-space-development-agency/
 
 ***As the prime contractor, Rocket Lab will design, build, test, and operate the Tranche 2 Transport Layer-Beta satellites for SDA’s Proliferated Warfighter Space Architecture (PWSA)***
 

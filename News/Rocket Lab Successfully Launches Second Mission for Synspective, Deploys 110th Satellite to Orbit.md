@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2022-03-01
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-03-01
 **Description:** *Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit*

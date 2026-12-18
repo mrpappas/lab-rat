@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Celebrates 100th Rutherford Engine Build "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-celebrates-100th-rutherford-engine-build/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-celebrates-100th-rutherford-engine-build/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-07-08
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #electron #rutherford
 **Title:** Rocket Lab Celebrates 100th Rutherford Engine Build 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-celebrates-100th-rutherford-engine-build/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-celebrates-100th-rutherford-engine-build/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-07-08
 **Description:** *Rocket Lab Celebrates 100th Rutherford Engine Build *

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Appoints Arjun Kampani As General Counsel "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-arjun-kampani-as-general-counsel/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-arjun-kampani-as-general-counsel/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-04-07
@@ -11,7 +11,7 @@ tags:
 ---
 >[!summary]
 **Title:** Rocket Lab Appoints Arjun Kampani As General Counsel 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-arjun-kampani-as-general-counsel/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-arjun-kampani-as-general-counsel/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-04-07
 **Description:** The former Aerojet Rocketdyne executive joins Rocket Lab with nearly two decades of aerospace experience and will lead all legal, governance, ethics, and compliance matters

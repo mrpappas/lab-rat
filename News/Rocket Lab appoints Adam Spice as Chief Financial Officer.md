@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab appoints Adam Spice as Chief Financial Officer "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-04-03
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** Rocket Lab appoints Adam Spice as Chief Financial Officer 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-adam-spice-as-chief-financial-officer/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-04-03
 **Description:** *Huntington Beach, California, 3 April 2018:*

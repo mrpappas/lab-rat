@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab completes analysis of Still Testing launch abort "
-source: https://www.rocketlabusa.com/updates/rocket-lab-completes-analysis-of-still-testing-launch-abort/
+source: https://rocketlabcorp.com/updates/rocket-lab-completes-analysis-of-still-testing-launch-abort/
 author:
   - "[[Rocket Lab]]"
 published: 2017-12-13
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch #abort
 **Title:** Rocket Lab completes analysis of Still Testing launch abort 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-analysis-of-still-testing-launch-abort/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-analysis-of-still-testing-launch-abort/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-12-13
 **Description:** *Wednesday 13 December, 2017:* Rocket Lab has completed analysis of the Electron test flight abort that occurred during the company’s ‘Still Testing’ launch attempt yesterday.

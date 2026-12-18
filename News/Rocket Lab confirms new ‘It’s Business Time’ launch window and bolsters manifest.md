@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab confirms new ‘It’s Business Time’ launch window and bolsters manifest "
-source: https://www.rocketlabusa.com/updates/rocket-lab-confirms-new-its-business-time-launch-window-and-bolsters-manifest/
+source: https://rocketlabcorp.com/updates/rocket-lab-confirms-new-its-business-time-launch-window-and-bolsters-manifest/
 author:
   - "[[Rocket Lab]]"
 published: 2018-05-25
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab confirms new ‘It’s Business Time’ launch window and bolsters manifest 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-confirms-new-its-business-time-launch-window-and-bolsters-manifest/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-confirms-new-its-business-time-launch-window-and-bolsters-manifest/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-05-25
 **Description:** *Huntington Beach, California. Friday 25 May 2018:* <br />US orbital launch provider Rocket Lab has today confirmed the new launch window for the upcoming ‘It’s Business Time’ mission. The 14-day launch window will open from 23 June to 6 July (NZST), with launch opportunities between 12:30 – 16:30 NZST daily (00:30 – 04:30 UTC).

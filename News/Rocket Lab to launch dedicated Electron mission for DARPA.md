@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to launch dedicated Electron mission for DARPA "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-electron-mission-for-darpa/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-electron-mission-for-darpa/
 author:
   - "[[Rocket Lab]]"
 published: 2019-01-22
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to launch dedicated Electron mission for DARPA 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-electron-mission-for-darpa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-electron-mission-for-darpa/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-01-22
 **Description:** *Rocket Lab to launch dedicated Electron mission for DARPA*

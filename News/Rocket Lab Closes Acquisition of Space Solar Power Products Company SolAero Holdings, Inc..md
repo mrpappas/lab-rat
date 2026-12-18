@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Closes Acquisition of Space Solar Power Products Company SolAero Holdings, Inc. "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-18
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #acquisition #solar
 **Title:** Rocket Lab Closes Acquisition of Space Solar Power Products Company SolAero Holdings, Inc. 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-18
 **Description:** Rocket Lab now operates the world’s largest production line of high-performing space solar cells
