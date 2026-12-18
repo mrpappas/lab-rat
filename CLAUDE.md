@@ -113,7 +113,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Hardware pages
 
 - The website designs the Hardware list and every page in `Hardware/<kind>/` and `Software/` with `.site/scripts/hardware.ts`. In the vault they stay plain notes. Neutron and Archimedes keep their own pages until they are redesigned.
-- `Hardware.md` is the list: each `##` heading is a group, each `###` heading a smaller group inside it, and each link a card. A new page appears on the list once it is linked there. Keep the names of the headings (Rockets, Engines, Spacecraft, Payloads, Satellite parts, Software, and Radios, Star Trackers, Reaction Wheels, Solar Power and Separation Systems inside Satellite parts): the menu and old addresses lead to them.
+- `Hardware.md` is the list: each `##` heading is a group, each `###` heading a smaller group inside it, and each link a card. A new page appears on the list once it is linked there. Keep the names of the headings (Rockets, Engines, Spacecraft, Payloads, Satellite parts, Software, and Radios, Star Trackers, Reaction Wheels, Solar Power, Laser Communication, Electric Propulsion, Separation Systems, Robotics and Structures inside Satellite parts): the menu and old addresses lead to them.
 - `headline` is one plain sentence saying what it is, shown at the top and on the card. Without it, the first sentence of the page is used.
 - `subsidiary` is the Rocket Lab company that makes it, such as `"[[Sinclair Interplanetary]]"`. The page then says when Rocket Lab bought it.
 - `key_specs` names rows of the specifications table, such as `["Momentum (Nominal)", "Mass"]`. Up to four are shown as large numbers, and the first one on the card.
