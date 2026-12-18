@@ -5,6 +5,7 @@ source: https://rocketlabcorp.com/updates/rocket-lab-delivers-final-solar-panels
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-03
+mission: "[[Gateway Power and Propulsion Element]]"
 description: "*Critical to one of the world’s largest solar array assemblies, the solar panels will enable NASA’s Gateway lunar space station to be the most powerful electric propulsion spacecraft ever flown.*"
 customer:
   - "[[Maxar Technologies]]"

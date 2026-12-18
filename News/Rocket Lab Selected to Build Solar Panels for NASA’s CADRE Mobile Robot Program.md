@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-selected-to-build-solar-pa
 author:
   - "[[Rocket Lab]]"
 published: 2022-10-14
+mission: "[[CADRE]]"
 description: "*Long Beach, Calif. Oct. 14, 2022* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced it has been selected by NASA’s Jet Propulsion Laboratory (JPL) to supply solar panels that will power NASA’s shoe-box-sized mobile robots as part of the Cooperative Autonomous Distributed Robotic Explorers (CADRE) program."
 customer: "[[NASA]]"
 partner: "[[SolAero Technologies]]"

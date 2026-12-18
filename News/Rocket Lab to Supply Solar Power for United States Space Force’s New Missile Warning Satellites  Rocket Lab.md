@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-to-supply-solar-power-for-
 author:
   - "[[Rocket Lab]]"
 published: 2022-07-27
+mission: "[[Next-Gen OPIR GEO]]"
 description: "The solar cell assemblies will power three Lockheed Martin spacecraft designed to provide resilient space-based global missile warning capabilities to meet evolving threats from adversaries under the United States Space Force’s Next Generation Overhead Persistent Infrared (Next Gen OPIR) Geosynchronous Earth Orbit (GEO) program."
 customer: 
  - "[[Lockheed Martin]]"

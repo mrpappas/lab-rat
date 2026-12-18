@@ -5,6 +5,7 @@ source: https://rocketlabcorp.com/updates/rocket-lab-awarded-14m-in-contracts-to
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-09
+mission: "[[SDA Tranche 1 - Transport Layer]]"
 description: "*The contracts represent the highest value orders for Rocket Lab’s separation systems to date*"
 customer: "[[Space Development Agency (SDA)]]"
 contract: "[[SDA Proliferated Warfighter Space Architecture (PWSA)]]"

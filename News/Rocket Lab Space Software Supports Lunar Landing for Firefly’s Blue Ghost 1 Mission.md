@@ -5,7 +5,9 @@ author: "[[Rocket Lab]]"
 published: 2025-03-03
 description: "The end-to-end space company delivering reliable launch services, spacecraft, satellite components."
 customer: "[[Firefly Aerospace]]"
-mission: "[[Firefly Aerospace#🌍 Missions#Blue Ghost Mission 1]]"
+mission:
+  - "[[Firefly Aerospace#🌍 Missions#Blue Ghost Mission 1]]"
+  - "[[Blue Ghost Mission 1]]"
 tags:
  - space-software
  - space-systems
