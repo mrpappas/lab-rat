@@ -12,6 +12,10 @@ A scalable, long-life, high-power, stackable satellite, Flatellite enables secur
 >[!quote] Sir Peter Beck, Q4 Earnings Call
 >*"the Flatellite is more than just a new product development to serve our customers’ ever evolving needs though. It’s a bold, strategic move towards completing the final step of Rocket Lab’s ultimate vision of truly becoming an end to end space company and operating its own constellation and delivering services from space."* - [[2024 Q4]]
 
+## Customers
+
+- **December 14, 2026**: [[Viasat]] ordered 160 Flatellite buses for [[Equatys]], a network that connects directly to mobile phones, for \$591 million, with options for about \$1 billion more. It is Flatellite's first commercial constellation order. [[Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys Global Direct-to-Device Constellation|News release]]
+
 ## Production
 
 104 - 365 satellites per year
