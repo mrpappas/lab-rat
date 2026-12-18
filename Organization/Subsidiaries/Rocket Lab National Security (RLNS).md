@@ -1,14 +1,15 @@
 ---
-
 name: Rocket Lab National Security (RLNS)
 established: 2022-12-01
+headline: "Rocket Lab's U.S. company for defense and intelligence customers, set up in December 2022."
 ---
 
 **Name:** Rocket Lab National Security (RLNS)
 **Established:** 2022-12-01
 
->[!summary]
-Rocket Lab National Security (RLNS) is a dedicated division of Rocket Lab that focuses on providing launch and satellite services to meet the specific needs of U.S. defense and intelligence agencies. RLNS supports national security missions by delivering responsive, reliable, and secure access to space, leveraging Rocket Lab’s Electron and Neutron rockets, Photon spacecraft, and advanced manufacturing capabilities. The division is tailored to address classified and unclassified missions, ensuring compliance with stringent government requirements and offering solutions for applications like reconnaissance, communications, and defense technologies.
+Rocket Lab National Security LLC (RLNS) is wholly owned by Rocket Lab and based in the United States. Rocket Lab announced it on December 1, 2022, to sell launches and spacecraft to the U.S. government and its allies. Before that, Rocket Lab had already launched for the National Reconnaissance Office, the U.S. Space Force and DARPA.
+
+Source: [[Rocket Lab Introduces Dedicated National Security Subsidiary|Rocket Lab's announcement]]
 
 ## 📰 News
 ```dataview
