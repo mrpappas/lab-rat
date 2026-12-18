@@ -5,7 +5,7 @@ source: "https://rocketlabcorp.com/updates/nasas-communications-services-project
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-03
-mission: "[[Viasat Echo]]"
+mission: "[[Maxwell]]"
 description: "*NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio*"
 customer: 
  - "[[Inmarsat Government]]"

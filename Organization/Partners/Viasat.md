@@ -16,7 +16,7 @@ Viasat is a U.S.-based satellite communications company specializing in high-cap
 
 ### Maxwell
 
-Maxwell is a test satellite built by Rocket Lab for [[Viasat Echo|Viasat's demonstration]] under [NASA’s Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). From low Earth orbit it relays data through Viasat's Ka-band satellites in high orbit, is commanded over Viasat's L-band network through a new Rocket Lab [[Frontier Radio]], and sends data straight to Viasat's ground stations. It launched on a Falcon 9 on October 20, 2026. Neither company has said which Rocket Lab platform the bus is based on.
+Maxwell is a test satellite built by Rocket Lab for [[Maxwell|Viasat's demonstration]] under [NASA’s Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). From low Earth orbit it relays data through Viasat's Ka-band satellites in high orbit, is commanded over Viasat's L-band network through a new Rocket Lab [[Frontier Radio]], and sends data straight to Viasat's ground stations. It launched on a Falcon 9 on October 20, 2026. Neither company has said which Rocket Lab platform the bus is based on.
 
 ![[Pasted image 20250803005903.jpg]]
 ### Equatys Flatellite Buses

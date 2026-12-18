@@ -1,5 +1,4 @@
 ---
-title: Maxwell (Viasat)
 headline: "A Rocket Lab-built satellite that Viasat is using to show NASA that commercial networks can keep spacecraft connected. It launched in October 2026."
 status: In orbit
 role:
@@ -18,7 +17,7 @@ launch_vehicle: "Falcon 9 (SpaceX)"
 launch_site: "Space Launch Complex 40, Cape Canaveral"
 last_checked: 2026-12-18
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Viasat Echo
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Maxwell
 ## Summary
 
 Maxwell is a test satellite that [[Viasat]] is flying for [[NASA]]'s [Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). NASA plans to retire its own relay satellites and buy communications for its spacecraft near Earth from companies instead. CSP pays several companies to prove their networks can do the job.
@@ -26,7 +25,7 @@ Maxwell is a test satellite that [[Viasat]] is flying for [[NASA]]'s [Communicat
 Maxwell acts as the customer spacecraft in that test. From low Earth orbit it sends data up to Viasat's large satellites in high orbit and down to Viasat's ground stations, and the network picks the best route by itself.
 
 > [!note] About the name
-> NASA and Viasat call the spacecraft Maxwell. This page was created as "Viasat Echo", a name that could not be confirmed in any source.
+> NASA and Viasat call the spacecraft Maxwell. This page was first called "Viasat Echo", a name that could not be confirmed in any source. It was renamed on 2026-12-18.
 
 ## Rocket Lab's role
 

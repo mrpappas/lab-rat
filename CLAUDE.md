@@ -111,6 +111,14 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - The lists `Launches`, `Launches By Year`, `Launches By Quarter` and `Launches Trailing` are designed by `.site/scripts/launch-lists.ts`: tabs, a chart on each page, and one shared list with filters and search. On `Launches` the chart is the list's third view (List, Patches, Calendar), and the filters fade the launches that don't match. On the other three it is above the list. Everything comes from the launch pages, so a new launch or a new year appears by itself. In the vault they stay Dataview tables. A line in `Launches By Quarter` that starts with a link to a launch is shown under its chart.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
+### Upcoming launches
+
+- The launches Rocket Lab has announced but not flown yet are rows in the table in `Launch/Upcoming Launches.md`, copied from https://rocketlabcorp.com/missions/launches/ ("Upcoming Missions"). The website shows them as the Upcoming tab of Launches, and names the next three at the top of `Launches` (`.site/scripts/upcoming.ts` and `upcoming` in `.site/scripts/lists.ts`). Under the table, the note says how to keep it.
+- Columns: Mission, Customer, Rocket, Launch site, Date, Source, Checked. Link missions, customers, rockets and sites with `[[wikilinks]]` where a page exists. A mission named only after its rocket, such as `HASTE`, is shown as "HASTE for Lockheed Martin".
+- Date: as Rocket Lab writes it (`2026`, `NET June 2027`, `NET Q2 2027`, `TBC`, `Undisclosed`), then `YYYY-MM-DD`, then `YYYY-MM-DD HH:MM` in UTC once known. "NET" means no earlier than: `NET June 2027` is sorted as June 1, 2027, 00:00. A date the website can't read is shown as written and named in the build log.
+- Checked: the day the row was last compared with Rocket Lab's page.
+- When a launch flies, or gets a launch page with `outcome: ⌛`, delete its row. Delete a row that Rocket Lab drops from its list.
+
 ## Hardware pages
 
 - The website designs the Hardware list and every page in `Hardware/<kind>/` and `Software/` with `.site/scripts/hardware.ts`. In the vault they stay plain notes. Neutron and Archimedes keep their own pages until they are redesigned.
@@ -127,9 +135,9 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Mission pages
 
 - A mission is anything Rocket Lab works on that is more than a launch contract: spacecraft it builds, programs it supplies parts or software for, its own test spacecraft, and studies and proposals. Parts-only programs get a page only if Rocket Lab put out a release that names them. Aspera and STP-S30 are launch-only and stay for now; the owner may move them later.
-- The website does not design these pages yet. They are plain notes that end with "In the archive". The owner is looking at a mockup (2026-12-18). Until it is approved, change no website code for them.
+- The website designs every page in `Missions` and the Missions list with `.site/scripts/missions.ts` (the pull request from `missions-5-design`; the owner approved the mockup on 2026-12-18). A page gets the design once it has a `headline` and a `status`. In the vault they stay plain notes. The top of the page shows the first picture, the headline, the customers and the first three links under `## Links` as buttons, then four tiles: status, Rocket Lab's part, launch and contract. `## Timeline` is drawn as dated rows. The list is grouped by status, with buttons for the kind of mission, worked out from `role` and `status`.
 - Properties: `headline` (one or two plain sentences), `status` (`Proposed`, `In development`, `Awaiting launch`, `In orbit`, `Completed`, `Ended` or `Unknown`), `role` (a list of what Rocket Lab does: `Spacecraft`, `Launch`, `Operations`, `Solar power`, `Software`, `Components`, `Ground systems`, `Study`), `customer`, `hardware`, `subsidiary`, `contract`, `contract_value` (short, such as `"$515 million"`; leave it out if it was not disclosed), `announced`, `launched` (the UTC day) or `launch_window` (the announced wording, such as `"No earlier than late 2027"`), `launch` (the launch page, if Rocket Lab flew it), `launch_vehicle`, `launch_site`, and `last_checked` (the day the facts were last compared with their sources).
-- `title` is optional and replaces the file name as the title, without changing the address. It is used where a mission was renamed: GLIDE, NOAA SWFO-L1 and Viasat Echo (the spacecraft is called Maxwell).
+- `title` is optional and replaces the file name as the title, without changing the address. It is used where a mission was renamed: GLIDE (now the Carruthers Geocorona Observatory) and NOAA SWFO-L1 (now SOLAR-1). `Viasat Echo` was renamed `Maxwell` on 2026-12-18, because "Echo" is in no source; its old addresses forward (`MOVED` and `MOVED_HERE`).
 - Sections, in this order: `## Summary`, `## Rocket Lab's role`, `## Launch`, `## Spacecraft`, `## Objectives`, `## Timeline`, `## News`, `## Media`, `## Links`. Leave out the ones that don't apply.
 - `## Timeline` is a list with one dated step per line, such as `- 2025-11-13: Launched on New Glenn.` Write `2025-11` or `2025` if the day is not known.
 - Always say plainly what Rocket Lab did and did not do (build, launch, operate), and write "not confirmed" for anything a source does not give. Numbers from slides or forums are marked "(unofficial)".
@@ -171,14 +179,9 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ### Next, in this order
 
-1. **Upcoming launches.** Find a clean way to show the launches Rocket Lab has announced but not flown yet. Rocket Lab lists them under "Upcoming Missions" at https://rocketlabcorp.com/missions/launches/. On 2026-12-18 it named ten: LOXSAT (NASA and Eta Space, "2026"), Aspera (NASA, "2026"), TSIS-2 (NASA, "NET 2027"), HASTE for Lockheed Martin ("NET February 2027"), PolSIR 1 and PolSIR 2 (NASA, "NET June 2027"), Geospace Dynamics Constellation (NASA, "TBC"), and three HASTE missions with no date: Anduril, MACH-TB, and RSLP for the U.S. Space Force from Launch Complex 4. Agree these with the owner, with a mockup, before building:
-   - Where they live. A launch page is named `NNN - Name`, but the flight number, and often the name, is only known on launch day, so a planned launch would change address when it flies. Choices: a page per mission in `Missions` that the launch page links to once it flies, or one "Upcoming" list kept in a single note.
-   - How the dates are written. Rocket Lab gives "2026", "NET June 2027", "TBC" or "Undisclosed", but `launch_date` needs a real date and time, so the announced window needs its own property.
-   - How the list stays true. Dates slip and missions are renamed or dropped, so each entry needs its source and the date it was last checked.
-   - Where it shows: probably the launch lists and the home page.
-   - What exists already: a launch page with `outcome: ⌛` says "Not flown yet", and the launch lists name such pages in a "Not flown yet" line (`.site/scripts/launch-lists.ts`). No page uses it today. `Missions/LOXSAT.md` and `Missions/Aspera.md` exist, and still link to rocketlabusa.com.
-2. **Mission pages and list: the design.** The owner has a mockup (2026-12-18): a header with the picture, headline and buttons, four tiles (status, Rocket Lab's part, launch, contract), the timeline as dated rows, and a list grouped by status with buttons for the kind of mission. Build it only after the owner approves, in `.site/scripts/missions.ts`, from the properties under "Mission pages".
-3. **Last: automation.** A scheduled task that drafts updates for the owner to review.
+1. **Upcoming launches.** First version made on 2026-12-18 (the pull request from `upcoming-launches`): one list, not a page per launch, as the owner decided. See "Upcoming launches" under "Launch pages". A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
+2. **Mission pages and list: the design.** The owner approved the mockup on 2026-12-18. It is built in the pull request from `missions-5-design` (`.site/scripts/missions.ts`). See "Mission pages".
+3. **Last: automation.** Several scheduled agents, each watching one part of the archive (launches, upcoming launches, news releases, SEC filings and so on) and drafting updates as pull requests for the owner to review.
 
 ### Loose ends, waiting for a source or the owner
 
@@ -191,7 +194,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Company: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany. Five people have the group `Unconfirmed` (Lars Hoffman has left; the date is unknown). The longer texts of the launch customers were not all checked.
 - Text for the pages that have none, listed in the pull request from `nav-6-polish`.
 - Old links that have no match, listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`.
-- Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-21), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. The owner has not yet said whether to rename `Viasat Echo` to Maxwell. No page yet for the Space Based Interceptor work with Raytheon (one line in the Q1 2026 results is the only source). The 2026 releases about Heimdall GEO, SB-AMTI, Globalstar and Maxwell have no News page.
+- Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-21), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. No page yet for the Space Based Interceptor work with Raytheon (one line in the Q1 2026 results is the only source). The 2026 releases about Heimdall GEO, SB-AMTI, Globalstar and Maxwell have no News page.
 
 ### Done
 
