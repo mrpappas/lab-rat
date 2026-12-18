@@ -157,7 +157,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. The Iridium closing (December 17) was added on 2026-12-18; still missing from December alone: NASA GDC (Dec 8), HASTE for Lockheed Martin (Dec 10), Viasat and Equatys (Dec 14) and FCC approval of Iridium (Dec 15).
+2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. Every release from December 8 to 17, 2026 was added on 2026-12-18 (the pull requests from `news-iridium-closing` and `news-december-2026`).
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.

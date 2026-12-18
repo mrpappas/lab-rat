@@ -16,6 +16,7 @@ Photon is Rocket Lab’s flight proven, configurable spacecraft tailored for mis
 | [[014 - I Can't Believe It's Not Optical]] | Launched | 1        |
 | [[019 - They Go Up So Fast]]               | Launched | 1        |
 | [[LOXSAT]]                                 | Pending  | 1        |
+| [[NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation\|NASA GDC]] (first all-electric Photon) | Pending  | 1        |
 ## Specifications
 
 🔗 Spec Sheet: [[Photon spec sheet.pdf]]
