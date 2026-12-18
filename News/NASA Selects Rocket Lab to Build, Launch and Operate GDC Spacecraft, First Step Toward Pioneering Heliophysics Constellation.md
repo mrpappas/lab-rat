@@ -3,6 +3,7 @@ title: "NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, Fir
 source: "https://rocketlabcorp.com/updates/nasa-selects-rocket-lab-to-build-launch-and-operate-gdc-spacecraft-first-step-toward-pioneering-heliophysics-constellation/"
 author: "[[Rocket Lab]]"
 published: 2026-12-08
+mission: "[[Geospace Dynamics Constellation]]"
 customer: "[[NASA]]"
 tags:
  - space-systems

@@ -3,6 +3,7 @@ title: "Rocket Lab Selected by Viasat to Build 160 Satellite Buses for Equatys' 
 source: "https://rocketlabcorp.com/updates/new-blog-post-50/"
 author: "[[Rocket Lab]]"
 published: 2026-12-14
+mission: "[[Equatys Constellation]]"
 customer:
  - "[[Viasat]]"
  - "[[Equatys]]"
