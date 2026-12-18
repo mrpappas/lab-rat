@@ -482,6 +482,7 @@ article .f-table { margin-top: 0; th:first-child { width: 22%; } }
   .f-count { display: flex; align-items: center; gap: 0.8rem; min-height: 44px; margin: 0 0 0 auto; color: var(--gray); }
   .f-clear { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 620; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
 }
+.f-fresh { margin: 0.3rem 0 0.8rem; max-width: none; color: var(--gray); font-size: 0.93rem; a { color: inherit; text-decoration: underline; } }
 .f-more { width: 100%; min-height: 44px; margin-top: 1rem; border: 0; border-radius: 5px; background: var(--fill); color: var(--ink); font: inherit; font-weight: 620; cursor: pointer; &:hover { background: var(--ink); color: #fff; } }
 .filing-list [hidden] { display: none !important; }
 
