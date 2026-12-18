@@ -16,6 +16,7 @@ Customer:
   - "[[Trisept]]"
 mission:
   - "[[019 - They Go Up So Fast]]"
+  - "[[Photon Pathstone]]"
 tags:
   - electron
   - launch

@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-awarded-nasa-study-contrac
 author:
   - "[[Rocket Lab]]"
 published: 2024-10-07
+mission: "[[Mars Sample Return]]"
 description: "*The study proposes using Rocket Lab’s vertically integrated technologies to retrieve samples from the Red Planet for the first time in history as part of NASA’s Mars Sample Return Program.*"
 customer: "[[NASA]]"
 tags:
