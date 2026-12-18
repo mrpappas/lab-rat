@@ -840,6 +840,12 @@ export const filterScript = `document.addEventListener("nav", () => {
     to.searchParams.set("year", a.dataset.listYear)
     a.href = to.href
   }
+  // a kind of mission on the home page opens the Missions list with that button pressed
+  for (const a of document.querySelectorAll("a[data-list-kind]")) {
+    const to = new URL(a.href)
+    to.searchParams.set("kind", a.dataset.listKind)
+    a.href = to.href
+  }
   for (const box of document.querySelectorAll(".filing-list")) {
     const rows = [...box.querySelectorAll("tbody tr")]
     const chips = [...box.querySelectorAll(".f-chips button")]
