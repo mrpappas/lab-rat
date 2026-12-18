@@ -1,10 +1,11 @@
 ---
-
 name: SolAero
 website: https://rocketlabcorp.com/space-systems/solar/
 acquired: 2022-01-18
 cost: $80,000,000
 price: "$80 million"
+headline: "Albuquerque maker of solar cells and panels for spacecraft. Rocket Lab bought it in January 2022 for $80 million."
+announced: 2021-12-13
 ---
 
 **Name:** SolAero
@@ -12,12 +13,13 @@ price: "$80 million"
 **Acquired:** 2022-01-18
 **Cost:** $80,000,000
 
->[!summary]
-SolAero Technologies is a leading provider of high-performance solar cells, solar panels, and composite structural products for spacecraft. Based in Albuquerque, New Mexico, the company is renowned for its space-grade photovoltaics, which power satellites, space probes, and rovers, including high-profile missions like NASA's James Webb Space Telescope and Mars rovers. SolAero’s advanced manufacturing capabilities and lightweight designs make it a key supplier for commercial, civil, and national security space programs.
+SolAero makes solar cells, solar panels and composite structures for spacecraft. It was founded in 1998 and is based in Albuquerque, New Mexico. When Rocket Lab bought it, SolAero had 425 staff and said its products had flown on more than 1,000 missions, among them the James Webb Space Telescope and the Mars missions InSight and Ingenuity. Its chief executive, [[Dr. Brad Clevenger]], later became a Rocket Lab executive.
 
 ## 💰 Acquisition
 
-In January 2022, Rocket Lab acquired SolAero Technologies for $80 million in cash to expand its space systems division. The acquisition added SolAero’s cutting-edge solar technologies to Rocket Lab’s portfolio, enabling the company to vertically integrate satellite manufacturing with in-house solar power solutions. By acquiring one of the world’s leading suppliers of space solar panels, Rocket Lab aimed to reduce costs, ensure supply chain reliability, and offer more comprehensive satellite and mission support for commercial, civil, and government customers.
+Rocket Lab announced the agreement on December 13, 2021 and closed the purchase of SolAero Holdings, Inc. on January 18, 2022, for $80 million in cash.
+
+Sources: [[Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products|announcement of the agreement]], [[Rocket Lab Closes Acquisition of Space Solar Power Products Company SolAero Holdings, Inc.|announcement of the closing]], [[1-19-22 8-K - SolAero Acquisition|SEC filing]]
 
 ## 🌞 Solar Solutions
 
