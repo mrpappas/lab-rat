@@ -17,7 +17,7 @@ target_orbit: 510 km | 94.8°
 payload_mass: 80 kg
 recovery: No Attempt
 headline: "Electron carried four satellites for BlackSky, Unseenlabs and the U.S. Air Force."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/to-be-announced/
+mission_link: https://rocketlabcorp.com/missions/launches/to-be-announced/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  008 - Look Ma, No Hands
  
@@ -38,7 +38,7 @@ Electron carried the first satellite for [[Unseenlabs]], a French company that t
 | **Target Orbit** | 510 km &#124; 94.8°                                                                           |
 | **Payload Mass** | 80 kg                                                                                         |
 | **Recovery**     | No Attempt                                                                                    |
-| **Mission Link** | [Look Ma, No Hands](https://www.rocketlabusa.com/missions/missions-launched/to-be-announced/) |
+| **Mission Link** | [Look Ma, No Hands](https://rocketlabcorp.com/missions/launches/to-be-announced/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Launch-Media-Kit-Flight-eight.pdf)   |
 
 ![[Pasted image 20250406131836.png|300]]

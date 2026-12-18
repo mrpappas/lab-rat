@@ -14,7 +14,7 @@ target_orbit: 585 km | 97.66°
 payload_mass: 50 kg
 recovery: Partial Failure (Aerial Capture)
 headline: "Electron carried a Swedish science satellite, and a plan to catch its booster by helicopter was called off."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/catch-me-if-you-can/
+mission_link: https://rocketlabcorp.com/missions/launches/catch-me-if-you-can/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  032 - Catch Me If You Can
 
@@ -38,7 +38,7 @@ Rocket Lab wanted to catch the falling first stage with a helicopter, as it had 
 | **Target Orbit**   | 585 km \| 97.66°                                                                                    |
 | **Achieved Orbit** | 580 x 597 km \| 97.65°                                                                              |
 | **Recovery**       | Partial Failure (Aerial Capture)                                                                    |
-| **Mission Link**   | [Catch Me If You Can](https://www.rocketlabusa.com/missions/missions-launched/catch-me-if-you-can/) |
+| **Mission Link**   | [Catch Me If You Can](https://rocketlabcorp.com/missions/launches/catch-me-if-you-can/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F32-Catch-Me-Press-Kit.pdf)                |
 
 ![[Pasted image 20250406140526.png|300]]

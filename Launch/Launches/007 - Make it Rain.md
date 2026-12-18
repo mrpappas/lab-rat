@@ -17,7 +17,7 @@ target_orbit: 450 km | 45°
 payload_mass: 80 kg
 recovery: No Attempt
 headline: "Electron carried seven satellites, including one for BlackSky and one built by students in Melbourne."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/make-it-rain
+mission_link: https://rocketlabcorp.com/missions/launches/make-it-rain/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  007 - Make it Rain
  
@@ -38,7 +38,7 @@ The name is a joke about the weather. It rains a lot in Seattle, where Spaceflig
 | **Target Orbit** | 450 km &#124; 45°                                                                               |
 | **Payload Mass** | 80 kg                                                                                           |
 | **Recovery**     | No Attempt                                                                                      |
-| **Mission Link** | [Make It Rain](https://www.rocketlabusa.com/missions/missions-launched/make-it-rain)            |
+| **Mission Link** | [Make It Rain](https://rocketlabcorp.com/missions/launches/make-it-rain/)            |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-MAKE-IT-RAIN-press-kit.pdf) |
 
 ![[Pasted image 20250406131737.png|300]]

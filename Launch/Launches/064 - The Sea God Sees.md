@@ -14,7 +14,7 @@ target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: n/a
 headline: "Electron carried a radar satellite for Japan's iQPS, the company's third launch with Rocket Lab."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-sea-god-sees/
+mission_link: https://rocketlabcorp.com/missions/launches/the-sea-god-sees/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>   <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  064 - The Sea God Sees
 
@@ -39,7 +39,7 @@ It was the second of eight launches that iQPS had booked for 2025 and 2026.
 | **Target Orbit**   | 575 km \| 42°                                                                                    |
 | **Achieved Orbit** | 569 x 582 km \| 42.01°                                                                           |
 | **Recovery**       | No Attempt                                                                                       |
-| **Mission Link**   | [The Sea God Sees](https://www.rocketlabusa.com/missions/missions-launched/the-sea-god-sees/)    |
+| **Mission Link**   | [The Sea God Sees](https://rocketlabcorp.com/missions/launches/the-sea-god-sees/)    |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F64-iQPS-Presskit-The-Sea-God-Sees.pdf) |
 
 ![[Pasted image 20250505170132.png|300]]

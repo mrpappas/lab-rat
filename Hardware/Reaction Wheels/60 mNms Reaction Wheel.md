@@ -7,7 +7,7 @@ subsidiary: "[[Sinclair Interplanetary]]"
 
 This wheel packs high-torque motor phase current control electronics into a small package. There are 52 units on-orbit on 16 spacecraft, with the first launch in June 2014.
 
-🔗 Official Page: https://www.rocketlabusa.com/space-systems/satellite-components/reaction-wheels/
+🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW-0.06-Datasheet-v3.0.pdf]]
 
 

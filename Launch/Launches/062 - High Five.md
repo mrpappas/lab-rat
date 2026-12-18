@@ -13,7 +13,7 @@ target_orbit: 643 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried the last five of Kinéis's 25 satellites, finishing the company's network in nine months."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/high-five
+mission_link: https://rocketlabcorp.com/missions/launches/high-five/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  062 - High Five
 
@@ -37,7 +37,7 @@ The first of the five flew in June 2024. Having each rocket to itself let Kinéi
 | **Target Orbit**    | 643 km \| 97°                                                                                                                                                                                             |
 | **Achieved Orbits** | **Kineis-4A**: 643 x 644 km \| 97.97°<br>**Kineis-4B**: 642 x 645 km \| 97.97°<br>**Kineis-4C**: 644 x 646 km \| 97.97°<br>**Kineis-4D**: 644 x 645 km \| 97.97°<br>**Kineis-4E**: 644 x 647 km \| 97.97° |
 | **Recovery**        | No Attempt                                                                                                                                                                                                |
-| **Mission Link**    | [High Five](https://www.rocketlabusa.com/missions/missions-launched/high-five)                                                                                                                            |
+| **Mission Link**    | [High Five](https://rocketlabcorp.com/missions/launches/high-five/)                                                                                                                            |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Kineis-High-Five-Press-Kit.pdf)                                                                                                                  |
 
 

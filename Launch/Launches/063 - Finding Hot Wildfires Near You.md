@@ -13,7 +13,7 @@ target_orbit: 550 km | 97°
 payload_mass: Unknown
 recovery: No Attempt
 headline: "Electron carried eight wildfire-spotting satellites for OroraTech, four months after the contract was signed."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/finding-hot-wildfires-near-you/
+mission_link: https://rocketlabcorp.com/missions/launches/finding-hot-wildfires-near-you/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  063 - Finding Hot Wildfires Near You
 
@@ -37,7 +37,7 @@ OroraTech wanted the satellites in orbit in time for fire season, so Rocket Lab 
 | **Target Orbit**   | 550 km \| 97°                                                                                                                                                                                                                                                                                                                |
 | **Achieve Orbits** | **OTC-P1-1**: 527 x 566 km \| 97.52°<br>**OTC-P1-2**: 525 x 556 km \| 97.52°<br>**OTC-P1-3**: 524 x 556 km \| 97.52°<br>**OTC-P1-4**: 524 x 557 km \| 97.52°<br>**OTC-P1-5**: 526 x 552 km \| 97.52°<br>**OTC-P1-6**: 525 x 548 km \| 97.51°<br>**OTC-P1-7**: 520 x 556 km \| 97.51°<br>**OTC-P1-8**: 524 x 552 km \| 97.52° |
 | **Recovery**       | No Attempt                                                                                                                                                                                                                                                                                                                   |
-| **Mission Link**   | [Finding Hot Wildfires Near You](https://www.rocketlabusa.com/missions/missions-launched/finding-hot-wildfires-near-you/)                                                                                                                                                                                                    |
+| **Mission Link**   | [Finding Hot Wildfires Near You](https://rocketlabcorp.com/missions/launches/finding-hot-wildfires-near-you/)                                                                                                                                                                                                    |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F63-OroraTech-presskit.pdf)                                                                                                                                                                                                                                         |
 
 

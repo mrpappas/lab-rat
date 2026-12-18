@@ -21,4 +21,4 @@ Rocket Lab went public via SPAC merger on August 25, 2021.
 ### 🔗 Sources:
 
 - [[Rocket Lab Completes Merger with Vector Acquisition Corporation to Become Publicly Traded End-to-End Space Company]]
-- https://www.rocketlabusa.com/updates/rocket-lab-completes-merger-with-vector-acquisition-corporation-to-become-publicly-traded-end-to-end-space-company/
+- https://rocketlabcorp.com/updates/rocket-lab-completes-merger-with-vector-acquisition-corporation-to-become-publicly-traded-end-to-end-space-company/

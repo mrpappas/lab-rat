@@ -14,7 +14,7 @@ target_orbit: 425 km | 39.5°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried a DARPA satellite with an antenna that unfolds like a thin sheet."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/darpa-r3d2/
+mission_link: https://rocketlabcorp.com/missions/launches/darpa-r3d2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  005 - DARPA R3D2
  
@@ -37,7 +37,7 @@ It was Rocket Lab's first launch of 2019.
 | **Target Orbit** | 425 km &#124; 39.5°                                                                           |
 | **Payload Mass** | 150 kg                                                                                        |
 | **Recovery**     | No Attempt                                                                                    |
-| **Mission Link** | [DARPA R3D2](https://www.rocketlabusa.com/missions/missions-launched/darpa-r3d2/)             |
+| **Mission Link** | [DARPA R3D2](https://rocketlabcorp.com/missions/launches/darpa-r3d2/)             |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-press-kit-DARPA-R3D4.pdf) |
 
 ## Payload

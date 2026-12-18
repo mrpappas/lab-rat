@@ -14,7 +14,7 @@ target_orbit: 550 km | 40.5°
 payload_mass: 90 kg
 recovery: No Attempt
 headline: "Electron launched from the United States for the first time, with three satellites for HawkEye 360."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-2/
+mission_link: https://rocketlabcorp.com/missions/launches/new-mission-page-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  033 - Virginia is for Launch Lovers
 
@@ -38,7 +38,7 @@ Electron carried three satellites for [[HawkEye 360]], a U.S. company that finds
 | **Target Orbit**    | 550 km \| 40.5°                                                                                                   |
 | **Achieved Orbits** | **Hawk 6A**: 549 x 552 km \| 40.50°<br>**Hawk 6B**: 549 x 551 km \| 40.50°<br>**Hawk 6C**: 549 x 550 km \| 40.50° |
 | **Recovery**        | No Attempt                                                                                                        |
-| **Mission Link**    | [Virginia is for Launch Lovers](https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-2/)      |
+| **Mission Link**    | [Virginia is for Launch Lovers](https://rocketlabcorp.com/missions/launches/new-mission-page-2/)      |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Virginia-is-for-Launch-Lovers-Press-Kit6.pdf)            |
 
 ![[Pasted image 20250406140613.png|300]]

@@ -7,7 +7,7 @@ subsidiary: "[[Sinclair Interplanetary]]"
 
 Rocket Lab's largest wheel, suitable for 100 kg Earth-observation missions. There are currently 52 units on-orbit on 13 spacecraft, with the first launch in June 2016.
 
-🔗 Official Page: https://www.rocketlabusa.com/space-systems/satellite-components/reaction-wheels/
+🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW4-1.0-Datasheet-v3.1.pdf]]
 
 

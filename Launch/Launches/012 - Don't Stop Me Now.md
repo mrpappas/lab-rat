@@ -18,7 +18,7 @@ target_orbit: 570 x 590 km | 97.75°
 payload_mass: Classified
 recovery: No Attempt
 headline: "Electron carried satellites for the U.S. spy agency NRO, NASA and Australia."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/dont-stop-me-now/
+mission_link: https://rocketlabcorp.com/missions/launches/dont-stop-me-now/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  012 - Don't Stop Me Now
  
@@ -43,7 +43,7 @@ Rocket Lab had launched for the first two before, on [[011 - Birds of a Feather]
 | **Target Orbit** | 570 x 590 km &#124; 97.75°                                                                         |
 | **Payload Mass** | Classified                                                                                         |
 | **Recovery**     | No Attempt                                                                                         |
-| **Mission Link** | [Don't Stop Me Now](https://www.rocketlabusa.com/missions/missions-launched/dont-stop-me-now/)     |
+| **Mission Link** | [Don't Stop Me Now](https://rocketlabcorp.com/missions/launches/dont-stop-me-now/)     |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F12-DontStopMeNow-Presskit.pdf)           |
 
 ![[Pasted image 20250406132325.png|300]]

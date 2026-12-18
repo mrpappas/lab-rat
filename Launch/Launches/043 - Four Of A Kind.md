@@ -16,7 +16,7 @@ target_orbit: 530 km | 97°
 payload_mass: 112 kg
 recovery: Success (Ocean Landing)
 headline: "Electron carried four satellites that track objects in space, and its booster was recovered from the ocean."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/four-of-a-kind/
+mission_link: https://rocketlabcorp.com/missions/launches/four-of-a-kind/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  043 - Four Of A Kind
 
@@ -40,7 +40,7 @@ After the launch, Electron's first stage came down in the ocean and was recovere
 | **Target Orbit**    | 530 km &#124; 97°                                                                                                                                                        |
 | **Achieved Orbits** | **NorthStar 1**: 521 x 539 km \| 97.49°<br>**NorthStar 2**: 519 x 540 km \| 97.47°<br>**NorthStar 3**: 521 x 537 km \| 97.48°<br>**NorthStar 4**: 523 x 540 km \| 97.48° |
 | **Recovery**        | Success (Ocean Landing)                                                                                                                                                  |
-| **Mission Link**    | [Four Of A Kind](https://www.rocketlabusa.com/missions/missions-launched/four-of-a-kind/)                                                                                |
+| **Mission Link**    | [Four Of A Kind](https://rocketlabcorp.com/missions/launches/four-of-a-kind/)                                                                                |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F43-Four-Of-A-Kind-Press-Kit-updated.pdf)                                                                       |
 
 

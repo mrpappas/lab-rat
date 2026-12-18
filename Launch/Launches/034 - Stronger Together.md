@@ -14,7 +14,7 @@ target_orbit: 600 km | 44°
 payload_mass: 224 kg
 recovery: No Attempt
 headline: "Electron carried two radar satellites for Capella Space on its second launch from Virginia."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/stronger-together/
+mission_link: https://rocketlabcorp.com/missions/launches/stronger-together/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  034 - Stronger Together
  
@@ -38,7 +38,7 @@ It was Capella's second launch with Rocket Lab, after [[014 - I Can't Believe It
 | **Target Orbit**    | 600 km \| 44°                                                                                     |
 | **Achieved Orbits** | **Whitney 8**: 586 x 612 km \| 44.12°<br>**Whitney 7**: 597 x 602 km \| 44.01°                    |
 | **Recovery**        | No Attempt                                                                                        |
-| **Mission Link**    | [Stronger Together](https://www.rocketlabusa.com/missions/missions-launched/stronger-together/)   |
+| **Mission Link**    | [Stronger Together](https://rocketlabcorp.com/missions/launches/stronger-together/)   |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Capella-Stronger-Together-Press-Kit.pdf) |
 
 

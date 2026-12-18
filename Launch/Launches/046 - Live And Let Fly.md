@@ -14,7 +14,7 @@ target_orbit: Classified
 payload_mass: Classified
 recovery: No Attempt
 headline: "Electron carried a secret mission for the U.S. agency that runs spy satellites, its first from American soil."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/live-and-let-fly/
+mission_link: https://rocketlabcorp.com/missions/launches/live-and-let-fly/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  046 - Live And Let Fly
 
@@ -38,7 +38,7 @@ The payloads were classified. They were later identified as [USA 352](https://sp
 | **Target Orbit**    | Classified                                                                                                                                                |
 | **Achieved Orbits** | **USA 352**: 417 x 430 km \| 50.00°<br>**Mola**: 509 x 517 km \| 50.00°<br>**AeroCube 16A**: 509 x 515 \| 50.00°<br>**AeroCube 16B**: 509 x 514 \| 50.00° |
 | **Recovery**        | No Attempt                                                                                                                                                |
-| **Mission Link**    | [Live And Let Fly](https://www.rocketlabusa.com/missions/missions-launched/live-and-let-fly/)                                                             |
+| **Mission Link**    | [Live And Let Fly](https://rocketlabcorp.com/missions/launches/live-and-let-fly/)                                                             |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Live-Let-Fly-Press-Kit.pdf)                                                                      |
 
 

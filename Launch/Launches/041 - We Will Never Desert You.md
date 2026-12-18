@@ -15,7 +15,7 @@ target_orbit: 640 km | 53°
 payload_mass: 165 kg
 recovery: No Attempt
 headline: "Electron lost power two and a half minutes into the flight, and Capella Space's satellite was lost."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/we-will-never-desert-you/
+mission_link: https://rocketlabcorp.com/missions/launches/we-will-never-desert-you/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  041 - We Will Never Desert You
 
@@ -55,7 +55,7 @@ Rocket Lab found that three rare conditions had to happen at once:
 | **Target Orbit** | 640 km &#124; 53°                                                                                              |
 | Achieved Orbit   | n/a                                                                                                            |
 | **Recovery**     | No Attempt                                                                                                     |
-| **Mission Link** | [We Will Never Desert You](https://www.rocketlabusa.com/missions/missions-launched/we-will-never-desert-you/)  |
+| **Mission Link** | [We Will Never Desert You](https://rocketlabcorp.com/missions/launches/we-will-never-desert-you/)  |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-Capella-We-Will-Never-Desert-You-Press-Kit.pdf) |
 
 ![[Pasted image 20250406141712.png|300]]

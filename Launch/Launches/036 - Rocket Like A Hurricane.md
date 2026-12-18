@@ -15,7 +15,7 @@ target_orbit: 550 km | 32°
 payload_mass: 10 kg
 recovery: No Attempt
 headline: "Electron carried the first two of NASA's four TROPICS satellites, which watch hurricanes form."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/rocket-like-a-hurricane/
+mission_link: https://rocketlabcorp.com/missions/launches/rocket-like-a-hurricane/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  036 - Rocket Like A Hurricane
 
@@ -40,7 +40,7 @@ TROPICS is a group of four small satellites that measure the rain and strength o
 | **Target Orbit**    | 550 km \| 32°                                                                                               |
 | **Achieved Orbits** | **TROPICS SV05**: 538 x 555 km \| 32.73°<br>**TROPICS SV06**: 535 x 553 km \| 32.73°                        |
 | **Recovery**        | No Attempt                                                                                                  |
-| **Mission Link**    | [Rocket Like A Hurricane](https://www.rocketlabusa.com/missions/missions-launched/rocket-like-a-hurricane/) |
+| **Mission Link**    | [Rocket Like A Hurricane](https://rocketlabcorp.com/missions/launches/rocket-like-a-hurricane/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/TROPICS-PRESS-KIT-F36-F37.pdf)                     |
 
 ![[Pasted image 20250406140838.png|300]]

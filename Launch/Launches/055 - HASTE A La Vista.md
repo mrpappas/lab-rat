@@ -16,7 +16,7 @@ payload_mass: unknown
 contract: "[[MACH-TB]]"
 recovery: n/a
 headline: "HASTE's second flight carried a hypersonic test for the U.S. Department of Defense."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/haste-a-la-vista/
+mission_link: https://rocketlabcorp.com/missions/launches/haste-a-la-vista/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  055 - HASTE A La Vista
 
@@ -40,7 +40,7 @@ Another Electron lifted off from New Zealand less than 24 hours later, with [[05
 | **Payload Mass** | unknown                                                                                       |
 | **Target Orbit** | Suborbital                                                                                    |
 | **Recovery**     | n/a                                                                                           |
-| **Mission Link** | [HASTE A La Vista](https://www.rocketlabusa.com/missions/missions-launched/haste-a-la-vista/) |
+| **Mission Link** | [HASTE A La Vista](https://rocketlabcorp.com/missions/launches/haste-a-la-vista/) |
 | **Press Kit**    | 🚫 No Press Kit Issued for this Mission                                                       |
 
 

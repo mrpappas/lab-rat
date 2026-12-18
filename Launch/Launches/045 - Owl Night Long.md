@@ -14,7 +14,7 @@ target_orbit: 561 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron carried a radar satellite for Synspective, the Japanese company's fourth launch with Rocket Lab."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-night-long/
+mission_link: https://rocketlabcorp.com/missions/launches/owl-night-long/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  045 - Owl Night Long
 
@@ -38,7 +38,7 @@ Rocket Lab had launched all of Synspective's satellites so far: [[017 - The Owl'
 | **Target Orbit**   | 561 km \| 97°                                                                                            |
 | **Achieved Orbit** | 554 x 580 km \| 97.56°                                                                                   |
 | **Recovery**       | No Attempt                                                                                               |
-| **Mission Link**   | [Owl Night Long](https://www.rocketlabusa.com/missions/missions-launched/owl-night-long/)                |
+| **Mission Link**   | [Owl Night Long](https://rocketlabcorp.com/missions/launches/owl-night-long/)                |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/RL-Synspective-Owl-Night-Long-Press-Kit-v2.pdf) |
 
 

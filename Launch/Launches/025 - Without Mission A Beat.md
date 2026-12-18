@@ -14,7 +14,7 @@ target_orbit: 430 km | 53°
 payload_mass: 120 kg
 recovery: No Attempt
 headline: "Electron carried two BlackSky satellites, growing the company's network to 14."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/without-mission-a-beat/
+mission_link: https://rocketlabcorp.com/missions/launches/without-mission-a-beat/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  025 - Without Mission A Beat
  
@@ -38,7 +38,7 @@ Rocket Lab had now put 112 satellites in orbit, and most of BlackSky's.
 | **Target Orbit**    | 430 km \| 53°                                                                                              |
 | **Achieved Orbits** | **Global-18**: 428 x 440 km \| 53.01°<br>**Global-20**: 426 x 439 km \| 53.00°                             |
 | **Recovery**        | No Attempt                                                                                                 |
-| **Mission Link**    | [Without Mission A Beat](https://www.rocketlabusa.com/missions/missions-launched/without-mission-a-beat/)  |
+| **Mission Link**    | [Without Mission A Beat](https://rocketlabcorp.com/missions/launches/without-mission-a-beat/)  |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Without-Mission-A-Beat-Press-Kit2.pdf) |
 
 
