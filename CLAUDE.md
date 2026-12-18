@@ -157,7 +157,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding.
+2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. The Iridium closing (December 17) was added on 2026-12-18; still missing from December alone: NASA GDC (Dec 8), HASTE for Lockheed Martin (Dec 10), Viasat and Equatys (Dec 14) and FCC approval of Iridium (Dec 15).
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.
@@ -180,7 +180,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - done (2026-12-17): a headline, a summary in our own words and a payload section on every page
    - still missing, to fill in when a source turns up: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103
-11. Website clean-up (2026-12-18): outside links open in a new tab, a plainer home page headline, the note on the filing lists, "Earlier roles" on the People list, a simpler "What is Rocket Lab?", old rocketlabusa.com links replaced where a matching page exists, and one design for the companies Rocket Lab owns, with a page for each. Still to do: a filing page for the 8-K of December 17, 2026 on the Iridium closing, logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany, and the old links that have no match (listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`).
+11. Website clean-up (2026-12-18): outside links open in a new tab, a plainer home page headline, the note on the filing lists, "Earlier roles" on the People list, a simpler "What is Rocket Lab?", old rocketlabusa.com links replaced where a matching page exists, and one design for the companies Rocket Lab owns, with a page for each. The filing pages for the 8-K and S-8 of December 17, 2026 on the Iridium closing were added with its news release (the pull request from `news-iridium-closing`). Still to do: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany, and the old links that have no match (listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`).
 12. Hardware, to be finished before step 9. Neutron is left out: it will be done separately.
    - a new Hardware list that matches the rest of the site
    - a new design for the hardware pages, so the specifications and information already in them are easier to find and read

@@ -296,7 +296,7 @@ export function createLists(site: Site) {
         card("/hardware/#spacecraft", "Spacecraft", "Satellites built for space agencies, the U.S. military and companies"),
         card("/partners", "Who it works with", `${inDir("Organization/Partners").length} customers, agencies and suppliers`),
         card("/people", "Who runs it", "Executives, board and leadership"),
-        card("/acquisitions", "What it has bought", "Makers of solar panels, star trackers, sensors and more"),
+        card("/acquisitions", "What it has bought", "The Iridium satellite network, and makers of solar panels, star trackers, sensors and more"),
       ]),
       "## Where to go next",
       rowsOf([

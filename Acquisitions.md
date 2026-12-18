@@ -3,7 +3,7 @@
 
 | Company                                 | Closed           | Price                                         | Source |
 | --------------------------------------- | ---------------- | --------------------------------------------- | ------ |
-| [[Iridium]]                             | December 17 2026 | About $8.0 billion with debt. $27.00 in cash and 0.4 Rocket Lab shares for each Iridium share | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm) |
+| [[Iridium]]                             | December 17 2026 | About $8.0 billion with debt. $27.00 in cash and 0.4 Rocket Lab shares for each Iridium share | [[12-17-26 8-K - Iridium Purchase Completed\|SEC filing]] |
 | [[Motiv Space Systems]]                 | May 26 2026      | $44.5 million                                 | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm) |
 | [[Mynaric]]                             | April 14 2026    | $155.3 million, almost all in shares          | [[04-14-26 8-K - Mynaric Acquisition Completed\|SEC filing]] |
 | [[Precision Components Limited]]        | February 2026    | Not disclosed                                    | [News release](https://investors.rocketlabcorp.com/node/12076/pdf) |
