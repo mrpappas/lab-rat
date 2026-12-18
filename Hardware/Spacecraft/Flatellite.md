@@ -5,7 +5,7 @@
 
 A scalable, long-life, high-power, stackable satellite, Flatellite enables secure, low-latency, high-speed connectivity and remote sensing capability for national security, defense, and commercial markets. Flatellite employs a low-profile, stackable structure to maximize the number of satellites that can be deployed per launch and has seamless integration with Rocket Lab’s own Neutron rocket.
 
-[Rocket Lab Spacecraft Page](https://www.rocketlabusa.com/space-systems/spacecraft/)
+[Rocket Lab Spacecraft Page](https://rocketlabcorp.com/space-systems/spacecraft/)
 
 [[Peter Beck]] on how Rocket Lab intends to utilize Flatellite in the building their own constellation(s): 
 

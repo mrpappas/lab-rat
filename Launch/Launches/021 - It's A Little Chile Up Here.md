@@ -14,7 +14,7 @@ target_orbit: 600 km | 37°
 payload_mass: Unknown
 recovery: No Attempt
 headline: "Electron returned to flight after its May 2021 failure, with a test satellite for the U.S. Space Force."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-a-little-chile-up-here/
+mission_link: https://rocketlabcorp.com/missions/launches/its-a-little-chile-up-here/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  021 - It's A Little Chile Up Here
  
@@ -40,7 +40,7 @@ The name is a nod to the green chile of New Mexico, where the Space Test Program
 | **Target Orbit**   | 600 km \| 37°                                                                                                      |
 | **Achieved Orbit** | 598 x 609 km \| 37.02°                                                                                             |
 | **Recovery**       | No Attempt                                                                                                         |
-| **Mission Link**   | [It's A Little Chile Up Here](https://www.rocketlabusa.com/missions/missions-launched/its-a-little-chile-up-here/) |
+| **Mission Link**   | [It's A Little Chile Up Here](https://rocketlabcorp.com/missions/launches/its-a-little-chile-up-here/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Its-A-Little-Chile-Up-Here-Press-Kit-sml.pdf)  |
 
 ![[Pasted image 20250406135406.png|300]]

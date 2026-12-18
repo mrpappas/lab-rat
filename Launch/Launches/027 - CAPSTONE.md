@@ -16,7 +16,7 @@ target_orbit: Translunar Injection (TLI)
 payload_mass: 320kg LEO / 80kg TLI
 recovery: No Attempt
 headline: "Electron and Rocket Lab's own spacecraft sent NASA's CAPSTONE satellite on its way to the Moon."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/capstone/
+mission_link: https://rocketlabcorp.com/missions/launches/capstone/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  027 - CAPSTONE
 
@@ -39,7 +39,7 @@ Electron is too small to reach the Moon by itself, so Rocket Lab added a [[Photo
 | **Payload Mass** | 320kg LEO / 80kg TLI                                                              |
 | **Target Orbit** | Translunar Injection (TLI)                                                        |
 | **Recovery**     | No Attempt                                                                        |
-| **Mission Link** | [CAPSTONE](https://www.rocketlabusa.com/missions/missions-launched/capstone/)     |
+| **Mission Link** | [CAPSTONE](https://rocketlabcorp.com/missions/launches/capstone/)     |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/CAPSTONE-Press-Kit3.pdf) |
 
 

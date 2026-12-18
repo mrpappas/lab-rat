@@ -16,7 +16,7 @@ target_orbit: 400 km | 82.9°
 payload_mass: 13 kg
 recovery: No Attempt
 headline: "Electron reached orbit for the first time, on only its second flight."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/still-testing/
+mission_link: https://rocketlabcorp.com/missions/launches/still-testing/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  002 - Still Testing
  
@@ -36,7 +36,7 @@ The flight also tried out a small extra stage with its own engine, which [[Rocke
 | **Target Orbit** | 400 km &#124; 82.9°                                                                     |
 | **Payload Mass** | 13 kg                                                                                   |
 | **Recovery**     | No Attempt                                                                              |
-| **Mission Link** | [Still Testing](https://www.rocketlabusa.com/missions/missions-launched/still-testing/) |
+| **Mission Link** | [Still Testing](https://rocketlabcorp.com/missions/launches/still-testing/) |
 
 ![[Pasted image 20250406125944.png|300]]
 

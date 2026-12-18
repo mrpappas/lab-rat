@@ -3,7 +3,7 @@ subsidiary: "[[SolAero Technologies]]"
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🌞 Solar Solutions|Hardware]] <span style="color: LightSlateGray">></span> Substrates & Panels
 
-https://www.rocketlabusa.com/space-systems/solar/substrates-and-panels/
+https://rocketlabcorp.com/space-systems/solar/substrates-and-panels/
 ## Composite satellite bus and payload structures and PVA panel substrates
 
 - 45,000-ft2 (4,200-m2) of composite layup operations

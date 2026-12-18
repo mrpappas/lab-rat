@@ -16,7 +16,7 @@ target_orbit: Suborbital
 payload_mass: unknown
 recovery: n/a
 headline: "HASTE flew for the first time, giving the U.S. a new way to test hypersonic technology."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/scouts-arrow/
+mission_link: https://rocketlabcorp.com/missions/launches/scouts-arrow/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  038 - Scout's Arrow
  
@@ -40,7 +40,7 @@ The customer was [[Leidos]], for a U.S. Department of Defense project called [[M
 | **Target Orbit** | Suborbital                                                                             |
 | **Payload Mass** | unknown                                                                                |
 | **Recovery**     | n/a                                                                                    |
-| **Mission Link** | [Scout's Arrow](https://www.rocketlabusa.com/missions/missions-launched/scouts-arrow/) |
+| **Mission Link** | [Scout's Arrow](https://rocketlabcorp.com/missions/launches/scouts-arrow/) |
 | **Press Kit**    | 🚫 No Press Kit Issued for this Mission                                                |
 
 

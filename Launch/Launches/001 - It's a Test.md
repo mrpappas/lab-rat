@@ -14,7 +14,7 @@ target_orbit: 500 km | 85°
 payload_mass: 0 kg
 recovery: No Attempt
 headline: "Electron flew for the first time and reached space, but a ground equipment error ended the flight before orbit."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-a-test/
+mission_link: https://rocketlabcorp.com/missions/launches/its-a-test/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  001 - It's a Test
 
@@ -47,7 +47,7 @@ The equipment belonged to a contractor and had been set up wrongly. Rocket Lab's
 | **Target Orbit** | 500 km &#124; 85°                                                                  |
 | **Payload Mass** | 0 kg                                                                               |
 | **Recovery**     | No Attempt                                                                         |
-| **Mission Link** | [It's a Test](https://www.rocketlabusa.com/missions/missions-launched/its-a-test/) |
+| **Mission Link** | [It's a Test](https://rocketlabcorp.com/missions/launches/its-a-test/) |
 
 ![[Pasted image 20250406125925.png|300]]
 

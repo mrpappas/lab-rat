@@ -14,7 +14,7 @@ target_orbit: 470 km | 59°
 payload_mass: 138 kg
 recovery: No attempt
 headline: "Electron carried BlackSky's first Gen-3 satellite, with a much sharper camera."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/fasten-your-space-belts/
+mission_link: https://rocketlabcorp.com/missions/launches/fasten-your-space-belts/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  060 - Fasten Your Space Belts
 
@@ -38,7 +38,7 @@ It was Rocket Lab's ninth launch for BlackSky since 2019, and came ten days afte
 | **Target Orbit**   | 470 km \| 59°                                                                                               |
 | **Achieved Orbit** | 466 x 476 km \| 59.00°                                                                                      |
 | **Recovery**       | No Attempt                                                                                                  |
-| **Mission Link**   | [Fasten Your Space Belts](https://www.rocketlabusa.com/missions/missions-launched/fasten-your-space-belts/) |
+| **Mission Link**   | [Fasten Your Space Belts](https://rocketlabcorp.com/missions/launches/fasten-your-space-belts/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/RL-F60-BlackSky-Fasten-Your-Space-Belts.pdf)       |
 
 

@@ -3,7 +3,7 @@
 
 SOLIS is a commercial plug-in to the [ANSYS, Inc Systems ToolKit (STKTM)](https://www.ansys.com/products/missions/ansys-stk) mission analysis software, providing integrated end-to-end spacecraft simulation. Running [[MAX Flight Software]] and [[MAX Flight Software#ODySSy|ODySSy]], SOLIS provides simulation capabilities of all major spacecraft subsystems.
 
-🔗 https://www.rocketlabusa.com/space-systems/space-software/
+🔗 https://rocketlabcorp.com/space-systems/space-software/
 [📄 MAX and SOLIS Documentation](https://max.rocketlabusa.com/docs#Welcome.md)
 
 ![[Pasted image 20250312190140.png]]

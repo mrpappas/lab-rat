@@ -20,7 +20,7 @@ role_note: "Rocket Lab's ESCAPADE press kit for the November 2025 launch gives t
 
 Christophe Mandy oversaw the design, building and testing of both ESCAPADE spacecraft, which launched on November 13, 2025.
 
-Source: [Rocket Lab's ESCAPADE press kit](https://rocketlabusa.com/assets/Uploads/RL-ESCAPADE-Press-Kit2.pdf)
+Source: [Rocket Lab's ESCAPADE press kit](https://rocketlabcorp.com/assets/Uploads/RL-ESCAPADE-Press-Kit2.pdf)
 
 ## 💼 SEC Filings
 ```dataview

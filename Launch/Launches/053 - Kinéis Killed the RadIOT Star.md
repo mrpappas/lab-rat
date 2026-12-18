@@ -14,7 +14,7 @@ target_orbit: 643 km | 98°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried five satellites for Kinéis, the second of five launches."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/kineis-killed-the-radiot-star/
+mission_link: https://rocketlabcorp.com/missions/launches/kineis-killed-the-radiot-star/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  053 - Kinéis Killed the RadIOT Star
 
@@ -38,7 +38,7 @@ Rocket Lab had now put 192 satellites in orbit.
 | **Target Orbit**    | 643 km \| 98°                                                                                                                                                                                             |
 | **Achieved Orbits** | **Kineis-3A**: 636 x 640 km \| 98.02°<br>**Kineis-3B**: 635 x 639 km \| 98.01°<br>**Kineis-3C**: 638 x 640 km \| 98.01°<br>**Kineis-3D**: 638 x 640 km \| 98.02°<br>**Kineis-3E**: 637 x 640 km \| 98.01° |
 | **Recovery**        | No Attempt                                                                                                                                                                                                |
-| **Mission Link**    | [Kinéis Killed the RadIOT Star](https://www.rocketlabusa.com/missions/missions-launched/kineis-killed-the-radiot-star/)                                                                                   |
+| **Mission Link**    | [Kinéis Killed the RadIOT Star](https://rocketlabcorp.com/missions/launches/kineis-killed-the-radiot-star/)                                                                                   |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/RL-F53-Kineis-Killed-the-RadIOT-Star-Press-Kit.pdf)                                                                                              |
 
 ![[Pasted image 20250406150823.png|300]]

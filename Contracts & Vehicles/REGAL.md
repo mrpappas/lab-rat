@@ -31,7 +31,7 @@ Rocket Lab signed a Cooperative Research and Development Agreement with [[USTRAN
 - Modeled logistics timelines, G-force constraints, and delivery architectures
 - Supported early requirements development for the **Rocket Cargo Vanguard**
 
-🔗 [Press Release](https://www.rocketlabusa.com/updates/rocket-lab-signs-agreement-with-ustranscom-to-explore-using-neutron-and-electron-rockets-to-deliver-cargo-around-the-world/)
+🔗 [Press Release](https://rocketlabcorp.com/updates/rocket-lab-signs-agreement-with-ustranscom-to-explore-using-neutron-and-electron-rockets-to-deliver-cargo-around-the-world/)
 
 > *This CRADA was non-monetary, but paved the way for future flight demos under REGAL.*
 
@@ -44,7 +44,7 @@ Rocket Lab was awarded a task order under REGAL Call 002 to conduct a full **ret
 - Performs controlled re-entry and landing with full cargo intact
 - Evaluates TPS, dynamic loads, landing accuracy, and rapid offload
 
-🔗 [Press Release](https://www.rocketlabusa.com/updates/rocket-lab-partners-with-u-s-air-force-for-neutron-launch-for-re-entry-mission/)
+🔗 [Press Release](https://rocketlabcorp.com/updates/rocket-lab-partners-with-u-s-air-force-for-neutron-launch-for-re-entry-mission/)
 #### Estimated Contract Value: Unknown
 
 - **$54.2M** earmarked in AFRL’s FY25 budget for 'Rocket Cargo' flight testing, this likely includes [SpaceX's 5 year, ~$100m task order](https://spacenews.com/spacex-wins-102-million-air-force-contract-to-demonstrate-technologies-for-point-to-point-space-transportation/)

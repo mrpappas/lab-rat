@@ -14,7 +14,7 @@ target_orbit: 500 km | 85°
 payload_mass: 78 kg
 recovery: No Attempt
 headline: "Electron carried 13 small satellites on its first launch for NASA."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/elana-19/
+mission_link: https://rocketlabcorp.com/missions/launches/elana-19/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  004 - NASA ELaNa-19
  
@@ -35,7 +35,7 @@ Small research satellites usually share a big rocket and go wherever its main cu
 | **Target Orbit** | 500 km &#124; 85°                                                                                |
 | **Payload Mass** | 78 kg                                                                                            |
 | **Recovery**     | No Attempt                                                                                       |
-| **Mission Link** | [NASA ELaNa-19](https://www.rocketlabusa.com/missions/missions-launched/elana-19/)               |
+| **Mission Link** | [NASA ELaNa-19](https://rocketlabcorp.com/missions/launches/elana-19/)               |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/NASA-ELANA19-Presskit-December2019.pdf) |
 
 ![[Pasted image 20250406130112.png|300]]

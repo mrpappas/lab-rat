@@ -1,12 +1,12 @@
 ---
 name: Sinclair Interplanetary
-website: https://www.rocketlabusa.com/space-systems/satellite-components/
+website: https://rocketlabcorp.com/space-systems/satellite-components/
 acquired: 2020-04-30
 cost: Undisclosed
 ---
 
 **Name:** Sinclair Interplanetary
-**Website:** https://www.rocketlabusa.com/space-systems/satellite-components/
+**Website:** https://rocketlabcorp.com/space-systems/satellite-components/
 **Acquired:** 2020-04-30
 **Cost:** Undisclosed
 

@@ -3,7 +3,7 @@
 
 Electron is a two-stage, partially reusable orbital launch vehicle developed by Rocket Lab. Electron services the commercial small satellite launch market. It's the third most launched small-lift launch vehicle in history. Its [[#Rutherford Engine]] engines are the first electric-pump-fed engine to power an orbital-class rocket. Electron is often flown with a [[#Kick Stage]] or Rocket Lab's [[Photon]] spacecraft.
 
-🚀 https://www.rocketlabusa.com/launch/electron/
+🚀 https://rocketlabcorp.com/launch/electron/
 🔗 https://en.wikipedia.org/wiki/Rocket_Lab_Electron
 
 ![[Pasted image 20250818181800.png]]

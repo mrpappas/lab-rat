@@ -14,13 +14,13 @@ target_orbit: Classified
 payload_mass: Classified
 recovery: No Attempt
 headline: "Electron carried one satellite for a customer Rocket Lab did not name, under ten weeks after the contract was signed."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/changes-in-latitudes-changes-in-attitudes/
+mission_link: https://rocketlabcorp.com/missions/launches/changes-in-latitudes-changes-in-attitudes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  054 - Changes In Latitudes, Changes In Attitudes
 
 >[!Success] Mission Success
 
-Electron carried one satellite for a commercial customer that Rocket Lab kept confidential. The contract had been signed less than ten weeks earlier, one of the company's fastest turnarounds [from contract to launch](https://www.rocketlabusa.com/updates/from-contract-to-space-in-less-than-ten-weeks-rocket-lab-launches-its-54th-electron-mission/).
+Electron carried one satellite for a commercial customer that Rocket Lab kept confidential. The contract had been signed less than ten weeks earlier, one of the company's fastest turnarounds [from contract to launch](https://rocketlabcorp.com/updates/from-contract-to-space-in-less-than-ten-weeks-rocket-lab-launches-its-54th-electron-mission/).
 
 >[!hint] Who the customer might be
 >[A list of New Zealand government documents](https://www.mbie.govt.nz/about/open-government-and-official-information/release-of-information/lists-of-ministerial-documents-by-portfolio/space#September) points to [[E-Space]]. The satellite is thought to be ProtoSat-1, a technology test. It is registered in Rwanda, which has applied to run a network of about 300,000 satellites with E-Space.
@@ -39,7 +39,7 @@ Electron carried one satellite for a commercial customer that Rocket Lab kept co
 | **Target Orbit**   | Classified                                                                                                                                       |
 | **Achieved Orbit** | 635 x 651 km \| 97.92°                                                                                                                           |
 | **Recovery**       | No Attempt                                                                                                                                       |
-| **Mission Link**   | [Changes In Latitudes, Changes In Attitudes](https://www.rocketlabusa.com/missions/missions-launched/changes-in-latitudes-changes-in-attitudes/) |
+| **Mission Link**   | [Changes In Latitudes, Changes In Attitudes](https://rocketlabcorp.com/missions/launches/changes-in-latitudes-changes-in-attitudes/) |
 | **Press Kit**      | 🚫 No Press Kit. Confidential customer.                                                                                                          |
 
 
