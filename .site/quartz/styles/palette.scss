@@ -6,19 +6,19 @@
   --ink: #16130f; /* text on a section color */
   --band: #131315; /* off-black: menu, title band and footer, in both modes */
 
-  --c-launch: #ff7a59; /* red */
-  --c-hardware: #a97f68; /* copper */
-  --c-org: #ded7c6; /* bone: people, partners and the rest of Company */
-  --c-money: #93d88f; /* green: results, filings and insider sales */
-  --c-interviews: #c8ae7f; /* brass */
-  --c-news: #779dbf; /* steel blue */
+  --c-launch: #ff6a45; /* red */
+  --c-hardware: #c98658; /* copper */
+  --c-org: #e8dcbc; /* bone: people, partners and the rest of Company */
+  --c-money: #7edb78; /* green: results, filings and insider sales */
+  --c-interviews: #dbb662; /* brass */
+  --c-news: #62a2dc; /* steel blue */
 
   --a-launch: #b83614;
-  --a-hardware: #7a4c34;
-  --a-org: #5c5645;
-  --a-money: #23702a;
-  --a-interviews: #6f5721;
-  --a-news: #2a5f8d;
+  --a-hardware: #8a4720;
+  --a-org: #615639;
+  --a-money: #1b7424;
+  --a-interviews: #7a5a0e;
+  --a-news: #1d60a0;
 
   --tile: #f4f4f5; /* panels */
   --won: #23702a;
@@ -27,12 +27,12 @@
   --lost-tint: #f9dedb;
 }
 :root[saved-theme="dark"] {
-  --a-launch: #ff8f72;
-  --a-hardware: #d3ab95;
-  --a-org: #ded7c6;
-  --a-money: #a4e2a0;
-  --a-interviews: #d8c193;
-  --a-news: #9cbfdc;
+  --a-launch: #ff8a6b;
+  --a-hardware: #e3a77c;
+  --a-org: #e8dcbc;
+  --a-money: #93e78c;
+  --a-interviews: #e8c478;
+  --a-news: #88c0f0;
 
   --tile: #2d2d31;
   --won: #a4e2a0;
@@ -40,6 +40,11 @@
   --lost: #ff9d8f;
   --lost-tint: #54292a;
 }
+
+/* secondary text (dates, notes, captions): a little darker than Quartz's grey, for easier reading.
+   Doubled :root so it wins over the colors in quartz.config.yaml. */
+:root:root { --gray: #5a5a62; }
+:root:root[saved-theme="dark"] { --gray: #b1b1b9; }
 
 /* Each section's color. A link preview (.popover) carries the section of the page it shows, not of the page it is on. So does a search result (.hit). */
 @each $section, $color in ("home": "launch", "launches": "launch", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") {
@@ -53,13 +58,13 @@
 
 /* the colors of charts and panels, worked out from the ones above */
 :root {
-  --q-tile: var(--tile); --q-lead: var(--won-tint); --q-gaap: #23702a; --q-adj: var(--a-news); --q-then: #a9dca5; --q-now: #23702a; --q-band: #cfe9cc; --q-launch: var(--c-launch);
+  --q-tile: var(--tile); --q-lead: var(--won-tint); --q-gaap: var(--a-money); --q-adj: var(--a-news); --q-then: #a9dca5; --q-now: var(--a-money); --q-band: #cfe9cc; --q-launch: var(--c-launch);
   --l-tile: var(--tile); --l-lead: color-mix(in srgb, var(--c-launch) 22%, var(--light)); --l-won: var(--won-tint); --l-won-text: var(--won); --l-lost: var(--lost-tint); --l-band: #ff9d83;
   --f-tile: var(--tile); --f-lead: #f0eee8; --f-kept: #8d8672; --f-up: var(--won); --f-swap: var(--a-news); --f-bar: color-mix(in srgb, var(--c-money) 70%, #6c6c74);
   --o-lead: color-mix(in srgb, var(--c-org) 34%, var(--light)); --o-then: color-mix(in srgb, var(--a-org) 42%, var(--light)); --o-now: var(--a-org);
 }
 :root[saved-theme="dark"] {
-  --q-gaap: #4fa84a; --q-then: #41693f; --q-now: #a4e2a0; --q-band: #3c5f3a;
+  --q-gaap: #4fa84a; --q-then: #41693f; --q-now: #93e78c; --q-band: #3c5f3a;
   --l-band: #c2573b;
   --f-lead: #3a3832; --f-kept: #a39c88;
   --o-lead: color-mix(in srgb, var(--c-org) 20%, var(--light));
