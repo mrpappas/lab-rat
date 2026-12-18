@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Debuts Fully Autonomous Flight Termination System  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-debuts-fully-autonomous-flight-termination-system/
+source: https://rocketlabcorp.com/updates/rocket-lab-debuts-fully-autonomous-flight-termination-system/
 author:
   - "[[Rocket Lab]]"
 published: 2019-12-09
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Debuts Fully Autonomous Flight Termination System  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-debuts-fully-autonomous-flight-termination-system/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-debuts-fully-autonomous-flight-termination-system/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-12-09
 **Description:** *Rocket Lab demonstrated the system on the company’s recent 10th Electron launch in a move that will enable a higher launch cadence and deliver responsive launch capability*

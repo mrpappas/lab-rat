@@ -7,7 +7,7 @@ subsidiary: "[[Sinclair Interplanetary]]"
 
 Rocket Lab's largest wheel in production designed for long-life and reliability. The 12Nms is ideal for high volume constellation missions and spacecraft with masses as high as 600-650 kg.
 
-🔗Official Page: https://www.rocketlabusa.com/space-systems/satellite-components/reaction-wheels/
+🔗Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋Data Sheet: [[RW4-12-Datasheet-v3.0.pdf]]
 
 ![[Pasted image 20241230000233.png]]

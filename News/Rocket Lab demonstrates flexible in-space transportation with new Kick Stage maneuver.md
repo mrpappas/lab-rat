@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab demonstrates flexible in-space transportation with new Kick Stage maneuver "
-source: https://www.rocketlabusa.com/updates/rocket-lab-demonstrates-flexible-in-space-transportation-with-new-kick-stage-maneuver/
+source: https://rocketlabcorp.com/updates/rocket-lab-demonstrates-flexible-in-space-transportation-with-new-kick-stage-maneuver/
 author:
   - "[[Rocket Lab]]"
 published: 2020-10-30
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab demonstrates flexible in-space transportation with new Kick Stage maneuver 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-demonstrates-flexible-in-space-transportation-with-new-kick-stage-maneuver/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-demonstrates-flexible-in-space-transportation-with-new-kick-stage-maneuver/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-10-30
 **Description:** Rocket Lab demonstrates flexible in-space transportation with new Kick Stage maneuver

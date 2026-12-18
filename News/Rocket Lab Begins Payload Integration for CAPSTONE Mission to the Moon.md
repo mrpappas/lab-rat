@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Begins Payload Integration for CAPSTONE Mission to the Moon "
-source: https://www.rocketlabusa.com/updates/rocket-lab-begins-payload-integration-for-capstone-mission-to-the-moon/
+source: https://rocketlabcorp.com/updates/rocket-lab-begins-payload-integration-for-capstone-mission-to-the-moon/
 author:
   - "[[Rocket Lab]]"
 published: 2022-05-16
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #electron
 **Title:** Rocket Lab Begins Payload Integration for CAPSTONE Mission to the Moon 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-begins-payload-integration-for-capstone-mission-to-the-moon/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-begins-payload-integration-for-capstone-mission-to-the-moon/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-05-16
 **Description:** *Rocket Lab Begins Payload Integration for CAPSTONE Mission to the Moon*

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Signs Record Deal for 10 Electron Launches with Synspective   "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-06-18
@@ -14,13 +14,13 @@ tags:
 >[!summary]
 #contract #electron
 **Title:** Rocket Lab Signs Record Deal for 10 Electron Launches with Synspective   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-06-18
 **Description:** *The deal is Rocket Lab’s largest Electron launch agreement to date and continues a long-standing partnership with Japanese Earth observation company Synspective*
 **Customer:** [[Synspective]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/
+Source: https://rocketlabcorp.com/updates/rocket-lab-signs-record-deal-for-10-electron-launches-with-synspective/
 
 ***The deal is Rocket Lab’s largest Electron launch agreement to date and continues a long-standing partnership with Japanese Earth observation company Synspective***
 

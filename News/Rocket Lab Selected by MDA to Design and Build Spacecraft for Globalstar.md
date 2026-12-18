@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-by-mda-to-design-and-build-spacecraft-for-globalstar/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-by-mda-to-design-and-build-spacecraft-for-globalstar/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-02-24
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-by-mda-to-design-and-build-spacecraft-for-globalstar/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-by-mda-to-design-and-build-spacecraft-for-globalstar/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-02-24
 **Description:** *Rocket Lab Selected by MDA to Design and Build Spacecraft for Globalstar*

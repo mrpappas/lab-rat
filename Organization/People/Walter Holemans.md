@@ -6,7 +6,7 @@ joined: 2021-12-01
 linkedin: 
 bio: 
 headline: "Founded [[Planetary Systems Corporation (PSC)]] in 1998 and developed its Lightband separation systems."
-role_note: "Rocket Lab's team page did not list him when we checked on December 17, 2026, and we found no announcement of a departure. This is the last role we could confirm."
+role_note: "No source confirms a later role. Rocket Lab's team page names only its senior leaders, so this may have changed. Checked December 18, 2026."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Walter Holemans
 

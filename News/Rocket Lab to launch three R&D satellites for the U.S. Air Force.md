@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to launch three R&D satellites for the U.S. Air Force "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-r-and-d-satellites-for-the-u-s-air-force/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-r-and-d-satellites-for-the-u-s-air-force/
 author:
   - "[[Rocket Lab]]"
 published: 2019-04-04
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to launch three R&D satellites for the U.S. Air Force 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-r-and-d-satellites-for-the-u-s-air-force/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-r-and-d-satellites-for-the-u-s-air-force/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-04-04
 **Description:** *Rocket Lab to launch three R&amp;D satellites for the U.S. Air Force*

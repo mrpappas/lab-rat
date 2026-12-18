@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Successfully Launches 60th Electron, First of Multiple New Missions for BlackSky | Rocket Lab
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-60th-electron-first-of-multiple-missions-for-blacksky/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-60th-electron-first-of-multiple-missions-for-blacksky/
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-18
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 > #electron #launch
 >Title: Rocket Lab Successfully Launches 60th Electron, First of Multiple New Missions for BlackSky
->Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-60th-electron-first-of-multiple-missions-for-blacksky/
+>Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-60th-electron-first-of-multiple-missions-for-blacksky/
 >Author: Rocket Lab
 >Published: 2025-02-18
 >Customer: [[BlackSky]]

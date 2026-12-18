@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 35th Electron Seven Days After Previous Launch, Sets New Company Record for Fastest Launch Turnaround  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
 author:
   - "[[Rocket Lab]]"
 published: 2023-03-24
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches 35th Electron Seven Days After Previous Launch, Sets New Company Record for Fastest Launch Turnaround  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-03-24
 **Description:** *Rocket Lab Successfully Launches 35th Electron Seven Days After Previous Launch, Sets New Company Record for Fastest Launch Turnaround *
 **Customer:** [[BlackSky]]
 **Mission:** [[035 - The Beat Goes On]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
+Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-35th-electron-seven-days-after-previous-launch-sets-new-company-record-for-fastest-launch-turnaround/
 
 ***Rocket Lab Successfully Launches 35th Electron Seven Days After Previous Launch, Sets New Company Record for Fastest Launch Turnaround*** 
 

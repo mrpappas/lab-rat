@@ -1,7 +1,7 @@
 ---
 
 title: "Michael Griffin Joins Rocket Lab Board of Directors "
-source: "https://www.rocketlabusa.com/updates/michael-griffin-joins-rocket-lab-board-of-directors/"
+source: "https://rocketlabcorp.com/updates/michael-griffin-joins-rocket-lab-board-of-directors/"
 author: "[[Rocket Lab]]"
 published: 2020-08-12
 description: "Michael Griffin Joins Rocket Lab Board of Directors*"
@@ -9,7 +9,7 @@ insider: "[[Michael D. Griffin]]"
 ---
 >[!summary]
 **Title:** Michael Griffin Joins Rocket Lab Board of Directors 
-**Source:** https://www.rocketlabusa.com/updates/michael-griffin-joins-rocket-lab-board-of-directors/
+**Source:** https://rocketlabcorp.com/updates/michael-griffin-joins-rocket-lab-board-of-directors/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-08-12
 **Description:** *Michael Griffin Joins Rocket Lab Board of Directors*

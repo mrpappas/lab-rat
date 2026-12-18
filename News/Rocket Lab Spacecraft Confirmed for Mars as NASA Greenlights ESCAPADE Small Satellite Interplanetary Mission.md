@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Spacecraft Confirmed for Mars as NASA Greenlights ESCAPADE Small Satellite Interplanetary Mission "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-spacecraft-confirmed-for-mars-as-nasa-greenlights-escapade-small-satellite-interplanetary-mission/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-spacecraft-confirmed-for-mars-as-nasa-greenlights-escapade-small-satellite-interplanetary-mission/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-23
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #contract
 **Title:** Rocket Lab Spacecraft Confirmed for Mars as NASA Greenlights ESCAPADE Small Satellite Interplanetary Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-spacecraft-confirmed-for-mars-as-nasa-greenlights-escapade-small-satellite-interplanetary-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-spacecraft-confirmed-for-mars-as-nasa-greenlights-escapade-small-satellite-interplanetary-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-23
 **Description:** The ESCAPADE mission - led by the University of California Berkeley Space Sciences Laboratory to study Mars’ magnetosphere - with two Rocket Lab Photon spacecraft has received NASA approval to move toward launch.

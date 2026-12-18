@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Schedules Next Electron Launch for Constellation Operator Kinéis
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-electron-launch-for-constellation-operator-kineis/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-next-electron-launch-for-constellation-operator-kineis/
 author:
   - "[[Rocket Lab]]"
 published: 2025-01-21
@@ -15,7 +15,7 @@ tags:
 ---
 >[!summary]
 **Title:** Rocket Lab Schedules Next Electron Launch for Constellation Operator Kinéis
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-electron-launch-for-constellation-operator-kineis/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-schedules-next-electron-launch-for-constellation-operator-kineis/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-01-21
 **Description:** Rocket Lab Schedules Next Electron Launch for Constellation Operator Kinéis
@@ -33,7 +33,7 @@ The “IOT 4 You and Me” mission is scheduled to launch during window that ope
 
 Rocket Lab founder and CEO, Peter Beck, says: “Last year we launched dedicated three missions for Kinéis, deploying 15 satellites to precise and tailored orbits to get the constellation up and running rapidly. We’re excited to continue the relationship in 2025 with our first mission off the pad for the year.”
 
-A live broadcast will be available on launch day from around T-20 minutes at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream)
+A live broadcast will be available on launch day from around T-20 minutes at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/)
 
 “IOT 4 You and Me” will be Rocket Lab’s first mission of 2025 and the Company’s 59<sup>th</sup> Electron launch overall. Rocket Lab’s 2025 launch manifest includes Electron missions for commercial and government customers, as well as HASTE missions from Launch Complex 2. Launch windows for each will be announced in due course. 
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Selected by NASA to Launch Pathfinder Mission to the Moon "
-source: https://www.rocketlabusa.com/updates/rocket-lab-selected-by-nasa-to-launch-pathfinder-mission-to-the-moon/
+source: https://rocketlabcorp.com/updates/rocket-lab-selected-by-nasa-to-launch-pathfinder-mission-to-the-moon/
 author:
   - "[[Rocket Lab]]"
 published: 2020-02-14
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab Selected by NASA to Launch Pathfinder Mission to the Moon 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-by-nasa-to-launch-pathfinder-mission-to-the-moon/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-by-nasa-to-launch-pathfinder-mission-to-the-moon/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-02-14
 **Description:** *Rocket Lab Selected by NASA to Launch Pathfinder Mission to the Moon*

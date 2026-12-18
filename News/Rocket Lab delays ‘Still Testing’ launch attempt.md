@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab delays ‘Still Testing’ launch attempt "
-source: https://www.rocketlabusa.com/updates/rocket-lab-delays-still-testing-launch-attempt/
+source: https://rocketlabcorp.com/updates/rocket-lab-delays-still-testing-launch-attempt/
 author:
   - "[[Rocket Lab]]"
 published: 2017-12-16
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab delays ‘Still Testing’ launch attempt 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-delays-still-testing-launch-attempt/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-delays-still-testing-launch-attempt/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-12-16
 **Description:** *Saturday 16 December NZDT*: Rocket Lab has delayed its second test flight of the Electron rocket until early 2018.

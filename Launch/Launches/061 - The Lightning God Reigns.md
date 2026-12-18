@@ -14,7 +14,7 @@ target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No attempt
 headline: "Electron carried a radar satellite for Japan's iQPS, the first of eight booked launches."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-lightning-god-reigns
+mission_link: https://rocketlabcorp.com/missions/launches/the-lightning-god-reigns/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  061 - The Lightning God Reigns
 
@@ -39,7 +39,7 @@ It was the first of eight launches booked for 2025 and 2026. Rocket Lab had laun
 | **Target Orbit**   | 575 km \| 42°                                                                                               |
 | **Achieved Orbit** | 572 x 573 km \| 42.00°                                                                                      |
 | **Recovery**       | No Attempt                                                                                                  |
-| **Mission Link**   | [The Lightning God Reigns](https://www.rocketlabusa.com/missions/missions-launched/the-lightning-god-reigns) |
+| **Mission Link**   | [The Lightning God Reigns](https://rocketlabcorp.com/missions/launches/the-lightning-god-reigns/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F61-The-Lightning-God-Reigns-press-kit-final-.pdf) |
 
 

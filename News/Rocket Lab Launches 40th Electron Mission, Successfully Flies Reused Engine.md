@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Launches 40th Electron Mission, Successfully Flies Reused Engine "
-source: https://www.rocketlabusa.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
+source: https://rocketlabcorp.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
 author:
   - "[[Rocket Lab]]"
 published: 2023-08-24
@@ -15,14 +15,14 @@ tags:
 >[!summary]
 #launch #electron #rutherford
 **Title:** Rocket Lab Launches 40th Electron Mission, Successfully Flies Reused Engine 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-08-24
 **Description:** *Rocket Lab Launches 40th Electron Mission, Successfully Flies Reused Engine*
 **Customer:** [[Capella Space]]
 **Mission:** [[040 - We Love The Nightlife]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
+Source: https://rocketlabcorp.com/updates/rocket-lab-launches-40th-electron-mission-successfully-flies-reused-engine/
 
 **Rocket Lab Launches 40<sup>th</sup> Electron Mission, Successfully Flies Reused Engine**
 

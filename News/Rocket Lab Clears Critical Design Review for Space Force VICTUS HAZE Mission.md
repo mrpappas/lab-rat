@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Clears Critical Design Review for Space Force VICTUS HAZE Mission"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-clears-critical-design-review-for-space-force-victus-haze-mission/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-clears-critical-design-review-for-space-force-victus-haze-mission/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-24
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #launch #space-systems
 **Title:** Rocket Lab Clears Critical Design Review for Space Force VICTUS HAZE Mission   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-clears-critical-design-review-for-space-force-victus-haze-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-clears-critical-design-review-for-space-force-victus-haze-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-02-24
 **Mission**: [[VICTUS HAZE]]
@@ -24,7 +24,7 @@ tags:
 
 Long Beach, Calif. February 24, 2025 – Rocket Lab National Security LLC, a wholly owned subsidiary of Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced the successful completion of its Critical Design Review (CDR) for the [[U.S. Space Force]] Space Systems Command’s (SSC) Tactically Responsive Space (TacRS) mission, [[VICTUS HAZE]].
 
-In April 2024, Rocket Lab announced its [selection for the $32M U.S. Space Force SSC](https://www.rocketlabusa.com/updates/rocket-lab-selected-by-space-systems-command-to-build-and-launch-spacecraft-for-tactically-responsive-space-tacrs-mission/) mission led by Space Safari in partnership with the Defense Innovation Unit (DIU) to design, build, license, launch and operate a rendezvous and proximity operations-capable spacecraft. Rocket Lab will configure its vertically integrated Pioneer spacecraft to meet the unique requirements of the VICTUS HAZE mission and launch it on the Company’s Electron rocket from Launch Complex 1 in Mahia, New Zealand.
+In April 2024, Rocket Lab announced its [selection for the $32M U.S. Space Force SSC](https://rocketlabcorp.com/updates/rocket-lab-selected-by-space-systems-command-to-build-and-launch-spacecraft-for-tactically-responsive-space-tacrs-mission/) mission led by Space Safari in partnership with the Defense Innovation Unit (DIU) to design, build, license, launch and operate a rendezvous and proximity operations-capable spacecraft. Rocket Lab will configure its vertically integrated Pioneer spacecraft to meet the unique requirements of the VICTUS HAZE mission and launch it on the Company’s Electron rocket from Launch Complex 1 in Mahia, New Zealand.
 
 The VICTUS HAZE mission will demonstrate responsive space capabilities (launch readiness within 24 hours’ notice), rendezvous and proximity operations (ability to track and reach a target object) and the ability to identify and characterize on-orbit threats. The mission leverages the Company’s end-to-end space solutions to quickly respond to potential threats in orbit.
 

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Awarded $14m in Contracts to Supply Satellite Separation Systems for Space Development Agency’s Tranche 1 Transport Layer "
-source: https://www.rocketlabusa.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
+source: https://rocketlabcorp.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-09
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Awarded $14m in Contracts to Supply Satellite Separation Systems for Space Development Agency’s Tranche 1 Transport Layer 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-09
 **Description:** *The contracts represent the highest value orders for Rocket Lab’s separation systems to date*
 **Customer:** [[Space Development Agency (SDA)]]
 **Contract:** [[SDA Proliferated Warfighter Space Architecture (PWSA)]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
+Source: https://rocketlabcorp.com/updates/rocket-lab-awarded-14m-in-contracts-to-supply-satellite-separation-systems-for-space-development-agencys-tranche-1-transport-layer/
 
 ***The contracts represent the highest value orders for Rocket Lab’s separation systems to date***
 

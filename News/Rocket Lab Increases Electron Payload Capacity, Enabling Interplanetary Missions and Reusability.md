@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Increases Electron Payload Capacity, Enabling Interplanetary Missions and Reusability  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-increases-electron-payload-capacity-enabling-interplanetary-missions-and-reusability/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-increases-electron-payload-capacity-enabling-interplanetary-missions-and-reusability/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-08-04
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Increases Electron Payload Capacity, Enabling Interplanetary Missions and Reusability  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-increases-electron-payload-capacity-enabling-interplanetary-missions-and-reusability/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-increases-electron-payload-capacity-enabling-interplanetary-missions-and-reusability/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-08-04
 **Description:** *Rocket Lab Increases Electron Payload Capacity, Enabling Interplanetary Missions and Reusability *

@@ -14,7 +14,7 @@ target_orbit: 500 km | 97.3°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried the first radar satellite for Japan's Synspective."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-begins-2/
+mission_link: https://rocketlabcorp.com/missions/launches/the-owls-night-begins-2/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  017 - The Owl's Night Begins
  
@@ -38,7 +38,7 @@ The mission name is a play on the satellite's. *Strix* is the Latin name for a g
 | **Target Orbit**   | 500 km \| 97.3°                                                                                            |
 | **Achieved Orbit** | 495 x 512 km \| 97.38°                                                                                     |
 | **Recovery**       | No Attempt                                                                                                 |
-| **Mission Link**   | [The Owl's Night Begins](https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-begins-2/) |
+| **Mission Link**   | [The Owl's Night Begins](https://rocketlabcorp.com/missions/launches/the-owls-night-begins-2/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-17-Press-Kit2.pdf)                         |
 
 ![[Pasted image 20250406132917.png|300]]

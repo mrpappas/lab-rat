@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Resume Electron Launches in August  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-resume-electron-launches-in-august/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-resume-electron-launches-in-august/
 author:
   - "[[Rocket Lab]]"
 published: 2020-07-31
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron #anomaly
 **Title:** Rocket Lab to Resume Electron Launches in August  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-resume-electron-launches-in-august/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-resume-electron-launches-in-august/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-07-31
 **Description:** *Rocket Lab to Resume Electron Launches in August*

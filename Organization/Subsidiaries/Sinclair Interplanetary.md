@@ -1,6 +1,6 @@
 ---
 name: Sinclair Interplanetary
-website: https://www.rocketlabusa.com/space-systems/satellite-components/
+website: https://rocketlabcorp.com/space-systems/satellite-components/
 acquired: 2020-04-30
 cost: Undisclosed
 headline: "Toronto maker of reaction wheels and star trackers for small satellites. Rocket Lab bought it in April 2020."
@@ -8,7 +8,7 @@ announced: 2020-03-16
 ---
 
 **Name:** Sinclair Interplanetary
-**Website:** https://www.rocketlabusa.com/space-systems/satellite-components/
+**Website:** https://rocketlabcorp.com/space-systems/satellite-components/
 **Acquired:** 2020-04-30
 **Cost:** Undisclosed
 

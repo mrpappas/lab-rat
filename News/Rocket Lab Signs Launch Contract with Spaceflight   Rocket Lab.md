@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Signs Launch Contract with Spaceflight  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-signs-launch-contract-with-spaceflight/
+source: https://rocketlabcorp.com/updates/rocket-lab-signs-launch-contract-with-spaceflight/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-18
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab Signs Launch Contract with Spaceflight  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-launch-contract-with-spaceflight/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-launch-contract-with-spaceflight/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-18
 **Description:** Rocket Lab today announces a new customer contract with Spaceflight, the launch services and mission management provider. Spaceflight has purchased an Electron rocket to increase the frequency of its dedicated rideshare missions.

@@ -301,6 +301,7 @@ function home() {
   const guests = tally(interviews.flatMap((p) => list(p.data.insider).map(label))).slice(0, 6)
   const customers = tally(flown.flatMap((l) => list(l.p.data.customer).filter((c) => c.includes("[[")).map((c) => c.replace(/\[\[([^\]|#]+).*\]\]/, "$1")))).slice(0, 8)
   const types = tally(inDir("Filings").map((p) => p.src.split("/")[2]).filter((t) => t && !t.endsWith(".md")).map((t) => t.replace("13G + 13D", "13G+13D"))).slice(0, 6)
+  const filed = inDir("Filings").filter((p) => p.src.split("/").length > 3).length
   const find = (f: string) => pages.find((p) => p.src === f)
   const to = (f: string) => href(destOf(f))
   const head = (f: string, name: string, sub: string) => `<h2><a href="${to(f)}">${name}</a></h2><p class="sub">${sub}</p>`
@@ -312,11 +313,11 @@ function home() {
 
   return `---
 title: RKLB Wiki
-description: "The open archive of everything Rocket Lab: every launch, interview, filing and press release."
+description: "An open archive of Rocket Lab's launches, SEC filings, interviews and news releases."
 ---
 <section class="hero">
 <div class="top">
-<h1>Everything Rocket Lab has flown, filed and said</h1>
+<div><h1>The Rocket Lab archive</h1><p class="tally">${n(flown.length)} launches, ${n(filed)} SEC filings, ${n(interviews.length)} interviews and ${n(newsItems.length)} news releases.</p></div>
 <div class="years" role="group" aria-label="Launches by year">${bars}</div>
 </div>
 ${lists.now()}
@@ -325,7 +326,7 @@ ${fleets}
 </section>
 <p class="newhere"><span>New to Rocket Lab? See what it does, who runs it and where to start.</span><a href="./rocket-lab">What is Rocket Lab?</a></p>
 <section class="panels">
-<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${inDir("Filings").filter((p) => p.src.split("/").length > 3).length} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
+<div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${n(filed)} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
 <div class="panel s-money">${head("Earnings Calls.md", "Quarterly reports", "Results, charts and the call for every quarter")}<div class="quarters">${qYears
     .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
     .join("")}</div></div>

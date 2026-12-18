@@ -20,7 +20,7 @@ target_orbit: 500 km | 97.3°
 payload_mass: 200 kg
 recovery: Success (Ocean Landing)
 headline: "Electron carried 30 satellites, and Rocket Lab recovered a booster from the ocean for the first time."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/flight-16/
+mission_link: https://rocketlabcorp.com/missions/launches/flight-16/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  016 - Return to Sender
  
@@ -43,7 +43,7 @@ On top were 30 small satellites for [[TriSept]], [[Unseenlabs]], [[Swarm]] and t
 | **Payload Mass** | 200 kg                                                                                             |
 | **Target Orbit** | 500 km &#124; 97.3°                                                                                |
 | **Recovery**     | Success (Ocean Landing)                                                                            |
-| **Mission Link** | [Return to Sender](https://www.rocketlabusa.com/missions/missions-launched/flight-16/)             |
+| **Mission Link** | [Return to Sender](https://rocketlabcorp.com/missions/launches/flight-16/)             |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Return-to-Sender-Press-Kit-RL-Final3.pdf) |
 
 ![[Pasted image 20250406132803.png|300]]

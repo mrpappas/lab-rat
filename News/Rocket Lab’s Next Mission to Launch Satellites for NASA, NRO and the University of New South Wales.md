@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab’s Next Mission to Launch Satellites for NASA, NRO and the University of New South Wales "
-source: https://www.rocketlabusa.com/updates/media-release-rocket-labs-next-mission-to-launch-satellites-for-nasa-nro-and-the-university-of-new-south-wales/
+source: https://rocketlabcorp.com/updates/media-release-rocket-labs-next-mission-to-launch-satellites-for-nasa-nro-and-the-university-of-new-south-wales/
 author:
   - "[[Rocket Lab]]"
 published: 2020-03-09
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab’s Next Mission to Launch Satellites for NASA, NRO and the University of New South Wales 
-**Source:** https://www.rocketlabusa.com/updates/media-release-rocket-labs-next-mission-to-launch-satellites-for-nasa-nro-and-the-university-of-new-south-wales/
+**Source:** https://rocketlabcorp.com/updates/media-release-rocket-labs-next-mission-to-launch-satellites-for-nasa-nro-and-the-university-of-new-south-wales/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-03-09
 **Description:** *Rocket Lab’s Next Mission to Launch Satellites for NASA, NRO and the University of New South Wales*

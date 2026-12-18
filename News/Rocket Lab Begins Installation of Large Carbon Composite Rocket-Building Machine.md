@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Begins Installation of Large Carbon Composite Rocket-Building Machine "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-08-08
@@ -10,12 +10,12 @@ description: "The 90-tonne Automated Fiber Placement (AFP) machine has been cust
 ---
 >[!summary]
 **Title:** Rocket Lab Begins Installation of Large Carbon Composite Rocket-Building Machine 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-08-08
 **Description:** The 90-tonne Automated Fiber Placement (AFP) machine has been custom-designed and built for Rocket Lab and is expected to save around 150,000 manufacturing hours in the Neutron rocket’s production process.
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-begins-installation-of-large-carbon-composite-rocket-building-machine/
 
 *The 90-tonne Automated Fiber Placement (AFP) machine has been custom-designed and built for Rocket Lab and is expected to save around 150,000 manufacturing hours in the Neutron rocket’s production process.*
 

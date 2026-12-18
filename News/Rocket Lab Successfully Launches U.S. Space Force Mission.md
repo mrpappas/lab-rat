@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches U.S. Space Force Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-u-s-space-force-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-u-s-space-force-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2021-07-29
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches U.S. Space Force Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-u-s-space-force-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-u-s-space-force-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-07-29
 **Description:** *Rocket Lab Successfully Launches U.S. Space Force Mission*

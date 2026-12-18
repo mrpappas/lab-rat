@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Begins Qualification of Highest Performing Space Solar Cell Technology "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-begins-qualification-of-highest-performing-space-solar-cell-technology/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-begins-qualification-of-highest-performing-space-solar-cell-technology/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-03-08
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #solar #space-systems
 **Title:** Rocket Lab Begins Qualification of Highest Performing Space Solar Cell Technology 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-begins-qualification-of-highest-performing-space-solar-cell-technology/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-begins-qualification-of-highest-performing-space-solar-cell-technology/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-03-08
 **Description:** *Developed by SolAero Technologies Inc., a space solar power company recently acquired by Rocket Lab, the IMM-β solar cells are the highest efficiency commercial space solar cell*

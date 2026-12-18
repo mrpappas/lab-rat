@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-satellite-hardware-manufacturer-sinclair-interplanetary/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-satellite-hardware-manufacturer-sinclair-interplanetary/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-04-30
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems #acquisition
 **Title:** Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-satellite-hardware-manufacturer-sinclair-interplanetary/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-satellite-hardware-manufacturer-sinclair-interplanetary/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-04-30
 **Description:** *Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary *

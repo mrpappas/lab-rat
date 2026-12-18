@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches Two Missions in Less Than 24 Hours  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-25
@@ -19,14 +19,14 @@ tags:
 >[!summary]
 #launch #electron #HASTE
 **Title:** Rocket Lab Successfully Launches Two Missions in Less Than 24 Hours  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-11-25
 **Description:** Two missions launched in less than 24 hours from two pads in two different hemispheres, setting a new company record for fastest launch turnaround.
 **Customer:** [[Kinéis]], [[U.S. Department of Defense]]
 **Mission:** [[056 - Ice AIS Baby]], [[055 - HASTE A La Vista]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-two-missions-in-less-than-24-hours/
 
 *Two missions launched in less than 24 hours from two pads in two different hemispheres, setting a new company record for fastest launch turnaround.*
 

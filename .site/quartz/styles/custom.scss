@@ -74,6 +74,7 @@ body[data-slug="index"] {
 .hero { padding-top: 1rem; }
 .top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3rem; align-items: end;
   h1 { font-size: clamp(2.1rem, 4vw, 3.25rem); font-weight: 760; font-stretch: 122%; line-height: 1.04; letter-spacing: -0.025em; margin: 0; }
+  .tally { margin: 0.9rem 0 0; max-width: none; color: var(--gray); font-size: 1.05rem; line-height: 1.45; }
 }
 .years { display: flex; align-items: flex-end; gap: 4px; height: 190px;
   button {
@@ -481,6 +482,7 @@ article .f-table { margin-top: 0; th:first-child { width: 22%; } }
   .f-count { display: flex; align-items: center; gap: 0.8rem; min-height: 44px; margin: 0 0 0 auto; color: var(--gray); }
   .f-clear { min-height: 44px; padding: 0; border: 0; background: none; color: var(--accent); font: inherit; font-weight: 620; text-decoration: underline; text-underline-offset: 0.18em; cursor: pointer; }
 }
+.f-fresh { margin: 0.3rem 0 0.8rem; max-width: none; color: var(--gray); font-size: 0.93rem; a { color: inherit; text-decoration: underline; } }
 .f-more { width: 100%; min-height: 44px; margin-top: 1rem; border: 0; border-radius: 5px; background: var(--fill); color: var(--ink); font: inherit; font-weight: 620; cursor: pointer; &:hover { background: var(--ink); color: #fff; } }
 .filing-list [hidden] { display: none !important; }
 
@@ -528,6 +530,7 @@ article ul.o-patches { list-style: none; max-width: none; margin: 0; padding: 0;
 .o-more .o-patches { margin-top: 0.6rem; }
 
 .org-list { h2 { margin-top: 2.4rem; small { color: var(--gray); font-size: 1em; font-weight: 450; } } [hidden] { display: none !important; } }
+.org-list .o-note { margin: 0 0 0.9rem; max-width: 46rem; color: var(--gray); font-size: 0.94rem; }
 .org-list ul.o-people, .org-list ul.o-partners { list-style: none; max-width: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
   li { margin: 0; padding: 0; display: grid; }
   a.internal { background: var(--q-tile); border-radius: 8px; color: var(--darkgray); font-size: 0.94rem; font-weight: 450; line-height: 1.35; text-decoration: none; &:hover b { text-decoration: underline; } }

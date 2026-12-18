@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to launch dedicated mission for Astro Digital "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-astro-digitalnew-blog-post/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-astro-digitalnew-blog-post/
 author:
   - "[[Rocket Lab]]"
 published: 2019-09-30
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to launch dedicated mission for Astro Digital 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-astro-digitalnew-blog-post/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-astro-digitalnew-blog-post/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-09-30
 **Description:** *Huntington Beach, California. 30 September, 2019* – Rocket Lab, the global leader in dedicated small satellite launch, has today announced Astro Digital as the customer for Rocket Lab’s ninth Electron mission, and fifth mission of 2019.

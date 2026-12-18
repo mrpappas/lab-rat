@@ -14,7 +14,7 @@ target_orbit: 450 km | 42°
 payload_mass: 120 kg
 recovery: Success (Ocean Landing)
 headline: "Electron carried two BlackSky satellites, seven days after a launch from the other side of the world."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-beat-goes-on/
+mission_link: https://rocketlabcorp.com/missions/launches/the-beat-goes-on/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  035 - The Beat Goes On
 
@@ -38,7 +38,7 @@ It lifted off from New Zealand just seven days after [[034 - Stronger Together]]
 | **Target Orbit**    | 450 km &#124; 42°                                                                             |
 | **Achieved Orbits** | **Global-19**: 449 x 457 km \| 42.01°<br>**Global-5**: 448 x 456 km \| 42.01°                 |
 | **Recovery**        | Success (Ocean Landing)                                                                       |
-| **Mission Link**    | [The Beat Goes On](https://www.rocketlabusa.com/missions/missions-launched/the-beat-goes-on/) |
+| **Mission Link**    | [The Beat Goes On](https://rocketlabcorp.com/missions/launches/the-beat-goes-on/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/The-Beat-Goes-On-Press-Kit.pdf)      |
 
 

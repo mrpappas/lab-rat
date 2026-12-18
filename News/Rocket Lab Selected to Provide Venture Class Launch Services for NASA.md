@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selected to Provide Venture Class Launch Services for NASA "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-27
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab Selected to Provide Venture Class Launch Services for NASA 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-to-provide-venture-class-launch-services-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-27
 **Description:** *Rocket Lab Selected to Provide Venture Class Launch Services for NASA *
@@ -27,7 +27,7 @@ tags:
 
 *Rocket Lab among companies selected to provide launch services for the agency’s Venture-Class Acquisition of Dedicated and Rideshare (VADR) missions, providing new opportunities for science and technology payloads and fostering a growing U.S. commercial launch market.*
 
-**Long Beach, California. January 27, 2022** – Rocket Lab USA, Inc. (“Rocket Lab” or the “Company”) (Nasdaq: [RKLB](https://investors.rocketlabusa.com/overview/default.aspx)), a leading launch provider and space systems company, has today announced that it has been selected by NASA as one of twelve companies to provide launch services for the agency’s Venture-Class Acquisition of Dedicated and Rideshare (VADR) missions, providing new opportunities for science and technology payloads and fostering a growing U.S. commercial launch market. VADR is a five-year program with a maximum total budget of $300 million in launch contracts.
+**Long Beach, California. January 27, 2022** – Rocket Lab USA, Inc. (“Rocket Lab” or the “Company”) (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/investor-relations)), a leading launch provider and space systems company, has today announced that it has been selected by NASA as one of twelve companies to provide launch services for the agency’s Venture-Class Acquisition of Dedicated and Rideshare (VADR) missions, providing new opportunities for science and technology payloads and fostering a growing U.S. commercial launch market. VADR is a five-year program with a maximum total budget of $300 million in launch contracts.
 
 Rocket Lab founder and CEO, Peter Beck says the Rocket Lab team is proud to be selected by NASA once again to provide launch services for the nation’s science and technology payloads. “We are absolutely thrilled to be selected by NASA to support VADR missions, continuing our heritage of delivering a reliable ride to space for the agency’s small satellites as both dedicated and rideshare missions. NASA’s Launch Services Program plays a crucial role in growing the U.S. launch industry by ensuring resilient space access and we could not be prouder to play a role in that,” said Mr. Beck.
 

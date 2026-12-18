@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches CAPSTONE Spacecraft, Completes First Leg of Moon Mission for NASA "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-capstone-spacecraft-completes-first-leg-of-moon-mission-for-nasa/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-capstone-spacecraft-completes-first-leg-of-moon-mission-for-nasa/
 author:
   - "[[Rocket Lab]]"
 published: 2022-06-28
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #electron
 **Title:** Rocket Lab Successfully Launches CAPSTONE Spacecraft, Completes First Leg of Moon Mission for NASA 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-capstone-spacecraft-completes-first-leg-of-moon-mission-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-capstone-spacecraft-completes-first-leg-of-moon-mission-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-06-28
 **Description:** *Long Beach, California. June 28, 2022* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, has successfully launched CAPSTONE, a microwave-oven-sized satellite designed to test a new orbit around the Moon for NASA.

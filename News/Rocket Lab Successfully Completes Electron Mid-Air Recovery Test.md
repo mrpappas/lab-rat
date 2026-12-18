@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Successfully Completes Electron Mid-Air Recovery Test   "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-successfully-completes-electron-mid-air-recovery-test-the-successful-test-brings-rocket-lab-another-step-closer-to-making-electron-a-reusable-launch-vehicle/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-successfully-completes-electron-mid-air-recovery-test-the-successful-test-brings-rocket-lab-another-step-closer-to-making-electron-a-reusable-launch-vehicle/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-04-08
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Successfully Completes Electron Mid-Air Recovery Test   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-completes-electron-mid-air-recovery-test-the-successful-test-brings-rocket-lab-another-step-closer-to-making-electron-a-reusable-launch-vehicle/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-completes-electron-mid-air-recovery-test-the-successful-test-brings-rocket-lab-another-step-closer-to-making-electron-a-reusable-launch-vehicle/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-04-08
 **Description:** *Rocket Lab Successfully Completes Electron Mid-Air Recovery Test*

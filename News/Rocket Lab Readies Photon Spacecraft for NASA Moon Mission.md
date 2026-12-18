@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Readies Photon Spacecraft for NASA Moon Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-readies-photon-spacecraft-for-nasa-moon-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-readies-photon-spacecraft-for-nasa-moon-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2020-12-11
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #photon #electron
 **Title:** Rocket Lab Readies Photon Spacecraft for NASA Moon Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-readies-photon-spacecraft-for-nasa-moon-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-readies-photon-spacecraft-for-nasa-moon-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-12-11
 **Description:** *Rocket Lab Readies Photon Spacecraft for NASA Moon Mission*

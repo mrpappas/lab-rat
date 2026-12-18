@@ -1,6 +1,6 @@
 ---
 title: "Capella Space and Rocket Lab to Launch Mid-Inclination Satellite to Enable Improved Monitoring of Key Global Regions "
-source: https://www.rocketlabusa.com/updates/capella-space-and-rocket-lab-to-launch-mid-inclination-satellite-to-enable-improved-monitoring-of-key-global-regions/
+source: https://rocketlabcorp.com/updates/capella-space-and-rocket-lab-to-launch-mid-inclination-satellite-to-enable-improved-monitoring-of-key-global-regions/
 author:
   - "[[Rocket Lab]]"
 published: 2020-03-05
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Capella Space and Rocket Lab to Launch Mid-Inclination Satellite to Enable Improved Monitoring of Key Global Regions 
-**Source:** https://www.rocketlabusa.com/updates/capella-space-and-rocket-lab-to-launch-mid-inclination-satellite-to-enable-improved-monitoring-of-key-global-regions/
+**Source:** https://rocketlabcorp.com/updates/capella-space-and-rocket-lab-to-launch-mid-inclination-satellite-to-enable-improved-monitoring-of-key-global-regions/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-03-05
 **Description:** Capella Space and Rocket Lab to Launch Mid-Inclination Satellite to Enable Improved Monitoring of Key Global Regions

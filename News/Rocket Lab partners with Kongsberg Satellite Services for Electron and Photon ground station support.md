@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab partners with Kongsberg Satellite Services for Electron and Photon ground station support "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-partners-with-kongsberg-satellite-services-for-electron-and-photon-ground-station-support/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-partners-with-kongsberg-satellite-services-for-electron-and-photon-ground-station-support/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-10-22
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #space-systems #photon
 **Title:** Rocket Lab partners with Kongsberg Satellite Services for Electron and Photon ground station support 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-partners-with-kongsberg-satellite-services-for-electron-and-photon-ground-station-support/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-partners-with-kongsberg-satellite-services-for-electron-and-photon-ground-station-support/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-10-22
 **Description:** *Rocket Lab partners with Kongsberg Satellite Services for Electron and Photon ground station support*

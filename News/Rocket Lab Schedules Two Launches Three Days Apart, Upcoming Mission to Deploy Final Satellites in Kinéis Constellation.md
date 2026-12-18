@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Schedules Two Launches Three Days Apart, Upcoming Mission to Deploy Final Satellites in Kinéis Constellation
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-two-launches-three-days-apart-upcoming-mission-to-deploy-final-satellites-in-kineis-constellation/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-two-launches-three-days-apart-upcoming-mission-to-deploy-final-satellites-in-kineis-constellation/
 author: "[[Rocket Lab]]"
 published: 2025-03-10
 customer:
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Schedules Two Launches Three Days Apart, Upcoming Mission to Deploy Final Satellites in Kinéis Constellation
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-schedules-two-launches-three-days-apart-upcoming-mission-to-deploy-final-satellites-in-kineis-constellation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-schedules-two-launches-three-days-apart-upcoming-mission-to-deploy-final-satellites-in-kineis-constellation/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-10-12
 **Customers:** [[Kinéis]], [[iQPS]]

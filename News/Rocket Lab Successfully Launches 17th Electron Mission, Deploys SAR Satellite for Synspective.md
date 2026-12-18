@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 17th Electron Mission, Deploys SAR Satellite for Synspective "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-17th-electron-mission-deploys-sar-satellite-for-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-17th-electron-mission-deploys-sar-satellite-for-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2020-12-15
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches 17th Electron Mission, Deploys SAR Satellite for Synspective 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-17th-electron-mission-deploys-sar-satellite-for-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-17th-electron-mission-deploys-sar-satellite-for-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-12-15
 **Description:** Rocket Lab, the leading dedicated small launch provider and space systems company, has successfully launched its 17th Electron mission, deploying the first spacecraft to orbit for synthetic aperture radar (SAR) satellite data and solutions provider Synspective.

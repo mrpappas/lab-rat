@@ -7,7 +7,7 @@
 
 InterMission is Rocket Lab’s new ground data and space operations platform built for demanding missions and scalable to full constellations. Designed to maximize performance and autonomy, InterMission empowers users to monitor their spacecraft in real-time and record telemetry, unlocking mission insights through custom data transformations and staying informed with tailored alarms and notifications. With security at its core, InterMission integrates encryption, user authentication, and role-based access control to safeguard mission-critical data.
 
-https://www.rocketlabusa.com/space-systems/space-software/
+https://rocketlabcorp.com/space-systems/space-software/
 
 ## Features
 

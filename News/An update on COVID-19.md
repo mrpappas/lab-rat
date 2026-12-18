@@ -1,7 +1,7 @@
 ---
 
 title: "An update on COVID-19 "
-source: "https://www.rocketlabusa.com/updates/an-update-on-covid-19/"
+source: "https://rocketlabcorp.com/updates/an-update-on-covid-19/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-03-21
@@ -9,7 +9,7 @@ description: "*An update on Rocket Lab's response to COVID-19*"
 ---
 >[!summary]
 **Title:** An update on COVID-19 
-**Source:** https://www.rocketlabusa.com/updates/an-update-on-covid-19/
+**Source:** https://rocketlabcorp.com/updates/an-update-on-covid-19/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-03-21
 **Description:** *An update on Rocket Lab's response to COVID-19*

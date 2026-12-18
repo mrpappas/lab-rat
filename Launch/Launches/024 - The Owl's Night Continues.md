@@ -14,7 +14,7 @@ target_orbit: 561 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried a radar satellite for Synspective on the first launch from a new pad."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-continues/
+mission_link: https://rocketlabcorp.com/missions/launches/the-owls-night-continues/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  024 - The Owl's Night Continues
  
@@ -38,7 +38,7 @@ This was also the first launch from Pad B, the second pad at [[Launch Complex 1]
 | **Target Orbit**    | 561 km \| 97°                                                                                                  |
 | **Achieved Orbits** | 555 x 572 km \| 97.78°                                                                                         |
 | **Recovery**        | No Attempt                                                                                                     |
-| **Mission Link**    | [The Owl's Night Continues](https://www.rocketlabusa.com/missions/missions-launched/the-owls-night-continues/) |
+| **Mission Link**    | [The Owl's Night Continues](https://rocketlabcorp.com/missions/launches/the-owls-night-continues/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-The-Owls-Night-Continues-Press-Kit.pdf)    |
 
 

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Awarded NASA Study Contract to Explore Bringing Rock Samples from Mars to Earth for the First Time "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-10-07
@@ -13,13 +13,13 @@ tags:
 >[!summary]
 #contract
 **Title:** Rocket Lab Awarded NASA Study Contract to Explore Bringing Rock Samples from Mars to Earth for the First Time 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-10-07
 **Description:** *The study proposes using Rocket Lab’s vertically integrated technologies to retrieve samples from the Red Planet for the first time in history as part of NASA’s Mars Sample Return Program.*
 **Customer:** [[NASA]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-awarded-nasa-study-contract-to-explore-bringing-rock-samples-from-mars-to-earth-for-the-first-time/
 
 ***The study proposes using Rocket Lab’s vertically integrated technologies to retrieve samples from the Red Planet for the first time in history as part of NASA’s Mars Sample Return Program.***
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Confirms Helicopter Capture Attempt  For Next Recovery Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-confirms-helicopter-capture-attempt-for-next-recovery-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-confirms-helicopter-capture-attempt-for-next-recovery-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2021-11-23
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch #reusability
 **Title:** Rocket Lab Confirms Helicopter Capture Attempt  For Next Recovery Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-confirms-helicopter-capture-attempt-for-next-recovery-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-confirms-helicopter-capture-attempt-for-next-recovery-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-11-23
 **Description:** The confirmation follows the successful simulation of helicopter recovery operations at sea during the company’s 22nd Electron launch and third recovery mission last week.

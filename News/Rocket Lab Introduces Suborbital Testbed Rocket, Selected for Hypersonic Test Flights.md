@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights   "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-04-17
@@ -16,12 +16,12 @@ tags:
 >[!summary]
 #HASTE
 **Title:** Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-04-17
 **Description:** *Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights *
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/
+Source: https://rocketlabcorp.com/updates/rocket-lab-introduces-suborbital-testbed-rocket-selected-for-hypersonic-test-flights/
 
 **Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights** 
 
@@ -37,7 +37,7 @@ HASTE is evolved from Rocket Lab’s flagship Electron launch vehicle, which has
 
 Rocket Lab was also selected by Missile Defense Agency Targets and Countermeasures (MDA/TC) to conduct a now-completed study to evaluate a variety of payloads on HASTE, setting the stage for future test flight opportunities. These program awards highlight the versatility of HASTE in providing tailorable trajectories and aerodynamic test regimes.
 
-HASTE will be primarily operated under [Rocket Lab National Security (RLNS)](https://www.rocketlabusa.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/), the Company’s wholly owned subsidiary created to serve the unique needs of the U.S. defense and intelligence community and its allies. Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport at NASA Wallops Flight Facility in Virginia is the launch site for HASTE.
+HASTE will be primarily operated under [Rocket Lab National Security (RLNS)](https://rocketlabcorp.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/), the Company’s wholly owned subsidiary created to serve the unique needs of the U.S. defense and intelligence community and its allies. Rocket Lab Launch Complex 2 within the Mid-Atlantic Regional Spaceport at NASA Wallops Flight Facility in Virginia is the launch site for HASTE.
 
 ---
 

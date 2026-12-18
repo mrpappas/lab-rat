@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab, Developer of the Electron Orbital Vehicle, Closes Series B Round "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-developer-of-the-electron-orbital-vehicle-closes-series-b-round-2/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-developer-of-the-electron-orbital-vehicle-closes-series-b-round-2/"
 author:
   - "[[Rocket Lab]]"
 published: 2015-03-31
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #capital-raise #electron
 **Title:** Rocket Lab, Developer of the Electron Orbital Vehicle, Closes Series B Round 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-developer-of-the-electron-orbital-vehicle-closes-series-b-round-2/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-developer-of-the-electron-orbital-vehicle-closes-series-b-round-2/
 **Author:** [[Rocket Lab]]
 **Published:** 2015-03-31
 **Description:** Rocket Lab announced today that it has completed a Series B financing round, led by Bessemer Venture Partners (BVP[http://www.bvp.com/]) with full participation from existing investors Khosla Ventures and K1W1 investment fund. In addition, Lockheed Martin will make a strategic investment in Rocket Lab to support the exploration of future aerospace technologies.

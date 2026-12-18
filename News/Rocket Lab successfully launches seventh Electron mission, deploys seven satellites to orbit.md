@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab successfully launches seventh Electron mission, deploys seven satellites to orbit "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-seventh-electron-mission-deploys-seven-satellites-to-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-seventh-electron-mission-deploys-seven-satellites-to-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2019-06-29
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully launches seventh Electron mission, deploys seven satellites to orbit 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-seventh-electron-mission-deploys-seven-satellites-to-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-seventh-electron-mission-deploys-seven-satellites-to-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-06-29
 **Description:** Rocket Lab successfully launches seventh Electron mission, deploys seven satellites to orbit

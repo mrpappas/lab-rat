@@ -1,7 +1,7 @@
 ---
 
 title: "Introducing Our New Look "
-source: "https://www.rocketlabusa.com/updates/introducing-our-new-look/"
+source: "https://rocketlabcorp.com/updates/introducing-our-new-look/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-02-17
@@ -10,7 +10,7 @@ description: "*Introducing our new look. *"
 ---
 >[!summary]
 **Title:** Introducing Our New Look 
-**Source:** https://www.rocketlabusa.com/updates/introducing-our-new-look/
+**Source:** https://rocketlabcorp.com/updates/introducing-our-new-look/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-02-17
 **Description:** *Introducing our new look. *

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Demonstrate Fastest Launch Turnaround to Date  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-demonstrate-fastest-launch-turnaround-to-date/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-demonstrate-fastest-launch-turnaround-to-date/
 author:
   - "[[Rocket Lab]]"
 published: 2020-06-15
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to Demonstrate Fastest Launch Turnaround to Date  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-demonstrate-fastest-launch-turnaround-to-date/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-demonstrate-fastest-launch-turnaround-to-date/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-06-15
 **Description:** *Rocket Lab to Demonstrate Fastest Launch Turnaround to Date *

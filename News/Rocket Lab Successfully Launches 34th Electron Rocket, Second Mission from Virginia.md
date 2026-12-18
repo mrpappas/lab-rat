@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 34th Electron Rocket, Second Mission from Virginia "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
 author:
   - "[[Rocket Lab]]"
 published: 2023-03-16
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches 34th Electron Rocket, Second Mission from Virginia 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-03-16
 **Description:** *Long Beach, Calif. March 16, 2023* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced it has successfully launched its 34th Electron rocket and second mission from its launch site on Wallops Island, Virginia deploying two spacecraft to low Earth orbit for Capella Space.
 **Customer:** [[Capella Space]]
 **Mission:** [[034 - Stronger Together]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
+Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-34th-electron-rocket-second-mission-from-virginia/
 
 **Long Beach, Calif. March 16, 2023** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced it has successfully launched its 34<sup>th</sup> Electron rocket and second mission from its launch site on Wallops Island, Virginia deploying two spacecraft to low Earth orbit for Capella Space.
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab successfully launches eighth Electron mission,  takes next step in recovery and reuse for future flights "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-eighth-electron-mission-takes-next-step-in-recovery-and-reuse-for-future-flights/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-eighth-electron-mission-takes-next-step-in-recovery-and-reuse-for-future-flights/
 author:
   - "[[Rocket Lab]]"
 published: 2019-08-20
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully launches eighth Electron mission,  takes next step in recovery and reuse for future flights 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-eighth-electron-mission-takes-next-step-in-recovery-and-reuse-for-future-flights/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-eighth-electron-mission-takes-next-step-in-recovery-and-reuse-for-future-flights/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-08-20
 **Description:** *The successful mission brings the total count of satellites deployed by Rocket Lab to 39 and continues the company’s record of 100% mission success for customers*

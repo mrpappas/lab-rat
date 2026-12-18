@@ -14,7 +14,7 @@ target_orbit: 430 km | 42°
 payload_mass: 120 kg
 recovery: No Attempt
 headline: "Electron carried two BlackSky satellites, three weeks after the last pair."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/a-data-with-destiny/
+mission_link: https://rocketlabcorp.com/missions/launches/a-data-with-destiny/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  023 - A Data With Destiny
  
@@ -38,7 +38,7 @@ It came three weeks after [[022 - Love At First Insight]], which had carried ano
 | **Target Orbit**    | 430 km \| 42°                                                                                       |
 | **Achieved Orbits** | **Global-16**: 430 x 439 km \| 42.01°<br>**Global-17**: 433 x 440 km \| 42.01°                      |
 | **Recovery**        | No Attempt                                                                                          |
-| **Mission Link**    | [A Data With Destiny](https://www.rocketlabusa.com/missions/missions-launched/a-data-with-destiny/) |
+| **Mission Link**    | [A Data With Destiny](https://rocketlabcorp.com/missions/launches/a-data-with-destiny/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-23-Press-Kit-v1.pdf)                |
 
 ![[Pasted image 20250406135608.png|300]]

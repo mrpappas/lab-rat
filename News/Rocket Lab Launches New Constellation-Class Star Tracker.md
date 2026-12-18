@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Launches New Constellation-Class Star Tracker "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-04-13
@@ -12,12 +12,12 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Launches New Constellation-Class Star Tracker 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-04-13
 **Description:** New class of star trackerdesigned to support high-volume constellations based on high heritage technology.
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/
+Source: https://rocketlabcorp.com/updates/rocket-lab-launches-new-constellation-class-star-tracker/
 
 *New class of star tracker designed to support high-volume constellations based on high heritage technology.*
 

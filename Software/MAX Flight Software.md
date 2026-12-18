@@ -3,7 +3,7 @@
 
 MAX (Modular Autonomous eXtendible) is a comprehensive Flight Software framework. It is also a collection of C++ objects and algorithms uniquely designed for use on nearly any type of aerospace vehicle. Though the typical vehicle application is satellites, MAX has also been applied to payloads, transfer vehicles, lunar landers, space-planes, and atmospheric flight vehicles.
 
-🔗 https://www.rocketlabusa.com/space-systems/space-software/
+🔗 https://rocketlabcorp.com/space-systems/space-software/
 [📄 MAX and SOLIS Documentation](https://max.rocketlabusa.com/docs#Welcome.md) 
 📰 [[RL-MAX-FSW-Brochure- (1).pdf|Max FSW Brochure]]
 

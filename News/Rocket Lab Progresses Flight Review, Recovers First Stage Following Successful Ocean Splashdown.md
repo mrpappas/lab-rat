@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Progresses Flight Review, Recovers First Stage Following Successful Ocean Splashdown "
-source: https://www.rocketlabusa.com/updates/rocket-lab-progresses-flight-review-recovers-first-stage-following-successful-ocean-splashdown/
+source: https://rocketlabcorp.com/updates/rocket-lab-progresses-flight-review-recovers-first-stage-following-successful-ocean-splashdown/
 author:
   - "[[Rocket Lab]]"
 published: 2021-05-17
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch #anomaly
 **Title:** Rocket Lab Progresses Flight Review, Recovers First Stage Following Successful Ocean Splashdown 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-progresses-flight-review-recovers-first-stage-following-successful-ocean-splashdown/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-progresses-flight-review-recovers-first-stage-following-successful-ocean-splashdown/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-05-17
 **Description:** *Rocket Lab Progresses Flight Review, Recovers First Stage Following Successful Ocean Splashdown*

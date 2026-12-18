@@ -6,7 +6,7 @@ joined: 2022-06-01
 linkedin: https://www.linkedin.com/in/amanda-rutenberg-980805101/
 bio: 
 headline: "Lawyer for Rocket Lab's government and commercial contracts, from Aerojet Rocketdyne."
-role_note: "Rocket Lab's team page did not list her when we checked on December 17, 2026, and we found no announcement of a departure. This is the last role we could confirm."
+role_note: "No source confirms a later role. Rocket Lab's team page names only its senior leaders, so this may have changed. Checked December 18, 2026."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Amanda Rutenberg
 

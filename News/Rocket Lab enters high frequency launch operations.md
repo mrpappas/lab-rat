@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab enters high frequency launch operations
-source: https://www.rocketlabusa.com/updates/rocket-lab-enters-high-frequency-launch-operations/
+source: https://rocketlabcorp.com/updates/rocket-lab-enters-high-frequency-launch-operations/
 author:
   - "[[Rocket Lab]]"
 published: 2018-10-30
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab enters high frequency launch operations
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-enters-high-frequency-launch-operations/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-enters-high-frequency-launch-operations/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-10-30
 **Description:** *It’s Business Time launch window confirmed as concurrent launch operations underway for back-to-back missions in November and December*

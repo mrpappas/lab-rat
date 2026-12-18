@@ -15,7 +15,7 @@ target_orbit: 525 km | 97.5°
 payload_mass: 15 kg
 recovery: No Attempt
 headline: "Electron carried the first of two NASA satellites that measure heat escaping from the poles."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/ready-aim-prefire/
+mission_link: https://rocketlabcorp.com/missions/launches/ready-aim-prefire/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  048 - Ready, Aim, Prefire
  
@@ -40,7 +40,7 @@ Each satellite is the size of a shoebox. From separate orbits, the two cross the
 | **Target Orbit**   | 525 km \| 97.5°                                                                                   |
 | **Achieved Orbit** | 524 x 541 km \| 97.50°                                                                            |
 | **Recovery**       | No Attempt                                                                                        |
-| **Mission Link**   | [Ready, Aim, PREFIRE](https://www.rocketlabusa.com/missions/missions-launched/ready-aim-prefire/) |
+| **Mission Link**   | [Ready, Aim, PREFIRE](https://rocketlabcorp.com/missions/launches/ready-aim-prefire/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-PREFIRE-presskit-Web.pdf)          |
 
 ![[Pasted image 20250406142303.png|300]]

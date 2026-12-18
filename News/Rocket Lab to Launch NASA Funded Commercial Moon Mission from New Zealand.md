@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch NASA Funded Commercial Moon Mission from New Zealand "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-06
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab to Launch NASA Funded Commercial Moon Mission from New Zealand 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-06
 **Description:** *Rocket Lab to Launch NASA Funded Commercial Moon Mission from New Zealand*

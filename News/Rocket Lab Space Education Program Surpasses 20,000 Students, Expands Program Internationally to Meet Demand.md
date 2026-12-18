@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Space Education Program Surpasses 20,000 Students, Expands Program Internationally to Meet Demand "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-04-26
@@ -10,12 +10,12 @@ description: "*Auckland, New Zealand. April 26, 2023* – Rocket Lab USA, Inc’
 ---
 >[!summary]
 **Title:** Rocket Lab Space Education Program Surpasses 20,000 Students, Expands Program Internationally to Meet Demand 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-04-26
 **Description:** *Auckland, New Zealand. April 26, 2023* – Rocket Lab USA, Inc’s (Nasdaq: RKLB) (“Rocket Lab”) space and STEM education programs have reached a milestone of more than 20,000 students across New Zealand through school visits, rocket factory tours, after school rocket clubs and virtual STEM outreach events.
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/
+Source: https://rocketlabcorp.com/updates/rocket-lab-space-education-program-surpasses-20000-students-expands-program-internationally-to-meet-demand/
 
 **Auckland, New Zealand. April 26, 2023** – Rocket Lab USA, Inc’s (Nasdaq: RKLB) (“Rocket Lab”) space and STEM education programs have reached a milestone of more than 20,000 students across New Zealand through school visits, rocket factory tours, after school rocket clubs and virtual STEM outreach events. 
 
@@ -32,7 +32,7 @@ Due to popular demand, Rocket Lab is expanding its education outreach and progra
 
 With registrations now open for Space Ambassador schools for the remaining school terms in 2023, the number of schools registered to engage with Rocket Lab’s free education programs and resources is expected to grow exponentially.
 
-Schools interested in registering to be a Space Ambassador school can apply at [https://www.rocketlabusa.com/careers/education/](https://www.rocketlabusa.com/careers/education/)
+Schools interested in registering to be a Space Ambassador school can apply at [https://rocketlabcorp.com/careers/education/](https://rocketlabcorp.com/careers/education/)
 
 ---
 

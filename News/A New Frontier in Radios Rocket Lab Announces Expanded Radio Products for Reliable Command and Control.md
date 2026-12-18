@@ -1,6 +1,6 @@
 ---
 title: "A New Frontier in Radios: Rocket Lab Announces Expanded Radio Products for Reliable Command and Control"
-source: "https://www.rocketlabusa.com/updates/a-new-frontier-in-radios-rocket-lab-announces-expanded-radio-products-for-reliable-command-and-control/"
+source: "https://rocketlabcorp.com/updates/a-new-frontier-in-radios-rocket-lab-announces-expanded-radio-products-for-reliable-command-and-control/"
 author: "[[Rocket Lab]]"
 published: 2025-04-03
 tags:

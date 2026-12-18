@@ -15,7 +15,7 @@ target_orbit: 430 km | 50°
 payload_mass: 120 kg
 recovery: Success (Ocean Landing)
 headline: "Electron's second-stage engine shut down just after it started, and two BlackSky satellites were lost."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/running-out-of-toes/
+mission_link: https://rocketlabcorp.com/missions/launches/running-out-of-toes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  020 - Running Out Of Toes
  
@@ -51,7 +51,7 @@ The fault only appears under a rare mix of pressure and other conditions in flig
 | **Payload Mass** | 120 kg                                                                                                          |
 | **Target Orbit** | 430 km &#124; 50°                                                                                               |
 | **Recovery**     | Success (Ocean Landing)                                                                                         |
-| **Mission Link** | [Running Out Of Toes](https://www.rocketlabusa.com/missions/missions-launched/running-out-of-toes/)             |
+| **Mission Link** | [Running Out Of Toes](https://rocketlabcorp.com/missions/launches/running-out-of-toes/)             |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-20-Running-Out-Of-Toes-press-kit-web-final.pdf) |
 
 ![[Pasted image 20250406133214.png|300]]

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Announces Reusability Plans For Electron Rocket   "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-reusability-plans-for-electron-rocket/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-reusability-plans-for-electron-rocket/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-08-06
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Announces Reusability Plans For Electron Rocket   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-reusability-plans-for-electron-rocket/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-reusability-plans-for-electron-rocket/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-08-06
 **Description:** *Rocket Lab Announces Reusability Plans For Electron Rocket *

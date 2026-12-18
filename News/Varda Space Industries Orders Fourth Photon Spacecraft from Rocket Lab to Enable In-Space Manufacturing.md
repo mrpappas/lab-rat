@@ -1,7 +1,7 @@
 ---
 
 title: "Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing "
-source: "https://www.rocketlabusa.com/updates/varda-space-industries-orders-fourth-photon-spacecraft-from-rocket-lab-to-enable-in-space-manufacturing/"
+source: "https://rocketlabcorp.com/updates/varda-space-industries-orders-fourth-photon-spacecraft-from-rocket-lab-to-enable-in-space-manufacturing/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-05-24
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing 
-**Source:** https://www.rocketlabusa.com/updates/varda-space-industries-orders-fourth-photon-spacecraft-from-rocket-lab-to-enable-in-space-manufacturing/
+**Source:** https://rocketlabcorp.com/updates/varda-space-industries-orders-fourth-photon-spacecraft-from-rocket-lab-to-enable-in-space-manufacturing/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-05-24
 **Description:** *Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing*

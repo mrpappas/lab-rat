@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Expands Space Systems Footprint with New High Volume Reaction Wheel Production Facility "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-expands-space-systems-footprint-with-new-high-volume-reaction-wheel-production-facility/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-expands-space-systems-footprint-with-new-high-volume-reaction-wheel-production-facility/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-09-01
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Expands Space Systems Footprint with New High Volume Reaction Wheel Production Facility 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-expands-space-systems-footprint-with-new-high-volume-reaction-wheel-production-facility/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-expands-space-systems-footprint-with-new-high-volume-reaction-wheel-production-facility/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-09-01
 **Description:** *Rocket Lab Expands Space Systems Footprint with New High Volume Reaction Wheel Production Facility*

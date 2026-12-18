@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-06-15
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #contract
 **Title:** Rocket Lab Awarded Contract to Design Twin Spacecraft for Mars  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-06-15
 **Description:** Rocket Lab Awarded Subcontract to Design Twin Spacecraft for Mars

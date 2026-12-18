@@ -5,7 +5,7 @@ Hypersonic Accelerator Suborbital Test Electron (HASTE) is a modified suborbital
 
 Because HASTE is liquid-fueled, it offers a major advantage over older solid-fueled test rockets, which only provide brief moments of relevant test time. HASTE can have its engine power precisely throttled and the engine nozzle actively steered. This flexibility allows engineers to custom-design complex flight paths such as a direct injection trajectory (continuous burn), a controlled glide, or a steep re-entry, all tailored to simulate a real weapon’s flight profile. HASTE can deliver payloads weighing up to 1,543 lbs (700 kg) into these custom high-speed paths, preparing them for the intense heat of atmospheric re-entry. 
 
-🚀 https://www.rocketlabusa.com/launch/haste/
+🚀 https://rocketlabcorp.com/launch/haste/
 
 ![[Pasted image 20250119002432.png]]
 

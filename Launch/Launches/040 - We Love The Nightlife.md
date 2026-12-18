@@ -15,7 +15,7 @@ target_orbit: 640 km | 53°
 payload_mass: 165 kg
 recovery: Success (Ocean Landing)
 headline: "Electron flew with a used engine for the first time, carrying a radar satellite for Capella Space."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-3/
+mission_link: https://rocketlabcorp.com/missions/launches/new-mission-page-3/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  040 - We Love The Nightlife
 
@@ -39,7 +39,7 @@ The satellite was the first of a new type, called Acadia, for [[Capella Space]].
 | **Target Orbit**   | 640 km \| 53°                                                                                        |
 | **Achieved Orbit** | 637 x 653 km \| 53.01°                                                                               |
 | **Recovery**       | Success (Ocean Landing)                                                                              |
-| **Mission Link**   | [We Love The Nightlife](https://www.rocketlabusa.com/missions/missions-launched/new-mission-page-3/) |
+| **Mission Link**   | [We Love The Nightlife](https://rocketlabcorp.com/missions/launches/new-mission-page-3/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/We-Love-The-Nightlife-Press-Kit3...pdf)     |
 
 ![[Pasted image 20250406141611.png|300]]

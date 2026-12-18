@@ -6,7 +6,7 @@ joined: 2021-02-01
 linkedin: https://www.linkedin.com/in/stephen-ananias-a7bb7362/
 bio: 
 headline: "Finance executive at Rocket Lab since 2021."
-role_note: "Rocket Lab's team page did not list him when we checked on December 17, 2026. This is the last role we have for him."
+role_note: "No source confirms a later role. Rocket Lab's team page names only its senior leaders, so this may have changed. Checked December 18, 2026."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Stephen Ananias
 

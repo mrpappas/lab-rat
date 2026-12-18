@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Raises $75 Million in Funding for Production of Electron Rocket  "
-source: "https://www.rocketlabusa.com/updates/series-d-financing/"
+source: "https://rocketlabcorp.com/updates/series-d-financing/"
 author:
   - "[[Rocket Lab]]"
 published: 2017-03-22
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #capital-raise #electron
 **Title:** Rocket Lab Raises $75 Million in Funding for Production of Electron Rocket  
-**Source:** https://www.rocketlabusa.com/updates/series-d-financing/
+**Source:** https://rocketlabcorp.com/updates/series-d-financing/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-03-22
 **Description:** *By Peter Beck, CEO *

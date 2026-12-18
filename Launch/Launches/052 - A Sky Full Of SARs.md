@@ -14,7 +14,7 @@ target_orbit: 615 km | 53°
 payload_mass: 165 kg
 recovery: No Attempt
 headline: "Electron carried a radar satellite for Capella Space, 11 months after losing one."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/a-sky-full-of-sars/
+mission_link: https://rocketlabcorp.com/missions/launches/a-sky-full-of-sars/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  052 - A Sky Full Of SARs
  
@@ -38,7 +38,7 @@ It was Rocket Lab's fifth launch for Capella since 2020, and the first since [[0
 | **Target Orbit**   | 615 km \| 53°                                                                                     |
 | **Achieved Orbit** | 606 x 619 km \| 53.01°                                                                            |
 | **Recovery**       | No Attempt                                                                                        |
-| **Mission Link**   | [A Sky Full Of SARs](https://www.rocketlabusa.com/missions/missions-launched/a-sky-full-of-sars/) |
+| **Mission Link**   | [A Sky Full Of SARs](https://rocketlabcorp.com/missions/launches/a-sky-full-of-sars/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-RL-F52-Capella-Press-Kit.pdf)      |
 
 ![[Pasted image 20250406144233.png|300]]

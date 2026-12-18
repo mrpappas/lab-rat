@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Deploys Satellite for Capella Space on 14th Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-deploys-satellite-for-capella-space-on-14th-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-deploys-satellite-for-capella-space-on-14th-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2020-08-31
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Deploys Satellite for Capella Space on 14th Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-deploys-satellite-for-capella-space-on-14th-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-deploys-satellite-for-capella-space-on-14th-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-08-31
 **Description:** *Rocket Lab Successfully Deploys Satellite for Capella Space on 14th Mission*

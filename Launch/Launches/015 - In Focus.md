@@ -17,7 +17,7 @@ target_orbit: 500 km | 97.5°
 payload_mass: 72 kg
 recovery: No Attempt
 headline: "Electron carried nine satellites for Planet Labs and one for Canon."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/in-focus/
+mission_link: https://rocketlabcorp.com/missions/launches/in-focus/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  015 - In Focus
  
@@ -42,7 +42,7 @@ Both customers had lost satellites on [[013 - Pics Or It Didn't Happen]] four mo
 | **Payload Mass** | 72 kg                                                                                      |
 | **Target Orbit** | 500 km &#124; 97.5°                                                                        |
 | **Recovery**     | No Attempt                                                                                 |
-| **Mission Link** | [In Focus](https://www.rocketlabusa.com/missions/missions-launched/in-focus/)              |
+| **Mission Link** | [In Focus](https://rocketlabcorp.com/missions/launches/in-focus/)              |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/final-F15-Press-Kit-In-Focus.pdf) |
 
 
