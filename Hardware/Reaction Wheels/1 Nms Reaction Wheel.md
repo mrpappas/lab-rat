@@ -1,14 +1,16 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "A reaction wheel for Earth-observation satellites of about 100 kg, flown since 2016."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 1 Nms
 ## Summary
 
-Rocket Lab's largest wheel, suitable for 100 kg Earth-observation missions. There are currently 52 units on-orbit on 13 spacecraft, with the first launch in June 2016.
+A wheel suited to Earth-observation satellites of about 100 kg. It first flew in June 2016, and Rocket Lab says more than 140 have flown on more than 35 spacecraft.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW4-1.0-Datasheet-v3.1.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW4-1.0-Datasheet-v3.2.pdf
 
 
 ![[Pasted image 20250108213835.png]]

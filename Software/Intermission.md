@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s newer ground and operations software, built to run whole constellations."
+title: "InterMission"
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🖥️ Software|Hardware]] <span style="color: LightSlateGray">></span> Intermission
 
 >[!warning]

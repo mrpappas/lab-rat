@@ -284,7 +284,8 @@ export function createHardware(pages: Page[], site: Site) {
   }
   const cardOf = (p: Page, band: string) => {
     const pic = site.thumb(p)
-    const specs = keySpecs(p).slice(0, 2).map(([, v]) => plain(v))
+    // the first key number, without its detail in brackets
+    const specs = keySpecs(p).slice(0, 1).map(([, v]) => plain(v).replace(/<br>/gi, " ").split(/\s+\(|,\s/)[0].trim())
     const maker = makerOf(p).name
     const about = describe(p)
     const words = [titleOf(p), about, maker, band, ...specs].join(" ").toLowerCase()

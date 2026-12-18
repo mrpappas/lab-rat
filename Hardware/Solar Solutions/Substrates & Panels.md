@@ -1,5 +1,6 @@
 ---
 subsidiary: "[[SolAero Technologies]]"
+headline: "The composite panels that solar cells are mounted on, for satellites small and large."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🌞 Solar Solutions|Hardware]] <span style="color: LightSlateGray">></span> Substrates & Panels
 

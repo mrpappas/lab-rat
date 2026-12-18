@@ -1,6 +1,7 @@
 ---
-
 subsidiary: "[[Planetary Systems Corporation (PSC)]]"
+headline: "A box that carries a CubeSat to orbit fully enclosed, then pushes it out."
+key_specs: ["Maximum Payload Mass", "CubeSat Form Factor", "Deployer Mass"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#📦 Separation Systems|Hardware]] <span style="color: LightSlateGray">></span> CSD
 ## Summary
@@ -77,3 +78,9 @@ Over 30 missions on Falcon 9, [[Electron]], Atlas V, Antares, Minotaur IV, and m
 >[!info] Diagram from official Data Sheet.
 
 ![[Pasted image 20250313191052.png]]
+
+## Accessories
+
+All of them are flight proven (NASA TRL 9). [Rocket Lab’s accessories page](https://rocketlabcorp.com/space-systems/separation-systems/sub-assemblies-and-accessories/)
+
+- **CSD Separation Connector**: a low-force 15-pin connector pair that carries electrical signals across the separation.

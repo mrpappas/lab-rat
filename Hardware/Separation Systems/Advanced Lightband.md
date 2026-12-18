@@ -1,5 +1,7 @@
 ---
 subsidiary: "[[Planetary Systems Corporation (PSC)]]"
+headline: "The next generation of the Lightband separation ring, made to NASA Class A standards in sizes from 8 to 24 inches."
+key_specs: ["Total Mass", "Separation Time"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#📦 Separation Systems|Hardware]] <span style="color: LightSlateGray">></span> Advanced Lightband
 ## Summary
@@ -24,3 +26,9 @@ The Advanced Lightband (ALB) is the next generation in space vehicle separation 
 
 
 ![](https://x.com/i/status/1910417034728636495)
+
+## Accessories
+
+All of them are flight proven (NASA TRL 9). [Rocket Lab’s accessories page](https://rocketlabcorp.com/space-systems/separation-systems/sub-assemblies-and-accessories/)
+
+- **ALB Separation Connector**: a low-force 30-pin connector pair that carries electrical signals across the separation.

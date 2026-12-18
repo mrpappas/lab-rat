@@ -1,14 +1,17 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "A wheel built for torque and radiation hardness, for agile imaging and science microsatellites."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
+title: "400 mNms Reaction Wheel"
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 400 - 200 nMms
 ## Summary
 
-This wheel is optimized for torque and for radiation hardness. It can give performance equivalent to a 0.4 Nms CMG with 22.5 deg/sec gimbal rate at much reduced mass and complexity. Designed for high-agility remote sensing or science microsatellites.
+This wheel is optimized for torque and for radiation hardness. It can give performance equivalent to a 0.4 Nms CMG with 22.5 deg/sec gimbal rate at much reduced mass and complexity. Designed for high-agility remote sensing or science microsatellites. It comes with a light rotor (0.2 Nms) or a heavy one (0.4 Nms). Rocket Lab says more than 25 are in orbit, with more than 50 years in space between them.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW4-0.4-Datasheet-v3.0.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW-0.4-Datasheet-v3.4.pdf
 
 
 ![[Pasted image 20250108214057.png]]
