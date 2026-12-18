@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s ground software for commanding and watching over spacecraft, from one satellite to a constellation."
+subsidiary: "[[Advanced Solutions Inc.]]"
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🖥️ Software|Hardware]] <span style="color: LightSlateGray">></span> MAX Ground Data System
 ## Summary
 

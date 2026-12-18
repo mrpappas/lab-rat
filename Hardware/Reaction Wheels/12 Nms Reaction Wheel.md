@@ -1,6 +1,7 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "Rocket Lab’s largest reaction wheel, built for long life on constellation spacecraft of up to about 650 kg."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 12 Nms
 ## Summary
@@ -9,6 +10,7 @@ Rocket Lab's largest wheel in production designed for long-life and reliability.
 
 🔗Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋Data Sheet: [[RW4-12-Datasheet-v3.0.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW-12-Datasheet-v7.8.pdf
 
 ![[Pasted image 20241230000233.png]]
 ## Specs

@@ -1,7 +1,11 @@
+---
+headline: "Rocket Lab’s flight software, which runs satellites and other spacecraft from launch to the end of the mission."
+subsidiary: "[[Advanced Solutions Inc.]]"
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🖥️ Software|Hardware]] <span style="color: LightSlateGray">></span> MAX Flight Software
 ## Summary
 
-MAX (Modular Autonomous eXtendible) is a comprehensive Flight Software framework. It is also a collection of C++ objects and algorithms uniquely designed for use on nearly any type of aerospace vehicle. Though the typical vehicle application is satellites, MAX has also been applied to payloads, transfer vehicles, lunar landers, space-planes, and atmospheric flight vehicles.
+MAX (Modular Autonomous eXtendible) is a comprehensive Flight Software framework. It is also a collection of C++ objects and algorithms uniquely designed for use on nearly any type of aerospace vehicle. Though the typical vehicle application is satellites, MAX has also been applied to payloads, transfer vehicles, lunar landers, space-planes, and atmospheric flight vehicles. Rocket Lab says it has flown on more than 50 successful satellite missions, with more than 185 years in orbit between them. It came to Rocket Lab with [[Advanced Solutions Inc.]], bought in October 2021.
 
 🔗 https://rocketlabcorp.com/space-systems/space-software/
 [📄 MAX and SOLIS Documentation](https://max.rocketlabusa.com/docs#Welcome.md) 
