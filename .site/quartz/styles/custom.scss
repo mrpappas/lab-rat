@@ -715,3 +715,20 @@ article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; pad
   }
 }
 @media (max-width: 640px) { .hw-list .find { flex: 1 1 100%; max-width: none; } }
+
+// ---------- mission pages and the Missions list (.site/scripts/missions.ts) ----------
+.mission .m-for { margin: 0.6rem 0 0; font-weight: 630; color: var(--dark); a, a.internal { color: inherit; } }
+.mission .hw-tiles .tile-num .num { overflow-wrap: anywhere; }
+.mission .hw-tiles .tile-num.long .num { font-size: 1.15rem; line-height: 1.3; }
+// the timeline: one dated step per line, the date in its own column
+article .m-timeline ul { list-style: none; max-width: none; margin: 0; padding: 0; .list-bullet { display: none; }
+  li { position: relative; margin: 0; padding: 0.65rem 0 0.65rem 8.1rem; border-bottom: 1px solid var(--lightgray); line-height: 1.4; &::before { content: none; } }
+  .when { position: absolute; left: 0; top: 0.65rem; width: 7.4rem; color: var(--gray); font-size: 0.95rem; }
+}
+// the list: the name, what it is and who it is for on the left, the date on the right
+article ul.a-rows.m-rows li { grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0 1.4rem; }
+article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; } .m-meta { font-size: 0.85rem; } .note { white-space: nowrap; font-size: 0.88rem; padding-top: 0.15rem; } }
+@media (max-width: 700px) {
+  article .m-timeline ul { li { padding-left: 0; } .when { position: static; display: block; width: auto; margin-bottom: 0.1rem; } }
+  article ul.a-rows.m-rows { li { grid-template-columns: minmax(0, 1fr); } .note { white-space: normal; padding-top: 0.3rem; } }
+}
