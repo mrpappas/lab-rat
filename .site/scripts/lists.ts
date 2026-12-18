@@ -5,6 +5,7 @@
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
 import { KINDS, hasTranscript, kindOf as kindOfTalk, lengthOf } from "./interviews"
+import { readUpcoming, missionName, UPCOMING } from "./upcoming"
 import { TITLES, addressOf, listTitle, placeOf } from "./sections"
 
 export type Page = { src: string; dest: string; data: Record<string, any>; body: string }
@@ -64,9 +65,11 @@ export function createLists(site: Site) {
     for (const x of xs) m.set(x, (m.get(x) ?? 0) + 1)
     return m
   }
-  function filtered(rows: Row[], unit: [string, string], more: { kinds?: [string, string][]; people?: boolean; faces?: boolean } = {}) {
-    const year = (r: Row) => r.date.slice(0, 4) || "No date"
-    const years = [...tally(rows.map(year))].sort((x, y) => y[0].localeCompare(x[0]))
+  /** `soonest`: the rows are in the future, so the years go up, with the ones without a date last. */
+  function filtered(rows: Row[], unit: [string, string], more: { kinds?: [string, string][]; people?: boolean; faces?: boolean; soonest?: boolean } = {}) {
+    const NONE = more.soonest ? "No date yet" : "No date"
+    const year = (r: Row) => r.date.slice(0, 4) || NONE
+    const years = [...tally(rows.map(year))].sort((x, y) => (more.soonest ? +(x[0] === NONE) - +(y[0] === NONE) || x[0].localeCompare(y[0]) : y[0].localeCompare(x[0])))
     const who = [...tally(rows.flatMap((r) => r.who ?? []))].sort((x, y) => y[1] - x[1] || x[0].localeCompare(y[0]))
     const chips = more.kinds
       ? `<div class="f-chips" role="group" aria-label="Show"><button type="button" data-kind="" aria-pressed="true">Everything <small>${rows.length}</small></button>${more.kinds
@@ -272,6 +275,26 @@ export function createLists(site: Site) {
     const xs = pages.filter((p) => place(p).kind === "Explainer")
     return [lede("Short pages that explain the terms used across the archive."), cards(xs.map((p) => card(url(p.dest), titleOf(p))))].join("\n\n")
   }
+  /** The launches Rocket Lab has announced but not flown yet, from the table in the note. */
+  const upcoming = () => {
+    const xs = readUpcoming(pages)
+    const checked = xs.map((u) => u.checked).filter((d) => /^\d{4}-\d{2}-\d{2}/.test(d)).sort().at(-1)
+    const named = (x: { name: string; page?: Page }) => (x.page ? a(x.page, x.name) : esc(x.name))
+    return [
+      lede(`Launches Rocket Lab has announced but not flown yet, soonest first. “NET” means no earlier than, so “NET June 2027” is listed from June 1, 2027.`),
+      `<p class="aside">From Rocket Lab’s own list of upcoming missions${checked ? `, last checked on ${day(checked)}` : ""}. Once a launch flies, it moves to ${go("launches", "all launches")}.</p>`,
+      filtered(
+        xs.map((u) => ({
+          date: u.earliest.slice(0, 10),
+          kind: u.rocket.toLowerCase(),
+          words: `${missionName(u)} ${u.customers.map((c) => c.name).join(" ")} ${u.rocket} ${u.site.name}`,
+          html: `<span class="when">${esc(u.when)}</span><div>${u.missionPage ? a(u.missionPage, missionName(u)) : `<b>${esc(missionName(u))}</b>`}<span>${[u.customers.map(named).join(" and "), esc(u.rocket), u.site.name && !/^undisclosed$/i.test(u.site.name) ? named(u.site) : "Launch site not disclosed"].filter(Boolean).join(" · ")}</span></div><span class="note">${u.source ? `<a href="${esc(u.source)}">Rocket Lab’s page</a>` : ""}</span>`,
+        })),
+        ["launch", "launches"],
+        { kinds: [["electron", "Electron"], ["haste", "HASTE"], ["neutron", "Neutron"]], soonest: true },
+      ).replace('class="a-list"', 'class="a-list upcoming"'),
+    ].join("\n\n")
+  }
   /** What the quarterly reports say happened with something, newest first. */
   const events = (name: string) =>
     quarters.flatMap((p) =>
@@ -367,6 +390,7 @@ export function createLists(site: Site) {
     "Earnings Calls.md": earnings,
     "Financial/Quarterly Reports/Investor Presentations.md": presentations,
     "Missions.md": missions,
+    [UPCOMING]: upcoming,
     "Resources.md": explainers,
     "Rocket Lab.md": start,
   }

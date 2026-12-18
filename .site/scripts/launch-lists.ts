@@ -4,6 +4,7 @@
  * In the vault they stay Dataview tables.
  */
 import { flightName, type Flight } from "./emblem"
+import { readUpcoming, missionName } from "./upcoming"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Launch = { p: Page; no: string; name: string; date: string; flown: boolean; ok: boolean; customer: string; vehicle: string }
@@ -24,7 +25,7 @@ const PAGES = {
   "Launch/Launches By Year.md": "By year",
   "Launch/Launches By Quarter.md": "By quarter",
   "Launch/Launches Trailing.md": "Last 12 months",
-} as const
+} as const // "Upcoming" is in lists.ts, because it has its own list
 type Src = keyof typeof PAGES
 
 export function createLaunchLists(site: Site) {
@@ -186,7 +187,10 @@ export function createLaunchLists(site: Site) {
   }
 
   // ---------- pages ----------
-  const soon = coming.length ? `<p class="what"><b>Not flown yet:</b> ${coming.map((l) => `<a href="${url(l)}">${esc(l.name)}</a>`).join(", ")}</p>` : ""
+  /** The next few announced launches, and a link to the Upcoming list. Launch pages marked ⌛ come first, because they are the furthest along. */
+  const announced = readUpcoming(site.pages)
+  const next = [...coming.map((l) => `<a href="${url(l)}">${esc(l.name)}</a>`), ...announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`)]
+  const soon = next.length ? `<p class="what"><b>Coming up:</b> ${next.slice(0, 3).join(", ")}${next.length > 3 ? ` and ${next.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""
   /** Lines in the note about one launch, such as why it is listed in a certain quarter. They start with a link to it. */
   const remarks = (p: Page) => (p.body.match(/^\[\[\d{3} - .*$/gm) ?? []).map((s) => `<p class="small">\n\n${s}\n\n</p>`).join("\n\n")
 

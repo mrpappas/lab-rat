@@ -1,25 +1,25 @@
 ---
-name: Lockheed Martin
-website: https://www.lockheedmartin.com/
-headline: "American aerospace and defense company. Rocket Lab supplies it with solar cells and separation systems, and will launch a HASTE test for it."
+name: Lockheed Martin Corporation
+website: https://www.lockheedmartin.com
+headline: "U.S. aerospace and defense company. Rocket Lab supplies it with solar cells and separation systems, and will launch a HASTE test for it."
 partner_type:
   - Spacecraft customer
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Lockheed Martin
 
-**Website**: https://www.lockheedmartin.com/
+**Website:** https://www.lockheedmartin.com
 
-Lockheed Martin is one of the largest U.S. defense companies and builds many of the country's military satellites. Rocket Lab works with it in three ways:
+Lockheed Martin is a U.S. aerospace and defense company. On December 10, 2026, Rocket Lab announced that it will launch a [[HASTE]] rocket from [[Launch Complex 2]] in Virginia for Lockheed Martin, carrying a missile defense payload built to work above the atmosphere. Rocket Lab lists the launch as no earlier than February 2027 ([[Upcoming Launches]]).
 
-- **Solar cells**: Rocket Lab's solar cell assemblies power the three [[Next-Gen OPIR GEO]] missile-warning satellites Lockheed Martin builds for the [[U.S. Space Force]].
+Rocket Lab also supplies parts for satellites that Lockheed Martin builds:
+
+- **Solar cells**: Rocket Lab's solar cell assemblies power the three [[Next-Gen OPIR GEO]] missile-warning satellites for the [[U.S. Space Force]].
 - **Separation systems**: Lockheed Martin ordered Lightband separation systems for its [[SDA Tranche 1 - Transport Layer]] satellites.
-- **Launch**: Rocket Lab is due to launch a [[HASTE]] mission for a Lockheed Martin demonstration, no earlier than February 2027. [[Rocket Lab to Launch HASTE Mission for Lockheed Martin Demonstration|News release]]
 
-## News
-
+## 📰 News
 ```dataview
 table published as "Published"
 from "News"
-where contains(customer, [[]])
+where contains(customer, [[Lockheed Martin]])
 sort published desc
 ```
