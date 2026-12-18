@@ -4,6 +4,7 @@
  */
 import path from "node:path"
 import { flightName, type Flight } from "./emblem"
+import { listTitle } from "./sections"
 
 type Page = { src: string; data: Record<string, any>; body: string }
 type Site = { url: (dest: string) => string; patches: Map<string, string>; flights: Map<any, Flight> }
@@ -207,7 +208,7 @@ export function createLaunches(pages: Page[], site: Site) {
     if (!/^\| *\[\[|^https?:|\]\(http/m.test(news)) news = ""
     const releases = [...news.matchAll(/^\| *\[\[([^\]]+)\]\] *\| *(.*?) *\|/gm)].map((m) => {
       const [file] = m[1].replace(/\\\|/g, "|").split("|")
-      return `<div class="l-item">\n\n[[${file}|${path.posix.basename(file)}]]\n\n<span>${/^\d{4}-/.test(m[2]) ? day(at(m[2].slice(0, 10) + " 00:00"), "short") : m[2].replace(/ 0(\d,)/, " $1")}</span></div>`
+      return `<div class="l-item">\n\n[[${file}|${listTitle(path.posix.basename(file))}]]\n\n<span>${/^\d{4}-/.test(m[2]) ? day(at(m[2].slice(0, 10) + " 00:00"), "short") : m[2].replace(/ 0(\d,)/, " $1")}</span></div>`
     })
     const others = news.replace(/^\|.*$/gm, "").trim()
 

@@ -150,7 +150,16 @@ export const WikiFrame: PageFrame = {
           {after ? <a class="internal" href={String(after.properties.href)}><span>{name(after)} →</span></a> : <p>Latest {series[0]}</p>}
         </nav>
       ) : null
-    const Toc = () => <>{toc.map((h) => <a class={h.tagName} href={`#${h.properties.id}`} data-no-popover="true">{toString(h)}</a>)}</>
+    // a transcript topic such as "Neutron Update (12:34)": the time becomes a small label, so the names are easier to scan
+    const Toc = () => (
+      <>
+        {toc.map((h) => {
+          const [, name, time] = toString(h).match(/^(.*?)\s*\((\d{1,2}(?::\d\d){1,2})\)$/) ?? [, toString(h), ""]
+          return <a class={h.tagName} href={`#${h.properties.id}`} data-no-popover="true">{name}{time && <small>{time}</small>}</a>
+        })}
+      </>
+    )
+    const tocClass = toc.length > 8 ? " many" : ""
 
     return (
       <>
@@ -183,11 +192,11 @@ export const WikiFrame: PageFrame = {
           <Near />
           <div class={showToc ? "with-toc" : ""}>
             <div class="center">
-              {showToc && <details class="toc-top"><summary>On this page</summary><Toc /></details>}
+              {showToc && <details class={"toc-top" + tocClass}><summary>On this page</summary><Toc /></details>}
               <Content {...componentData} />
               <Near end />
             </div>
-            {showToc && <nav class="toc-side" aria-label="On this page"><b>On this page</b><Toc /></nav>}
+            {showToc && <nav class={"toc-side" + tocClass} aria-label="On this page"><b>On this page</b><Toc /></nav>}
           </div>
         </main>
         <Foot />

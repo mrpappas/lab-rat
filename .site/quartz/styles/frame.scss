@@ -109,7 +109,10 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
   b { display: block; margin-bottom: 0.4rem; color: var(--dark); }
   a { display: block; padding: 0.35rem 0; color: var(--gray); font-weight: 500; &:hover { color: var(--accent); } &.here { color: var(--dark); font-weight: 650; } }
   a.h3 { font-size: 0.92rem; }
+  &.many a { padding: 0.25rem 0; }
 }
+/* the time of a transcript topic, after its name */
+:is(.toc-side, .toc-top) small { margin-left: 0.35em; font-size: 0.8em; font-weight: 500; color: var(--gray); font-variant-numeric: tabular-nums; white-space: nowrap; opacity: 0.85; }
 .toc-top { display: none; margin-bottom: 1.3rem; border: 1px solid var(--lightgray); border-radius: 5px;
   summary { padding: 0.75rem 1rem; font-weight: 620; color: var(--dark); cursor: pointer; }
   a { display: block; padding: 0.6rem 1rem; border-top: 1px solid var(--lightgray); line-height: 1.3; }

@@ -19,7 +19,7 @@ import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
-import { REPLACED, TAGS, forwardOf } from "./sections"
+import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
 import { createOrganization, imageOf } from "./organization"
 import { interviewBody, lengthOf } from "./interviews"
 
@@ -253,7 +253,7 @@ const neighbours = (p: Page, row: Page[], name: (p: Page) => string) => {
   const link = (q: Page | undefined, text: (s: string) => string) => (q ? `<a href="${"/" + encodeURI(slug(q.dest))}">${esc(text(name(q)))}</a>` : "")
   return `<div class="quarter-nav"><p>${link(row[i + 1], (s) => `← ${s}`)}</p><p>${link(row[i - 1], (s) => `${s} →`)}</p></div>\n\n`
 }
-const newsTitle = (p: Page) => String(p.data.title ?? fileName(p)).trim()
+const newsTitle = (p: Page) => listTitle(String(p.data.title ?? fileName(p)).trim())
 function interviewPage(p: Page, body: string) {
   const who = list(p.data.insider).join(", ")
   const source = String(p.data.source ?? "")
@@ -339,7 +339,7 @@ ${fleets}
 <div class="split"><ul class="guests">${guests
     .map(([g, k]) => `<li><a href="${people.has(g) ? href(people.get(g)!.dest) : to("Interviews.md")}">${portrait(g) ? `<img src="${portrait(g)}" alt="">` : ""}<b>${esc(g)}</b><span>${k} ${k === 1 ? "interview" : "interviews"}</span></a></li>`)
     .join("")}</ul><ul class="items">${interviews.slice(0, 4).map((p) => item(p, fileName(p), p.data.date)).join("")}</ul></div></div>
-<div class="panel s-news">${head("News.md", "News", `${newsItems.length} releases, linked to their missions`)}<ul class="items">${news.slice(0, 4).map((p) => item(p, String(p.data.title ?? fileName(p)).trim(), p.data.published)).join("")}</ul></div>
+<div class="panel s-news">${head("News.md", "News", `${newsItems.length} releases, linked to their missions`)}<ul class="items">${news.slice(0, 4).map((p) => item(p, newsTitle(p), p.data.published)).join("")}</ul></div>
 </section>
 `
 }
