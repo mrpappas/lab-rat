@@ -44,7 +44,7 @@ Not flown yet. Rocket Lab's list of spacecraft missions says "From 2029". The ro
 
 ## Filings
 
-[[12-19-25 8-K - SDA Tracking Layer Contract|8-K - \$816 M contract for 18 missile-tracking satellites]]
+[[12-19-25 8-K - SDA Tracking Layer Contract|8-K - $816 M contract for 18 missile-tracking satellites]]
 
 ## News
 
