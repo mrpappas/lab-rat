@@ -13,7 +13,7 @@ Launches Rocket Lab has announced but not flown yet, copied from its list of upc
 | Geospace Dynamics Constellation | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | TBC | [Rocket Lab](https://rocketlabcorp.com/missions/launches/gdc-sword/) | 2026-12-17 |
 | HASTE | [[Anduril]] | [[HASTE]] | [[Launch Complex 2]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-anduril/) | 2026-12-17 |
 | HASTE | [[MACH-TB]] | [[HASTE]] | Undisclosed | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-machtb2/) | 2026-12-17 |
-| RSLP | [[U.S. Space Force]] | [[HASTE]] | Launch Complex 4 | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/rslp/) | 2026-12-17 |
+| RSLP | [[U.S. Space Force]] | [[HASTE]] | [[Launch Complex 4]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/rslp/) | 2026-12-17 |
 
 ## How to keep this table
 
