@@ -110,6 +110,12 @@ where contains(mission, [[]])
 sort published desc
 ```
 
+## Media
+
+Rocket Lab's photo of the target spacecraft, taken by Pioneer (December 3, 2026):
+
+![](https://x.com/RocketLab/status/2128635849227334042)
+
 ## Links
 
 [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/victus-haze-2/)
