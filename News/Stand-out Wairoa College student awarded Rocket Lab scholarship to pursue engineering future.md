@@ -1,7 +1,7 @@
 ---
 
 title: "Stand-out Wairoa College student awarded Rocket Lab scholarship to pursue engineering future "
-source: "https://www.rocketlabusa.com/updates/stand-out-wairoa-college-student-awarded-rocket-lab-scholarship-to-pursue-engineering-future/"
+source: "https://rocketlabcorp.com/updates/stand-out-wairoa-college-student-awarded-rocket-lab-scholarship-to-pursue-engineering-future/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-12-17
@@ -9,7 +9,7 @@ description: "Auckland, New Zealand – 17 December, 2018: Rocket Lab has today 
 ---
 >[!summary]
 **Title:** Stand-out Wairoa College student awarded Rocket Lab scholarship to pursue engineering future 
-**Source:** https://www.rocketlabusa.com/updates/stand-out-wairoa-college-student-awarded-rocket-lab-scholarship-to-pursue-engineering-future/
+**Source:** https://rocketlabcorp.com/updates/stand-out-wairoa-college-student-awarded-rocket-lab-scholarship-to-pursue-engineering-future/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-12-17
 **Description:** Auckland, New Zealand – 17 December, 2018: Rocket Lab has today awarded Wairoa College student Mya Mataki-Wilson the 2018 Rocket Lab scholarship, giving her a head-start in her future engineering career.
@@ -30,4 +30,4 @@ Miss Mataki-Wilson says she’s thrilled to be awarded the scholarship and says 
 
 Rocket Lab Founder and Chief Executive Peter Beck says, “It’s so important we invest in our next generation of innovators and technology leaders.  Growing a talented pool of STEM professionals is something I’m passionate about. Rocket Lab is honoured to support dedicated students, like Mya, while they develop their skills for the future.”
 
-The Rocket Lab scholarship was founded in 2017 to directly support the community surrounding Rocket Lab’s Launch Complex 1 on the Māhia Peninsula. It is designed to foster continued excellence and innovation amongst New Zealand’s future science, technology, mathematics and engineering leaders. Applications for the annual Rocket Lab scholarship open each year in October at [www.rocketlabusa.com](https://www.rocketlabusa.com/)
+The Rocket Lab scholarship was founded in 2017 to directly support the community surrounding Rocket Lab’s Launch Complex 1 on the Māhia Peninsula. It is designed to foster continued excellence and innovation amongst New Zealand’s future science, technology, mathematics and engineering leaders. Applications for the annual Rocket Lab scholarship open each year in October at [www.rocketlabusa.com](https://rocketlabcorp.com/)

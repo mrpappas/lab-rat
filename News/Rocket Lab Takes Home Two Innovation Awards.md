@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Takes Home Two Innovation Awards "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-takes-home-two-innovation-awards/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-takes-home-two-innovation-awards/"
 author:
   - "[[Rocket Lab]]"
 published: 2014-10-31
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Takes Home Two Innovation Awards 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-takes-home-two-innovation-awards/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-takes-home-two-innovation-awards/
 **Author:** [[Rocket Lab]]
 **Published:** 2014-10-31
 **Description:** Rocket Lab is honored to have received two awards in the 2014 NZ Innovators Awards. The Electron launch vehicle took home the top prize for Innovation in Design and Engineering, while Rocket Lab, CEO and technical director Peter Beck was named Most Inspiring Individual.

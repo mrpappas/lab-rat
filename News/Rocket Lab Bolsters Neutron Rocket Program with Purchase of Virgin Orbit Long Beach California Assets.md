@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Bolsters Neutron Rocket Program with Purchase of Virgin Orbit Long Beach California Assets "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-05-23
@@ -13,13 +13,13 @@ tags:
 >[!summary]
 #acquisition
 **Title:** Rocket Lab Bolsters Neutron Rocket Program with Purchase of Virgin Orbit Long Beach California Assets 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-05-23
 **Description:** The purchase of a portion of Virgin Orbit’s assets includes the lease to one of its Long Beach facilities and critical manufacturing infrastructure to accelerate the production of Rocket Lab’s Neutron rocket, securing material savings on planned capital expenditures.
 **Partner:** [[Virgin Orbit]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/
+Source: https://rocketlabcorp.com/updates/rocket-lab-bolsters-neutron-rocket-program-with-purchase-of-virgin-orbit-long-beach-california-assets/
 
 *The purchase of a portion of Virgin Orbit’s assets includes the lease to one of its Long Beach facilities and critical manufacturing infrastructure to accelerate the production of Rocket Lab’s Neutron rocket, securing material savings on planned capital expenditures.*
 

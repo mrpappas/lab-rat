@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-13
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #solar #acquisition
 **Title:** Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-acquire-solaero-holdings-inc-a-global-leader-in-space-solar-power-products/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-13
 **Description:** *Rocket Lab to Acquire SolAero Holdings, Inc., a Global Leader in Space Solar Power Products*
@@ -41,4 +41,4 @@ The addition of SolAero’s 425-strong team brings Rocket Lab’s total headcoun
 
 The SolAero merger is Rocket Lab’s third proposed acquisition announced this year, following the acquisition of space software company ASI Aerospace LLC in October 2021, and spacecraft separation systems company Planetary Systems Corporation, which was completed in December 2021.
 
-Rocket Lab will host a conference call for investors at 2:00 p.m. PST (5:00 p.m. EST) today to discuss the agreement. The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: https://investors.rocketlabusa.com/events-and-presentations/events
+Rocket Lab will host a conference call for investors at 2:00 p.m. PST (5:00 p.m. EST) today to discuss the agreement. The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: https://investors.rocketlabcorp.com/events-presentations/events

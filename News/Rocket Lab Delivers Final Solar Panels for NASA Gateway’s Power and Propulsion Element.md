@@ -1,7 +1,7 @@
 ---
 
 title: Rocket Lab Delivers Final Solar Panels for NASA Gateway’s Power and Propulsion Element 
-source: https://www.rocketlabusa.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
+source: https://rocketlabcorp.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-03
@@ -15,13 +15,13 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Delivers Final Solar Panels for NASA Gateway’s Power and Propulsion Element
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-03
 **Description:** *Critical to one of the world’s largest solar array assemblies, the solar panels will enable NASA’s Gateway lunar space station to be the most powerful electric propulsion spacecraft ever flown.*
 **Customer:** [[Maxar Technologies]], [[NASA]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
+Source: https://rocketlabcorp.com/updates/rocket-lab-delivers-final-solar-panels-for-nasa-gateways-power-and-propulsion-element/
 
 **Critical to one of the world’s largest solar array assemblies, the solar panels will enable NASA’s Gateway lunar space station to be the most powerful electric propulsion spacecraft ever flown.**
 

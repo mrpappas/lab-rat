@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Successfully Launches 61st Electron Mission, Second Launch for iQPS  | Rocket Lab
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/
 author:
   - "[[Rocket Lab]]"
 published: 2025-03-15
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches 61st Electron Mission, Second Launch for iQPS
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-15
 **Customer:** [[iQPS]]
@@ -24,7 +24,7 @@ tags:
 
 ‘The Lightning God Reigns’ mission lifted-off from Rocket Lab [[Launch Complex 1]] in Mahia, New Zealand at 1:00 p.m. NZDT (00:00 UTC) on March 15, 2025 to successfully deploy iQPS’ QPS-SAR-9 spacecraft to a 575km circular Earth orbit. The mission follows Rocket Lab’s first launch for the company in December 2023, when Electron deployed another QPS-SAR satellite as part of iQPS’ newly established radar imaging constellation.
 
-“The Lightning God Reigns” is the first of eight new launches for iQPS that are scheduled to launch throughout 2025 and 2026 as part of [one of the largest Electron launch agreements to date](https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/updates/rocket-lab-signs-second-multi-launch-deal-secures-eight-electron-missions-with-iqps/). Five more launches are expected to take place in 2025, with the remaining two scheduled for 2026. Rocket Lab’s next mission for iQPS is scheduled to launch no earlier than May 2025.
+“The Lightning God Reigns” is the first of eight new launches for iQPS that are scheduled to launch throughout 2025 and 2026 as part of [one of the largest Electron launch agreements to date](https://rocketlabcorp.com/updates/rocket-lab-signs-second-multi-launch-deal-secures-eight-electron-missions-with-iqps/). Five more launches are expected to take place in 2025, with the remaining two scheduled for 2026. Rocket Lab’s next mission for iQPS is scheduled to launch no earlier than May 2025.
 
 Each mission has been commissioned to build out iQPS’ planned constellation of up to 36 synthetic aperture radar (SAR) satellites. The constellation is capable of imaging the Earth day and night and through any weather, to provide near real-time observation data for almost any location in the world.
 
@@ -34,7 +34,7 @@ iQPS CEO, Dr. Shunsuke Onishi, says: “I sincerely appreciate the dedication an
 
 Rocket Lab’s next mission is scheduled to launch from Rocket Lab Launch Complex 1 in just three days’ time on March 18, 2025 NZDT.
 
-Full details are available here: [https://www.rocketlabusa.com/missions/next-mission/](https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/missions/next-mission/)
+Full details are available here: [https://rocketlabcorp.com/missions/next-mission/](https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-61st-electron-mission-second-launch-for-iqps/missions/next-mission/)
 
 Launch images: [Flight 61 | The Lightning God Reigns | Flickr](https://www.flickr.com/photos/rocketlab/albums/72177720324421002)
 

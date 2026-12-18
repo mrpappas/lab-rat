@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to fly Planet and Spire satellites on second test flight "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/
 author:
   - "[[Rocket Lab]]"
 published: 2017-11-22
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to fly Planet and Spire satellites on second test flight 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-11-22
 **Description:** *Huntington Beach, California and Auckland, New Zealand September 25, 2017:*
@@ -46,9 +46,9 @@ Spire, the world's first commercial weather satellite constellation, adds two sa
 
 The Electron vehicle for the ‘Still Testing’ flight is expected to be trucked to Rocket Lab’s Launch Complex 1 on the Māhia Peninsula, New Zealand, in October 2017 with a launch window to open in the weeks following once vehicle checks are complete.
 
-**Media Contact:** Morgan Bailey | +64 27 538 9039 | [morgan@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/)
+**Media Contact:** Morgan Bailey | +64 27 538 9039 | [morgan@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-to-fly-planet-and-spire-satellites-on-second-test-flight/)
 
-Rocket Lab footage and imagery is available for media use here: [www.rocketlabusa.com/latest/link-to-rocket-lab-imagery-and-video/](https://www.rocketlabusa.com/latest/link-to-rocket-lab-imagery-and-video/)
+Rocket Lab footage and imagery is available for media use here: [www.rocketlabusa.com/latest/link-to-rocket-lab-imagery-and-video/](https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/)
 
 **About Rocket Lab:**
 

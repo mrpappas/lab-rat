@@ -14,7 +14,7 @@ target_orbit: 543 km | 43°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron carried a radar satellite for Synspective, the Japanese company's fifth launch with Rocket Lab."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-for-one-one-for-owl/
+mission_link: https://rocketlabcorp.com/missions/launches/owl-for-one-one-for-owl/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  051 - Owl For One, One For Owl
 
@@ -38,7 +38,7 @@ Rocket Lab also supplied a custom nose cone, shaped to fit around the satellite.
 | **Target Orbit**   | 543 km \| 43°                                                                                                |
 | **Achieved Orbit** | 542 x 550 km \| 43.02                                                                                        |
 | **Recovery**       | No Attempt                                                                                                   |
-| **Mission Link**   | [Owl For One, One For Owl](https://www.rocketlabusa.com/missions/missions-launched/owl-for-one-one-for-owl/) |
+| **Mission Link**   | [Owl For One, One For Owl](https://rocketlabcorp.com/missions/launches/owl-for-one-one-for-owl/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F51-Synspective-press-kit.pdf)                |
 
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab’s First Mission of 2021 to Launch Communications Satellite for OHB Group "
-source: https://www.rocketlabusa.com/updates/rocket-labs-first-mission-of-2021-to-launch-communications-satellite-for-ohb-group/
+source: https://rocketlabcorp.com/updates/rocket-labs-first-mission-of-2021-to-launch-communications-satellite-for-ohb-group/
 author:
   - "[[Rocket Lab]]"
 published: 2021-01-05
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab’s First Mission of 2021 to Launch Communications Satellite for OHB Group 
-**Source:** https://www.rocketlabusa.com/updates/rocket-labs-first-mission-of-2021-to-launch-communications-satellite-for-ohb-group/
+**Source:** https://rocketlabcorp.com/updates/rocket-labs-first-mission-of-2021-to-launch-communications-satellite-for-ohb-group/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-01-05
 **Description:** *Rocket Lab’s First Mission of 2021 to Launch Communications Satellite for OHB Group*

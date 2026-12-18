@@ -1,14 +1,14 @@
 ---
 
 title: "Link to Rocket Lab Imagery and Video "
-source: "https://www.rocketlabusa.com/updates/link-to-rocket-lab-imagery-and-video/"
+source: "https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/"
 author: "[[Rocket Lab]]"
 published: 2013-11-04
 description: "Click here to access Rocket Lab imagery and video"
 ---
 >[!summary]
 **Title:** Link to Rocket Lab Imagery and Video 
-**Source:** https://www.rocketlabusa.com/updates/link-to-rocket-lab-imagery-and-video/
+**Source:** https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/
 **Author:** [[Rocket Lab]]
 **Published:** 2013-11-04
 **Description:** Click here to access Rocket Lab imagery and video

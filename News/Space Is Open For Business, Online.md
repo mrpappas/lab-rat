@@ -1,7 +1,7 @@
 ---
 
 title: "Space Is Open For Business, Online "
-source: "https://www.rocketlabusa.com/updates/space-is-open-for-business-online/"
+source: "https://rocketlabcorp.com/updates/space-is-open-for-business-online/"
 author:
   - "[[Rocket Lab]]"
 published: 2015-08-31
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #electron #space-systems
 **Title:** Space Is Open For Business, Online 
-**Source:** https://www.rocketlabusa.com/updates/space-is-open-for-business-online/
+**Source:** https://rocketlabcorp.com/updates/space-is-open-for-business-online/
 **Author:** [[Rocket Lab]]
 **Published:** 2015-08-31
 **Description:** In a move to make space more accessible, Rocket Lab has released a system for booking satellite launches online.

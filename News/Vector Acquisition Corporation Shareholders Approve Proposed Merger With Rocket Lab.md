@@ -1,7 +1,7 @@
 ---
 
 title: "Vector Acquisition Corporation Shareholders Approve Proposed Merger With Rocket Lab "
-source: "https://www.rocketlabusa.com/updates/vector-acquisition-corporation-shareholders-approve-proposed-merger-with-rocket-lab/"
+source: "https://rocketlabcorp.com/updates/vector-acquisition-corporation-shareholders-approve-proposed-merger-with-rocket-lab/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-25
@@ -11,7 +11,7 @@ partner:
 ---
 >[!summary]
 **Title:** Vector Acquisition Corporation Shareholders Approve Proposed Merger With Rocket Lab 
-**Source:** https://www.rocketlabusa.com/updates/vector-acquisition-corporation-shareholders-approve-proposed-merger-with-rocket-lab/
+**Source:** https://rocketlabcorp.com/updates/vector-acquisition-corporation-shareholders-approve-proposed-merger-with-rocket-lab/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-25
 **Description:** *Vector Acquisition Corporation Shareholders Approve Proposed Merger With Rocket Lab*

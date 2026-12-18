@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Prepares Back-To-Back Launches For Climate Change Research Mission For NASA   "
-source: https://www.rocketlabusa.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
+source: https://rocketlabcorp.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
 author:
   - "[[Rocket Lab]]"
 published: 2024-04-29
@@ -16,14 +16,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Prepares Back-To-Back Launches For Climate Change Research Mission For NASA   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-04-29
 **Description:** NASA’s PREFIRE mission requires two satellites to be deployed to precise orbits one after the other, demonstrating Electron’s highly responsive launch capability.
 **Customer:** [[NASA]]
 **Mission:** [[048 - Ready, Aim, Prefire]], [[049 - PREFIRE and ICE]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
+Source: https://rocketlabcorp.com/updates/rocket-lab-prepares-back-to-back-launches-for-climate-change-research-mission-for-nasa/
 
 *NASA’s PREFIRE mission requires two satellites to be deployed to precise orbits one after the other, demonstrating Electron’s highly responsive launch capability.*
 

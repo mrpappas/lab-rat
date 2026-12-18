@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Climate Change Research Mission Focused on Arctic Ice Caps for NASA "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-climate-change-research-mission-focused-on-arctic-ice-caps-for-nasa/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-climate-change-research-mission-focused-on-arctic-ice-caps-for-nasa/
 author:
   - "[[Rocket Lab]]"
 published: 2023-08-14
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #contract #electron
 **Title:** Rocket Lab to Launch Climate Change Research Mission Focused on Arctic Ice Caps for NASA 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-climate-change-research-mission-focused-on-arctic-ice-caps-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-climate-change-research-mission-focused-on-arctic-ice-caps-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-08-14
 **Description:** Across two Electron launches in 2024, Rocket Lab will deploy NASA’s PREFIRE mission to study naturally occurring radiation at the Arctic to better understand its impact on melting glaciers, sea ice, clouds and water, and climate modelling and forecasting.

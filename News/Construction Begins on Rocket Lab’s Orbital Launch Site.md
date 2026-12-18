@@ -1,7 +1,7 @@
 ---
 
 title: "Construction Begins on Rocket Lab’s Orbital Launch Site "
-source: "https://www.rocketlabusa.com/updates/construction-begins-on-rocket-labs-orbital-launch-site/"
+source: "https://rocketlabcorp.com/updates/construction-begins-on-rocket-labs-orbital-launch-site/"
 author:
   - "[[Rocket Lab]]"
 published: 2015-12-31
@@ -11,7 +11,7 @@ location:
 ---
 >[!summary]
 **Title:** Construction Begins on Rocket Lab’s Orbital Launch Site 
-**Source:** https://www.rocketlabusa.com/updates/construction-begins-on-rocket-labs-orbital-launch-site/
+**Source:** https://rocketlabcorp.com/updates/construction-begins-on-rocket-labs-orbital-launch-site/
 **Author:** [[Rocket Lab]]
 **Published:** 2015-12-31
 **Description:** Rocket Lab began construction of an orbital launch site on New Zealand’s Mahia Peninsula last week.

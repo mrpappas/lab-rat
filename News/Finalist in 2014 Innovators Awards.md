@@ -1,7 +1,7 @@
 ---
 
 title: "Finalist in 2014 Innovators Awards "
-source: "https://www.rocketlabusa.com/updates/finalist-in-2014-innovators-awards/"
+source: "https://rocketlabcorp.com/updates/finalist-in-2014-innovators-awards/"
 author:
   - "[[Rocket Lab]]"
 published: 2014-09-01
@@ -9,7 +9,7 @@ description: "Rocket Lab is proud to be named amongst the finalists in the 2014 
 ---
 >[!summary]
 **Title:** Finalist in 2014 Innovators Awards 
-**Source:** https://www.rocketlabusa.com/updates/finalist-in-2014-innovators-awards/
+**Source:** https://rocketlabcorp.com/updates/finalist-in-2014-innovators-awards/
 **Author:** [[Rocket Lab]]
 **Published:** 2014-09-01
 **Description:** Rocket Lab is proud to be named amongst the finalists in the 2014 New Zealand Innovators Awards.

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Dedicated Mission for European Space Technology Company OHB Group "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-european-space-technology-company-ohb-group/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-european-space-technology-company-ohb-group/
 author:
   - "[[Rocket Lab]]"
 published: 2020-08-25
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Dedicated Mission for European Space Technology Company OHB Group 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-european-space-technology-company-ohb-group/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-european-space-technology-company-ohb-group/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-08-25
 **Description:** *Rocket Lab to Launch Dedicated Mission for European Space Technology Company OHB Group*

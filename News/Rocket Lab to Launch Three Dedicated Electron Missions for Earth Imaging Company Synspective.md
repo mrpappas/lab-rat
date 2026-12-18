@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Three Dedicated Electron Missions for Earth Imaging Company Synspective   "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-dedicated-electron-missions-for-earth-imaging-company-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-dedicated-electron-missions-for-earth-imaging-company-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-07
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Three Dedicated Electron Missions for Earth Imaging Company Synspective   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-dedicated-electron-missions-for-earth-imaging-company-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-dedicated-electron-missions-for-earth-imaging-company-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-07
 **Description:** *Rocket Lab to Launch Three Dedicated Electron Missions for Earth Imaging Company Synspective *

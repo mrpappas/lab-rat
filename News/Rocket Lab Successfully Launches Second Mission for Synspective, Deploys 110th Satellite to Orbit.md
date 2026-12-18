@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2022-03-01
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-second-mission-for-synspective-deploys-110th-satellite-to-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-03-01
 **Description:** *Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit*
@@ -25,7 +25,7 @@ tags:
 
 **Rocket Lab Successfully Launches Second Mission for Synspective, Deploys 110th Satellite to Orbit**
 
-**Mahia, New Zealand. March 1, 2022** – Rocket Lab USA, Inc (Nasdaq: [RKLB](https://investors.rocketlabusa.com/)), a leading launch and space systems company, has successfully deployed a second Synthetic Aperture Radar (SAR) satellite to orbit for data and solutions provider Synspective, bringing the total number of satellites deployed by Rocket Lab to 110. ‘The Owl’s Night Continues” mission is Rocket Lab’s 24th Electron launch.
+**Mahia, New Zealand. March 1, 2022** – Rocket Lab USA, Inc (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/)), a leading launch and space systems company, has successfully deployed a second Synthetic Aperture Radar (SAR) satellite to orbit for data and solutions provider Synspective, bringing the total number of satellites deployed by Rocket Lab to 110. ‘The Owl’s Night Continues” mission is Rocket Lab’s 24th Electron launch.
 
 “The Owl’s Night Continues” mission was the first to launch from Rocket Lab’s second pad at Launch Complex 1, Pad B, on New Zealand’s Mahia Peninsula. Following lift-off at 20:37 UTC, Feb. 28, 2022, Electron successfully delivered the StriX-β satellite, growing Synspective’s SAR constellation. The planned constellation of 30 satellites is designed to deliver imagery that can detect millimetre-level changes to the Earth’s surface from space, independent of weather conditions on Earth and at any time of the day or night.
 

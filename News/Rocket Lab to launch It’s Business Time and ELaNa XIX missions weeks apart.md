@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to launch It’s Business Time and ELaNa XIX missions weeks apart "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-its-business-time-and-elana-xix-missions-weeks-apart/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-its-business-time-and-elana-xix-missions-weeks-apart/
 author:
   - "[[Rocket Lab]]"
 published: 2018-08-06
@@ -20,7 +20,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to launch It’s Business Time and ELaNa XIX missions weeks apart 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-its-business-time-and-elana-xix-missions-weeks-apart/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-its-business-time-and-elana-xix-missions-weeks-apart/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-08-06
 **Description:** Rocket Lab back to the pad with rapid, consecutive launches
@@ -31,7 +31,7 @@ Rocket Lab back to the pad with rapid, consecutive launches
 
 Rocket Lab to launch It’s Business Time and ELaNa XIX missions weeks apart
 
-[Rocket Lab](https://www.rocketlabusa.com/), a US orbital launch provider for the small satellite industry, has confirmed it will launch two Electron rockets just weeks apart in late 2018.
+[Rocket Lab](https://rocketlabcorp.com/), a US orbital launch provider for the small satellite industry, has confirmed it will launch two Electron rockets just weeks apart in late 2018.
 
 Rocket Lab’s It’s Business Time mission will launch in November, with the ELaNa XIX mission for NASA to follow soon after in December. Both missions will launch from Rocket Lab’s private orbital launch pad in New Zealand, Launch Complex-1.
 

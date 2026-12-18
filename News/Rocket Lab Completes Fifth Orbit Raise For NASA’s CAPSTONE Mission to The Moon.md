@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Completes Fifth Orbit Raise For NASA’s CAPSTONE Mission to The Moon  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-completes-fifth-orbit-raise-for-nasas-capstone-mission-to-the-moon/
+source: https://rocketlabcorp.com/updates/rocket-lab-completes-fifth-orbit-raise-for-nasas-capstone-mission-to-the-moon/
 author:
   - "[[Rocket Lab]]"
 published: 2022-06-30
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #electron
 **Title:** Rocket Lab Completes Fifth Orbit Raise For NASA’s CAPSTONE Mission to The Moon  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-fifth-orbit-raise-for-nasas-capstone-mission-to-the-moon/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-fifth-orbit-raise-for-nasas-capstone-mission-to-the-moon/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-06-30
 **Description:** *Long Beach, California. June 30, 2022 –* Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today confirmed its Photon Lunar spacecraft successfully ignited its HyperCurie engine for a fifth time, further carrying NASA’s CAPSTONE satellite toward the Moon.

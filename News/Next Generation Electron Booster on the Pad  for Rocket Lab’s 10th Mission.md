@@ -1,6 +1,6 @@
 ---
 title: "Next Generation Electron Booster on the Pad  for Rocket Lab’s 10th Mission "
-source: https://www.rocketlabusa.com/updates/next-generation-electron-booster-on-the-pad-for-rocket-labs-10th-mission/
+source: https://rocketlabcorp.com/updates/next-generation-electron-booster-on-the-pad-for-rocket-labs-10th-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2019-11-05
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Next Generation Electron Booster on the Pad  for Rocket Lab’s 10th Mission 
-**Source:** https://www.rocketlabusa.com/updates/next-generation-electron-booster-on-the-pad-for-rocket-labs-10th-mission/
+**Source:** https://rocketlabcorp.com/updates/next-generation-electron-booster-on-the-pad-for-rocket-labs-10th-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-11-05
 **Description:** *Next Generation Electron Booster on the Pad for Rocket Lab’s 10th Mission*

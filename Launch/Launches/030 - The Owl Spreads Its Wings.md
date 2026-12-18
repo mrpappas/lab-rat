@@ -14,7 +14,7 @@ target_orbit: 563 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron's 30th launch carried a radar satellite for Synspective, Rocket Lab's 150th satellite."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-owl-spreads-its-wings/
+mission_link: https://rocketlabcorp.com/missions/launches/the-owl-spreads-its-wings/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  030 - The Owl Spreads Its Wings
 
@@ -38,7 +38,7 @@ The launch passed three milestones for Rocket Lab: its 30th Electron, its 150th 
 | **Target Orbit**   | 563 km \| 97°                                                                                                   |
 | **Achieved Orbit** | 557 x 575 km \| 97.66°                                                                                          |
 | **Recovery**       | No Attempt                                                                                                      |
-| **Mission Link**   | [The Owl Spreads Its Wings](https://www.rocketlabusa.com/missions/missions-launched/the-owl-spreads-its-wings/) |
+| **Mission Link**   | [The Owl Spreads Its Wings](https://rocketlabcorp.com/missions/launches/the-owl-spreads-its-wings/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F30-The-Owl-Spreads-Its-Wings-Press-Kit.pdf)     |
 
 

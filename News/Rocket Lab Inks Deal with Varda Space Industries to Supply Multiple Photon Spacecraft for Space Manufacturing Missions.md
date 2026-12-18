@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Inks Deal with Varda Space Industries to Supply Multiple Photon Spacecraft for Space Manufacturing Missions "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-inks-deal-with-varda-space-industries-to-supply-multiple-photon-spacecraft-for-space-manufacturing-missions/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-inks-deal-with-varda-space-industries-to-supply-multiple-photon-spacecraft-for-space-manufacturing-missions/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-11
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #space-systems #contract
 **Title:** Rocket Lab Inks Deal with Varda Space Industries to Supply Multiple Photon Spacecraft for Space Manufacturing Missions 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-inks-deal-with-varda-space-industries-to-supply-multiple-photon-spacecraft-for-space-manufacturing-missions/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-inks-deal-with-varda-space-industries-to-supply-multiple-photon-spacecraft-for-space-manufacturing-missions/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-11
 **Description:** *Rocket Lab Inks Deal with Varda Space Industries to Supply Multiple Photon Spacecraft for Space Manufacturing Missions*
@@ -39,4 +39,4 @@ Based in Torrance, California, Varda Space Industries was founded by Will Bruey,
 
 The first Varda Photon is planned for delivery in Q1 2023, with the second to follow up later in the year and a third in 2024. The contract, which is subject to standard termination provisions, also includes an option for Varda to procure a fourth Photon. Each mission has a nominal three-month duration from launch to landing.
 
-The Varda contract joins a growing list of Photon missions, including the [CAPSTONE lunar mission](https://www.rocketlabusa.com/about-us/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/) in support of NASA’s Artemis program and a recently announced [contract to design twin Photon spacecraft](https://www.rocketlabusa.com/about-us/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/) in support of a NASA Mars mission. Rocket Lab currently operates two existing Photon spacecraft on orbit. Launched in 2020 and 2021 respectively, the Photon First Light and Photon Pathstone spacecraft demonstrated Rocket Lab’s end-to-end mission service, encompassing satellite design and build, launch on Rocket Lab’s Electron launch vehicle, and on-orbit operations.
+The Varda contract joins a growing list of Photon missions, including the [CAPSTONE lunar mission](https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasa-funded-commercial-moon-mission-from-new-zealand/) in support of NASA’s Artemis program and a recently announced [contract to design twin Photon spacecraft](https://rocketlabcorp.com/updates/rocket-lab-awarded-contract-to-design-twin-spacecraft-for-mars/) in support of a NASA Mars mission. Rocket Lab currently operates two existing Photon spacecraft on orbit. Launched in 2020 and 2021 respectively, the Photon First Light and Photon Pathstone spacecraft demonstrated Rocket Lab’s end-to-end mission service, encompassing satellite design and build, launch on Rocket Lab’s Electron launch vehicle, and on-orbit operations.

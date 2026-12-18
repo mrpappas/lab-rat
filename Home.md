@@ -1,6 +1,6 @@
 
 >[!hint] What is this?
->This is an [open source central repository](https://github.com/mrpappas/lab-rat) for all things [Rocket Lab](https://www.rocketlabusa.com/), built with [Obsidian](https://obsidian.md/). It contains data on launches, hardware, missions, personnel, news releases, SEC filings, interviews w/ transcripts, and a lot more. 
+>This is an [open source central repository](https://github.com/mrpappas/lab-rat) for all things [Rocket Lab](https://rocketlabcorp.com/), built with [Obsidian](https://obsidian.md/). It contains data on launches, hardware, missions, personnel, news releases, SEC filings, interviews w/ transcripts, and a lot more. 
 ## Not sure where to start?
 
 **Read this**: [Payload Space's Rocket Lab Report](https://arkaea-static-assets.s3.us-east-1.amazonaws.com/Rocket_Lab_Report_Final.pdf) 

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Launch Complex 1 Complete "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-launch-complex-1-ready-for-launches/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-launch-complex-1-ready-for-launches/"
 author:
   - "[[Rocket Lab]]"
 published: 2016-09-27
@@ -11,7 +11,7 @@ location:
 ---
 >[!summary]
 **Title:** Rocket Lab Launch Complex 1 Complete 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launch-complex-1-ready-for-launches/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launch-complex-1-ready-for-launches/
 **Author:** [[Rocket Lab]]
 **Published:** 2016-09-27
 **Description:** Rocket Lab is pleased to announce the completion of the world’s first private orbital launch complex, Launch Complex 1.

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab to deliver payloads to the Moon and beyond with Photon "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-deliver-payloads-to-the-moon-and-beyond-with-photon/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-deliver-payloads-to-the-moon-and-beyond-with-photon/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-10-21
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #photon
 **Title:** Rocket Lab to deliver payloads to the Moon and beyond with Photon 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-deliver-payloads-to-the-moon-and-beyond-with-photon/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-deliver-payloads-to-the-moon-and-beyond-with-photon/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-10-21
 **Description:** *Rocket Lab to deliver payloads to the Moon and beyond with Photon*

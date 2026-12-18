@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selected by Kratos to Deliver Hypersonic Test Launches for DoD with HASTE Rocket  | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-01-07
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #HASTE
 **Title:** Rocket Lab Selected by Kratos to Deliver Hypersonic Test Launches for DoD with HASTE Rocket  | Rocket Lab
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-01-07
 **Description:** *Long Beach, California. 07 January, 2025.* Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has been selected to be a member of the team, led by Kratos Defense &amp; Security Solutions, Inc. (Nasdaq: KTOS) (“Kratos”), awarded a five-year OTA contract for the Multi-Service Advanced Capability Hypersonic Test Bed (MACH-TB) 2.0 under Task Area 1. The total potential value of the MACH-TB 2.0 Contract Award over a five-year period is $1.45 billion. The Office of the Under Secretary of Defense for Research and...

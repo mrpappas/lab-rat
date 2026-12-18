@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Schedules Launch Date for 45th Electron Mission to Deploy Earth-Imaging Satellite for Synspective  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2024-02-20
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Schedules Launch Date for 45th Electron Mission to Deploy Earth-Imaging Satellite for Synspective  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-02-20
 **Description:** *Rocket Lab Schedules Launch Date for 45th Electron Mission to Deploy Earth-Imaging Satellite for Synspective*
 **Customer:** [[Synspective]]
 **Mission:** [[045 - Owl Night Long]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
+Source: https://rocketlabcorp.com/updates/rocket-lab-schedules-launch-date-for-45th-electron-mission-to-deploy-earth-imaging-satellite-for-synspective/
 
 **Rocket Lab Schedules Launch Date for 45<sup>th</sup> Electron Mission to Deploy Earth-Imaging Satellite for Synspective**
 

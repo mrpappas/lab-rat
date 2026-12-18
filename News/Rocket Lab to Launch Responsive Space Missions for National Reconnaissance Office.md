@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab to Launch Responsive Space Missions for National Reconnaissance Office
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-responsive-space-missions-for-national-reconnaissance-office/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-responsive-space-missions-for-national-reconnaissance-office/
 author:
   - "[[Rocket Lab]]"
 published: 2022-07-05
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab to Launch Responsive Space Missions for National Reconnaissance Office
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-responsive-space-missions-for-national-reconnaissance-office/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-responsive-space-missions-for-national-reconnaissance-office/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-07-05
 **Description:** *Long Beach, California. July 5, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced its next two launches will be responsive space missions for the United States Government’s National Reconnaissance Office.

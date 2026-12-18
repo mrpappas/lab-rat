@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab selected by Ball Aerospace to Power NASA’s GLIDE Spacecraft "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-by-ball-aerospace-to-power-nasas-glide-spacecraft-2/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-by-ball-aerospace-to-power-nasas-glide-spacecraft-2/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-06-09
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #solar
 **Title:** Rocket Lab selected by Ball Aerospace to Power NASA’s GLIDE Spacecraft 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-by-ball-aerospace-to-power-nasas-glide-spacecraft-2/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-by-ball-aerospace-to-power-nasas-glide-spacecraft-2/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-06-09
 **Description:** *Rocket Lab selected by Ball Aerospace to Power NASA’s GLIDE Spacecraft*

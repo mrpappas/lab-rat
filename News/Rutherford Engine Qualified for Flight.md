@@ -1,7 +1,7 @@
 ---
 
 title: "Rutherford Engine Qualified for Flight "
-source: "https://www.rocketlabusa.com/updates/rutherford-engine-qualified-for-flight/"
+source: "https://rocketlabcorp.com/updates/rutherford-engine-qualified-for-flight/"
 author:
   - "[[Rocket Lab]]"
 published: 2016-03-31
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #rutherford #electron
 **Title:** Rutherford Engine Qualified for Flight 
-**Source:** https://www.rocketlabusa.com/updates/rutherford-engine-qualified-for-flight/
+**Source:** https://rocketlabcorp.com/updates/rutherford-engine-qualified-for-flight/
 **Author:** [[Rocket Lab]]
 **Published:** 2016-03-31
 **Description:** Rocket Lab today announced its Rutherford Engine has been qualified for flight after the completion of a rigorous test program.

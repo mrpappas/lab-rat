@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Inks Dedicated Launch Deal with Japanese Earth Imaging Company iQPS "
-source: https://www.rocketlabusa.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
+source: https://rocketlabcorp.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
 author:
   - "[[Rocket Lab]]"
 published: 2023-08-17
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #contract #electron
 **Title:** Rocket Lab Inks Dedicated Launch Deal with Japanese Earth Imaging Company iQPS 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-08-17
 **Description:** *Rocket Lab has stepped in to provide iQPS with an expedited dedicated launch on Electron*
 **Customer:** [[iQPS]]
 **Mission:** [[042 - The Moon God Awakens]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
+Source: https://rocketlabcorp.com/updates/rocket-lab-inks-dedicated-launch-deal-with-japanese-earth-imaging-company-iqps/
 
 ***Rocket Lab has stepped in to provide iQPS with an expedited dedicated launch on Electron***
 

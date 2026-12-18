@@ -14,7 +14,7 @@ target_orbit: 643 km | 97°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried five Kinéis satellites, less than 24 hours after a HASTE launch from Virginia."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/ice-ais-baby/
+mission_link: https://rocketlabcorp.com/missions/launches/ice-ais-baby/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  056 - Ice AIS Baby
 
@@ -38,7 +38,7 @@ It lifted off 21 hours and 55 minutes after [[055 - HASTE A La Vista]] flew from
 | **Target Orbit**    | 643 km \| 97°                                                                                                                                                                                             |
 | **Achieved Orbits** | **Kineis-5A**: 637 x 638 km \| 97.95°<br>**Kineis-5B**: 636 x 637 km \| 97.95°<br>**Kineis-5C**: 637 x 640 km \| 97.95°<br>**Kineis-5D**: 637 x 640 km \| 97.95°<br>**Kineis-5E**: 637 x 639 km \| 97.95° |
 | **Recovery**        | No Attempt                                                                                                                                                                                                |
-| **Mission Link**    | [Ice AIS Baby](https://www.rocketlabusa.com/missions/missions-launched/ice-ais-baby/)                                                                                                                     |
+| **Mission Link**    | [Ice AIS Baby](https://rocketlabcorp.com/missions/launches/ice-ais-baby/)                                                                                                                     |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Ice-AIS-Baby-Press-Kit2.pdf)                                                                                                                     |
 
 ![[Pasted image 20250406151244.png|300]]

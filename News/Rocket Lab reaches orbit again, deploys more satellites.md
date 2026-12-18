@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab reaches orbit again, deploys more satellites
-source: https://www.rocketlabusa.com/updates/rocket-lab-reaches-orbit-again-deploys-more-satellites/
+source: https://rocketlabcorp.com/updates/rocket-lab-reaches-orbit-again-deploys-more-satellites/
 author:
   - "[[Rocket Lab]]"
 published: 2018-11-11
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab reaches orbit again, deploys more satellites
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-reaches-orbit-again-deploys-more-satellites/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-reaches-orbit-again-deploys-more-satellites/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-11-11
 **Description:** *Rocket Lab reaches orbit again, deploys more satellites*

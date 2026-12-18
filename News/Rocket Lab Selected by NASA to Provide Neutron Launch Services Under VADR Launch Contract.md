@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selected-by-nasa-to-provide-neutron-launch-services-under-vadr-launch-contract/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selected-by-nasa-to-provide-neutron-launch-services-under-vadr-launch-contract/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-01-09
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #neutron #contract
 **Title:** Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract | Rocket Lab
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-by-nasa-to-provide-neutron-launch-services-under-vadr-launch-contract/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-by-nasa-to-provide-neutron-launch-services-under-vadr-launch-contract/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-01-09
 **Description:** *Long Beach, California. January 9, 2025*. Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced a mutual agreement with NASA has been reached to include Neutron launch services to the agency through Rocket Lab’s existing VADR (Venture-Class Acquisition of Dedicated and Rideshare) contract.

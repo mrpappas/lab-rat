@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Next Electron Launch Window, Provides Update on Anomaly Review "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
 author:
   - "[[Rocket Lab]]"
 published: 2023-11-08
@@ -19,14 +19,14 @@ tags:
 >[!summary]
 #launch #electron #anomaly
 **Title:** Rocket Lab Sets Next Electron Launch Window, Provides Update on Anomaly Review 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-11-08
 **Description:** *Long Beach, California. November 8, 2023 - *Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has set a return to launch window for its Electron launch vehicle.
 **Customer:** [[iQPS]], [[Capella Space]]
 **Mission:** [[041 - We Will Never Desert You]], [[042 - The Moon God Awakens]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
+Source: https://rocketlabcorp.com/updates/rocket-lab-sets-next-electron-launch-window-provides-update-on-anomaly-review/
 
 **Long Beach, California. November 8, 2023 -** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has set a return to launch window for its Electron launch vehicle.
 

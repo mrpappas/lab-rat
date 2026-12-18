@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Deploys 34 Satellites and Catches Rocket Booster Returning from Space with Helicopter "
-source: https://www.rocketlabusa.com/updates/new-blog-post-8/
+source: https://rocketlabcorp.com/updates/new-blog-post-8/
 author:
   - "[[Rocket Lab]]"
 published: 2022-05-02
@@ -22,7 +22,7 @@ tags:
 >[!summary]
 #electron #launch #reusability
 **Title:** Rocket Lab Successfully Deploys 34 Satellites and Catches Rocket Booster Returning from Space with Helicopter 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-8/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-8/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-05-02
 **Description:** *Long Beach, Calif. May 2, 2022:* Rocket Lab (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, has successfully launched its 26th Electron mission, deploying 34 satellites to orbit. Rocket Lab has now deployed a total of 146 satellites to orbit with the Electron launch vehicle.

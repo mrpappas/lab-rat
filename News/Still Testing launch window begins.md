@@ -1,6 +1,6 @@
 ---
 title: "Still Testing launch window begins "
-source: https://www.rocketlabusa.com/updates/still-testing-launch-window-begins/
+source: https://rocketlabcorp.com/updates/still-testing-launch-window-begins/
 author:
   - "[[Rocket Lab]]"
 published: 2017-12-11
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Still Testing launch window begins 
-**Source:** https://www.rocketlabusa.com/updates/still-testing-launch-window-begins/
+**Source:** https://rocketlabcorp.com/updates/still-testing-launch-window-begins/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-12-11
 **Description:** In the coming days we will attempt to launch the second Rocket Lab Electron rocket, Still Testing. As the name suggests, we are still very much in a test phase, but this flight is a significant milestone for our team and the next step in our mission to democratize space.

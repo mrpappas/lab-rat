@@ -1,7 +1,7 @@
 ---
 
 title: "Rutherford Engine Test Fire "
-source: "https://www.rocketlabusa.com/updates/rutherford-engine-test-fire/"
+source: "https://rocketlabcorp.com/updates/rutherford-engine-test-fire/"
 author:
   - "[[Rocket Lab]]"
 published: 2013-12-01
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #rutherford
 **Title:** Rutherford Engine Test Fire 
-**Source:** https://www.rocketlabusa.com/updates/rutherford-engine-test-fire/
+**Source:** https://rocketlabcorp.com/updates/rutherford-engine-test-fire/
 **Author:** [[Rocket Lab]]
 **Published:** 2013-12-01
 **Description:** Rocket Lab recently completed the first test fire of a new liquid rocket engine.

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-reveals-ocean-platform-for-neutron-rocket-landings-at-sea/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-reveals-ocean-platform-for-neutron-rocket-landings-at-sea/"
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-27
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #launch
 **Title:** Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-reveals-ocean-platform-for-neutron-rocket-landings-at-sea/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-reveals-ocean-platform-for-neutron-rocket-landings-at-sea/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-02-27
 

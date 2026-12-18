@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Completes Major Technical Milestone Ahead of Test Launches "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-completes-final-major-technical-milestone-before-first-test-launches/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-completes-final-major-technical-milestone-before-first-test-launches/"
 author:
   - "[[Rocket Lab]]"
 published: 2016-12-13
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Completes Major Technical Milestone Ahead of Test Launches 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-final-major-technical-milestone-before-first-test-launches/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-final-major-technical-milestone-before-first-test-launches/
 **Author:** [[Rocket Lab]]
 **Published:** 2016-12-13
 **Description:** Rocket Lab today announced the flight qualification and acceptance of the first stage booster of the Electron launch vehicle.

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Announces Launch Window for Second Electron Mission from Virginia "
-source: https://www.rocketlabusa.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
+source: https://rocketlabcorp.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
 author:
   - "[[Rocket Lab]]"
 published: 2023-03-07
@@ -10,14 +10,14 @@ mission: "[[034 - Stronger Together]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Announces Launch Window for Second Electron Mission from Virginia 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-03-07
 **Description:** The Stronger Together mission, Rocket Lab’s 34th Electron launch, will deliver two Earth observation satellites to low Earth orbit for Capella Space
 **Customer:** [[Capella Space]]
 **Mission:** [[034 - Stronger Together]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
+Source: https://rocketlabcorp.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/
 
 *The Stronger Together mission, Rocket Lab’s 34<sup>th</sup> Electron launch, will deliver two Earth observation satellites to low Earth orbit for Capella Space*
 
@@ -31,7 +31,7 @@ This upcoming launch is one of five missions for Capella Space scheduled to star
 
 Members of the public wanting to watch Electron’s upcoming launch from Virginia can visit nearby viewing locations in Accomack County, Virginia, such as Robert Reed Park and Curtis Merrit Harbor on Chincoteague Island. The Virginia, Maryland and Delaware Atlantic beaches also provide good viewing locations. A live launch webcast will also be available at [www.rocketlabusa.com/live-stream from around T-20](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.rocketlabusa.com%2Flive-stream%2520from%2520around%2520T-20&esheet=53357328&newsitemid=20230307005394&lan=en-US&anchor=www.rocketlabusa.com%2Flive-stream+from+around+T-20&index=2&md5=e75b63b00aa431398cd9e6198d040ce2) minutes.
 
-Members of the media wanting to attend the upcoming launch and/or to set remote cameras can contact [media@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/) for accreditation.
+Members of the media wanting to attend the upcoming launch and/or to set remote cameras can contact [media@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-announces-launch-window-for-second-electron-mission-from-virginia/) for accreditation.
 
 About “Stronger Together”
 

@@ -1,7 +1,7 @@
 ---
 
 title: "Wairoa College student awarded inaugural Rocket Lab scholarship "
-source: "https://www.rocketlabusa.com/updates/wairoa-college-student-awarded-inaugural-rocket-lab-scholarship/"
+source: "https://rocketlabcorp.com/updates/wairoa-college-student-awarded-inaugural-rocket-lab-scholarship/"
 author:
   - "[[Rocket Lab]]"
 published: 2017-12-21
@@ -9,7 +9,7 @@ description: "Rocket Lab has announced the recipient of its inaugural tertiary s
 ---
 >[!summary]
 **Title:** Wairoa College student awarded inaugural Rocket Lab scholarship 
-**Source:** https://www.rocketlabusa.com/updates/wairoa-college-student-awarded-inaugural-rocket-lab-scholarship/
+**Source:** https://rocketlabcorp.com/updates/wairoa-college-student-awarded-inaugural-rocket-lab-scholarship/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-12-21
 **Description:** Rocket Lab has announced the recipient of its inaugural tertiary scholarship, with a Wairoa College student taking out the award.

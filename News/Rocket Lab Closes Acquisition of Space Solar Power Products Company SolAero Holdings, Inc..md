@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Closes Acquisition of Space Solar Power Products Company SolAero Holdings, Inc. "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-18
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #acquisition #solar
 **Title:** Rocket Lab Closes Acquisition of Space Solar Power Products Company SolAero Holdings, Inc. 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-solar-power-products-company-solaero-holdings-inc/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-18
 **Description:** Rocket Lab now operates the world’s largest production line of high-performing space solar cells
@@ -23,7 +23,7 @@ tags:
 
 *Rocket Lab now operates the world’s largest production line of high-performing space solar cells*
 
-**Long Beach, California. January 18, 2022** – Rocket Lab USA, Inc. (Nasdaq: [RKLB](https://investors.rocketlabusa.com/)) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has closed the previously-announced transaction to acquire SolAero Holdings, Inc. ([[SolAero Technologies]]), a premier supplier of space solar power products and precision aerospace structures for the global aerospace market, for $80 million in cash. Rocket Lab announced the execution of the agreement to acquire SolAero on December 13, 2021 pending certain closing conditions.
+**Long Beach, California. January 18, 2022** – Rocket Lab USA, Inc. (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/)) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has closed the previously-announced transaction to acquire SolAero Holdings, Inc. ([[SolAero Technologies]]), a premier supplier of space solar power products and precision aerospace structures for the global aerospace market, for $80 million in cash. Rocket Lab announced the execution of the agreement to acquire SolAero on December 13, 2021 pending certain closing conditions.
 
 The acquisition aligns with Rocket Lab’s growth strategy of vertical integration to deliver a comprehensive space solution that spans spacecraft manufacture, satellite subsystems, flight software, ground operations, and launch. As one of only two companies producing high-efficiency, space-grade solar cells in the United States, SolAero’s space solar cells are among the highest performing in the world and support civil space exploration, science, defense and intelligence, and commercial markets. In combining with Rocket Lab, SolAero will tap into the Company’s resources and manufacturing capability to boost high-volume production, making high-performing space power technologies available at scale.
 

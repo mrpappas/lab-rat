@@ -11,6 +11,6 @@ subsidiary: "[[SolAero Technologies]]"
 - For a typical GEO Telecom Mission, Z4J+ produces 12% greater EOL power than ZTJ (1-MeV electron, 1E15e/cm² @ 55°C)
 - Fully qualified to the AIAA-S111-2014 Qualification and Characterization Standard
 
-https://www.rocketlabusa.com/space-systems/solar/space-solar-cellscics/
+https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ![[RL-SolAero-Data-Sheet-Z4J+-v8.pdf]]

@@ -18,7 +18,7 @@ target_orbit: 500 km | 97.5°
 payload_mass: 75 kg
 recovery: No Attempt
 headline: "Electron's second-stage engine shut down early, and seven satellites were lost."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/pics-or-it-didnt-happen/
+mission_link: https://rocketlabcorp.com/missions/launches/pics-or-it-didnt-happen/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  013 - Pics Or It Didn't Happen
 
@@ -51,7 +51,7 @@ Rocket Lab's checks before the flight had missed it, because the connection held
 | **Target Orbit** | 500 km &#124; 97.5°                                                                                          |
 | **Payload Mass** | 75 kg                                                                                                        |
 | **Recovery**     | No Attempt                                                                                                   |
-| **Mission Link** | [Pics Or It Didn't Happen](https://www.rocketlabusa.com/missions/missions-launched/pics-or-it-didnt-happen/) |
+| **Mission Link** | [Pics Or It Didn't Happen](https://rocketlabcorp.com/missions/launches/pics-or-it-didnt-happen/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F13-PicOrItDidntHappen-Presskit.pdf)          |
 
 ![[Pasted image 20250406132507.jpg|300]]

@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Launches First In-house Designed & Built Photon Satellite
-source: https://www.rocketlabusa.com/updates/media-release-rocket-lab-launches-first-in-house-designed-and-built-photon-satellite/
+source: https://rocketlabcorp.com/updates/media-release-rocket-lab-launches-first-in-house-designed-and-built-photon-satellite/
 author:
   - "[[Rocket Lab]]"
 published: 2020-09-03
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch #photon
 **Title:** Rocket Lab Launches First In-house Designed & Built Photon Satellite
-**Source:** https://www.rocketlabusa.com/updates/media-release-rocket-lab-launches-first-in-house-designed-and-built-photon-satellite/
+**Source:** https://rocketlabcorp.com/updates/media-release-rocket-lab-launches-first-in-house-designed-and-built-photon-satellite/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-09-03
 **Description:** *Rocket Lab Launches First In-house Designed &amp; Built Photon Satellite*

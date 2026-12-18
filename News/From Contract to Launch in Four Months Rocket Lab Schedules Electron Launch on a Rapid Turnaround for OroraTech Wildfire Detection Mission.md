@@ -1,6 +1,6 @@
 ---
 title: "From Contract to Launch in Four Months: Rocket Lab Schedules Electron Launch on a Rapid Turnaround for OroraTech Wildfire Detection Mission    | Rocket Lab"
-source: https://www.rocketlabusa.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
+source: https://rocketlabcorp.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
 author: "[[Rocket Lab]]"
 published: 2025-03-18
 customer: "[[OroraTech]]"
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #launch #electron #rutherford
 **Title:** From Contract to Launch in Four Months Rocket Lab Schedules Electron Launch on a Rapid Turnaround for OroraTech Wildfire Detection Mission
-**Source:** https://www.rocketlabusa.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
+**Source:** https://rocketlabcorp.com/updates/from-contract-to-launch-in-four-months-rocket-lab-schedules-electron-launch-on-a-rapid-turnaround-for-ororatech-wildfire-detection-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-18
 **Customer:** [[OroraTech]]
@@ -30,7 +30,7 @@ Electron will deliver eight of OroraTech’s Constellation Phase 1 satellites to
 - **Customer:** [OroraTech](https://ororatech.com/thermal-intelligence/)
 - **Launch Window:** Opens March 27 at 15:30 UTC / March 28, 2025 at 4:30 a.m. NZDT
 - **Launch Site:** Launch Complex 1, New Zealand
-- **Live launch broadcast:** Live from around T-20 minutes on launch day [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream)
+- **Live launch broadcast:** Live from around T-20 minutes on launch day [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/)
 - **Images and video:** [www.flickr.com/photos/rocketlab](http://www.flickr.com/photos/rocketlab)
 
 ---

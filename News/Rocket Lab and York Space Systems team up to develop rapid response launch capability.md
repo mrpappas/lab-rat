@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab and York Space Systems team up to develop rapid response launch capability "
-source: https://www.rocketlabusa.com/updates/rocket-lab-and-york-space-systems-team-up-to-develop-rapid-response-launch-capability/
+source: https://rocketlabcorp.com/updates/rocket-lab-and-york-space-systems-team-up-to-develop-rapid-response-launch-capability/
 author:
   - "[[Rocket Lab]]"
 published: 2018-04-18
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems #launch
 **Title:** Rocket Lab and York Space Systems team up to develop rapid response launch capability 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-and-york-space-systems-team-up-to-develop-rapid-response-launch-capability/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-and-york-space-systems-team-up-to-develop-rapid-response-launch-capability/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-04-18
 **Description:** *Huntington Beach, California and Auckland, New Zealand April 18, 2018:*
@@ -22,7 +22,7 @@ tags:
 
 **Huntington Beach, California and Auckland, New Zealand April 18, 2018:**
 
-US orbital launch provider [Rocket Lab](https://www.rocketlabusa.com/) and spacecraft platform developer [[York Space Systems]] have entered into an MOU to develop a universal Interface Control Document (ICD) and supporting Concepts of Operations (CONOPS) that will streamline the manifesting process for small satellite launch customers.
+US orbital launch provider [Rocket Lab](https://rocketlabcorp.com/) and spacecraft platform developer [[York Space Systems]] have entered into an MOU to develop a universal Interface Control Document (ICD) and supporting Concepts of Operations (CONOPS) that will streamline the manifesting process for small satellite launch customers.
 
 By removing the time spent in not only selecting a bus and follow on launch provider, but also developing the standard products that are required to get a spacecraft program off the pad, Rocket Lab and York are setting up a framework to shorten the integration process required for York spacecraft on the Electron Launch Vehicle.
 

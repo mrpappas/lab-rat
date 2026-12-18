@@ -20,7 +20,7 @@ target_orbit: 520 km | 94°
 payload_mass: Unknown
 recovery: Partial Failure (Aerial Capture)
 headline: "Electron carried 34 satellites, and a helicopter briefly caught its falling booster for the first time."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/there-and-back-again/
+mission_link: https://rocketlabcorp.com/missions/launches/there-and-back-again/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  026 - There And Back Again
 
@@ -43,7 +43,7 @@ On top were 34 satellites for several customers: [[Alba Orbital]], [[Astrix Astr
 | **Payload Mass** | Unknown                                                                                                                     |
 | **Target Orbit** | 520 km &#124; 94°                                                                                                           |
 | **Recovery**     | Partial Failure (Aerial Capture)                                                                                            |
-| **Mission Link** | [There And Back Again](https://www.rocketlabusa.com/missions/missions-launched/there-and-back-again/)                       |
+| **Mission Link** | [There And Back Again](https://rocketlabcorp.com/missions/launches/there-and-back-again/)                       |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/There-And-Back-Again-Press-Kit2.pdf)                               |
 
 ![[Pasted image 20250406135854.png|300]]

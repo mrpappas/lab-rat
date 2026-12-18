@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Schedules Next Mission for  Multi-Launch Customer iQPS
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-mission-for-multi-launch-customer-iqps/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-next-mission-for-multi-launch-customer-iqps/
 author:
   - "[[Rocket Lab]]"
 published: 2025-05-05
@@ -19,7 +19,7 @@ The mission will be the third overall Electron launch for iQPS and the second in
 
 “The Sea God Sees” will be Rocket Lab’s sixth mission of 2025, its 64th Electron launch overall, and will bring the total number of satellites delivered to space by Rocket Lab to 225.
 
-**“The Sea God Sees” mission information:** https://www.rocketlabusa.com/missions/next-mission
+**“The Sea God Sees” mission information:** https://rocketlabcorp.com/missions/next-mission/
 
 **“The Sea God Sees” launch window timing**
 

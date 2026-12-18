@@ -14,7 +14,7 @@ target_orbit: 620 km | 70°
 payload_mass: Classified
 recovery: No Attempt
 headline: "Electron carried a secret satellite for the U.S. and Australia, 22 days after the one before it."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/antipodean-adventure/
+mission_link: https://rocketlabcorp.com/missions/launches/antipodean-adventure/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  029 - Antipodean Adventure
 
@@ -38,7 +38,7 @@ It followed [[028 - Wise One Looks Ahead]] by 22 days. The NRO ordered the pair 
 | **Target Orbit**   | 620 km \| 70°                                                                                         |
 | **Achieved Orbit** | 628 x 643 km \| 70.02°                                                                                |
 | **Recovery**       | No Attempt                                                                                            |
-| **Mission Link**   | [Antipodean Adventure](https://www.rocketlabusa.com/missions/missions-launched/antipodean-adventure/) |
+| **Mission Link**   | [Antipodean Adventure](https://rocketlabcorp.com/missions/launches/antipodean-adventure/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-29-Press-Kit-FINAL.pdf)               |
 
 

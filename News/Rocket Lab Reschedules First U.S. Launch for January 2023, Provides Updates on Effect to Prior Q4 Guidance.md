@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Reschedules First U.S. Launch for January 2023, Provides Updates on Effect to Prior Q4 Guidance "
-source: https://www.rocketlabusa.com/updates/rocket-lab-reschedules-first-u-s-launch-for-january-2023-provides-updates-on-effect-to-prior-q4-guidance/
+source: https://rocketlabcorp.com/updates/rocket-lab-reschedules-first-u-s-launch-for-january-2023-provides-updates-on-effect-to-prior-q4-guidance/
 author:
   - "[[Rocket Lab]]"
 published: 2022-12-19
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Reschedules First U.S. Launch for January 2023, Provides Updates on Effect to Prior Q4 Guidance 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-reschedules-first-u-s-launch-for-january-2023-provides-updates-on-effect-to-prior-q4-guidance/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-reschedules-first-u-s-launch-for-january-2023-provides-updates-on-effect-to-prior-q4-guidance/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-12-19
 **Description:** WALLOPS ISLAND, Virginia - Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab”), a leading launch and space systems company, has today announced the launch window for its first Electron mission from U.S. soil has been rescheduled to January 2023.

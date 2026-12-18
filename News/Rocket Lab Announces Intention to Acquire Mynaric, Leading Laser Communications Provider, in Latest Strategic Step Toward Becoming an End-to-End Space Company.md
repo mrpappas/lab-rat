@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company"
-source: "https://investors.rocketlabusa.com/news/news-details/2025/Rocket-Lab-Announces-Intention-to-Acquire-Mynaric-Leading-Laser-Communications-Provider-in-Latest-Strategic-Step-Toward-Becoming-an-End-to-End-Space-Company/default.aspx"
+source: "https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-intention-acquire-mynaric-leading-laser"
 author: "[[Rocket Lab]]"
 published: 2025-03-11
 partner: "[[Mynaric]]"
@@ -11,7 +11,7 @@ tags:
 
 >[!summary]
 **Title:** Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company
-**Source:** https://investors.rocketlabusa.com/news/news-details/2025/Rocket-Lab-Announces-Intention-to-Acquire-Mynaric-Leading-Laser-Communications-Provider-in-Latest-Strategic-Step-Toward-Becoming-an-End-to-End-Space-Company/default.aspx
+**Source:** https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-intention-acquire-mynaric-leading-laser
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-11
 **Partner:** [[Mynaric]] 
@@ -48,11 +48,11 @@ Founded in 2006, Rocket Lab is an end-to-end space company with an established t
 This press release contains forward-looking statements within the meaning of the Private Securities Litigation Reform Act of 1995. We intend such forward-looking statements to be covered by the safe harbor provisions for forward-looking statements contained in Section 27A of the Securities Act of 1933, as amended (the “Securities Act”) and Section 21E of the Securities Exchange Act of 1934, as amended (the “Exchange Act”). All statements contained in this press release other than statements of historical fact, including, without limitation, statements regarding the potential acquisition of Mynaric AG from its existing lenders, the terms and conditions of any such potential acquisition, whether such acquisition will occur on the terms set forth in the non-binding term sheet, if at all, and the impact of the acquisition on Rocket Lab’s current and future product offerings and business are forward-looking statements. The words “believe,” “may,” “will,” “estimate,” “potential,” “continue,” “anticipate,” “intend,” “expect,” “strategy,” “future,” “could,” “would,” “project,” “plan,” “target,” and similar expressions are intended to identify forward-looking statements, though not all forward-looking statements use these words or expressions. These statements are neither promises nor guarantees, but involve known and unknown risks, uncertainties and other important factors that may cause our actual results, performance or achievements to be materially different from any future results, performance or achievements expressed or implied by the forward-looking statements, including but not limited to the risks that Rocket Lab and the Lenders will not be able to negotiate and enter into a definitive purchase agreement for the Mynaric business on terms set forth in the non-binding term sheet or at all, the risk that Mynaric’s StaRUG Restructuring is not approved by the German courts or material modified from current expectations, regulatory and other risks associated with Rocket Lab’s ability to complete such an acquisition even if a definitive purchase agreement is executed, litigation and other risks associated with Mynaric’s StaRUG Restructuring, and other factors, risks and uncertainties included in our Annual Report on Form 10-K for the fiscal year ended December 31, 2024, as such factors may be updated from time to time in our other filings with the Securities and Exchange Commission (the “SEC”), accessible on the SEC’s website at [www.sec.gov](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.sec.gov&esheet=54222782&newsitemid=20250311635390&lan=en-US&anchor=www.sec.gov&index=3&md5=194ff3894cc30c1e87c98a0559f7c189) and the Investor Relations section of our website at [www.rocketlabusa.com](https://cts.businesswire.com/ct/CT?id=smartlink&url=http%3A%2F%2Fwww.rocketlabusa.com&esheet=54222782&newsitemid=20250311635390&lan=en-US&anchor=www.rocketlabusa.com&index=4&md5=82fa1ad53984f633c4b209a47202ed46), which could cause our actual results to differ materially from those indicated by the forward-looking statements made in this press release. Any such forward-looking statements represent management’s estimates and expectations as of the date of this press release. While we may elect to update such forward-looking statements at some point in the future, we disclaim any obligation to do so, even if subsequent events cause our views to change.
 
 **Media Inquiries**  
-[media@rocketlabusa.com](https://investors.rocketlabusa.com/news/news-details/2025/Rocket-Lab-Announces-Intention-to-Acquire-Mynaric-Leading-Laser-Communications-Provider-in-Latest-Strategic-Step-Toward-Becoming-an-End-to-End-Space-Company/)
+[media@rocketlabusa.com](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-intention-acquire-mynaric-leading-laser)
 
 **Investor Inquiries**  
-[investors@rocketlabusa.com](https://investors.rocketlabusa.com/news/news-details/2025/Rocket-Lab-Announces-Intention-to-Acquire-Mynaric-Leading-Laser-Communications-Provider-in-Latest-Strategic-Step-Toward-Becoming-an-End-to-End-Space-Company/)
+[investors@rocketlabusa.com](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-announces-intention-acquire-mynaric-leading-laser)
 
 Source: Rocket Lab USA, Inc.
 
-[View All News](https://investors.rocketlabusa.com/news/default.aspx)
+[View All News](https://investors.rocketlabcorp.com/news)

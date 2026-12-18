@@ -1,5 +1,5 @@
 # 🐀 lab-rat
-An [Obsidian](https://obsidian.md/) vault for all things [Rocket Lab](https://www.rocketlabusa.com/)
+An [Obsidian](https://obsidian.md/) vault for all things [Rocket Lab](https://rocketlabcorp.com/)
 
 Web version here: https://rklb.wiki
 

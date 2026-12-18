@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development "
-source: https://www.rocketlabusa.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
+source: https://rocketlabcorp.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
 author:
   - "[[Rocket Lab]]"
 published: 2024-05-06
@@ -17,14 +17,14 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Selects Subcontractors to Support SDA Satellite Constellation Development 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-05-06
 **Description:** Long Beach, California. May 6, 2024. – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has completed the selection of subcontractors to provide payloads and ground systems for the 18 satellites the Company is developing for SDA (Space Development Agency).
 **Customer:** [[Space Development Agency (SDA)]]
 **Mission:** [[SDA Tranche 2 - Transport Layer]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
+Source: https://rocketlabcorp.com/updates/rocket-lab-selects-subcontractors-to-support-sda-satellite-constellation-development/
 
 Long Beach, California. May 6, 2024. – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has completed the selection of subcontractors to provide payloads and ground systems for the 18 satellites the Company is developing for SDA (Space Development Agency).
 

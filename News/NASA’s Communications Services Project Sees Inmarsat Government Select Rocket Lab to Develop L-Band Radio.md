@@ -1,7 +1,7 @@
 ---
 
 title: "NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio  "
-source: "https://www.rocketlabusa.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/"
+source: "https://rocketlabcorp.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-03
@@ -15,13 +15,13 @@ tags:
 >[!summary]
 #space-systems
 **Title:** NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio  
-**Source:** https://www.rocketlabusa.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/
+**Source:** https://rocketlabcorp.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-03
 **Description:** *NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio*
 **Customer:** [[Inmarsat Government]], [[NASA]]
 
-Source: https://www.rocketlabusa.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/
+Source: https://rocketlabcorp.com/updates/nasas-communications-services-project-sees-inmarsat-government-select-rocket-lab-to-develop-l-band-radio/
 
 **NASA’s Communications Services Project Sees Inmarsat Government Select Rocket Lab to Develop L-Band Radio**
 

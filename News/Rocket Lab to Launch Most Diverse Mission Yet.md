@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Most Diverse Mission Yet "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-most-diverse-mission-yet/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-most-diverse-mission-yet/
 author:
   - "[[Rocket Lab]]"
 published: 2020-11-02
@@ -20,7 +20,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to Launch Most Diverse Mission Yet 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-most-diverse-mission-yet/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-most-diverse-mission-yet/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-11-02
 **Description:** *Rocket Lab to Launch Most Diverse Mission Yet *
@@ -39,7 +39,7 @@ The mission, which will be Rocket Lab’s 16<sup>th</sup> Electron launch, will 
 
 Rocket Lab’s Electron launch vehicle will loft 30 satellites to a sun-synchronous orbit at 500 km altitude for a range of customers, including TriSept, Unseenlabs, Swarm Technologies, Te Pūnaha Ātea - Auckland Space Institute, and Gabe Newell, co-founder of global gaming software company Valve. The satellites span a range of operations, from TriSept’s tech demonstration of new tether systems designed to accelerate spacecraft reentry and reduce orbital debris, through to the next generation of maritime surveillance satellites for Unseenlabs, as well as communications satellites for Swarm Technolgies. The mission will also deploy New Zealand’s first student-built satellite, the APSS-1 satellite for Te Pūnaha Ātea - Auckland Space Institute at The University of Auckland.
 
-A mass simulator will also be fixed to this mission’s Kick Stage in the form of a 3D printed gnome created for Valve’s Gabe Newell by multi-award-winning design studio Weta Workshop, the creative studio behind Lord of the Rings, Avatar, and Mulan. The unique space component is additively manufactured into the shape of Half-Life gaming icon Gnome Chompski. The mission serves as an homage to the innovation and creativity of gamers worldwide, and also aims to test and qualify a novel 3D printing technique that could be employed for future spacecraft components. Valve president, Gabe Newell, will be donating one dollar to the Paediatric Intensive Care Unit at Starship Children’s Hospital for every person who watches the launch online at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream).
+A mass simulator will also be fixed to this mission’s Kick Stage in the form of a 3D printed gnome created for Valve’s Gabe Newell by multi-award-winning design studio Weta Workshop, the creative studio behind Lord of the Rings, Avatar, and Mulan. The unique space component is additively manufactured into the shape of Half-Life gaming icon Gnome Chompski. The mission serves as an homage to the innovation and creativity of gamers worldwide, and also aims to test and qualify a novel 3D printing technique that could be employed for future spacecraft components. Valve president, Gabe Newell, will be donating one dollar to the Paediatric Intensive Care Unit at Starship Children’s Hospital for every person who watches the launch online at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/).
 
 Despite launching together as a rideshare, each satellite will be deployed to a unique orbit thanks to Rocket Lab’s Kick Stage. Once the Electron launch vehicle’s second stage reaches orbit, the Kick Stage separates and takes over as a space tug to conduct the final leg of the journey, providing propulsion and pointing to deliver multiple satellites to precise, individual orbits.
 

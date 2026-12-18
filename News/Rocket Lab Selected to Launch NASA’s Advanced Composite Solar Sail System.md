@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Selected to Launch NASA’s Advanced Composite Solar Sail System "
-source: https://www.rocketlabusa.com/updates/rocket-lab-selected-to-launch-nasas-advanced-composite-solar-sail-system/
+source: https://rocketlabcorp.com/updates/rocket-lab-selected-to-launch-nasas-advanced-composite-solar-sail-system/
 author:
   - "[[Rocket Lab]]"
 published: 2021-10-06
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #contract #electron
 **Title:** Rocket Lab Selected to Launch NASA’s Advanced Composite Solar Sail System 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selected-to-launch-nasas-advanced-composite-solar-sail-system/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selected-to-launch-nasas-advanced-composite-solar-sail-system/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-10-06
 **Description:** *Rocket Lab Selected to Launch NASA’s Advanced Composite Solar Sail System*

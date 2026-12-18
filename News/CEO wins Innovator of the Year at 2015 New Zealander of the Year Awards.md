@@ -1,7 +1,7 @@
 ---
 
 title: "CEO wins Innovator of the Year at 2015 New Zealander of the Year Awards "
-source: "https://www.rocketlabusa.com/updates/ceo-wins-innovator-of-the-year-at-2015-new-zealander-of-the-year-awards/"
+source: "https://rocketlabcorp.com/updates/ceo-wins-innovator-of-the-year-at-2015-new-zealander-of-the-year-awards/"
 author:
   - "[[Rocket Lab]]"
 published: 2015-03-31
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** CEO wins Innovator of the Year at 2015 New Zealander of the Year Awards 
-**Source:** https://www.rocketlabusa.com/updates/ceo-wins-innovator-of-the-year-at-2015-new-zealander-of-the-year-awards/
+**Source:** https://rocketlabcorp.com/updates/ceo-wins-innovator-of-the-year-at-2015-new-zealander-of-the-year-awards/
 **Author:** [[Rocket Lab]]
 **Published:** 2015-03-31
 **Description:** Peter Beck, founder and CEO of aerospace company Rocket Lab, has been named Sanitarium Innovator of the Year at the 2015 Kiwibank New Zealander of the Year Awards.

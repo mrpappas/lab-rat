@@ -1,7 +1,7 @@
 ---
 
 title: "In Memoriam: Scott Smith "
-source: "https://www.rocketlabusa.com/updates/in-memoriam-scott-smith/"
+source: "https://rocketlabcorp.com/updates/in-memoriam-scott-smith/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-02-05
@@ -12,7 +12,7 @@ insider:
 ---
 >[!summary]
 **Title:** In Memoriam: Scott Smith 
-**Source:** https://www.rocketlabusa.com/updates/in-memoriam-scott-smith/
+**Source:** https://rocketlabcorp.com/updates/in-memoriam-scott-smith/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-02-05
 **Description:** *In Memoriam: Scott Smith*

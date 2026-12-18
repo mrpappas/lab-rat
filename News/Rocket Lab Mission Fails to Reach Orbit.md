@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Mission Fails to Reach Orbit "
-source: https://www.rocketlabusa.com/updates/rocket-lab-mission-fails-to-reach-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-mission-fails-to-reach-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2020-07-04
@@ -20,7 +20,7 @@ tags:
 >[!summary]
 #electron #launch #anomaly
 **Title:** Rocket Lab Mission Fails to Reach Orbit 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-mission-fails-to-reach-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-mission-fails-to-reach-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-07-04
 **Description:** *Rocket Lab Mission Fails to Reach Orbit*

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Reaches New Annual Launch Record with 10th Electron Mission This Year "
-source: https://www.rocketlabusa.com/updates/new-blog-post-14/
+source: https://rocketlabcorp.com/updates/new-blog-post-14/
 author:
   - "[[Rocket Lab]]"
 published: 2023-12-15
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Reaches New Annual Launch Record with 10th Electron Mission This Year 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-14/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-14/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-12-15
 **Description:** *Rocket Lab Reaches New Annual Launch Record with 10th Electron Mission This Year*
 **Customer:** [[iQPS]]
 **Mission:** [[042 - The Moon God Awakens]]
 
-Source: https://www.rocketlabusa.com/updates/new-blog-post-14/
+Source: https://rocketlabcorp.com/updates/new-blog-post-14/
 ### **Rocket Lab Reaches New Annual Launch Record with 10<sup>th</sup> Electron Mission This Year**
 
  *The mission successfully deployed a satellite for Japan-based Earth imaging company Institute for Q-shu Pioneers of Space, Inc*

@@ -19,7 +19,7 @@ target_orbit: 1000 km | 99.45°
 payload_mass: 86 kg
 recovery: Success (Ocean Landing)
 headline: "Electron carried seven satellites for NASA, Telesat and Spire, and its booster was recovered from the ocean."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/baby-come-back/
+mission_link: https://rocketlabcorp.com/missions/launches/baby-come-back/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  039 - Baby Come Back
  
@@ -47,7 +47,7 @@ Electron's first stage came down by parachute, landed in the ocean and was lifte
 | **Target Orbit**    | 1000 km \| 99.45°                                                                                                                                                                                                                                                                                     |
 | **Achieved Orbits** | **Starling 1**: 566 x 584 km \| 99.46°<br>**Starling 2**: 565 x 584 km \| 99.45°<br>**Starling 3**: 565 x 584 km \| 99.45°<br>**Starling 4**: 565 x 583 km \| 99.46°<br>**Lemur-2(a)**: 564 x 583 km \| 99.46°<br>**Lemur-2(b)**: 560 x 583 km \| 99.46°<br>**Telesat-LEO-3**: 994 x 1019km \| 99.44° |
 | **Recovery**        | Success (Ocean Landing)                                                                                                                                                                                                                                                                               |
-| **Mission Link**    | [Baby Come Back](https://www.rocketlabusa.com/missions/missions-launched/baby-come-back/)                                                                                                                                                                                                             |
+| **Mission Link**    | [Baby Come Back](https://rocketlabcorp.com/missions/launches/baby-come-back/)                                                                                                                                                                                                             |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Press-Kit-Rocket-Lab-Baby-Come-Back2.pdf)                                                                                                                                                                                                    |
 
 ![[Pasted image 20250406141230.png|300]]

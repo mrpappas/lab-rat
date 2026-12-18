@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab launches milestone tenth mission, completes major success for reusable rocket program  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-launches-milestone-tenth-mission-completes-major-success-for-reusable-rocket-program/
+source: https://rocketlabcorp.com/updates/rocket-lab-launches-milestone-tenth-mission-completes-major-success-for-reusable-rocket-program/
 author:
   - "[[Rocket Lab]]"
 published: 2019-12-06
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron #launch #reusability
 **Title:** Rocket Lab launches milestone tenth mission, completes major success for reusable rocket program  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launches-milestone-tenth-mission-completes-major-success-for-reusable-rocket-program/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launches-milestone-tenth-mission-completes-major-success-for-reusable-rocket-program/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-12-06
 **Description:** *Rocket Lab successfully completes a guided re-entry of the Electron launch vehicle first stage all the way to splashdown and continues track record of 100% mission success for customers with 47 satellites delivered to orbit to date.*

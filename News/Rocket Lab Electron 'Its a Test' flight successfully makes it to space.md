@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Electron 'Its a Test' flight successfully makes it to space "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-makes-it-to-space-2/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-makes-it-to-space-2/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-25
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Electron 'Its a Test' flight successfully makes it to space 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-makes-it-to-space-2/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-makes-it-to-space-2/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-25
 **Description:** *Rocket Lab broke new ground today when its Electron rocket reached space at 16:23 NZST.*

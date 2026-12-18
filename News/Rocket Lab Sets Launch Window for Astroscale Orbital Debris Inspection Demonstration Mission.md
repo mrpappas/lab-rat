@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Launch Window for Astroscale Orbital Debris Inspection Demonstration Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2024-02-07
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Sets Launch Window for Astroscale Orbital Debris Inspection Demonstration Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-02-07
 **Description:** *The highly responsive mission aims to demonstrate new orbital debris inspection technologies for space sustainability*
 **Customer:** [[Astroscale-Japan]]
 **Mission:** [[044 - On Closer Inspection]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
+Source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-for-astroscale-orbital-debris-inspection-demonstration-mission/
 
 ***The highly responsive mission aims to demonstrate new orbital debris inspection technologies for space sustainability***
 

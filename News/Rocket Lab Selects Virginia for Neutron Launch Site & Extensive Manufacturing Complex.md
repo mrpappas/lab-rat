@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selects Virginia for Neutron Launch Site & Extensive Manufacturing Complex "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selects-virginia-for-neutron-launch-site-and-extensive-manufacturing-complex/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selects-virginia-for-neutron-launch-site-and-extensive-manufacturing-complex/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-02-28
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #neutron
 **Title:** Rocket Lab Selects Virginia for Neutron Launch Site & Extensive Manufacturing Complex 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selects-virginia-for-neutron-launch-site-and-extensive-manufacturing-complex/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selects-virginia-for-neutron-launch-site-and-extensive-manufacturing-complex/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-02-28
 **Description:** Construction to Begin on Neutron Manufacturing, Operations, and Launch Facilities in Accomack County, Bringing As Many As 250 New Jobs to Eastern Shore

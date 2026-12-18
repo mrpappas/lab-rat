@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Unveils New Satellite Software for Ground Data, Spacecraft Operations, and Constellation Management | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-unveils-new-satellite-software-for-ground-data-spacecraft-operations-and-constellation-management/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-unveils-new-satellite-software-for-ground-data-spacecraft-operations-and-constellation-management/"
 author: "[[Rocket Lab]]"
 published: 2025-03-12
 partner: "[[Advanced Solutions Inc]]"
@@ -11,7 +11,7 @@ tags:
 >[!summary]
 > #space-software
 **Title:** Rocket Lab Unveils New Satellite Software for Ground Data, Spacecraft Operations, and Constellation Management
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-unveils-new-satellite-software-for-ground-data-spacecraft-operations-and-constellation-management/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-unveils-new-satellite-software-for-ground-data-spacecraft-operations-and-constellation-management/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-12
 
@@ -27,7 +27,7 @@ MAX Constellation and InterMission are also available for the Beyond Gravity Con
 
 “InterMission and MAX Constellation strengthen Rocket Lab’s industry-leading space software suite, giving our customers the tools to optimize performance, reduce risk, and maximize mission success,” said Brad Clevenger, Vice President, Rocket Lab Space Systems.  
   
-Learn more about Rocket Lab’s space software capabilities: [Space Software | Rocket Lab](https://www.rocketlabusa.com/updates/rocket-lab-unveils-new-satellite-software-for-ground-data-spacecraft-operations-and-constellation-management/space-systems/space-software/)
+Learn more about Rocket Lab’s space software capabilities: [Space Software | Rocket Lab](https://rocketlabcorp.com/space-systems/space-software/)
 
 ---
 

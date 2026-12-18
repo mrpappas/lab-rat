@@ -14,7 +14,7 @@ target_orbit: 500 km | 45°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron returned to flight after its July 2020 failure, with a radar satellite for Capella Space."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/i-cant-believe-its-not-optical/
+mission_link: https://rocketlabcorp.com/missions/launches/i-cant-believe-its-not-optical/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  014 - I Can't Believe It's Not Optical
  
@@ -39,7 +39,7 @@ After releasing it, Electron's upper stage began a second job. It became First L
 | **Payload Mass** | 100 kg                                                                                                                      |
 | **Target Orbit** | 500 km &#124; 45°                                                                                                           |
 | **Recovery**     | No Attempt                                                                                                                  |
-| **Mission Link** | [I Can't Believe It's Not Optical](https://www.rocketlabusa.com/missions/missions-launched/i-cant-believe-its-not-optical/) |
+| **Mission Link** | [I Can't Believe It's Not Optical](https://rocketlabcorp.com/missions/launches/i-cant-believe-its-not-optical/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/I-Cant-Believe-Its-Not-Optical-Press-kit2.pdf)                     |
 
 

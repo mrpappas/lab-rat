@@ -1,6 +1,6 @@
 ---
 title: "'It's a Test' update "
-source: https://www.rocketlabusa.com/updates/its-a-test-live-news-updates-4/
+source: https://rocketlabcorp.com/updates/its-a-test-live-news-updates-4/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-24
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** 'It's a Test' update 
-**Source:** https://www.rocketlabusa.com/updates/its-a-test-live-news-updates-4/
+**Source:** https://rocketlabcorp.com/updates/its-a-test-live-news-updates-4/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-24
 **Description:** *Rocket Lab Testing Update ― 24 May 2017*

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-09-12
@@ -15,13 +15,13 @@ tags:
 >[!summary]
 #contract #HASTE
 **Title:** Rocket Lab Signs Deal with Leidos to Launch Four HASTE Missions  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-09-12
 **Description:** *The four new missions follow on from the success of Rocket Lab’s first HASTE launch for Leidos in June this year*
 **Customer:** [[Leidos]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/
+Source: https://rocketlabcorp.com/updates/rocket-lab-signs-deal-with-leidos-to-launch-four-haste-missions/
 
 ***The four new missions follow on from the success of Rocket Lab’s first HASTE launch for Leidos in June this year***
 
@@ -35,9 +35,9 @@ Rocket Lab’s HASTE suborbital launch vehicle is derived from the Company’s E
 
 Rocket Lab launched the first HASTE mission on 17 June 2023 for [Leidos under the Multi-Service Advanced Capability Hypersonic Test Bed (MACH-TB) program](https://investors.leidos.com/news-and-events/news-releases/press-release-details/2023/Leidos-MACH-TB-program-successfully-completes-1st-test-launch/default.aspx).
 
-HASTE is operated under [Rocket Lab National Security (RLNS)](https://www.rocketlabusa.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/), the Company’s wholly owned subsidiary created to serve the unique needs of the U.S. defense and intelligence community and its allies.
+HASTE is operated under [Rocket Lab National Security (RLNS)](https://rocketlabcorp.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/), the Company’s wholly owned subsidiary created to serve the unique needs of the U.S. defense and intelligence community and its allies.
 
-For more information about HASTE, visit [rocketlabusa.com/launch/haste.](https://www.rocketlabusa.com/launch/haste/)
+For more information about HASTE, visit [rocketlabusa.com/launch/haste.](https://rocketlabcorp.com/launch/haste/)
 
 ---
 

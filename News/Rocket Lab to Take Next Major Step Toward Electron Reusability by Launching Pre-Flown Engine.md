@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Take Next Major Step Toward Electron Reusability by Launching Pre-Flown Engine  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
 author:
   - "[[Rocket Lab]]"
 published: 2023-04-19
@@ -13,13 +13,13 @@ tags:
 >[!summary]
 #electron #rutherford
 **Title:** Rocket Lab to Take Next Major Step Toward Electron Reusability by Launching Pre-Flown Engine  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-04-19
 **Description:** *Rocket Lab to Take Next Major Step Toward Electron Reusability by Launching Pre-Flown Engine *
 **Mission:** [[026 - There And Back Again]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-take-next-major-step-toward-electron-reusability-by-launching-pre-flown-engine/
 
 **Rocket Lab to Take Next Major Step Toward Electron Reusability by Launching Pre-Flown Engine** 
 

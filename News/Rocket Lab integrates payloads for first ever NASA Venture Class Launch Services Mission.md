@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab integrates payloads for first ever NASA Venture Class Launch Services Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-integrates-payloads-for-first-ever-nasa-venture-class-launch-services-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-integrates-payloads-for-first-ever-nasa-venture-class-launch-services-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2018-04-25
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab integrates payloads for first ever NASA Venture Class Launch Services Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-integrates-payloads-for-first-ever-nasa-venture-class-launch-services-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-integrates-payloads-for-first-ever-nasa-venture-class-launch-services-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-04-25
 **Description:** Huntington Beach, California and Auckland, New Zealand April 25, 2018:

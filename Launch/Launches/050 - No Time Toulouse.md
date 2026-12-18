@@ -14,7 +14,7 @@ target_orbit: 635 km | 98°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron's 50th launch carried the first five satellites for Kinéis."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/no-time-toulouse/
+mission_link: https://rocketlabcorp.com/missions/launches/no-time-toulouse/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  050 - No Time Toulouse
 
@@ -38,7 +38,7 @@ It carried the first five satellites for [[Kinéis]], a French company that conn
 | **Target Orbit**    | 635 km \| 98°                                                                                                                                                                                             |
 | **Achieved Orbits** | **Kineis-1A**: 636 x 638 km \| 98.03°<br>**Kineis-1B**: 637 x 639 km \| 98.03°<br>**Kineis-1C**: 637 x 640 km \| 98.03°<br>**Kineis-1D**: 637 x 639 km \| 98.03°<br>**Kineis-1E**: 637 x 639 km \| 98.03° |
 | **Recovery**        | No Attempt                                                                                                                                                                                                |
-| **Mission Link**    | [No Time Toulouse](https://www.rocketlabusa.com/missions/missions-launched/no-time-toulouse/)                                                                                                             |
+| **Mission Link**    | [No Time Toulouse](https://rocketlabcorp.com/missions/launches/no-time-toulouse/)                                                                                                             |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/No-Time-Toulouse-Press-Kit.pdf)                                                                                                                  |
 
 

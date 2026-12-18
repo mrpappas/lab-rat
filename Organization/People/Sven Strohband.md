@@ -25,7 +25,7 @@ In 2013, Strohband joined Rocket Lab's Board of Directors, bringing his expertis
 Beyond his role at Rocket Lab, Strohband co-founded and served as CEO of AI company Metamind, which is now a key component of Salesforce's AI product, Einstein. He was also the lead engineer and project lead for Stanford's autonomous car, Stanley, which won the 2005 DARPA Grand Challenge and is now featured at the Smithsonian Museum.
 >
 Through his strategic guidance and leadership, Sven Strohband has played a crucial role in advancing Rocket Lab's mission and the broader aerospace industry.
-[Source](https://www.rocketlabusa.com/about/team/)
+[Source](https://rocketlabcorp.com/about/team/)
 
 
 ## 💼 SEC Filings

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab completes fit check for NASA VCLS ELaNa XIX mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-completes-fit-check-for-nasa-vcls-elana-xix-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-completes-fit-check-for-nasa-vcls-elana-xix-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2018-02-09
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab completes fit check for NASA VCLS ELaNa XIX mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-fit-check-for-nasa-vcls-elana-xix-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-fit-check-for-nasa-vcls-elana-xix-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-02-09
 **Description:** Early this month, Rocket Lab performed a successful fit check of the CubeSat dispensers for the NASA Venture Class Launch Service flight of the CubeSat Launch Initiative Educational Launch of Nanosatellites (ELaNa) XIX mission. The fit check was carried out at Rocket Lab’s Huntington Beach payload integration cleanroom.

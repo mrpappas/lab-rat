@@ -14,7 +14,7 @@ target_orbit: 400 km | 37°
 payload_mass: Classified
 recovery: Controlled (Atmosphere Test)
 headline: "Electron carried a secret satellite, its first dedicated launch for the U.S. spy agency NRO."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/birds-of-a-feather/
+mission_link: https://rocketlabcorp.com/missions/launches/birds-of-a-feather/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  011 - Birds of a Feather
 
@@ -35,7 +35,7 @@ Electron's first stage was guided back through the atmosphere, as on [[010 - Run
 | **Target Orbit** | 400 km &#124; 37°                                                                                   |
 | **Payload Mass** | Classified                                                                                          |
 | **Recovery**     | Controlled (Atmosphere Test)                                                                        |
-| **Mission Link** | [Birds of a Feather](https://www.rocketlabusa.com/missions/missions-launched/birds-of-a-feather/)   |
+| **Mission Link** | [Birds of a Feather](https://rocketlabcorp.com/missions/launches/birds-of-a-feather/)   |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F11-Birds-of-a-Feather-Presskit.pdf) |
 
 ## Payload

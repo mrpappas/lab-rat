@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-07-29
@@ -16,20 +16,20 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Completes Integration and Testing of Twin Spacecraft for NASA Mars Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-07-29
 **Description:** Long Beach, Calif. July 29, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, has completed integration and testing of two spacecraft destined for Mars orbit.
 **Customer:** [[NASA]]
 **Mission:** [[ESCAPADE]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/
+Source: https://rocketlabcorp.com/updates/rocket-lab-completes-integration-and-testing-of-twin-spacecraft-for-nasa-mars-mission/
 
 Long Beach, Calif. July 29, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, has completed integration and testing of two spacecraft destined for Mars orbit.
 
 Rocket Lab built the twin spacecraft for the [[University of California Berkeley’s Space Science Laboratory]] and [[NASA]] to enable the Escape and Plasma Acceleration and Dynamics Explorers (ESCAPADE) mission, scheduled to launch from Cape Canaveral this year. This heliophysics mission will measure plasma and magnetic fields around the Red Planet, helping scientists learn more about the processes that strip away atoms from Mars’ magnetosphere and upper atmosphere, driving Martian climate evolution.
 
-Named Blue and Gold, the spacecraft were designed, built, integrated, and tested at Rocket Lab’s Spacecraft Production Complex and headquarters in Long Beach, California. Based on Rocket Lab’s [Explorer spacecraft](https://www.rocketlabusa.com/space-systems/spacecraft/), a configurable, high delta-V interplanetary platform, the duo features Rocket Lab-built components and subsystems, including solar panels, star trackers, propellant tanks, reaction wheels, reaction control systems, radios, and more.
+Named Blue and Gold, the spacecraft were designed, built, integrated, and tested at Rocket Lab’s Spacecraft Production Complex and headquarters in Long Beach, California. Based on Rocket Lab’s [Explorer spacecraft](https://rocketlabcorp.com/space-systems/spacecraft/), a configurable, high delta-V interplanetary platform, the duo features Rocket Lab-built components and subsystems, including solar panels, star trackers, propellant tanks, reaction wheels, reaction control systems, radios, and more.
 
 “Building one Mars spacecraft is an achievement, but building two and doing it on an accelerated timeline is testament to our team’s deep experience and our vertical integration strategy,”said Rocket Lab founder and CEO Sir Peter Beck. “We are immensely proud to once again partner with NASA and support the UCB team to deliver new and important science from Mars.”
 

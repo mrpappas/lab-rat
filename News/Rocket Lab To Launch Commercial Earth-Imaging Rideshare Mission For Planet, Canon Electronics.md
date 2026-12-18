@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab To Launch Commercial Earth-Imaging Rideshare Mission For Planet, Canon Electronics "
-source: https://www.rocketlabusa.com/updates/new-blog-post-2/
+source: https://rocketlabcorp.com/updates/new-blog-post-2/
 author:
   - "[[Rocket Lab]]"
 published: 2020-09-21
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab To Launch Commercial Earth-Imaging Rideshare Mission For Planet, Canon Electronics 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-2/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-2/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-09-21
 **Description:** *Rocket Lab To Launch Commercial Earth-Imaging Rideshare Mission For Planet, Canon Electronics*

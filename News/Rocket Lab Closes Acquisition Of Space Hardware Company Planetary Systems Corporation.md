@@ -1,11 +1,11 @@
 ---
 
 title: "Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-hardware-company-planetary-systems-corporation/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-hardware-company-planetary-systems-corporation/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-01
-description: "*Long Beach, California. 01 December, 2021* – Rocket Lab USA, Inc. (Nasdaq: RKLB[https://investors.rocketlabusa.com/]) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire Planetary Systems Corporation (PSC), a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial..."
+description: "*Long Beach, California. 01 December, 2021* – Rocket Lab USA, Inc. (Nasdaq: RKLB[https://investors.rocketlabcorp.com/]) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire Planetary Systems Corporation (PSC), a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial..."
 partner: 
  - "[[Planetary Systems Corporation (PSC)]]"
 insider:
@@ -18,14 +18,14 @@ tags:
 >[!summary]
 #acquisition #space-systems
 **Title:** Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-closes-acquisition-of-space-hardware-company-planetary-systems-corporation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-closes-acquisition-of-space-hardware-company-planetary-systems-corporation/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-01
-**Description:** *Long Beach, California. 01 December, 2021* – Rocket Lab USA, Inc. (Nasdaq: RKLB[https://investors.rocketlabusa.com/]) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire Planetary Systems Corporation (PSC), a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial...
+**Description:** *Long Beach, California. 01 December, 2021* – Rocket Lab USA, Inc. (Nasdaq: RKLB[https://investors.rocketlabcorp.com/]) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire Planetary Systems Corporation (PSC), a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial...
 **Partner:** [[Planetary Systems Corporation (PSC)]]
 **Insider:** [[Mike Whalen]], [[Walter Holemans]]
 
-**Long Beach, California. 01 December, 2021** – Rocket Lab USA, Inc. (Nasdaq: [RKLB](https://investors.rocketlabusa.com/)) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire [[Planetary Systems Corporation (PSC)]], a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial results. Rocket Lab announced the execution of the agreement to acquire PSC on 15 November, 2021 pending certain closing conditions.
+**Long Beach, California. 01 December, 2021** – Rocket Lab USA, Inc. (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/)) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, announced today that it has closed the previously-announced transaction to acquire [[Planetary Systems Corporation (PSC)]], a Maryland-based spacecraft separation systems company, for $42 million in cash and 1,720,841 shares of the Company’s common stock, plus the potential for an additional 956,023 shares of common stock for a performance earnout based on PSC’s CY 2022 and 2023 financial results. Rocket Lab announced the execution of the agreement to acquire PSC on 15 November, 2021 pending certain closing conditions.
 
 A trusted leader in separation systems and satellite dispensers across the space industry, PSC’s flight-proven, cost-effective, and lightweight hardware streamlines the process of attaching satellites to rockets and releasing them in space while ensuring they’re protected during the journey to orbit. PSC’s products to date have a 100% mission success heritage across more than 100 missions launched with American launch providers including Rocket Lab, SpaceX, United Launch Alliance, Northrop Grumman, and more; NASA Space Shuttle and International Space Station missions; and international launch vehicles operated by Arianespace, the Indian Space Research Organisation (ISRO), the Japan Aerospace Exploration Agency (JAXA), and others.
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
+source: https://rocketlabcorp.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
 author:
   - "[[Rocket Lab]]"
 published: 2023-06-17
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #HASTE
 **Title:** Rocket Lab Debuts HASTE Rocket with First Successful Suborbital Launch from Virginia  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-06-17
 **Description:** The launch of the new HASTE vehicle marks a new era to support hypersonic system technology development
 **Customer:** [[Leidos]]
 **Mission:** [[038 - Scout's Arrow]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
+Source: https://rocketlabcorp.com/updates/rocket-lab-debuts-haste-rocket-with-first-successful-suborbital-launch-from-virginia/
 
 The launch of the new HASTE vehicle marks a new era to support hypersonic system technology development
 
