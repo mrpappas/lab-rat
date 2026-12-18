@@ -1,6 +1,6 @@
 ---
-
 subsidiary: "[[Planetary Systems Corporation (PSC)]]"
+headline: "A newer CubeSat dispenser built on the CSD, in 6U and 12U sizes, with 25% more room inside."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#📦 Separation Systems|Hardware]] <span style="color: LightSlateGray">></span> ASD
 ## Summary
@@ -15,7 +15,7 @@ The ASD is a cost-effective, versatile, and reliable deployment mechanism for sm
 ![[Pasted image 20250111151020.png|400]]
 
 ## Variants
-The Canisterized Satellite Dispenser comes in two standard sizes 6U, and 12U
+The ASD comes in two standard sizes, 6U and 12U.
 
 
 ![[Pasted image 20250313193643.png]]

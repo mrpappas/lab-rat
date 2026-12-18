@@ -25,5 +25,5 @@ The company now operates as "Iridium, a Rocket Lab Company". Its chief executive
 - **August 12, 2026**: The U.S. antitrust waiting period ended. [[08-13-26 8-K - Replacement Share Sale Program and Iridium Progress|SEC filing]]
 - **September 15, 2026**: Rocket Lab had raised all the money it needed. [[09-15-26 8-K - Iridium Purchase Fully Funded|SEC filing]]
 - **September 24, 2026**: Iridium's shareholders voted for the deal, with about 99.6% of votes cast in favor.
-- **December 15, 2026**: The FCC gave the last approval. [[12-15-26 8-K - FCC Approves Iridium Purchase|SEC filing]]
+- **December 15, 2026**: The FCC gave the last approval. [[FCC Approves Rocket Lab’s Acquisition of Iridium Communications|News release]], [[12-15-26 8-K - FCC Approves Iridium Purchase|SEC filing]]
 - **December 17, 2026**: The purchase was completed. [[Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations|News release]], [[12-17-26 8-K - Iridium Purchase Completed|SEC filing]]

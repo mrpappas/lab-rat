@@ -113,10 +113,10 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Hardware pages
 
 - The website designs the Hardware list and every page in `Hardware/<kind>/` and `Software/` with `.site/scripts/hardware.ts`. In the vault they stay plain notes. Neutron and Archimedes keep their own pages until they are redesigned.
-- `Hardware.md` is the list: each `##` heading is a group, each `###` heading a smaller group inside it, and each link a card. A new page appears on the list once it is linked there. Keep the names of the headings (Rockets, Engines, Spacecraft, Payloads, Satellite parts, Software, and Radios, Star Trackers, Reaction Wheels, Solar Power and Separation Systems inside Satellite parts): the menu and old addresses lead to them.
+- `Hardware.md` is the list: each `##` heading is a group, each `###` heading a smaller group inside it, and each link a card. A new page appears on the list once it is linked there. Keep the names of the headings (Rockets, Engines, Spacecraft, Payloads, Satellite parts, Software, and Radios, Star Trackers, Reaction Wheels, Solar Power, Laser Communication, Electric Propulsion, Separation Systems, Robotics and Structures inside Satellite parts): the menu and old addresses lead to them.
 - `headline` is one plain sentence saying what it is, shown at the top and on the card. Without it, the first sentence of the page is used.
 - `subsidiary` is the Rocket Lab company that makes it, such as `"[[Sinclair Interplanetary]]"`. The page then says when Rocket Lab bought it.
-- `key_specs` names rows of the specifications table, such as `["Momentum (Nominal)", "Mass"]`. Up to four are shown as large numbers, and the first two on the card.
+- `key_specs` names rows of the specifications table, such as `["Momentum (Nominal)", "Mass"]`. Up to four are shown as large numbers, and the first one on the card.
 - `picture` is optional: the picture for the top of the page and the card, if it should not be the first one on the page. `title` is optional and replaces the file name as the title, without changing the address.
 - Put the numbers under `## Specifications` in a table of two columns. Lines that are only a link (Rocket Lab's page, a data sheet, Wikipedia) become buttons at the top.
 - Variants, and spacecraft built on a platform: a `### Name` heading, then the text, one picture and a table of two columns, as on partner pages.
@@ -157,7 +157,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 ## Plan (one section per chat)
 
 1. Done (2026-12-16): move rklb.wiki to the new site.
-2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. The Iridium closing (December 17) was added on 2026-12-18; still missing from December alone: NASA GDC (Dec 8), HASTE for Lockheed Martin (Dec 10), Viasat and Equatys (Dec 14) and FCC approval of Iridium (Dec 15).
+2. Done (2026-12-16): launches 086-103 and their news releases. Other releases since 2026-02-27, and any from January and February 2026, still need adding. Every release from December 8 to 17, 2026 was added on 2026-12-18 (the pull requests from `news-iridium-closing` and `news-december-2026`).
 3. Done (2026-12-16): earnings for 2025 Q4 and 2026 Q1, Q2 and Q3. The four call transcripts still need attaching.
 4. Done (2026-12-16): redesign the quarterly report pages, 2021 Q2 to 2026 Q3. Every number was checked against Rocket Lab's press releases and SEC filings.
 5. Done (2026-12-16): redesign of the SEC filing pages, and every filing up to 2026-12-15. Letters between Rocket Lab and the SEC (UPLOAD, CORRESP) and drafts (DRS) are left out on purpose.

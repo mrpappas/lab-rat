@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s first spacecraft, built from Electron’s kick stage, for missions in low Earth orbit."
+key_specs: ["Available payload mass", "Payload power (peak)", "Orbit type and lifetime"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Photon
 ## Summary
 
@@ -12,12 +16,14 @@ Photon is Rocket Lab’s flight proven, configurable spacecraft tailored for mis
 | [[014 - I Can't Believe It's Not Optical]] | Launched | 1        |
 | [[019 - They Go Up So Fast]]               | Launched | 1        |
 | [[LOXSAT]]                                 | Pending  | 1        |
+| [[NASA Selects Rocket Lab to Build, Launch and Operate GDC Spacecraft, First Step Toward Pioneering Heliophysics Constellation\|NASA GDC]] (first all-electric Photon) | Pending  | 1        |
 ## Specifications
 
 🔗 Spec Sheet: [[Photon spec sheet.pdf]]
 
 | Specification                   | Value                                                  |
 | ------------------------------- | ------------------------------------------------------ |
+| Spacecraft mass                 | 200 to 300 kg                                          |
 | Available payload mass          | Up to 170 kg (orbit dependent). From 37 degrees to SSO |
 | Propulsion                      | [[Curie]]                                              |
 | Available payload volume        | Electron fairing envelope                              |

@@ -1,3 +1,6 @@
+---
+headline: "Rocket Lab’s spacecraft for deep space. It sent CAPSTONE toward the Moon and carries NASA’s twin ESCAPADE probes to Mars."
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Explorer
 ## Summary
 

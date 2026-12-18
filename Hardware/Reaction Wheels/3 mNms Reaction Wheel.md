@@ -1,13 +1,16 @@
 ---
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "Rocket Lab’s smallest reaction wheel: three of them fit inside a 1U CubeSat."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 3 mNms Reaction Wheel
 
 ## Summary
-This wheel is so tiny that 3 wheels can be carried in a 1U Cubesat. A 4-wheel pyramid configuration is also possible.
+This wheel is so tiny that 3 wheels can be carried in a 1U Cubesat. A 4-wheel pyramid configuration is also possible. Rocket Lab says more than 15 are in orbit, with more than 30 years in space between them.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW-0.003-Datasheet-v3.0.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW-0.003-Datasheet-v3.2.pdf
 
 ![[Pasted image 20250108214754.png]]
 ## Specs

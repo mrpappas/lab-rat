@@ -45,6 +45,7 @@ Each `##` heading is a group on the website's Hardware list, and each `###` head
 >[!NAV]
 >- [[ST-16RT2 Star Tracker]]
 >- [[ST-16HV Star Tracker]]
+>- [[ST-HP Star Tracker]]
 
 ### ⚙️ Reaction Wheels
 
@@ -63,11 +64,23 @@ Each `##` heading is a group on the website's Hardware list, and each `###` head
 >[!NAV]
 >- [[STARRAY]]
 >- [[Substrates & Panels]]
+>- [[IMM-α Solar Cell]]
 >- [[Z4J+ Solar Cell]]
 >- [[Z4J Solar Cell]]
 >- [[ZTJ-Ω Solar Cell]]
 >- [[ZTJ+ Solar Cell]]
 >- [[ZTJ Solar Cell]]
+
+### 🔦 Laser Communication
+
+>[!NAV]
+>- [[CONDOR]]
+>- [[Hawk]]
+
+### ⚡ Electric Propulsion
+
+>[!NAV]
+>- [[Gauss]]
 
 ### 📦 Separation Systems
 
@@ -77,6 +90,16 @@ Each `##` heading is a group on the website's Hardware list, and each `###` head
 >- [[Canisterized Satellite Dispenser (CSD)]]
 >- [[Advanced Satellite Dispenser (ASD)]]
 >- [[Maxwell CubeSat Dispenser]]
+
+### 🦾 Robotics
+
+>[!NAV]
+>- [[Robotics and Mechanisms]]
+
+### 🧱 Structures
+
+>[!NAV]
+>- [[Composite Structures]]
 
 ## 🖥️ Software
 

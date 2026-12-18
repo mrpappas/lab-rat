@@ -1,3 +1,7 @@
+---
+headline: "Ready-designed solar array wings built with Rocket Lab’s Z4J+ cells, giving about 130 W to 1,800 W per wing."
+subsidiary: "[[SolAero Technologies]]"
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🌞 Solar Solutions|Hardware]] <span style="color: LightSlateGray">></span> STARRAY
 ## Summary
 
