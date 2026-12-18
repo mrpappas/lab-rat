@@ -7,6 +7,7 @@
  * The fonts are plain copies of Archivo made by scripts/share/make-fonts.py, because Satori can't read the website's WOFF2.
  */
 import fs from "node:fs"
+import { execFileSync } from "node:child_process"
 import path from "node:path"
 import satori from "satori"
 import sharp from "sharp"
@@ -76,8 +77,36 @@ const arrow = (up: boolean, color: string): Node => ({
 })
 const text = (style: Record<string, unknown>, s: string) => ({ type: "div", props: { style: { display: "block", ...style }, children: s } })
 
+/**
+ * The finished pictures are kept between builds as one download on GitHub: the release "share-pictures", made by
+ * .github/workflows/share-pictures.yml after every change to main. Cloudflare's build fetches it and only draws
+ * what is new or changed, usually nothing. If the download fails, every picture is drawn here, as before.
+ * Set SHARE_STASH=off to skip the download, or SHARE_STASH_URL to download from somewhere else (for testing).
+ */
+const STASH = "https://github.com/mrpappas/lab-rat/releases/download/share-pictures/share-pictures.tar"
+
+/** Downloads the kept pictures into the cache folder. Returns the names of the pictures it held. */
+async function fetchStash(dir: string): Promise<string[]> {
+  const file = path.join(dir, "share-pictures.tar")
+  try {
+    const res = await fetch(process.env.SHARE_STASH_URL || STASH, { signal: AbortSignal.timeout(90_000) })
+    if (!res.ok) throw new Error(`HTTP ${res.status}`)
+    fs.writeFileSync(file, Buffer.from(await res.arrayBuffer()))
+    // only plain picture names at the top of the archive are taken out, nothing else
+    const entries = execFileSync("tar", ["-tf", file], { encoding: "utf8" }).split("\n").map((n) => n.trim()).filter((n) => /^(\.\/)?card-[0-9a-f]+\.png$/.test(n))
+    if (entries.length) execFileSync("tar", ["-xf", file, "-C", dir, ...entries], { stdio: "ignore" })
+    return entries.map((n) => path.basename(n))
+  } catch (e) {
+    console.warn("could not download the kept share pictures, so they are drawn here:", String(e).slice(0, 120))
+    return []
+  } finally {
+    fs.rmSync(file, { force: true })
+  }
+}
+
 export async function renderCards(cards: Card[], cacheDir: string, outDir: string, hash: (s: string) => string) {
-  if (!cards.length) return 0
+  const done = { made: 0, fetched: 0 }
+  if (!cards.length) return done
   const K = colors()
   const font = (f: string) => fs.readFileSync(path.join(here, "share", f))
   const fonts = [
@@ -86,21 +115,35 @@ export async function renderCards(cards: Card[], cacheDir: string, outDir: strin
     { name: "Archivo Wide", data: font("archivo-wide-740.ttf"), weight: 700 as const, style: "normal" as const },
     { name: "Archivo Wide", data: font("archivo-wide-800.ttf"), weight: 800 as const, style: "normal" as const },
   ]
+  // the name of a picture covers its numbers, the colors, the drawing code and the fonts,
+  // so a change to any of them draws that picture again
   const version = hash(fs.readFileSync(new URL(import.meta.url)).toString() + fonts.map((f) => f.data.length).join())
-  fs.mkdirSync(outDir, { recursive: true })
-  let made = 0
-  for (const card of cards) {
-    // the cache key covers the drawing code and the fonts too, so a change to the layout draws every picture again
-    const key = hash(JSON.stringify([card, K]) + version)
-    const cached = path.join(cacheDir, `card-${key}.png`)
-    if (!fs.existsSync(cached)) {
-      const svg = await satori(draw(card, K) as any, { width: W, height: H, fonts })
-      await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(cached)
-      made++
-    }
-    fs.copyFileSync(cached, path.join(outDir, `${card.file}.png`))
+  const named = cards.map((card) => ({ card, name: `card-${hash(JSON.stringify([card, K]) + version)}.png` }))
+  const missing = () => named.filter((x) => !fs.existsSync(path.join(cacheDir, x.name)))
+  let kept: string[] = []
+  if (missing().length && process.env.SHARE_STASH !== "off") {
+    kept = await fetchStash(cacheDir)
+    done.fetched = named.length - missing().length
   }
-  return made
+  for (const { card, name } of missing()) {
+    const svg = await satori(draw(card, K) as any, { width: W, height: H, fonts })
+    await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(path.join(cacheDir, name))
+    done.made++
+  }
+  fs.mkdirSync(outDir, { recursive: true })
+  for (const { card, name } of named) fs.copyFileSync(path.join(cacheDir, name), path.join(outDir, `${card.file}.png`))
+
+  // For the GitHub Action: the complete set, to upload as the new download, and a note if it differs from the old one.
+  const out = process.env.SHARE_STASH_OUT
+  if (out) {
+    fs.rmSync(out, { recursive: true, force: true })
+    fs.mkdirSync(out, { recursive: true })
+    for (const { name } of named) fs.copyFileSync(path.join(cacheDir, name), path.join(out, name))
+    const now = new Set(named.map((x) => x.name))
+    const same = kept.length === now.size && kept.every((n) => now.has(n))
+    if (!same) fs.writeFileSync(`${out}.changed`, "")
+  }
+  return done
 }
 
 function draw(c: Card, K: ReturnType<typeof colors>): Node {

@@ -8,7 +8,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/dataview.ts` runs the Dataview queries in the notes, so every table on the site is up to date each time it builds. If it meets a query it doesn't understand, it keeps the saved table and the build log names the page.
 - `scripts/earnings.ts` builds the quarterly report pages (number tiles, charts, guidance table, buttons and transcript) from each page's properties.
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
-- `scripts/share-card.ts` draws the share picture of each Form 4 and Form 144 page (its key facts, for link previews and the Share button). `scripts/share/` holds its fonts.
+- `scripts/share-card.ts` draws the share picture of each Form 4 and Form 144 page (its key facts, for link previews and the Share button). `scripts/share/` holds its fonts. The finished pictures are downloaded from the GitHub release `share-pictures` (kept up to date by `.github/workflows/share-pictures.yml`), so a build only draws the new ones.
 - `scripts/emblem.ts` draws a badge, such as "HASTE 10", for launches that have no mission patch.
 - `scripts/lists.ts` builds the other lists (interviews, news, quarterly reports and more), the Investors and "What is Rocket Lab?" pages, and "In the archive" on pages such as Neutron.
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.

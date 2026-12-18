@@ -629,14 +629,18 @@ for (const [name, file] of portraits) {
 {
   const started = Date.now()
   const cards = filings.cards()
+  const photos = new Map<string, string>() // person -> small photo, made once per person
   for (const c of cards) {
-    const file = c.who?.photo && portraits.get(c.who.photo)
-    c.who && (c.who.photo = file ? `data:image/png;base64,${(await sharp(path.join(cache, "photo-" + file)).resize(184, 184).png().toBuffer()).toString("base64")}` : undefined)
+    if (!c.who) continue
+    const name = c.who.photo ?? ""
+    const file = portraits.get(name)
+    if (file && !photos.has(name)) photos.set(name, `data:image/png;base64,${(await sharp(path.join(cache, "photo-" + file)).resize(184, 184).png().toBuffer()).toString("base64")}`)
+    c.who.photo = photos.get(name)
   }
   const twice = cards.map((c) => c.file).filter((f, i, all) => all.indexOf(f) !== i)
   if (twice.length) console.warn("two share pictures would have the same name:", twice.join(", "))
-  const made = await renderCards(cards, cache, path.join(out, "assets/share"), (s) => createHash("md5").update(s).digest("hex"))
-  console.log(`${cards.length} share pictures (${made} drawn, the rest from the cache) in ${((Date.now() - started) / 1000).toFixed(1)} s`)
+  const { made, fetched } = await renderCards(cards, cache, path.join(out, "assets/share"), (s) => createHash("md5").update(s).digest("hex"))
+  console.log(`${cards.length} share pictures: ${made} drawn, ${fetched} downloaded, the rest already here, in ${((Date.now() - started) / 1000).toFixed(1)} s`)
 }
 fs.mkdirSync(path.join(out, "assets/hardware"), { recursive: true })
 for (const [file, img] of thumbs) {
