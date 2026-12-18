@@ -275,14 +275,14 @@ export function createLists(site: Site) {
     const [q] = quarters
     const flown = site.launches.filter((l) => l.flown)
     const share = q.data.space_systems_revenue && revenue(q) ? Math.round((q.data.space_systems_revenue / revenue(q)!) * 100) : null
-    const next = site.launches.some((l) => l.flown && l.vehicle.includes("Neutron")) ? undefined : events("Neutron")[0]
+    const neutron = flown.filter((l) => l.vehicle.includes("Neutron")).length
     const haste = flown.filter((l) => l.vehicle.includes("HASTE")).length
     return [
       lede(esc(p.data.headline ?? "Rocket Lab launches small satellites on its Electron rocket, and builds spacecraft and parts for other people’s missions. It is also developing a larger rocket, Neutron. Peter Beck founded the company in New Zealand in 2006, and its shares trade as RKLB.")),
       cards([
         `<a data-no-popover="true" href="/launches"><b>Launches so far</b><span class="big">${flown.length}</span><span>since the first test in ${flown[0].date.slice(0, 4)}</span></a>`,
         `<a data-no-popover="true" href="${url(q.dest)}"><b>Revenue, ${quarter(q)}</b><span class="big">${M(revenue(q)!)}</span>${share ? `<span>${share}% from spacecraft and parts, ${100 - share}% from launches</span>` : ""}</a>`,
-        next ? `<a data-no-popover="true" href="/hardware/launch-vehicles/neutron"><b>Latest on Neutron</b><span class="say">${esc(next.text)}</span><span>${day(next.date)}</span></a>` : card("/hardware/launch-vehicles/neutron", "Neutron", "The larger rocket"),
+        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The larger rocket. ${many(neutron, "launch", "launches")} so far` : "The larger rocket, still in development. News, filings and interviews about it"),
       ]),
       "## What it does",
       cards([
@@ -300,7 +300,6 @@ export function createLists(site: Site) {
         ...site.interviews.slice(0, 1).map((i): [string, string, string] => ["", `${a(i, `Read the latest interview: ${fileName(i)}`)}`, ""]),
         ["", `<a href="/resources">Look up a term</a>`, ""],
       ]).replace('class="a-rows"', 'class="a-rows plain"'),
-      p.body.includes("<iframe") ? `## Share price\n\n${p.body.replace(/^.*🏠.*\n/, "").trim()}` : "",
     ].join("\n\n")
   }
 
