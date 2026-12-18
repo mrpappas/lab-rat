@@ -13,7 +13,7 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
-    "site": "tsx scripts/prepare.ts .. && node ./quartz/bootstrap-cli.mjs build -o public && tsx scripts/external-links.ts public && cp redirects.txt public/_redirects",
+    "site": "tsx scripts/prepare.ts .. && node ./quartz/bootstrap-cli.mjs build -o public && tsx scripts/external-links.ts public && tsx scripts/redirects.ts public",
     "install-plugins": "npx tsx ./quartz/plugins/loader/install-plugins.ts"
   },
   "engines": {

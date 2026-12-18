@@ -11,7 +11,9 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/emblem.ts` draws a badge, such as "HASTE 10", for launches that have no mission patch.
 - `scripts/lists.ts` builds the other lists (interviews, news, quarterly reports and more), the Investors and "What is Rocket Lab?" pages, and "In the archive" on pages such as Neutron.
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.
-- `scripts/external-links.ts` is the last step of the build. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
+- `scripts/redirects.ts` is the last step of the build. It sorts the forwarding rules from old addresses: the few that must come before a page go in `_redirects`, and the rest in `redirects.json`.
+- `worker/index.ts` is the redirect helper. Cloudflare runs it only when no page matches an address, and it forwards old addresses using `redirects.json`.
+- `scripts/external-links.ts` runs just before `scripts/redirects.ts`. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group).
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).

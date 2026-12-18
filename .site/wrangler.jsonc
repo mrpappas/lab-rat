@@ -3,8 +3,11 @@
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "rklb-wiki",
   "compatibility_date": "2026-12-01",
+  // The redirect helper: Cloudflare runs it only when no page matches the address (old links, mistyped addresses)
+  "main": "worker/index.ts",
   "assets": {
     "directory": "./public",
+    "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
   // Lets Cloudflare build a preview copy of the site for each pull request. It can stay empty.

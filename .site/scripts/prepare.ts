@@ -619,10 +619,8 @@ for (const [file, img] of logos) {
   }
   fs.copyFileSync(cached, path.join(out, "assets/logos", file))
 }
-// Cloudflare reads at most 2,000 redirects. The exact old addresses go first, so any overflow drops the loose ones.
-const MAX_REDIRECTS = 2000
-if (redirects.length > MAX_REDIRECTS)
-  console.warn(`WARNING: ${redirects.length} redirects, but Cloudflare allows ${MAX_REDIRECTS}; some old links will stop working`)
+// Every rule is kept: scripts/redirects.ts later puts the few that must come before a page in _redirects,
+// and the rest in redirects.json for the redirect helper (worker/index.ts), which has no limit.
 // folders without a page of their own, and tags, lead to the list on the same topic
 const withPage = new Set([...pages.map((p) => p.dest), ...lists.extra().map(([file]) => file)].filter((d) => d.endsWith("/index.md")).map((d) => path.dirname(d)))
 const parents = new Set<string>()
@@ -636,9 +634,7 @@ for (const [from, to] of Object.entries(MOVED_HERE)) {
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
 redirects.push(...forwarded, ...looseRedirects)
-redirects.splice(MAX_REDIRECTS)
-// A rule with a * must stay last: Cloudflare allows only 100 rules after the first one, and refuses to publish the site otherwise.
-redirects.push("/tags/* /news/ 301")
+// tags without a page of their own lead to News: the redirect helper does that, in place of a rule with a *
 fs.writeFileSync("redirects.txt", redirects.join("\n") + "\n")
 const mb = (x: number) => (x / 2 ** 20).toFixed(0) + " MB"
 console.log(`${pages.length} pages, ${flown.length} flights, ${images.length} images (${mb(before)} -> ${mb(after)}), ${redirects.length} redirects`)
