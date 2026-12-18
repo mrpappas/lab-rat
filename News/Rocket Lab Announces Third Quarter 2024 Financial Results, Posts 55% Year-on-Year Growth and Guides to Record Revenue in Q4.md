@@ -63,7 +63,7 @@ See “Use of Non-GAAP Financial Measures” below for an explanation of our use
 
 Rocket Lab will host a conference call for investors at 2 p.m. PT (5 p.m. ET) today to discuss these business highlights and financial results for our third quarter, to provide our outlook for the fourth quarter, and other updates.
 
-The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabusa.com/events-and-presentations/events](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&esheet=54106736&newsitemid=20240808283474&lan=en-US&anchor=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&index=1&md5=1477a3c9e89d02f8dee2a6e308083d55)
+The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabcorp.com/events-presentations/events](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&esheet=54106736&newsitemid=20240808283474&lan=en-US&anchor=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&index=1&md5=1477a3c9e89d02f8dee2a6e308083d55)
 
 **\+ Rocket Lab Investor Relations Contact**
 

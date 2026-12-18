@@ -16,7 +16,7 @@ description: "Granted annually since 2017, the Rocket Lab Scholarship has for th
 
 *Granted annually since 2017, the Rocket Lab Scholarship has for the first time been awarded twice in the same year to two Māori students studying a STEM degree at university* 
 
-**Auckland, New Zealand. 01 December 2021** – Rocket Lab (Nasdaq: [RKLB](https://investors.rocketlabusa.com/)), a leading launch and space systems company, has today awarded its annual Rocket Lab Scholarship to two recipients in the same year for the first time.
+**Auckland, New Zealand. 01 December 2021** – Rocket Lab (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/)), a leading launch and space systems company, has today awarded its annual Rocket Lab Scholarship to two recipients in the same year for the first time.
 
 The Rocket Lab Scholarship, which supports and encourages students from the Tairāwhiti/Gisborne and Te Matau-a-Māui/Hawke’s Bay regions that surround Rocket Lab’s launch site in Mahia to pursue science, technology, engineering, or maths (STEM) at tertiary level, has been granted annually since 2017. The Rocket Lab Scholarship covers up to $20,000 of tertiary education fees for up to four years of study and includes mentorship from Rocket Lab.
 

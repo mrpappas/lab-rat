@@ -41,7 +41,7 @@ Conference Call Information
 
 Rocket Lab hosted a conference call for investors at 2 p.m. PT (5 p.m. ET) today to discuss the SDA contract.
 
-The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabusa.com/events-and-presentations/events](https://investors.rocketlabusa.com/events-and-presentations/events)
+The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabcorp.com/events-presentations/events](https://investors.rocketlabcorp.com/events-presentations/events)
 
 ---
 

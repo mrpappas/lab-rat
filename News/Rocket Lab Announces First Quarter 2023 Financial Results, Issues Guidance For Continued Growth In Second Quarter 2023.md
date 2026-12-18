@@ -60,4 +60,4 @@ See “Use of Non-GAAP Financial Measures” below for an explanation of our use
 
 Rocket Lab held a conference call for investors at 1:30 p.m. PT (4:30 p.m. ET) May 9, 2023 to discuss these business highlights and financial results for our first quarter, to provide our outlook for the second quarter, and other updates.
 
-A replay of the webcast is available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabusa.com/events-and-presentations/events](https://investors.rocketlabusa.com/events-and-presentations/events)
+A replay of the webcast is available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabcorp.com/events-presentations/events](https://investors.rocketlabcorp.com/events-presentations/events)
