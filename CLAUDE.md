@@ -110,6 +110,19 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - The lists `Launches`, `Launches By Year`, `Launches By Quarter` and `Launches Trailing` are designed by `.site/scripts/launch-lists.ts`: tabs, a chart on each page, and one shared list with filters and search. On `Launches` the chart is the list's third view (List, Patches, Calendar), and the filters fade the launches that don't match. On the other three it is above the list. Everything comes from the launch pages, so a new launch or a new year appears by itself. In the vault they stay Dataview tables. A line in `Launches By Quarter` that starts with a link to a launch is shown under its chart.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
+## Hardware pages
+
+- The website designs the Hardware list and every page in `Hardware/<kind>/` and `Software/` with `.site/scripts/hardware.ts`. In the vault they stay plain notes. Neutron and Archimedes keep their own pages until they are redesigned.
+- `Hardware.md` is the list: each `##` heading is a group, each `###` heading a smaller group inside it, and each link a card. A new page appears on the list once it is linked there. Keep the names of the headings (Rockets, Engines, Spacecraft, Payloads, Satellite parts, Software, and Radios, Star Trackers, Reaction Wheels, Solar Power and Separation Systems inside Satellite parts): the menu and old addresses lead to them.
+- `headline` is one plain sentence saying what it is, shown at the top and on the card. Without it, the first sentence of the page is used.
+- `subsidiary` is the Rocket Lab company that makes it, such as `"[[Sinclair Interplanetary]]"`. The page then says when Rocket Lab bought it.
+- `key_specs` names rows of the specifications table, such as `["Momentum (Nominal)", "Mass"]`. Up to four are shown as large numbers, and the first two on the card.
+- `picture` is optional: the picture for the top of the page and the card, if it should not be the first one on the page. `title` is optional and replaces the file name as the title, without changing the address.
+- Put the numbers under `## Specifications` in a table of two columns. Lines that are only a link (Rocket Lab's page, a data sheet, Wikipedia) become buttons at the top.
+- Variants, and spacecraft built on a platform: a `### Name` heading, then the text, one picture and a table of two columns, as on partner pages.
+- `![[Rutherford]]` shows a small card that leads to that page, not the whole page.
+- A rocket's launch numbers come from the launch pages (`vehicle`). Every page ends with "More ..." (the rest of its group) and "In the archive".
+
 ## People and partner pages
 
 - The website designs every page in `Organization/People` and `Organization/Partners`, and the lists `People`, `Board of Directors` and `Partners`, with `.site/scripts/organization.ts`. In the vault they stay plain notes and Dataview tables.

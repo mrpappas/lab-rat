@@ -37,6 +37,11 @@ const quarter = (p: Page) => fileName(p).replace(/^(\d{4}) (Q\d)$/, "$2 $1")
 
 type Row = { date: string; html: string; words: string; kind?: string; who?: string[] }
 const SHOWN = 60
+/** What a page with no text of its own says at the top. The Hardware list uses it too. */
+export const INTRO: Record<string, string> = {
+  "Hardware/Launch Vehicles/Neutron.md": "Rocket Lab’s larger rocket, built to be flown again. It is still in development.",
+  "Hardware/Propulsion/Archimedes.md": "The engine Rocket Lab is developing for its larger rocket, Neutron.",
+}
 
 export function createLists(site: Site) {
   const { pages, url } = site
@@ -349,10 +354,6 @@ export function createLists(site: Site) {
       rows.length ? `## What has happened\n\n${some(rows.map((r) => [day(r.date), r.text, r.note]), 10)}` : "",
       talks.length ? `## Interviews that say the most about it\n\n${some(talks.map(([p, n]) => [day(p.data.date), a(p, fileName(p)), many(n, "mention")]), 8)}` : "",
     ].filter(Boolean)
-  }
-  const INTRO: Record<string, string> = {
-    "Hardware/Launch Vehicles/Neutron.md": "Rocket Lab’s larger rocket, built to be flown again. It is still in development.",
-    "Hardware/Propulsion/Archimedes.md": "The engine Rocket Lab is developing for its larger rocket, Neutron.",
   }
 
   const LISTS: Record<string, (p: Page) => string> = {

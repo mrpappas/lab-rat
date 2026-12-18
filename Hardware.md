@@ -1,38 +1,52 @@
 [[Home|🏠]] <span style="color: LightSlateGray">></span> Hardware
+
+Each `##` heading is a group on the website's Hardware list, and each `###` heading a smaller group inside it. A link added here adds a card to the list.
+
 ## 🚀 Rockets
 
 > [!NAV]
 > - [[Electron]]
 > - [[HASTE]]
 > - [[Neutron]]
+
+## 🔥 Engines
+
+>[!NAV]
+>- [[Rutherford]]
+>- [[Curie|Curie]]
+>- [[Curie#HyperCurie|HyperCurie]]
+>- [[Archimedes]]
+
 ## 🛰️ Spacecraft
 
 > [!NAV]
-> - [[Explorer]]
-> - [[Flatellite]]
-> - [[Lightning]]
 > - [[Photon]]
 > - [[Pioneer]]
-## 🔥 Propulsion
-
->[!NAV]
->- [[Archimedes]]
->- [[Curie|Curie]]
->- [[Curie#HyperCurie|HyperCurie]]
->- [[Rutherford]]
+> - [[Explorer]]
+> - [[Lightning]]
+> - [[Flatellite]]
 
 ## 📡 Payloads
 
->[!warning] Payload data coming soon
+>[!NAV]
+>- [[Heimdall]]
+>- [[Phoenix]]
+>- [[Starlite]]
 
-- [[Heimdall]]
-- Phoenix
-- Starlite
-## 📻 Radios
+## ⚙️ Satellite parts
+
+### 📻 Radios
 
 >[!NAV]
 >- [[Frontier Radio]]
-## ⚙️ Reaction Wheels
+
+### 🔭 Star Trackers
+
+>[!NAV]
+>- [[ST-16RT2 Star Tracker]]
+>- [[ST-16HV Star Tracker]]
+
+### ⚙️ Reaction Wheels
 
 >[!NAV]
 >- [[3 mNms Reaction Wheel]]
@@ -43,34 +57,32 @@
 >- [[1 Nms Reaction Wheel]]
 >- [[5 Nms Reaction Wheel]]
 >- [[12 Nms Reaction Wheel]]
-## 📦 Separation Systems
 
->[!NAV]
->- [[Advanced Lightband]]
->- [[Advanced Satellite Dispenser (ASD)]]
->- [[Canisterized Satellite Dispenser (CSD)]]
->- [[Motorized Lightband]]
->- [[Maxwell CubeSat Dispenser]]
-## 🖥️ Software
-
->[!NAV]
->- [[Intermission]]
->- [[MAX Flight Software]]
->- [[Maestro]]
->- [[MAX Ground Data System]]
->- [[SOLIS]]
-## 🌞 Solar Solutions
+### 🌞 Solar Power
 
 >[!NAV]
 >- [[STARRAY]]
 >- [[Substrates & Panels]]
->- [[Z4J Solar Cell]]
 >- [[Z4J+ Solar Cell]]
->- [[ZTJ Solar Cell]]
->- [[ZTJ+ Solar Cell]]
+>- [[Z4J Solar Cell]]
 >- [[ZTJ-Ω Solar Cell]]
-## 🔭 Star Trackers
+>- [[ZTJ+ Solar Cell]]
+>- [[ZTJ Solar Cell]]
+
+### 📦 Separation Systems
 
 >[!NAV]
->- [[ST-16HV Star Tracker]]
->- [[ST-16RT2 Star Tracker]]
+>- [[Motorized Lightband]]
+>- [[Advanced Lightband]]
+>- [[Canisterized Satellite Dispenser (CSD)]]
+>- [[Advanced Satellite Dispenser (ASD)]]
+>- [[Maxwell CubeSat Dispenser]]
+
+## 🖥️ Software
+
+>[!NAV]
+>- [[MAX Flight Software]]
+>- [[MAX Ground Data System]]
+>- [[Intermission]]
+>- [[Maestro]]
+>- [[SOLIS]]
