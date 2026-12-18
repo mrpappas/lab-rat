@@ -1,3 +1,7 @@
+---
+headline: "A suborbital version of Electron that flies hypersonic test payloads for the U.S. government and its allies."
+key_specs: ["Payload Mass", "Payload Separation Velocity", "Payload Separation Altitude"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> HASTE
 ## Summary 
 
@@ -9,11 +13,15 @@ Because HASTE is liquid-fueled, it offers a major advantage over older solid-fue
 
 ![[Pasted image 20250119002432.png]]
 
+## Specifications
+
 | Specification                   | Value                  |
 | ------------------------------- | ---------------------- |
 | **Payload Mass**                | ~700kg / 1540 lbs      |
-| **Payload Separation Velocity** | 3 km/sec to 7.5 km/sec |
-| **Payload Separation Altitude** | 80 km+                 |
+| **Payload Separation Velocity** | 3 km/s to 7.5+ km/s    |
+| **Payload Separation Altitude** | 80 km and up           |
+| **Launch Site**                 | [[Launch Complex 2]], Wallops Island, Virginia |
+| **Idea to Launch**              | Within 12 months       |
 ## Payload Configurations
 
 ### Air-Breathing Applications

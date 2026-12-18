@@ -376,13 +376,13 @@ export function createLists(site: Site) {
       ["Locations/index.md", "Locations", locations()],
     ],
     /** Adds what the archive already holds about this page, under what its note says. */
-    grow(p: Page, body: string, drawn = false) {
+    grow(p: Page, body: string, drawn = false, skip: string[] = []) {
       const { kind } = place(p)
       if (!HUBS.has(kind) || addressOf(site.slug(p.dest)).endsWith("/")) return body
       const text = body.replace(/^.*🏠.*\n/, "").replace(/^>?\s*\[!warning\].*Coming Soon.*\n?/gim, "").replace(/^```dataview[\s\S]*?^```/gm, "").trim()
       const empty = text.replace(/<[^>]+>|[^\p{L}]+/gu, " ").trim().split(/\s+/).filter(Boolean).length < 12
       const tale = empty && kind === "Hardware" ? story(fileName(p)) : []
-      const rest = archive(p, drawn).filter((s) => !tale.length || !/^### (News|SEC filings|Quarterly reports|Interviews)\n/.test(s))
+      const rest = archive(p, drawn).filter((s) => (!tale.length || !/^### (News|SEC filings|Quarterly reports|Interviews)\n/.test(s)) && !skip.some((t) => s.startsWith(`### ${t}\n`)))
       const intro = empty ? (INTRO[p.src] ? lede(INTRO[p.src]) : tale.length || rest.length ? `<p class="lede">There is no text here yet. This is what the archive holds about it.</p>` : `<p class="lede">There is no text here yet.</p>`) : ""
       return [intro, empty ? "" : body, ...tale, rest.length ? `<div class="in-archive">\n\n## ${empty ? "Related pages" : "In the archive"}\n\n${rest.join("\n\n")}\n\n</div>` : ""].filter(Boolean).join("\n\n") + "\n"
     },
