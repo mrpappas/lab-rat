@@ -11,18 +11,19 @@ price_note: "Including debt. $27.00 in cash and 0.4 Rocket Lab shares for each I
 
 **Website**: https://www.iridium.com/
 
-Iridium Communications runs a network of satellites in low Earth orbit that carries voice calls, data and timing signals anywhere on Earth. Ships, aircraft, governments and remote workers use it. It had more than 2.55 million active subscribers when Rocket Lab agreed to buy it in June 2026.
+Iridium Communications runs a network of satellites in low Earth orbit that carries voice calls, data and timing signals anywhere on Earth. Ships, aircraft, governments and remote workers use it. When Rocket Lab bought it in December 2026, it had 66 linked satellites and more than 2.62 million active subscribers. Its revenue in 2025 was $871.7 million.
 
 ## Acquisition
 
 Rocket Lab agreed on June 28, 2026 to buy Iridium for $54 a share in cash and stock, a deal worth about $8.0 billion including debt. The purchase was completed on December 17, 2026. Each Iridium share became $27.00 in cash and 0.4 Rocket Lab shares, and $1.775 billion of Iridium's term loans stay in place.
 
-The company now operates as "Iridium, a Rocket Lab Company". Its chief executive, Matt Desch, is expected to stay for several months to help join the two companies.
+The company now operates as "Iridium, a Rocket Lab Company". Its chief executive, Matt Desch, is expected to stay for several months to help join the two companies. Rocket Lab plans to build and launch more spacecraft for Iridium's services, and to speed up a next-generation network that it would design, build and launch on [[Neutron]] itself.
 
 ### Timeline
 
 - **June 29, 2026**: The deal was announced. [[06-29-26 8-K - Agreement to Acquire Iridium|SEC filing]]
-- **August 12, 2026**: The U.S. antitrust waiting period ended.
+- **August 12, 2026**: The U.S. antitrust waiting period ended. [[08-13-26 8-K - Replacement Share Sale Program and Iridium Progress|SEC filing]]
 - **September 15, 2026**: Rocket Lab had raised all the money it needed. [[09-15-26 8-K - Iridium Purchase Fully Funded|SEC filing]]
+- **September 24, 2026**: Iridium's shareholders voted for the deal, with about 99.6% of votes cast in favor.
 - **December 15, 2026**: The FCC gave the last approval. [[12-15-26 8-K - FCC Approves Iridium Purchase|SEC filing]]
-- **December 17, 2026**: The purchase was completed. [Rocket Lab's announcement, filed with the SEC](https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm)
+- **December 17, 2026**: The purchase was completed. [[Rocket Lab Completes Iridium Acquisition, Creating an End-to-End Space Company That Builds, Launches, and Operates Satellite Constellations|News release]], [[12-17-26 8-K - Iridium Purchase Completed|SEC filing]]
