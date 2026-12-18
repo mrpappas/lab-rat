@@ -51,10 +51,11 @@ jobs:
           fi
           cd "$RUNNER_TEMP/share-pictures"
           tar -cf "$RUNNER_TEMP/share-pictures.tar" card-*.png
-          if ! gh release view share-pictures >/dev/null 2>&1; then
-            gh release create share-pictures --prerelease --latest=false \
+          # this step runs in the picture folder, so gh is told which repository to use
+          if ! gh release view share-pictures --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create share-pictures --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
               --title "Share pictures (kept up to date automatically)" \
               --notes "The share pictures of the filing pages, for the website's build. Made by .github/workflows/share-pictures.yml after every change to main. Please don't delete it: without it, each build draws every picture again (slower, but nothing breaks)."
           fi
-          gh release upload share-pictures "$RUNNER_TEMP/share-pictures.tar" --clobber
+          gh release upload share-pictures "$RUNNER_TEMP/share-pictures.tar" --repo "$GITHUB_REPOSITORY" --clobber
           echo "Saved $(ls card-*.png | wc -l) pictures."

@@ -843,10 +843,11 @@ article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; }
     svg { width: 17px; height: 17px; }
     &:hover, &[aria-expanded="true"] { filter: brightness(0.93); }
   }
-  .share-menu { position: absolute; right: 0; top: 0.6rem; display: grid; min-width: 13.5rem; padding: 0.35rem; border: 1px solid var(--lightgray); border-radius: 6px; background: var(--light); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
+  .share-menu { position: absolute; right: 0; top: 0.6rem; display: grid; width: 17rem; padding: 0.35rem; border: 1px solid var(--lightgray); border-radius: 6px; background: var(--light); box-shadow: 0 12px 28px rgba(0, 0, 0, 0.22);
     &[hidden] { display: none; }
     a, button { display: block; padding: 0.6rem 0.75rem; border: 0; border-radius: 4px; background: none; color: var(--dark) !important; font: inherit; font-weight: 560 !important; text-align: left; text-decoration: none !important; cursor: pointer; }
     a:hover, button:hover, a:focus-visible, button:focus-visible { background: var(--tile); }
     a.external::after, .external-icon { display: none; }
+    small { display: block; margin-top: 0.15rem; color: var(--gray); font-size: 0.86rem; font-weight: 450; line-height: 1.35; }
   }
 }

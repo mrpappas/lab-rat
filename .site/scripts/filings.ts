@@ -912,7 +912,9 @@ export const filterScript = `document.addEventListener("nav", () => {
     a.href = to.href
   }
   // the Share button above a filing's key facts. On a phone it opens the phone's own share menu with the picture;
-  // elsewhere a small menu: post on X or Bluesky (their link preview shows the same picture), copy the link, or save the picture
+  // elsewhere a small menu: post on X, copy the link, or save the picture.
+  // X's post link can't carry a picture, so "Post on X" copies the picture first and the reader pastes it into the post.
+  // The post holds only the link, whose preview is the same picture, so it shows even if nothing is pasted.
   for (const btn of document.querySelectorAll(".share-btn")) {
     if (btn.dataset.ready) continue
     btn.dataset.ready = "1"
@@ -925,17 +927,23 @@ export const filterScript = `document.addEventListener("nav", () => {
     menu.className = "share-menu"
     menu.hidden = true
     menu.setAttribute("role", "menu")
-    const go = (href, label) => '<a role="menuitem" data-no-popover="true" data-router-ignore target="_blank" rel="noopener noreferrer" href="' + href + '">' + label + "</a>"
+    const canCopy = Boolean(window.ClipboardItem && navigator.clipboard && navigator.clipboard.write)
+    const keys = /Mac|iPhone|iPad/.test(navigator.platform || navigator.userAgent) ? "⌘V" : "Ctrl+V"
+    const x = "https://x.com/intent/post?url=" + encodeURIComponent(page)
     menu.innerHTML =
-      go("https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(page), "Post on X") +
-      go("https://bsky.app/intent/compose?text=" + encodeURIComponent(text + " " + page), "Post on Bluesky") +
+      '<a role="menuitem" data-x data-no-popover="true" data-router-ignore target="_blank" rel="noopener noreferrer" href="' + x + '">Post on X' +
+      (canCopy ? "<small>The picture is copied for you. Paste it into the post with " + keys + ".</small>" : "") + "</a>" +
       '<button type="button" role="menuitem" data-copy>Copy link</button>' +
       '<a role="menuitem" data-no-popover="true" data-router-ignore download="' + name + '" href="' + img + '">Save picture</a>' +
       (navigator.canShare ? '<button type="button" role="menuitem" data-more>More ways to share</button>' : "")
     box.append(menu)
+    // the picture, fetched once when the menu first opens, so copying it is quick
+    let picture = null
+    const load = () => (picture = picture || fetch(img).then((r) => (r.ok ? r.blob() : Promise.reject(new Error("no picture")))))
     const show = (open) => {
       menu.hidden = !open
       btn.setAttribute("aria-expanded", String(open))
+      if (open && canCopy) load().catch(() => {})
     }
     const native = async () => {
       try {
@@ -955,6 +963,18 @@ export const filterScript = `document.addEventListener("nav", () => {
     menu.addEventListener("click", async (e) => {
       const t = e.target.closest("a, button")
       if (!t) return
+      if (t.hasAttribute("data-x")) {
+        e.preventDefault()
+        // the copy starts straight away, inside the click, as Safari requires; the picture is handed over when it has arrived
+        if (canCopy) {
+          try { await navigator.clipboard.write([new ClipboardItem({ "image/png": load() })]) } catch {}
+        }
+        const w = window.open(t.href, "_blank")
+        if (w) w.opener = null
+        else location.href = t.href
+        show(false)
+        return
+      }
       if (t.hasAttribute("data-copy")) {
         e.preventDefault()
         try { await navigator.clipboard.writeText(page); t.textContent = "Link copied" } catch { t.textContent = page }
