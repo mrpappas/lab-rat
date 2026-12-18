@@ -1,29 +1,49 @@
 ---
-customer: 
- - "[[NASA]]"
- - "[[Advanced Space]]"
+headline: "A small NASA satellite that tested a new kind of orbit around the Moon. Rocket Lab launched it on Electron and carried it most of the way with its own Lunar Photon spacecraft."
+status: In orbit
+role:
+  - Launch
+  - Spacecraft
+  - Operations
+customer:
+  - "[[NASA]]"
+  - "[[Advanced Space]]"
+hardware:
+  - "[[Explorer]]"
 contract: NASA SBIR Phase III
+contract_value: "$9.95 million (launch)"
+announced: 2020-02-14
+launched: 2022-06-28
+launch: "[[027 - CAPSTONE]]"
+launch_vehicle: "[[Electron]]"
+launch_site: "[[Launch Complex 1]]"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> CAPSTONE
-## Mission Details
+## Summary
 
-**Customer:** [[NASA]], [[Advanced Space]]
+CAPSTONE (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment) is a 25 kg satellite, about the size of a microwave oven, that [[NASA]] sent to the Moon in 2022. It is owned and run by [[Advanced Space]] and was built by [[Tyvak Nano-Satellite Systems]] (Terran Orbital).
 
-ℹ️ [NASA What is CAPSTONE?](https://www.nasa.gov/smallspacecraft/capstone/)
-📍 [CAPSTONE's current location](https://eyes.nasa.gov/apps/solar-system/#/sc_capstone)
+Its job was to be the first spacecraft to fly a near rectilinear halo orbit (NRHO), the stretched-out orbit around the Moon that NASA chose for its [Gateway](https://www.nasa.gov/mission/gateway/) space station. The orbit passes within about 1,600 km of the Moon at its closest and 70,000 km at its farthest. CAPSTONE also tested a way for spacecraft near the Moon to work out where they are by talking to each other, instead of relying on ground stations.
 
-
-**CAPSTONE**’s primary objective is to test and verify the calculated orbital stability of a Near Rectilinear Halo Orbit around the Moon, the same orbit planned for [Gateway](https://www.nasa.gov/mission/gateway/). Rocket Lab was contracted to provide the [[Explorer#Lunar Photon|Lunar Photon]] spacecraft and launch services for the mission. 
-
-**NASA’s Gateway** is a small space station that will orbit around the Moon to provide astronauts with access to the lunar surface. It will feature living quarters for astronauts, a lab for science and research and ports for visiting spacecraft. CAPSTONE will also test a navigation system developed by Advanced Space that will measure its absolute position in cislunar space using interaction with NASA's Lunar Reconnaissance Orbiter without relying on ground stations for navigation support.
-
-CAPSTONE is one of the first steps to learn how to operate more robust missions in this unique orbit, thus laying the groundwork for future exploration of our solar system.
+[NASA: What is CAPSTONE?](https://www.nasa.gov/smallspacecraft/capstone/)
+[Where CAPSTONE is now](https://eyes.nasa.gov/apps/solar-system/#/sc_capstone)
 
 ![[Pasted image 20241230003604.png]]
 
+## Rocket Lab's role
+
+Rocket Lab launched CAPSTONE and built and flew the spacecraft that took it out of Earth orbit. [[Electron]] is too small to reach the Moon by itself, so Rocket Lab added [[Explorer#Lunar Photon|Lunar Photon]], a version of its own spacecraft with a HyperCurie engine. Over six days Lunar Photon fired its engine again and again, each time climbing higher, and then released CAPSTONE on a slow, fuel-saving path to the Moon. It was Rocket Lab's first mission beyond Earth orbit.
+
+NASA chose Rocket Lab for the launch in February 2020. The launch was first planned from [[Launch Complex 2]] in Virginia and moved to [[Launch Complex 1]] in New Zealand in August 2021.
+
 ## Launch
 
-🚀 [[027 - CAPSTONE]]
+- **Launch page**: [[027 - CAPSTONE]]
+- **Vehicle**: [[Electron]] with Lunar Photon
+- **Location**: [[Launch Complex 1]]
+- **Date**: 2022-06-28 09:55 UTC
+
 ## Spacecraft
 
 ### [[Explorer#Lunar Photon|Lunar Photon]]
@@ -32,70 +52,47 @@ CAPSTONE is one of the first steps to learn how to operate more robust missions 
 
 ## Objectives
 
-✅ **Validate and demonstrate NRHO / highly dynamic Earth-Moon Operations.** 
-	The first mission objective is focused on mitigating technical uncertainties associated with operating in the uniquely beneficial and challenging orbital regime defined as NRHO (Near Rectilinear Halo Orbits). This objective will include demonstrating navigation capabilities and validating station-keeping strategies and operational simulations. This objective will directly support future missions through dissemination of operational information and by obtaining operational experience in this unique orbital regime.
-✅ **Inform future lunar exploration requirements and operations.** 
-	The second CAPSTONE mission objective is focused on building experience operating in complex lunar orbital regimes to inform future lunar exploration requirements and operations, including human exploration flights with lower risk thresholds and higher certainty of success requirements. This will include the establishment of commercially available capacity to support NASA, commercial, and international lunar missions in the future. This objective also seeks to demonstrate the capacity of innovative NASA-industry approaches to rapidly bring capabilities to the Moon and challenge current expectations for cost and schedule.
-✅ **Demonstrate and accelerate the infusion of the CAPS (Cislunar Autonomous Positioning System).** 
-	The third objective is focused on demonstrating core technical components of CAPS in an orbital demonstration. This objective will include collaboration with the operations team at NASA Goddard Space Flight Center to demonstrate inter-spacecraft ranging between the CAPSTONE spacecraft and the Lunar Reconnaissance Orbiter (LRO) currently in operation at the Moon. In addition to demonstrating key inter-spacecraft navigation in cislunar space, CAPSTONE will also enhance the technology readiness level of the CAPS software. This accelerated maturation will permit it to be available to support near term flight plans to the Moon and to be more widely adopted by future lunar missions and thus increase the value of this peer-to-peer navigation capability.
+- **Prove the orbit.** Fly the NRHO, keep station in it, and check that it behaves as the models predicted, so that later missions carry less risk.
+- **Build experience for later Moon missions.** Show that a small, commercially run mission can get to the Moon quickly and cheaply, and pass on what it learns about operating there.
+- **Test CAPS.** Try out the Cislunar Autonomous Positioning System, the navigation software from Advanced Space, by measuring range between CAPSTONE and NASA's Lunar Reconnaissance Orbiter.
 
-## Mission Timeline
+## Timeline
 
-**⏳ Planned Duration:** *10 Months*
+- 2020-02-14: NASA chose Rocket Lab to launch CAPSTONE on Electron, then planned from Virginia.
+- 2021-08-06: Rocket Lab moved the launch to Launch Complex 1 in New Zealand.
+- 2022-06-28: Launched on Electron at 09:55 UTC.
+- 2022-07-04: After six days of orbit-raising burns, Lunar Photon released CAPSTONE toward the Moon at 07:18 UTC. Rocket Lab's part of the mission was complete.
+- 2022-09-08: A thruster valve stuck partly open during a course correction and CAPSTONE began to tumble. [Advanced Space](https://advancedspace.com/capstone-mission-recovery-success-update/) stopped the spin about a month later.
+- 2022-11-13: CAPSTONE entered its orbit around the Moon, the first spacecraft to fly an NRHO.
+- 2023: The main mission, planned to last six months in lunar orbit, was completed.
+- 2026-06: NASA's work with CAPSTONE ended after an extended mission. Advanced Space keeps using the spacecraft to test technology.
 
-**28 Jun 2022 – 🚀 Launch**  
-CAPSTONE launched on Rocket Lab’s **Electron** from Mahia, NZ; **Lunar Photon** upper stage carried it beyond LEO.
+## News
 
-**28 Jun 2022 – 🛰️ Lunar Photon Orbit Raising**  
-Lunar Photon performed orbit-raising maneuvers for ballistic lunar transfer.
-
-**4 Jul 2022 – 🔄 Separation**  
-CAPSTONE separated from Lunar Photon, began solo transit to the Moon.
-
-**~5 Jul 2022 – ⚙️ TCM-1**  
-First Trajectory Correction Maneuver to refine the path.
-
-**8 Sep 2022 – 🆘 TCM-3 & Tumbling**  
-Partially open thruster valve caused tumbling; entered **safe mode**; recovered after weeks. [Source](https://advancedspace.com/capstone-mission-recovery-success-update/)
-
-**Sep–Nov 2022 – ⚙️ Additional TCMs**  
-TCM-2 (~55 days pre-insertion), TCM-4 (~20 days), TCM-5 (~10 days), TCM-6 (~5 days) to fine-tune lunar approach.
-
-**13 Nov 2022 – 🌓 NRHO Insertion**  
-Final burn inserted CAPSTONE into **Near Rectilinear Halo Orbit (NRHO)** around the Moon.
-
-**13 Nov 2022 – 🔧 ICM-1 & ICM-2**  
-Initial corrections to refine NRHO insertion.
-
-**Nov 2022–Mid 2023 – 🔄 OMMs**  
-Regular orbit maintenance maneuvers every 6–7 days to test station-keeping for Gateway.
-
-**2022–2024 – 📡 Tech Demos**  
-- Verified NRHO stability & dynamics  
-- Tested **Iris radio** + **CSAC** for one-way nav  
-- Crosslinked with NASA’s **LRO** to measure range & velocity
-
-**Late 2024–Present – 🔍 Extended Mission**  
-Continued ops & experiments to refine cislunar navigation tech.
-
-**TBD – ☠️ Decommissioning**  
-Planned safe disposal to heliocentric orbit or lunar surface.
+```dataview
+table published as "Published"
+from "News"
+where contains(mission, [[]]) or contains(mission, [[027 - CAPSTONE]])
+sort published desc
+```
 
 ## Media
 
-### NASA Promotional
+### NASA
+
 ![](https://www.youtube.com/watch?v=wSwJzy5LXb0)
 
 🔗 Backup Link: https://www.youtube.com/watch?v=wSwJzy5LXb0
 
----
-### Scott Manley Video
+### Scott Manley
+
 ![](https://www.youtube.com/watch?v=EIodnH5aFI8)
 
 🔗 Backup Link: https://www.youtube.com/watch?v=EIodnH5aFI8
 
-### Links
+## Links
 
-🔗 [NASA](https://www.nasa.gov/mission/capstone/) 
-🔗 [Rocket Lab](https://rocketlabcorp.com/missions/lunar/)
-🔗 [EO Portal](https://www.eoportal.org/ftp/satellite-missions/c/Capstone_151021/Capstone.html)
+[Rocket Lab's mission page](https://rocketlabcorp.com/missions/lunar/)
+[NASA's mission page](https://www.nasa.gov/mission/capstone/)
+[NASA: CAPSTONE completes its extended mission](https://www.nasa.gov/technology/space-comms/nasas-capstone-completes-extended-mission-testing-lunar-technologies/)
+[eoPortal](https://www.eoportal.org/ftp/satellite-missions/c/Capstone_151021/Capstone.html)

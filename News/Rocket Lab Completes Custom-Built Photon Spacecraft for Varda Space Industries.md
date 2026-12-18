@@ -19,7 +19,7 @@ tags:
 **Published:** 2023-05-09
 **Description:** *The spacecraft is the first of four to be completed for Varda Space Industries to enable in-space pharmaceutical manufacturing*
 **Customer:** [[Varda Space Industries]]
-**Mission**: [[Varda W Missions#W-3|Varda W-1]]
+**Mission**: [[Varda W Missions#W-1|Varda W-1]]
 
 Source: https://rocketlabcorp.com/updates/rocket-lab-completes-custom-built-photon-spacecraft-for-varda-space-industries/
 

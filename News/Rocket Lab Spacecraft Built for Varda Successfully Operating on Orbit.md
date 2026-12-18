@@ -19,7 +19,7 @@ tags:
 **Published:** 2023-06-12
 **Description:** The spacecraft is the first of four Rocket Lab has been contracted to build for Varda Space Industries to enable in-space manufacturing.
 **Customer:** [[Varda Space Industries]]
-**Mission**: [[Varda W Missions#W-3|Varda W-1]]
+**Mission**: [[Varda W Missions#W-1|Varda W-1]]
 
 Source: https://rocketlabcorp.com/updates/rocket-lab-spacecraft-built-for-varda-successfully-operating-on-orbit/
 
