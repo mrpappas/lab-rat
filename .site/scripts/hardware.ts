@@ -41,7 +41,8 @@ const KIND: Record<string, string> = {
   "Separation Systems": "Separation system",
   "Solar Solutions": "Solar power",
   "Star Trackers": "Star tracker",
-  "Optical Communication": "Laser communication",
+  "Optical Communication": "Laser terminal",
+  "Electric Propulsion": "Electric thruster",
   Robotics: "Robotics",
   Structures: "Structures",
   Software: "Software",
@@ -52,8 +53,12 @@ const IDS: Record<string, string> = {
   engines: "propulsion",
   "solar power": "solar-solutions",
   "satellite parts": "satellite-parts",
+  "laser communication": "optical-communication",
 }
 const SHOWN_SPECS = 4
+const PATCHES = 12
+/** Sections the website draws itself on a rocket's page. */
+const DRAWN = /^launches$/i
 
 // ---------- small helpers ----------
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
@@ -92,8 +97,9 @@ function opening(text: string): [string, string] {
 function sourceOf(line: string): [string, string] | undefined {
   const s = line.replace(EMOJI, "").replace(/^\s*(?:[-*]\s+)?/, "").trim()
   if (!s) return
+  const prefix = s.match(/^([A-Za-z' ]{2,30}):\s*/)?.[1].trim()
   const pdf = s.replace(/^[A-Za-z' ]{2,30}:\s*/, "").match(PDF)
-  if (pdf) return [pdf[2]?.trim() || (/data ?sheet/i.test(s) || /datasheet|data-sheet/i.test(pdf[1]) ? "Data sheet" : /manual|guide/i.test(pdf[1]) ? "User manual" : /icd/i.test(pdf[1]) ? "Interface document" : "Document"), pdf[1]]
+  if (pdf) return [pdf[2]?.trim() || (prefix && !/^(?:data ?sheet|link)$/i.test(prefix) ? prefix[0].toUpperCase() + prefix.slice(1).toLowerCase() : "") || (/data ?sheet/i.test(s) || /datasheet|data-sheet/i.test(pdf[1]) ? "Data sheet" : /manual|guide/i.test(pdf[1]) ? "User manual" : /icd/i.test(pdf[1]) ? "Interface document" : "Document"), pdf[1]]
   const named = s.match(/^(?:[A-Za-z' ]{2,30}:\s*)?\[([^\]]+)\]\((https?:[^)\s]+)\)$/)
   if (named) return [named[1].replace(EMOJI, "").trim(), named[2]]
   const bare = s.match(/^(?:([A-Za-z' ]{2,30}):\s*)?(https?:\/\/([^/\s]+)\S*)$/)
@@ -280,7 +286,8 @@ export function createHardware(pages: Page[], site: Site) {
   }
   const cardOf = (p: Page, band: string) => {
     const pic = site.thumb(p)
-    const specs = keySpecs(p).slice(0, 2).map(([, v]) => plain(v))
+    // the first key number, without its detail in brackets
+    const specs = keySpecs(p).slice(0, 1).map(([, v]) => plain(v).replace(/<br>/gi, " ").split(/\s+\(|,\s/)[0].trim())
     const maker = makerOf(p).name
     const about = describe(p)
     const words = [titleOf(p), about, maker, band, ...specs].join(" ").toLowerCase()
@@ -317,6 +324,15 @@ export function createHardware(pages: Page[], site: Site) {
     return ""
   }
 
+  /** Every flight of a rocket, newest first, as patches. Launches without a patch have a badge in the same place. */
+  function patches(flights: Launch[]) {
+    if (!flights.length) return ""
+    const one = (l: Launch) =>
+      `<li>${a(l.p, `<img loading="lazy" alt="" src="/assets/patches/${l.no}.webp"><b>${esc(l.name)}</b>`)}<span>${month(l.date)}</span>${l.ok ? "" : "<em>Failed</em>"}</li>`
+    const newest = flights.toReversed()
+    return `## Launches\n\n<ul class="o-patches">${newest.slice(0, PATCHES).map(one).join("")}</ul>${newest.length > PATCHES ? `<details class="o-more"><summary>Show all ${newest.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(one).join("")}</ul></details>` : ""}\n`
+  }
+
   // ---------- one page ----------
   function item(p: Page, data: Record<string, any>) {
     const { intro, sections, picture, moved } = read(p)
@@ -331,12 +347,12 @@ export function createHardware(pages: Page[], site: Site) {
     data.title = name
     data.description ??= plain(first) || `${makerLine(p)}.`
     data.cssclasses = [...list(data.cssclasses), "hardware", "org"]
-    const parts = sections.map((s) => section(p, s, top))
+    const isRocket = p.src.startsWith("Hardware/Launch Vehicles/")
+    const parts = sections.filter((s) => !(isRocket && DRAWN.test(s.name))).map((s) => section(p, s, top))
     for (const s of sections) for (const m of s.text.matchAll(/^\s*!\[\[([^\]|]+\.pdf)(?:\|[^\]]*)?\]\]\s*$/gim)) top.push([/icd/i.test(m[1]) ? "Interface document" : "Data sheet", m[1]])
     for (const f of shown) top.push([/icd/i.test(f) ? "Interface document" : /manual|guide/i.test(f) ? "User manual" : "Data sheet", f])
 
     // the large numbers: flights for a rocket, the maker, and the rows named in key_specs
-    const isRocket = p.src.startsWith("Hardware/Launch Vehicles/")
     const flights = isRocket ? site.launches.filter((l) => l.flown && l.vehicle.toLowerCase() === nameOf(p).toLowerCase()) : []
     const won = flights.filter((l) => l.ok).length
     const maker = makerOf(p)
@@ -347,7 +363,10 @@ export function createHardware(pages: Page[], site: Site) {
       flights.length > 1 ? tile("Latest flight", month(flights.at(-1)!.date), esc(flights.at(-1)!.name)) : "",
       ...keySpecs(p)
         .slice(0, SHOWN_SPECS)
-        .map(([k, v]) => tile(esc(plain(k)), esc(plain(v)).replace(/<br>/gi, " "))),
+        .map(([k, v]) => {
+          const text = plain(v).replace(/<br>/gi, " ")
+          return tile(esc(plain(k)), esc(text), "", text.length > 14 ? "spec long" : "spec")
+        }),
       maker.own ? tile("Made by", a(maker.own, esc(maker.name)), maker.since ? `Part of Rocket Lab since ${maker.since}` : "A Rocket Lab company") : "",
     ])
     const pic = picture ? `<div class="hw-pic">\n\n![[${picture}]]\n\n</div>` : ""
@@ -356,6 +375,7 @@ export function createHardware(pages: Page[], site: Site) {
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",
+      patches(flights),
       ...parts,
       siblings(p),
     ]

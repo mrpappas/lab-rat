@@ -44,14 +44,9 @@ Rocket Lab **announced** it had entered into a definitive agreement to acquire t
 
 ## Payloads
 
-### [[Heimdall]]
-![[Heimdall#Summary]]
-
-### Phoenix
-![[Phoenix]]
-
-### Starlite
-![[Starlite]]
+- [[Heimdall]]: a small camera that tracks other satellites from geostationary orbit
+- [[Phoenix]]: a wide-view infrared sensor that spots and tracks missile launches
+- [[Starlite|StarLite]]: sensors that help protect satellites from directed-energy threats
 
 
 ## News

@@ -1,14 +1,16 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "A mid-sized reaction wheel for spacecraft of 250 to 600 kg."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 5 Nms
 ## Summary
 
-Rocket Lab's mid-sized wheel designed for spacecraft classes within 250-600 kg range. The design leverages the same principles and high reliability parts with flight heritage in our other 
+Rocket Lab's mid-sized wheel designed for spacecraft classes within 250-600 kg range. The design leverages the same principles and high reliability parts with flight heritage in Rocket Lab’s other wheels. Rocket Lab says several flight models have been delivered.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW4-5.0-Datasheet-v2.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW-5.0-Datasheet-v3.2.pdf
 
 
 ![[Pasted image 20250108213607.png]]

@@ -1,9 +1,16 @@
+---
+headline: "Rocket Lab’s family of software-defined radios that link spacecraft to the ground and measure their distance, from low Earth orbit to deep space."
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#📻 Radios|Hardware]] <span style="color: LightSlateGray">></span> Frontier Radio
 ## Summary 
 
 The Frontier radio series by Rocket Lab is a high-speed telemetry, tracking, and control (TT&C)  [software-defined radio](https://en.wikipedia.org/wiki/Software-defined_radio) series. They are available in L-, S-, C-, X-, and Ka-band models (previously only offering S- and X- band). Frontier radios are based on the [Johns Hopkins University Applied Physics Lab (APL) Frontier radio](https://en.wikipedia.org/wiki/Frontier_Radio). A highly capable radio providing Deep Space Network (DSN) and other typical waveforms (TDRSS, NEN, AFSCN, commercial) into a small compact package efficiently and reliably.
 
+🔗 Official Page: https://rocketlabcorp.com/space-systems/radios/
 📊 Data Sheet: [[RL-Radios-Datasheet-Full-Suite-v4.pdf]]
+📊 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RL-Radios-Datasheet-Full-Suite-v7.pdf
+
+Rocket Lab says Frontier radios have more than 13 years of flight heritage, and the range won an R&D 100 Award in 2024.
 
 ## Features
 

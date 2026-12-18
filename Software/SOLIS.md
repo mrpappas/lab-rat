@@ -1,3 +1,7 @@
+---
+headline: "A plug-in that runs Rocket Lab’s flight software inside the STK mission analysis program, to simulate a whole spacecraft."
+subsidiary: "[[Advanced Solutions Inc.]]"
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🖥️ Software|Hardware]] <span style="color: LightSlateGray">></span> SOLIS
 ## Summary
 

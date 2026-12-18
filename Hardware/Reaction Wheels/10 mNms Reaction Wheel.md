@@ -1,14 +1,16 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "A small reaction wheel for small CubeSats, flown since 2014."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 10 mNms
 ## Summary 
 
-This wheel is ideally suited for smaller cubesats. There are 10 units on-orbit on 4 spacecraft, with the first launch in June 2014
+This wheel is ideally suited for smaller cubesats. It first flew in June 2014, and Rocket Lab counts more than 100 years in space across all of them.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW-0.01-Datasheet-v3.0.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW-0.01-Datasheet-v3.1.pdf
 
 
 ![[Pasted image 20250108214607.png]]

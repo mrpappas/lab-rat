@@ -1,3 +1,7 @@
+---
+headline: "The engine that powers Electron: 3D printed, with propellant pumps driven by electric motors and batteries."
+key_specs: ["Lift-off Thrust (sea level / vacuum)", "ISP (sea level / vacuum)", "Dry Mass"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🔥 Propulsion|Hardware]] <span style="color: LightSlateGray">></span> Rutherford
 ## Summary
 

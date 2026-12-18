@@ -1,14 +1,16 @@
 ---
-
 subsidiary: "[[Sinclair Interplanetary]]"
+headline: "A small wheel with a strong motor for its size, launched on hundreds of satellites since 2014."
+key_specs: ["Momentum (Nominal)", "Mass", "Torque"]
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#⚙️ Reaction Wheels|Hardware]] <span style="color: LightSlateGray">></span> 60 mNms
 ## Summary
 
-This wheel packs high-torque motor phase current control electronics into a small package. There are 52 units on-orbit on 16 spacecraft, with the first launch in June 2014.
+This wheel packs high-torque motor phase current control electronics into a small package. It first flew in June 2014. Rocket Lab says more than 330 have been launched, with more than 1,000 years in space between them.
 
 🔗 Official Page: https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/
 📋 Data Sheet: [[RW-0.06-Datasheet-v3.0.pdf]]
+📋 Latest data sheet: https://rocketlabcorp.com/assets/Uploads/RW3-0.06-Datasheet-v3.2.pdf
 
 
 ![[Pasted image 20250108214210.png]]
