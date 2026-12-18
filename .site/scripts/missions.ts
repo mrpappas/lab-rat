@@ -162,7 +162,15 @@ export function createMissions(pages: Page[], site: Site) {
     ].join("\n\n")
   }
 
+  /** For the home page: how many missions of each kind (as the list's buttons count them), and the ones in orbit now. */
+  function summary() {
+    const kinds = KINDS.map(([id, name]) => [id, name, all.filter((p) => kindOf(p) === id).length] as const).filter(([, , n]) => n)
+    const flying = all.filter((p) => statusOf(p) === "In orbit").sort((x, y) => iso(y.data.launched).localeCompare(iso(x.data.launched)))
+    return { total: all.length, kinds, flying: flying.map((p) => ({ name: nameOf(p), url: site.url(p.dest), launched: day(p.data.launched) })) }
+  }
+
   return {
+    summary,
     /** The list, and every mission page that has a headline and a status. */
     applies: (p: Page) => p.src === LIST || (p.src.startsWith("Missions/") && designed(p)),
     build: (p: Page, body: string, data: Record<string, any>) => (p.src === LIST ? index() + "\n" : item(p, body, data) + "\n"),

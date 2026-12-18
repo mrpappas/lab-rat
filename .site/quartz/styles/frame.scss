@@ -45,7 +45,8 @@ header.bar { position: sticky; top: 0; z-index: 50; margin: 0; display: block; b
 /* a small computer window: the search becomes a button, so the menu fits */
 @media (980px < width <= 1180px) {
   header.bar { > .w { gap: 0.8rem; } .find { min-width: 44px; width: 44px; padding: 0; justify-content: center; span, kbd { display: none; } } }
-  #menu > div > a, #menu button { padding: 0 0.6rem; }
+  #menu { gap: 0; }
+  #menu > div > a, #menu button { padding: 0 0.5rem; }
 }
 @media #{$narrow} {
   .wide-only, #menu li span { display: none !important; }
@@ -60,7 +61,7 @@ header.bar { position: sticky; top: 0; z-index: 50; margin: 0; display: block; b
   }
   .menu-is-open { overflow: hidden; #menu { display: block; } }
 }
-@each $section, $color in ("launches": "launch", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") { .menu-#{$section} { --dot: var(--c-#{$color}); } }
+@each $section, $color in ("launches": "launch", "missions": "missions", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") { .menu-#{$section} { --dot: var(--c-#{$color}); } }
 
 /* the lists of this section */
 .tabs { background: var(--band); border-top: 1px solid #303036;

@@ -268,6 +268,18 @@ function interviewPage(p: Page, body: string) {
 }
 
 // ---------- home page ----------
+/** The Missions panel: the kinds of mission, each leading to the list with that button pressed, and what is in orbit now. */
+function missionPanel() {
+  const m = missions.summary()
+  const page = href(destOf("Missions.md"))
+  const most = Math.max(...m.kinds.map(([, , k]) => k))
+  return `<div class="panel s-missions full"><h2><a href="${page}">Missions</a></h2><p class="sub">${m.total} programs Rocket Lab builds for, supplies or has proposed</p><div class="split"><ul class="bars">${m.kinds
+    .map(([id, name, k]) => `<li><a href="${page}" data-no-popover="true" data-list-kind="${id}">${esc(name)}</a><i style="width:${((k / most) * 100).toFixed(1)}%"></i><b>${k}</b></li>`)
+    .join("")}</ul><div><h3>In orbit now</h3><ul class="items">${m.flying
+    .slice(0, 5)
+    .map((x) => `<li><a href="${x.url}">${esc(x.name)}</a><span>${x.launched ? `Launched ${x.launched}` : "Launch date not confirmed"}</span></li>`)
+    .join("")}</ul></div></div></div>`
+}
 function home() {
   const n = (x: number) => x.toLocaleString("en-US")
   const years = byYear(flown, (l) => l.date).reverse()
@@ -333,6 +345,7 @@ ${fleets}
 <div class="panel s-money">${head("Earnings Calls.md", "Quarterly reports", "Results, charts and the call for every quarter")}<div class="quarters">${qYears
     .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
     .join("")}</div></div>
+${missionPanel()}
 <div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
     .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
     .join("")}</ul></div>

@@ -3,7 +3,7 @@
  * The menu, the tabs, the breadcrumbs, the colors and the search all read it, so a new kind of page is added here once.
  * The rules are written out in CLAUDE.md under "Navigation and colors".
  */
-export type Section = "home" | "launches" | "hardware" | "company" | "investors" | "interviews" | "news"
+export type Section = "home" | "launches" | "missions" | "hardware" | "company" | "investors" | "interviews" | "news"
 export type Place = {
   section: Section
   /** the list this page belongs to. Lists that are in the menu have none. */
@@ -16,8 +16,8 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^launch\/launches\/./, "launches", "launches", "Launch"],
   [/^launch\/launches-|^launch\/upcoming-launches$|^launches$/, "launches", undefined, "List"],
   [/^launch\/./, "company", "resources", "Explainer"], // Orbits, NASA risk classes
-  [/^missions\/(?!index$)./, "launches", "missions/", "Mission"],
-  [/^missions(\/|$)/, "launches", undefined, "List"],
+  [/^missions\/(?!index$)./, "missions", "missions/", "Mission"],
+  [/^missions(\/|$)/, "missions", undefined, "List"],
   [/^hardware\/[^/]+\/./, "hardware", "hardware/", "Hardware"],
   [/^hardware\/(?!index$)[^/]+$/, "company", "resources", "Explainer"],
   [/^hardware(\/|$)/, "hardware", undefined, "List"],
@@ -67,9 +67,9 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
       ["launch/launches-by-year", "By year", "Each year against the last"],
       ["launch/launches-by-quarter", "By quarter", "How the pace has changed"],
       ["launch/launches-trailing", "Last 12 months", "A running total"],
-      ["missions/", "Missions", "Spacecraft programs, such as ESCAPADE"],
     ],
   },
+  missions: { name: "Missions", href: "missions/", lists: [] },
   hardware: {
     name: "Hardware",
     href: "hardware/",
@@ -114,8 +114,8 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
   news: { name: "News", href: "news/", lists: [] },
 }
 
-/** Lists that are in the menu and the footer but are not a tab. Their pages have breadcrumbs instead. */
-export const NOT_TABS = new Set(["missions/"])
+/** Lists that are in the menu and the footer but are not a tab. Their pages have breadcrumbs instead. None at the moment. */
+export const NOT_TABS = new Set<string>()
 
 /** A release title as the lists show it: "MISSION SUCCESS: Rocket Lab ..." reads as "Mission success: Rocket Lab ...", so a launch release doesn't shout.
  *  The release's own page keeps the original title. */
@@ -144,7 +144,7 @@ export const TITLES: Record<string, string> = {
 export const addressOf = (slug: string) => slug.toLowerCase().replace(/(^|\/)index$/, "$1")
 const listName = (address: string) => {
   for (const m of Object.values(MENU)) for (const [to, name] of m.lists) if (to === address) return name === "All launches" || name === "All hardware" ? m.name : name
-  return TITLES[address] ?? ({ "interviews/": "Interviews", "news/": "News", "misc/mynaric-news-archive/": "Mynaric news archive" } as Record<string, string>)[address] ?? ""
+  return TITLES[address] ?? ({ "interviews/": "Interviews", "missions/": "Missions", "news/": "News", "misc/mynaric-news-archive/": "Mynaric news archive" } as Record<string, string>)[address] ?? ""
 }
 
 /** The links above a page's title, from the top down. Lists in the menu need none, because their tab is marked. */

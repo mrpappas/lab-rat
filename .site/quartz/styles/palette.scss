@@ -1,12 +1,13 @@
 /* ---------- Flight deck: every color on the site is set here ----------
    The badges for launches without a patch read --c-launch, --c-interviews and --c-news from this file too (scripts/emblem.ts).
-   The six section colors are fills, always with dark --ink on top. Each section also has an --accent for text and links:
+   The seven section colors are fills, always with dark --ink on top. Each section also has an --accent for text and links:
    a dark one on white, a light one on off-black. */
 :root {
   --ink: #16130f; /* text on a section color */
   --band: #131315; /* off-black: menu, title band and footer, in both modes */
 
   --c-launch: #ff6a45; /* red */
+  --c-missions: #b392f0; /* violet */
   --c-hardware: #c98658; /* copper */
   --c-org: #e8dcbc; /* bone: people, partners and the rest of Company */
   --c-money: #7edb78; /* green: results, filings and insider sales */
@@ -14,6 +15,7 @@
   --c-news: #62a2dc; /* steel blue */
 
   --a-launch: #b83614;
+  --a-missions: #6236b0;
   --a-hardware: #8a4720;
   --a-org: #615639;
   --a-money: #1b7424;
@@ -37,6 +39,7 @@
 }
 :root[saved-theme="dark"] {
   --a-launch: #ff8a6b;
+  --a-missions: #c6a9ff;
   --a-hardware: #e3a77c;
   --a-org: #e8dcbc;
   --a-money: #93e78c;
@@ -62,7 +65,7 @@
 :root:root[saved-theme="dark"] { --gray: #b1b1b9; }
 
 /* Each section's color. A link preview (.popover) carries the section of the page it shows, not of the page it is on. So does a search result (.hit). */
-@each $section, $color in ("home": "launch", "launches": "launch", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") {
+@each $section, $color in ("home": "launch", "launches": "launch", "missions": "missions", "hardware": "hardware", "company": "org", "investors": "money", "interviews": "interviews", "news": "news") {
   :is(body, .popover, .hit)[data-section="#{$section}"] {
     --fill: var(--c-#{$color});
     --accent: var(--a-#{$color});

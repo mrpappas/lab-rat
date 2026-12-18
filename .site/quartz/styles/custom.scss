@@ -115,6 +115,7 @@ body[data-slug="index"] {
 .panels { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; padding-top: 3.5rem; }
 .panel { grid-column: span 2; background: var(--tile); color: var(--dark); border-top: 6px solid var(--fill); border-radius: 0 0 6px 6px; padding: 1.5rem 1.6rem 1.7rem;
   &.wide { grid-column: span 3; }
+  &.full { grid-column: 1 / -1; }
   a, b, h2, h3 { color: inherit !important; }
   a:hover { text-decoration: underline !important; }
   h2 { font-size: 1.75rem; font-weight: 760; margin: 0; }
@@ -131,6 +132,10 @@ body[data-slug="index"] {
 .s-filings { --fill: var(--c-money); }
 .s-org { --fill: var(--c-org); }
 .s-hardware { --fill: var(--c-hardware); }
+.s-missions { --fill: var(--c-missions);
+  h3 { font-size: 1rem; margin: 0 0 0.3rem; }
+  @media (width > 640px) { .bars li { grid-template-columns: 15rem minmax(0, 1fr) 2.4rem; } }
+}
 .split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 1.75rem; }
 .guests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem; align-content: start;
   a { display: grid; line-height: 1.25; }
