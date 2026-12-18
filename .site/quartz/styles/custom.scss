@@ -21,7 +21,8 @@
 }
 
 
-body { font-size: 1.0625rem; line-height: 1.6; }
+/* reading text: a touch larger, a touch wider and lightly spaced, so long passages are easier on the eyes */
+body { font-size: 1.1rem; line-height: 1.65; font-stretch: 104%; letter-spacing: 0.006em; }
 h1, h2, h3, h4, .page-title { font-stretch: 118%; letter-spacing: -0.015em; line-height: 1.15; text-wrap: balance; }
 article h2 { font-size: 1.5rem; margin-top: 2.6rem; }
 article h3 { font-size: 1.15rem; margin-top: 2rem; }
@@ -38,10 +39,10 @@ iframe.external-embed, iframe.pdf { width: 100%; border-radius: 4px; }
 .responsive-video iframe:is([src*="iheart.com"], [src*="omny.fm"]) { aspect-ratio: auto; height: 200px; } /* sound only */
 iframe.external-embed.youtube { aspect-ratio: 16 / 9; height: auto; }
 
-/* tables: narrow letters so the long lists fit */
+/* tables: slightly narrow letters so the long lists fit */
 .table-container { overflow-x: auto; }
 article table {
-  font-stretch: 88%; font-size: 0.97rem; font-variant-numeric: tabular-nums; border-collapse: collapse; width: 100%; margin: 1rem 0; padding: 0;
+  font-stretch: 94%; font-size: 0.97rem; font-variant-numeric: tabular-nums; border-collapse: collapse; width: 100%; margin: 1rem 0; padding: 0;
   th, td, td * { line-height: 1.4; }
   th { text-align: left; font-weight: 650; border-bottom: 2px solid var(--fill); color: var(--dark); }
   th, td { padding: 0.5rem 0.9rem 0.5rem 0; vertical-align: middle; min-width: 0; }
