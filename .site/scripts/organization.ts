@@ -6,6 +6,7 @@
  * The properties are listed in CLAUDE.md. A fact that is missing is left out.
  */
 import path from "node:path"
+import { listTitle } from "./sections"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Launch = {
@@ -195,7 +196,7 @@ export function createOrganization(pages: Page[], site: Site) {
       .map((p) => ({
         date: ymd(p.data.published),
         url: site.url(p.dest),
-        text: String(p.data.title ?? nameOf(p)).trim(),
+        text: listTitle(String(p.data.title ?? nameOf(p)).trim()),
       }))
       .filter((i) => !seen.has(i.text) && seen.add(i.text))
   }

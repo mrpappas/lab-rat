@@ -115,6 +115,10 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
 /** Lists that are in the menu and the footer but are not a tab. Their pages have breadcrumbs instead. */
 export const NOT_TABS = new Set(["missions/"])
 
+/** A release title as the lists show it: "MISSION SUCCESS: Rocket Lab ..." reads as "Mission success: Rocket Lab ...", so a launch release doesn't shout.
+ *  The release's own page keeps the original title. */
+export const listTitle = (s: string) => s.replace(/^mission success\b/i, "Mission success")
+
 /** Titles for lists whose note has another name in the vault. */
 export const TITLES: Record<string, string> = {
   "rocket-lab": "What is Rocket Lab?",

@@ -5,7 +5,7 @@
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
 import { KINDS, hasTranscript, kindOf as kindOfTalk, lengthOf } from "./interviews"
-import { TITLES, addressOf, placeOf } from "./sections"
+import { TITLES, addressOf, listTitle, placeOf } from "./sections"
 
 export type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Latest = { date: string; url: string; title: string; note: string }
@@ -128,10 +128,14 @@ export function createLists(site: Site) {
     if (kind === "Filing") return site.filings.titleOf(p)
     if (kind === "Launch") return fileName(p).replace(/^0*(\d+) - /, "$1. ")
     if (kind === "Quarterly report") return quarter(p)
-    return tidy(String(kind === "News" ? (p.data.title ?? fileName(p)) : fileName(p)).trim().replace(/[[\]]/g, ""))
+    return tidy(String(kind === "News" ? listTitle(String(p.data.title ?? fileName(p))) : fileName(p)).trim().replace(/[[\]]/g, ""))
   }
   const newsRow = (p: Page): Row => {
-    const about = list(p.data.mission).map((m) => [plain(m).replace(/^0*(\d+) - /, "$1. "), byName.get(target(m))] as const)
+    const named = list(p.data.mission).map((m) => [plain(m).replace(/^0*(\d+) - /, "$1. "), byName.get(target(m))] as const)
+    // a launch and its mission page often share a name ("90. VICTUS HAZE" and "VICTUS HAZE"): show it once, as the launch
+    const bare = (n: string) => n.replace(/^\d+\. /, "").toLowerCase()
+    const numbered = (n: string) => /^\d+\. /.test(n)
+    const about = named.filter(([n], i) => numbered(n) || !named.some(([o], j) => bare(o) === bare(n) && (numbered(o) || j < i)))
     const title = titleOf(p)
     return {
       date: String(p.data.published).slice(0, 10),
