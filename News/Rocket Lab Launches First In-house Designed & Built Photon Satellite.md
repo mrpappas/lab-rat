@@ -9,6 +9,7 @@ customer:
   - "[[Capella Space]]"
 mission:
   - "[[014 - I Can't Believe It's Not Optical]]"
+  - "[[Photon First Light]]"
 tags:
   - electron
   - launch
