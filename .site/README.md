@@ -15,6 +15,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `worker/index.ts` is the redirect helper. Cloudflare runs it only when no page matches an address, and it forwards old addresses using `redirects.json`.
 - `scripts/external-links.ts` runs just before `scripts/redirects.ts`. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group).
+- `scripts/locations.ts` builds the Locations list (a map of every site, with a list under it) and the location pages (a small map, key facts, facilities, history and the launches from each launch site). `scripts/map/land.svg` holds the coastlines for the maps. `scripts/map/make-map.mjs` drew it, and is not part of the build.
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists, and the pages of the companies Rocket Lab owns. Share counts come from the newest SEC filing.

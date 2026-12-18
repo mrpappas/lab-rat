@@ -21,6 +21,15 @@
   --a-news: #1d60a0;
 
   --tile: #f4f4f5; /* panels */
+  /* the maps on the Locations pages: sea, land, and the borders drawn on the land */
+  --map-sea: #eceef1;
+  --map-land: #c9cdd3;
+  --map-line: #eceef1;
+  /* one color for each kind of location. Each kind also has its own shape, and is named in words */
+  --loc-launch: var(--c-launch);
+  --loc-test: #2f9e44;
+  --loc-factory: #2f6fb7;
+  --loc-office: #8a6d1d;
   --won: #23702a;
   --won-tint: #e3f5e1;
   --lost: #b3261e;
@@ -35,6 +44,12 @@
   --a-news: #88c0f0;
 
   --tile: #2d2d31;
+  --map-sea: #1c1d21;
+  --map-land: #43464f;
+  --map-line: #1c1d21;
+  --loc-test: #7edb78;
+  --loc-factory: #62a2dc;
+  --loc-office: #dbb662;
   --won: #a4e2a0;
   --won-tint: #2c3d2d;
   --lost: #ff9d8f;

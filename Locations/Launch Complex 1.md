@@ -1,67 +1,103 @@
->[!summary]
-The world’s only private orbital launch range in [Mahia, New Zealand](https://maps.app.goo.gl/4GNB4c4spUsxLGfm6). An [FAA-licensed spaceport](https://www.faa.gov/space/spaceports), Launch Complex 1 can provide up to 120 [[Launches|launch]] opportunities every year. From the site it is possible to reach orbital inclinations from sun-synchronous ([[Orbits#SSO|SSO]]) through to 30 degrees, enabling a wide spectrum of inclinations to service the majority of the satellite industry’s missions to low Earth orbit.
->
-Located within Launch Complex 1 are Rocket Lab’s private range control facilities, two 100K satellite cleanrooms, a launch vehicle assembly facility which can process multiple [[Electron]]s at once, and administrative offices. Operating a private orbital launch site alongside its own range and mission control centers allows Rocket Lab to reduce the overhead costs per mission, resulting in a cost-effective launch service for satellite operators.
-[Source](https://rocketlabcorp.com/launch/launch-with-us/#Launch%20Complex%201)
->
-[📸 Image Gallery of LC-1](https://www.flickr.com/photos/rocketlab/albums/72177720301776589/)
+---
+headline: "Rocket Lab’s own launch site on the Māhia Peninsula in New Zealand, with two pads for Electron. Most Rocket Lab launches lift off from here."
+site_type: Launch site
+status: Operating
+place: "Māhia Peninsula, New Zealand"
+country: New Zealand
+coordinates: "-39.26, 177.86"
+timezone: Pacific/Auckland
+opened: 2016-09-01
+picture: "Pasted image 20250103012200.jpg"
+launch_pads: 2
+key_facts: ["Launch pads", "Launches a year", "Orbits"]
+---
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Locations]] <span style="color: LightSlateGray">></span> Launch Complex 1
+
+Launch Complex 1 (LC-1) is the launch site Rocket Lab built for [[Electron]] at the tip of the Māhia Peninsula, on the east coast of New Zealand’s North Island. Rocket Lab calls it the world’s first private orbital launch site, and the world’s only private orbital launch range. Because Rocket Lab runs the pads, the range and mission control itself, it does not share a launch schedule with anyone else.
+
+The site has two pads, A and B, so one rocket can be made ready while the other pad is being reset after a launch. Rocket Lab says the site can support up to 120 launches a year.
+
+![[Pasted image 20250103012200.jpg]]
+
+Official page: https://rocketlabcorp.com/launch/launch-with-us/
+Photos on Flickr: https://www.flickr.com/photos/rocketlab/albums/72177720301776589/
 
 >[!quote]
 "Capable of launching once every 72 hours" [Source](https://youtu.be/l0ntnOtJDbw?t=46)
 
+## Key facts
+
+| Fact | Detail |
+| --- | --- |
+| Launch pads | 2 (Pad A and Pad B) |
+| Launches a year | Up to 120 |
+| Orbits | 30° to sun-synchronous |
+| Rockets | [[Electron]] and [[HASTE]] |
+| Licensed by | FAA (United States) |
+| Rocket hangar | Holds 2 Electrons at once, being enlarged to hold 3 |
+| Cleanrooms | 2 payload processing rooms, ISO 8 (Class 100,000) |
+| Land | Leased to November 30, 2027, with renewals to at least 2036 |
+
+## Facilities
+
 ![[Pasted image 20241219185911.png]]
 
+### Launch Pad A
+**LC-1A**, the first pad, in use since Electron’s first flight in May 2017. That flight was the first attempt to reach orbit from a private launch site.
 
-## 📍 Location
+When the site was finished in 2016, Rocket Lab described a 50-tonne launch platform that tilts forward to lift the rocket upright before launch.
 
-Māhia 4198, New Zealand
-<div class="responsive-video">
-<iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2622.610251783618!2d177.86450314328516!3d-39.260810156571644!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d664a88779d3e21%3A0x77d0487cde5861f3!2sRocket%20Lab%20Launch%20Complex%201!5e1!3m2!1sen!2sus!4v1734236244697!5m2!1sen!2sus"  style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-</div>
+Map: [39.2615° S, 177.8652° E](https://maps.app.goo.gl/3zZRcGJ44pQZK7mS7)
 
-## 🏭 Facilities
+![[52328481908_3e649b4570_b.jpg]]
 
-### Launch Pad A 
-**🚀 (LC-1A) Launch Complex 1 - Pad A**
-**Location**: [39.261515237910196°S 177.86521705520965°E](https://maps.app.goo.gl/3zZRcGJ44pQZK7mS7)
-**55 Metric Ton Launch Platform and Tower**
-Operational since May 2017, LC-1A was the first pad at the complex and marked the inaugural orbital launch attempt from a private spaceport.
+### Launch Pad B
+**LC-1B**, opened in February 2022. Its first launch followed within a week, on February 28, 2022. With two pads, Rocket Lab no longer has to wait for a pad to be reset between launches, and can prepare two missions at the same time.
 
-![[52328481908_3e649b4570_b.jpg|400]]
+More than 50 local construction workers and contractors built it. It has a 66-ton launch platform and a 7.6-ton strongback, the arm that lifts Electron upright.
 
-### Launch Pad B 
-**🚀 (LC-1B) Launch Complex 1 - Pad B**
-**Location**: [39.2605032684272°S 177.8653779163029°E](https://maps.app.goo.gl/fHxReygz7WMi761n6)
-Completed in December 2019, LC-1B became operational with its first launch on 28 February 2022. The addition of this pad allows Rocket Lab to increase launch frequency and flexibility.
+Map: [39.2605° S, 177.8654° E](https://maps.app.goo.gl/fHxReygz7WMi761n6)
 
-![[Pasted image 20241214230838.png|400]]
+![[Pasted image 20241214230838.png]]
 
 ### Launch Vehicle Hangar
+Where Electrons are prepared before they roll out to the pad. It can hold two rockets at once, so two launch campaigns can run side by side. In February 2026 Rocket Lab said it was enlarging the hangar to work on up to three Electrons at a time.
 
-- Capable of processing multiple [[Electron]]s at once
-- At peak launch operations 40-50 people working here
+At the busiest times, 40 to 50 people work here.
 
-![[Pasted image 20241221010138.png|400]]
+![[Pasted image 20241221010138.png]]
 
 ### Range Control Center
+Local control of the range and the pads on launch day. Mission control itself is in Auckland, at the [[Production Facility - Auckland, NZ|Auckland Production Complex]].
 
-- Local operations - not mission control
+![[Pasted image 20241221010610.png]]
 
-![[Pasted image 20241221010610.png|400]]
+### Payload Processing Facilities
+Two identical cleanrooms (ISO 8, also called Class 100,000) where customers’ satellites are checked and joined to Electron’s Kick Stage. Each has its own electrical control room and a lounge and offices for the customer, so two payloads can be prepared at once.
 
-### 2 ISO Class 100,000 (Class 8) Cleanrooms
+![[52360875908_3635562dc5_c.jpg]]
 
-- Payload processing and electrical and mechanical mating to kick stage
-- Capable of processing two payloads at once (one per room)
-- Dedicated customer observation area
+### Propellant Storage
+Tanks for liquid oxygen and for RP-1, the rocket-grade kerosene that Electron burns.
 
-![[52360875908_3635562dc5_c.jpg|400]]
+## History
 
-### Propellant Storage Facilities
-Storage facilities for Liquid Oxygen (LOX) and Rocket-grade Kerosene (RP-1) for fueling of [[Electron]] Rockets
+- 2015-12: Construction began on the Māhia Peninsula.
+- 2016-09: Rocket Lab announced that the site was complete: [[Rocket Lab Launch Complex 1 Complete]].
+- 2017-05-25: First launch, [[001 - It's a Test|It's a Test]], from Pad A.
+- 2022-02: Pad B opened: [[Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week]].
+- 2022-02-28: First launch from Pad B, [[024 - The Owl's Night Continues|The Owl's Night Continues]].
+- 2026-02-26: Rocket Lab said it was enlarging the hangar to hold three Electrons, and that New Zealand had raised the number of launches it allows from the country to 1,000.
 
+## Sources
 
-## 📰 News
+- [[Construction Begins on Rocket Lab’s Orbital Launch Site]]
+- [[Rocket Lab Launch Complex 1 Complete]]
+- [[Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week]]
+- [[02-26-26 10-K - Fiscal Year 2025|Rocket Lab’s 2025 annual report]] (lease, hangar and cleanrooms)
+- [Rocket Lab Establishes New Precision Machining Complex](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-establishes-new-precision-machining-complex-expands), February 26, 2026 (hangar and launch limit)
+
+## News
 ```dataview
 table title as "Title", published as "Published"
 from "News"
@@ -69,9 +105,9 @@ where contains(location, [[Launch Complex 1]])
 sort published desc
 ```
 
-## 🚀 Launches from LC-1
+## Launches from LC-1
 
-For more info on all launches see  [[Launches]]
+For more info on all launches see [[Launches]]
 
 ```dataview
 table customer as "Customer", launch_date as "Date", location as "Location", vehicle as "Vehicle", target_orbit + " | " + payload_mass as "Orbit & Mass", outcome as "Outcome"
@@ -80,19 +116,16 @@ where location = [[Launch Complex 1#Launch Pad A]] or location = [[Launch Comple
 sort launch_date desc
 ```
 
-## 📽️ Media
+## Media
 
 <div class="responsive-video">
 <iframe src="https://www.youtube.com/embed/KWFlTywPpXM" title="Rocket Lab Launch Complex 1 | The World&#39;s First Private Orbital Launch Site" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-
 <div class="responsive-video">
 <iframe src="https://www.youtube.com/embed/U1j8ldnZ-gM" title="Rocket Lab Launch Complex 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-
 <div class="responsive-video">
-	  <iframe src="https://www.youtube.com/embed/l0ntnOtJDbw" title="Introducing LC-1B" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe src="https://www.youtube.com/embed/l0ntnOtJDbw" title="Introducing LC-1B" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
-
