@@ -21,7 +21,7 @@ headline: "Adam Spice talks to Needham analyst Ryan Koontz about launch pace, hy
 
 ## Transcript
 
-This transcript is based on the one at [Stock Analysis](https://stockanalysis.com/stocks/rklb/transcripts/692972-21st-annual-needham-technology-media-consumer-conference/), which has no times. Related: [[HASTE]], [[Neutron]], [[Mynaric]], [[Raytheon]], [[Archimedes]] and [[SDA Tranche 2 - Transport Layer]].
+This transcript is based on the one at [Stock Analysis](https://stockanalysis.com/stocks/rklb/transcripts/692972-21st-annual-needham-technology-media-consumer-conference/), which has no times. Related: [[HASTE]], [[Neutron]], [[Mynaric]], [[Raytheon]], [[Archimedes]], [[Geost]] and [[SDA Tranche 2 - Transport Layer]].
 
 ### Launch and HASTE
 
@@ -309,7 +309,7 @@ I think that's going to continue to be the case. As far as a rising tide raising
 
 **Ryan Koontz (Needham):** It's just so impressive what you guys are doing. Maybe just in wrapping up here, we just have a couple of minutes, how are we thinking about M&A going forward? You've been very acquisitive. Are there still holes in the portfolio? Still going to continue to use that balance sheet? How should investors think about kind of strategic moves here for you?
 
-**Adam Spice (Rocket Lab CFO):** Yeah. No, we're very busy on the corporate development pipeline. We've got a lot of opportunities. We're working a lot of different things. I think you'll see more of what you've seen, as far as technology tuck-ins to further vertically integrate and de-risk our platforms. We're also looking at... On that, for example, we have now, for example, for missile warning, missile defense, we have the GEO sensor. We acquired that last year.
+**Adam Spice (Rocket Lab CFO):** Yeah. No, we're very busy on the corporate development pipeline. We've got a lot of opportunities. We're working a lot of different things. I think you'll see more of what you've seen, as far as technology tuck-ins to further vertically integrate and de-risk our platforms. We're also looking at... On that, for example, we have now, for example, for missile warning, missile defense, we have Geost [sic: "the GEO sensor" in the source transcript]. We acquired that last year.
 
 We have yet to fully vertically integrate around the comms payload side of things, right? Things like beam steerable antenna arrays, PAs, signal generators, encryption solutions. Those things we really want to have all under our roof as well, so we can have full turnkey solutions there, or capabilities. Then on the application side, we look at a lot of things. Certainly our baseline plan is greenfield, where we'll build our own, right? Because we have all the capabilities, but there are some scenarios where partnering and/or acquiring our way into certain applications makes sense as well. Each one is a little bit bespoke, because some applications are better serviced through an Electron type of platform for delivery. Some would only really work with Neutron. For Neutron, we're not going to have any real excess capacity from Neutron until probably, call it 2029.
 
