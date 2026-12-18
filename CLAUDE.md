@@ -168,8 +168,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - still missing, to fill in when a source turns up: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102
    - patches missing: 005, 011, 057, 071, 072, 086, 089 and 103
 11. Website clean-up (2026-12-18): outside links open in a new tab, a plainer home page headline, the note on the filing lists, "Earlier roles" on the People list, a simpler "What is Rocket Lab?", old rocketlabusa.com links replaced where a matching page exists, and one design for the companies Rocket Lab owns, with a page for each. Still to do: a filing page for the 8-K of December 17, 2026 on the Iridium closing, logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany, and the old links that have no match (listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`).
-12. Hardware, to be finished before step 9. Neutron is left out: it will be done separately.
-   - a new Hardware list that matches the rest of the site
-   - a new design for the hardware pages, so the specifications and information already in them are easier to find and read
-   - the payload figures filled in where an official source gives them
-   - a page for any hardware on Rocket Lab's website that the archive does not have yet
+12. Hardware, to be finished before step 9. Neutron and Archimedes are left out: they will be done separately.
+   - done (2026-12-18): a new Hardware list and a new design for the hardware pages (`.site/scripts/hardware.ts`, the pull request from `hardware-1-design`)
+   - done (2026-12-18): headlines and key numbers, checked against Rocket Lab's pages and data sheets, for rockets, engines and spacecraft (`hardware-2-vehicles`), Heimdall, Phoenix and StarLite (`hardware-3-payloads`), and satellite parts and software (`hardware-4-parts`). Rocket Lab publishes no numbers for the three payloads
+   - done (2026-12-18): pages for the hardware on Rocket Lab's website that the archive did not have: IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms, Composite Structures (`hardware-5-new`)
+   - still missing: pictures for Phoenix, StarLite, the solar cells, Substrates & Panels, IMM-α, ST-HP, Gauss, Hawk, Robotics, Composite Structures, MAX GDS, InterMission and Maestro (Rocket Lab's site can't be downloaded from here), and a photo of Electron for the top of its page
