@@ -36,6 +36,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
 - The quarterly report pages (`Financial/Quarterly Reports`) are designed by the website from each page's properties (`.site/scripts/earnings.ts`). See "Quarterly report properties" below.
 - After a build, look for "could not build a table" warnings. They name the page and the problem.
+- Links to other websites open in a new tab with `rel="noopener noreferrer"`. The last step of the build (`.site/scripts/external-links.ts`) adds this to every finished page, footer included, so never write `target` or `rel` by hand.
 - If you rename or delete a page that was on the old Obsidian Publish site, add it to `MOVED` in `.site/scripts/prepare.ts` so old links keep working.
 
 ## Navigation and colors
