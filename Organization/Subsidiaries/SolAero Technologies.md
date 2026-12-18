@@ -4,6 +4,7 @@ name: SolAero
 website: https://www.rocketlabusa.com/space-systems/solar/
 acquired: 2022-01-18
 cost: $80,000,000
+price: "$80 million"
 ---
 
 **Name:** SolAero

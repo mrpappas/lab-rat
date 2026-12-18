@@ -1,16 +1,9 @@
 [[Home|🏠]] <span style="color: LightSlateGray">></span> Acquisitions
-## Pending
-
-| Company     | Agreed       | Price                                         | Source |
-| ----------- | ------------ | --------------------------------------------- | ------ |
-| [[Iridium]] | June 28 2026 | About $8.0 billion with debt, $54 for each share | [[06-29-26 8-K - Agreement to Acquire Iridium\|SEC filing]] |
-
-The FCC approved the purchase on December 15, 2026, the last approval it needed. It was expected to close on or about December 17: [[12-15-26 8-K - FCC Approves Iridium Purchase|SEC filing]].
-
 ## Completed
 
 | Company                                 | Closed           | Price                                         | Source |
 | --------------------------------------- | ---------------- | --------------------------------------------- | ------ |
+| [[Iridium]]                             | December 17 2026 | About $8.0 billion with debt. $27.00 in cash and 0.4 Rocket Lab shares for each Iridium share | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm) |
 | Motiv Space Systems                     | May 26 2026      | $44.5 million                                 | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm) |
 | [[Mynaric]]                             | April 14 2026    | $155.3 million, almost all in shares          | [[04-14-26 8-K - Mynaric Acquisition Completed\|SEC filing]] |
 | Precision Components Limited            | February 26 2026 | Unknown                                       | [News release](https://investors.rocketlabcorp.com/node/12076/pdf) |

@@ -321,11 +321,12 @@ export function createLists(site: Site) {
   }
   const some = (rows: [string, string, string][], n: number) =>
     rowsOf(rows.slice(0, n)) + (rows.length > n ? `<details class="o-more"><summary>Show ${rows.length - n} more</summary>${rowsOf(rows.slice(n))}</details>` : "")
-  function archive(p: Page) {
+  /** `drawn`: the page was designed by the website, so the lists it had in the vault are not on it. */
+  function archive(p: Page, drawn = false) {
     const name = fileName(p)
     const found = [...(links.get(name.toLowerCase()) ?? [])].filter((x) => x !== p && !["List", "Home", "Page"].includes(place(x).kind))
     const of = (kind: string) => found.filter((x) => place(x).kind === kind).sort((x, y) => when(y).localeCompare(when(x)) || fileName(x).localeCompare(fileName(y)))
-    const has = new Set(p.body.match(/^## .*$/gm)?.map((h) => tidy(h.slice(3)).toLowerCase()) ?? [])
+    const has = new Set(drawn ? [] : (p.body.match(/^## .*$/gm)?.map((h) => tidy(h.slice(3)).toLowerCase()) ?? []))
     return SORTED.map(([kind, title]): [string, Page[]] => [title, of(kind)])
       .filter(([title, xs]) => xs.length && !has.has(title.toLowerCase()) && !(title === "Launches" && [...has].some((h) => h.startsWith("launches"))))
       .map(([title, xs]) => {
@@ -375,13 +376,13 @@ export function createLists(site: Site) {
       ["Locations/index.md", "Locations", locations()],
     ],
     /** Adds what the archive already holds about this page, under what its note says. */
-    grow(p: Page, body: string) {
+    grow(p: Page, body: string, drawn = false) {
       const { kind } = place(p)
       if (!HUBS.has(kind) || addressOf(site.slug(p.dest)).endsWith("/")) return body
       const text = body.replace(/^.*🏠.*\n/, "").replace(/^>?\s*\[!warning\].*Coming Soon.*\n?/gim, "").replace(/^```dataview[\s\S]*?^```/gm, "").trim()
       const empty = text.replace(/<[^>]+>|[^\p{L}]+/gu, " ").trim().split(/\s+/).filter(Boolean).length < 12
       const tale = empty && kind === "Hardware" ? story(fileName(p)) : []
-      const rest = archive(p).filter((s) => !tale.length || !/^### (News|SEC filings|Quarterly reports|Interviews)\n/.test(s))
+      const rest = archive(p, drawn).filter((s) => !tale.length || !/^### (News|SEC filings|Quarterly reports|Interviews)\n/.test(s))
       const intro = empty ? (INTRO[p.src] ? lede(INTRO[p.src]) : tale.length || rest.length ? `<p class="lede">There is no text here yet. This is what the archive holds about it.</p>` : `<p class="lede">There is no text here yet.</p>`) : ""
       return [intro, empty ? "" : body, ...tale, rest.length ? `<div class="in-archive">\n\n## ${empty ? "Related pages" : "In the archive"}\n\n${rest.join("\n\n")}\n\n</div>` : ""].filter(Boolean).join("\n\n") + "\n"
     },

@@ -13,7 +13,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
-- `scripts/organization.ts` builds the People and Partners pages and lists. Share counts come from the newest SEC filing.
+- `scripts/organization.ts` builds the People and Partners pages and lists, and the pages of the companies Rocket Lab owns. Share counts come from the newest SEC filing.
 - `scripts/sections.ts` says which section every page belongs to. The menu, breadcrumbs and colours follow it.
 - `quartz/components/frames/WikiFrame.tsx` draws the menu, title band, breadcrumbs, previous and next, and footer around every page, with `quartz/styles/frame.scss`.
 - `quartz/styles/palette.scss` holds every colour. `quartz/styles/custom.scss` holds the layout.

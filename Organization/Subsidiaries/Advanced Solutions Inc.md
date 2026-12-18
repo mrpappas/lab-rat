@@ -2,13 +2,15 @@
 
 name: Advanced Solutions Inc
 website: https://www.rocketlabusa.com/space-systems/space-software/
-acquired: 2021 October
+acquired: 2021-10-12
 cost: $40 million (with an additional performance-based earnout of up to $5.5 million)
+price: "$40 million"
+price_note: "And up to $5.5 million more"
 ---
 
 **Name:** Advanced Solutions Inc
 **Website:** https://www.rocketlabusa.com/space-systems/space-software/
-**Acquired:** 2021 October
+**Acquired:** 2021-10-12
 **Cost:** $40 million (with an additional performance-based earnout of up to $5.5 million)
 
 >[!summary]
