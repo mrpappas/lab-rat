@@ -14,7 +14,7 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
 
 /* menu */
 #menu li { color: #fff; }
-.bar { position: sticky; top: 0; z-index: 50; margin: 0; display: block; background: var(--band); color: #fff;
+header.bar { position: sticky; top: 0; z-index: 50; margin: 0; display: block; background: var(--band); color: #fff;
   a, button { color: inherit; font: inherit; }
   > .w { display: flex; align-items: stretch; gap: 1.6rem; min-height: 60px; }
   .logo { display: flex; align-items: center; font-size: 1.22rem; font-weight: 800; font-stretch: 118%; letter-spacing: -0.015em; white-space: nowrap; }
@@ -44,12 +44,12 @@ main article > .markdown-rendered > :first-child, main article > .markdown-rende
 }
 /* a small computer window: the search becomes a button, so the menu fits */
 @media (980px < width <= 1180px) {
-  .bar { > .w { gap: 0.8rem; } .find { min-width: 44px; width: 44px; padding: 0; justify-content: center; span, kbd { display: none; } } }
+  header.bar { > .w { gap: 0.8rem; } .find { min-width: 44px; width: 44px; padding: 0; justify-content: center; span, kbd { display: none; } } }
   #menu > div > a, #menu button { padding: 0 0.6rem; }
 }
 @media #{$narrow} {
   .wide-only, #menu li span { display: none !important; }
-  .bar { > .w { gap: 0.4rem; } .tools, .tools > div { gap: 0.1rem !important; } .menu-open { display: flex; }
+  header.bar { > .w { gap: 0.4rem; } .tools, .tools > div { gap: 0.1rem !important; } .menu-open { display: flex; }
 .find { min-width: 44px; width: 44px; height: 44px; padding: 0; border: 0; background: none; justify-content: center; span, kbd { display: none; } svg { width: 22px; height: 22px; } } }
   #menu { display: none; position: fixed; inset: 60px 0 0; overflow: auto; padding: 0.4rem 1.2rem 3rem; background: #1b1b1e; box-sizing: border-box;
     > div { border-bottom: 1px solid #34343a; padding: 0.5rem 0; }
