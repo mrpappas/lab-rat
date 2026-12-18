@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s small in-space engine, used on Electron’s kick stage and Photon to change orbit, steer and deorbit."
+key_specs: ["Thrust, Vacuum", "ISP, Vacuum", "Cycle"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🔥 Propulsion|Hardware]] <span style="color: LightSlateGray">></span> Curie
 ## Summary 
 

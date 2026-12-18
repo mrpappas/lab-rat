@@ -502,7 +502,8 @@ for (const p of pages) {
   else if (hardware.applies(p)) {
     body = hardware.build(p, data)
     // every hardware page ends with "In the archive": the launches, news and filings that link to it
-    if (p.src !== "Hardware.md") body = lists.grow(p, body, true)
+    // a rocket's page already shows its launches as patches
+    if (p.src !== "Hardware.md") body = lists.grow(p, body, true, p.src.startsWith("Hardware/Launch Vehicles/") ? ["Launches"] : [])
   }
   else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date

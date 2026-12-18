@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s first spacecraft, built from Electron’s kick stage, for missions in low Earth orbit."
+key_specs: ["Available payload mass", "Payload power (peak)", "Orbit type and lifetime"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Photon
 ## Summary
 
@@ -18,6 +22,7 @@ Photon is Rocket Lab’s flight proven, configurable spacecraft tailored for mis
 
 | Specification                   | Value                                                  |
 | ------------------------------- | ------------------------------------------------------ |
+| Spacecraft mass                 | 200 to 300 kg                                          |
 | Available payload mass          | Up to 170 kg (orbit dependent). From 37 degrees to SSO |
 | Propulsion                      | [[Curie]]                                              |
 | Available payload volume        | Electron fairing envelope                              |

@@ -1,3 +1,7 @@
+---
+headline: "Rocket Lab’s mid-sized spacecraft for payloads up to 120 kg, including capsules that come back to Earth."
+key_specs: ["Payload Capacity", "Wet Mass", "Stowed Size"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Pioneer
 ## Summary
 

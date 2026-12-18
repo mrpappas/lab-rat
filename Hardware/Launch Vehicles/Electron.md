@@ -1,7 +1,11 @@
+---
+headline: "Rocket Lab’s small two-stage rocket, built to give small satellites a launch of their own."
+key_specs: ["Payload to LEO", "Height", "Wet Mass", "Stages"]
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Electron
 ## Summary
 
-Electron is a two-stage, partially reusable orbital launch vehicle developed by Rocket Lab. Electron services the commercial small satellite launch market. It's the third most launched small-lift launch vehicle in history. Its [[#Rutherford Engine]] engines are the first electric-pump-fed engine to power an orbital-class rocket. Electron is often flown with a [[#Kick Stage]] or Rocket Lab's [[Photon]] spacecraft.
+Electron is a two-stage, partially reusable orbital launch vehicle developed by Rocket Lab. Electron services the commercial small satellite launch market. Rocket Lab calls it the world’s most frequently launched orbital small rocket ([source](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-awarded-90m-contract-build-geo-satellites-hosting)). Its [[Rutherford]] engines are the first electric-pump-fed engine to power an orbital-class rocket. Electron is often flown with a [[#Kick Stage]] or Rocket Lab's [[Photon]] spacecraft.
 
 🚀 https://rocketlabcorp.com/launch/electron/
 🔗 https://en.wikipedia.org/wiki/Rocket_Lab_Electron
@@ -9,7 +13,7 @@ Electron is a two-stage, partially reusable orbital launch vehicle developed by 
 ![[Pasted image 20250818181800.png]]
 ## Specifications
 
-📊 [Payload User's Guide](https://rocketlabcorp.com/assets/Electron-Payload-User-Guide-7.0-v6.pdf)
+📊 [Payload User's Guide](https://rocketlabcorp.com/assets/Rocket-Lab-Electron-Payload-User-Guide-8.0.pdf)
 
 | Spec                       | Value                                     |
 | -------------------------- | ----------------------------------------- |
@@ -17,10 +21,12 @@ Electron is a two-stage, partially reusable orbital launch vehicle developed by 
 | **Diameter**               | 1.2m / 3.9ft                              |
 | **Stages**                 | 2+ Kick Stage                             |
 | **Wet** **Mass**           | 13,000 kg / 28,660 lb                     |
-| **Payload to LEO**         | 320 kg / 705.479 lb                       |
+| **Payload to LEO**         | 300 kg / 661 lb                           |
 | **Structure**              | Carbon Composite                          |
 | **First Stage Propulsion** | x9 Sea Level [[Rutherford]] Engines       |
 | Second Stage Propulsion    | x1 Vacuum Optimized [[Rutherford]] Engine |
+| First Stage Thrust         | 190 kN lift-off, 224 kN peak              |
+| Second Stage Thrust        | 25.8 kN (vacuum)                          |
 | **Propellant**             | LOX / Kerosene                            |
 | **ASP**                    | ~$8.4 Million (~28k / kg)                 |
 
@@ -67,7 +73,7 @@ Rocket Lab has also developed a derivative spacecraft of the kick stage, [[Photo
 ## Development 
 
 - Electron was developed for only $100 million ($123 million inflation-adjusted), putting development costs on par with Falcon 1's $90 million ($131 million inflation-adjusted)
-- Electron was developed in 2.8 years and is the fasted commercially developed rocket to reach 50 launches (7.1 years after first launch). 
+- Electron was developed in 2.8 years and is the fastest commercially developed rocket to reach 50 launches (7.1 years after first launch). 
 
 ![[Pasted image 20250818181326.png]]
 

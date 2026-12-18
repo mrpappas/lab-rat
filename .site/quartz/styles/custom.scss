@@ -695,6 +695,8 @@ article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; pad
 }
 .hw-top { .hw-pic { flex: none; width: 300px; p { margin: 0; } img { display: block; width: 100%; height: auto; max-height: 18rem; margin: 0; border-radius: 8px; object-fit: contain; object-position: top; } } }
 .hw-tiles .num { overflow-wrap: anywhere; }
+.hw-tiles .tile-num .num { white-space: normal; text-overflow: clip; overflow: visible; }
+.hw-tiles .tile-num.long .num { font-size: 1.2rem; line-height: 1.3; }
 .hw-tiles.tiles .tile-num .num a { color: inherit; }
 .sat.hw-specs { margin-top: 0.4rem; }
 .sat.pic-only .sat-pic img { max-width: 20rem; }

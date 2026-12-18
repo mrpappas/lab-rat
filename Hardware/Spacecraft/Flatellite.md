@@ -1,3 +1,6 @@
+---
+headline: "A flat satellite that stacks inside Neutron, so many can be launched at once. Rocket Lab announced it in February 2025."
+---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Flatellite
 ## Summary 
 
