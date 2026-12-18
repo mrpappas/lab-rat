@@ -295,7 +295,11 @@ export function createOrganization(pages: Page[], site: Site) {
   const role = (p: Page) => plain(p.data.role).replace(/\s+[-–]\s+/g, ", ")
   const joined = (p: Page) => ymd(p.data.joined)
   const left = (p: Page) => ymd(p.data.left)
-  const onBoard = (p: Page) => list(p.data.tags).includes("board-member") && !left(p)
+  /** `left: Unknown` is for someone a source shows has left, when no source gives the date. */
+  const gone = (p: Page) => !!left(p) || /^unknown$/i.test(plain(p.data.left))
+  /** `group: Unconfirmed`: the role is the last one a source confirms. `confirmed` is the date of that source. */
+  const unsure = (p: Page) => p.data.group === "Unconfirmed" && !gone(p)
+  const onBoard = (p: Page) => list(p.data.tags).includes("board-member") && !gone(p)
   const founder = (p: Page) => /founder,/i.test(role(p))
   const face = (p: Page, cls = "face") => {
     const src = site.portrait(nameOf(p))
@@ -361,7 +365,7 @@ export function createOrganization(pages: Page[], site: Site) {
     const h = site.holdings(nameOf(p)).at(-1)
     if (!h) return ""
     return tile(
-      left(p) || stale(h) ? "Last reported shares" : "Shares held",
+      gone(p) || stale(h) ? "Last reported shares" : "Shares held",
       count(h.left),
       a(h.url, `${h.form}, ${day(h.date)}`),
       "main",
@@ -393,7 +397,9 @@ export function createOrganization(pages: Page[], site: Site) {
     return (
       [
         header(
-          `${esc(role(p)) || "Role not recorded"}${off ? `, until ${loose(off) || off.slice(0, 4)}` : ""}`,
+          unsure(p) && role(p)
+            ? `Last confirmed role: ${esc(role(p))}${ymd(p.data.confirmed) ? `, ${ymd(p.data.confirmed).slice(0, 4)}` : ""}`
+            : `${esc(role(p)) || "Role not recorded"}${off ? `, until ${loose(off) || off.slice(0, 4)}` : gone(p) ? ", no longer at Rocket Lab" : ""}`,
         ),
         top(face(p, "o-face"), line, [
           button("LinkedIn", p.data.linkedin),
@@ -408,7 +414,7 @@ export function createOrganization(pages: Page[], site: Site) {
                   `${on.slice(0, 4)}–${off.slice(0, 4)}`,
                   `Left ${loose(off) || off.slice(0, 4)}`,
                 )
-              : tile(founder(p) ? "Founded Rocket Lab" : "Joined", on.slice(0, 4), loose(on))
+              : tile(founder(p) ? "Founded Rocket Lab" : "Joined", on.slice(0, 4), gone(p) ? "Date of leaving not confirmed" : loose(on))
             : off
               ? tile("Left", off.slice(0, 4), loose(off))
               : "",
@@ -535,9 +541,9 @@ export function createOrganization(pages: Page[], site: Site) {
           `<button type="button" data-kind="${esc(id)}" aria-pressed="false">${esc(text)} <small>${n}</small></button>`,
       )
       .join("")}</div>`
-  const group = (title: string, cls: string, cards: string[]) =>
+  const group = (title: string, cls: string, cards: string[], note = "") =>
     cards.length
-      ? `<section class="o-group"><h2>${title} <small>${cards.length}</small></h2><ul class="${cls}">${cards.join("")}</ul></section>`
+      ? `<section class="o-group"><h2>${title} <small>${cards.length}</small></h2>${note ? `<p class="o-note">${note}</p>` : ""}<ul class="${cls}">${cards.join("")}</ul></section>`
       : ""
   const card = (p: Page, kinds: string) => {
     const on = joined(p)
@@ -547,10 +553,12 @@ export function createOrganization(pages: Page[], site: Site) {
         ? `${on.slice(0, 4)} to ${off.slice(0, 4)}`
         : `Until ${off.slice(0, 4)}`
       : on
-        ? `${p.data.group === "Unconfirmed" ? "Joined" : "Since"} ${on.slice(0, 4)}`
-        : ""
+        ? `${unsure(p) || gone(p) ? "Joined" : "Since"} ${on.slice(0, 4)}${gone(p) ? ", has left" : ""}`
+        : gone(p)
+          ? "Has left"
+          : ""
     const last = site.holdings(nameOf(p)).at(-1)
-    const h = off || !last || stale(last) ? undefined : last
+    const h = gone(p) || !last || stale(last) ? undefined : last
     return `<li data-kinds="${esc(kinds)}">${a(site.url(p.dest), `${face(p)}<span><b>${esc(nameOf(p))}</b>${role(p) ? `<span>${esc(role(p))}</span>` : ""}<small>${[when, h ? `<i>${millions(h.left)} shares</i>` : ""].filter(Boolean).join(", ")}</small></span>`)}</li>`
   }
   const nameLink = (p: Page, kinds: string) =>
@@ -562,13 +570,14 @@ export function createOrganization(pages: Page[], site: Site) {
   const lead = (ps: Page[]) =>
     ps.toSorted((x, y) => +founder(y) - +founder(x) || joined(x).localeCompare(joined(y)))
   function peopleList() {
-    const now = people.filter((p) => !left(p))
+    const now = people.filter((p) => !gone(p))
     const executives = lead(now.filter((p) => p.data.group === "Executive"))
     const board = now.filter((p) => onBoard(p) && !executives.includes(p))
     const team = now.filter((p) => p.data.group === "Leadership")
-    const unsure = now.filter((p) => p.data.group === "Unconfirmed")
-    const former = people.filter((p) => left(p)).toSorted((x, y) => left(y).localeCompare(left(x)))
-    const other = now.filter((p) => ![...executives, ...board, ...team, ...unsure].includes(p))
+    const earlier = now.filter(unsure)
+    // people whose leaving date is not known come last
+    const former = people.filter(gone).toSorted((x, y) => left(y).localeCompare(left(x)))
+    const other = now.filter((p) => ![...executives, ...board, ...team, ...earlier].includes(p))
     return (
       `<p class="lede">The people who run Rocket Lab, sit on its board or helped build it.</p>\n\n<p class="what">Share counts come from each person’s newest SEC filing. They include stock awards that have not vested yet. ${a(site.url(filings().dest), "See every insider sale")}</p>\n\n` +
       wrap(
@@ -594,9 +603,10 @@ export function createOrganization(pages: Page[], site: Site) {
             team.map((p) => card(p, "Leadership")),
           ) +
           group(
-            "Current role not confirmed",
+            "Earlier roles",
             "o-people",
-            unsure.map((p) => card(p, "")),
+            earlier.map((p) => card(p, "")),
+            "The last role a source confirms for each person. Rocket Lab’s team page names only its senior leaders, so these may have changed.",
           ) +
           group(
             "Former",
@@ -614,7 +624,7 @@ export function createOrganization(pages: Page[], site: Site) {
   function boardList() {
     const now = lead(people.filter(onBoard))
     const former = people
-      .filter((p) => left(p) && /director|board/i.test(role(p)))
+      .filter((p) => gone(p) && /director|board/i.test(role(p)))
       .toSorted((x, y) => left(y).localeCompare(left(x)))
     return (
       `<p class="lede">The ${now.length} directors who oversee Rocket Lab on behalf of its shareholders.</p>\n\n<p class="what">Share counts come from each director’s newest SEC filing. They include stock awards that have not vested yet. ${a(site.url(filings().dest), "See every insider sale")}</p>\n\n` +

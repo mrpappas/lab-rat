@@ -6,7 +6,7 @@ joined: 2021-12-01
 linkedin: https://www.linkedin.com/in/mike-whalen-230b24b/
 bio: 
 headline: "Ran [[Planetary Systems Corporation (PSC)]] for 15 years, until Rocket Lab bought it in 2021."
-role_note: "Rocket Lab's team page did not list him when we checked on December 17, 2026, and we found no announcement of a departure. This is the last role we could confirm."
+role_note: "No source confirms a later role. Rocket Lab's team page names only its senior leaders, so this may have changed. Checked December 18, 2026."
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[People]] <span style="color: LightSlateGray">></span> Mike Whalen
 
