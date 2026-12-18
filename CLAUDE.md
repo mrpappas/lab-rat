@@ -111,6 +111,14 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - The lists `Launches`, `Launches By Year`, `Launches By Quarter` and `Launches Trailing` are designed by `.site/scripts/launch-lists.ts`: tabs, a chart on each page, and one shared list with filters and search. On `Launches` the chart is the list's third view (List, Patches, Calendar), and the filters fade the launches that don't match. On the other three it is above the list. Everything comes from the launch pages, so a new launch or a new year appears by itself. In the vault they stay Dataview tables. A line in `Launches By Quarter` that starts with a link to a launch is shown under its chart.
 - The rows of patches, the launch count for the year, and the local time at the launch site are worked out by the website.
 
+### Upcoming launches
+
+- The launches Rocket Lab has announced but not flown yet are rows in the table in `Launch/Upcoming Launches.md`, copied from https://rocketlabcorp.com/missions/launches/ ("Upcoming Missions"). The website shows them as the Upcoming tab of Launches, and names the next three at the top of `Launches` (`.site/scripts/upcoming.ts` and `upcoming` in `.site/scripts/lists.ts`). Under the table, the note says how to keep it.
+- Columns: Mission, Customer, Rocket, Launch site, Date, Source, Checked. Link missions, customers, rockets and sites with `[[wikilinks]]` where a page exists. A mission named only after its rocket, such as `HASTE`, is shown as "HASTE for Lockheed Martin".
+- Date: as Rocket Lab writes it (`2026`, `NET June 2027`, `NET Q2 2027`, `TBC`, `Undisclosed`), then `YYYY-MM-DD`, then `YYYY-MM-DD HH:MM` in UTC once known. "NET" means no earlier than: `NET June 2027` is sorted as June 1, 2027, 00:00. A date the website can't read is shown as written and named in the build log.
+- Checked: the day the row was last compared with Rocket Lab's page.
+- When a launch flies, or gets a launch page with `outcome: ⌛`, delete its row. Delete a row that Rocket Lab drops from its list.
+
 ## Hardware pages
 
 - The website designs the Hardware list and every page in `Hardware/<kind>/` and `Software/` with `.site/scripts/hardware.ts`. In the vault they stay plain notes. Neutron and Archimedes keep their own pages until they are redesigned.
@@ -159,13 +167,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ### Next, in this order
 
-1. **Upcoming launches.** Find a clean way to show the launches Rocket Lab has announced but not flown yet. Rocket Lab lists them under "Upcoming Missions" at https://rocketlabcorp.com/missions/launches/. On 2026-12-18 it named ten: LOXSAT (NASA and Eta Space, "2026"), Aspera (NASA, "2026"), TSIS-2 (NASA, "NET 2027"), HASTE for Lockheed Martin ("NET February 2027"), PolSIR 1 and PolSIR 2 (NASA, "NET June 2027"), Geospace Dynamics Constellation (NASA, "TBC"), and three HASTE missions with no date: Anduril, MACH-TB, and RSLP for the U.S. Space Force from Launch Complex 4. Agree these with the owner, with a mockup, before building:
-   - Where they live. A launch page is named `NNN - Name`, but the flight number, and often the name, is only known on launch day, so a planned launch would change address when it flies. Choices: a page per mission in `Missions` that the launch page links to once it flies, or one "Upcoming" list kept in a single note.
-   - How the dates are written. Rocket Lab gives "2026", "NET June 2027", "TBC" or "Undisclosed", but `launch_date` needs a real date and time, so the announced window needs its own property.
-   - How the list stays true. Dates slip and missions are renamed or dropped, so each entry needs its source and the date it was last checked.
-   - Where it shows: probably the launch lists and the home page.
-   - What exists already: a launch page with `outcome: ⌛` says "Not flown yet", and the launch lists name such pages in a "Not flown yet" line (`.site/scripts/launch-lists.ts`). No page uses it today. `Missions/LOXSAT.md` and `Missions/Aspera.md` exist, and still link to rocketlabusa.com.
-2. **Last: automation.** A scheduled task that drafts updates for the owner to review.
+1. **Upcoming launches.** First version made on 2026-12-18 (the pull request from `upcoming-launches`): one list, not a page per launch, as the owner decided. See "Upcoming launches" under "Launch pages". A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
+2. **Last: automation.** Several scheduled agents, each watching one part of the archive (launches, upcoming launches, news releases, SEC filings and so on) and drafting updates as pull requests for the owner to review.
 
 ### Loose ends, waiting for a source or the owner
 

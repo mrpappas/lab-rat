@@ -14,7 +14,7 @@ export type Place = {
 
 const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^launch\/launches\/./, "launches", "launches", "Launch"],
-  [/^launch\/launches-|^launches$/, "launches", undefined, "List"],
+  [/^launch\/launches-|^launch\/upcoming-launches$|^launches$/, "launches", undefined, "List"],
   [/^launch\/./, "company", "resources", "Explainer"], // Orbits, NASA risk classes
   [/^missions\/(?!index$)./, "launches", "missions/", "Mission"],
   [/^missions(\/|$)/, "launches", undefined, "List"],
@@ -63,6 +63,7 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
     href: "launches",
     lists: [
       ["launches", "All launches", "Every flight, with filters"],
+      ["launch/upcoming-launches", "Upcoming", "Announced, not flown yet"],
       ["launch/launches-by-year", "By year", "Each year against the last"],
       ["launch/launches-by-quarter", "By quarter", "How the pace has changed"],
       ["launch/launches-trailing", "Last 12 months", "A running total"],
@@ -135,6 +136,7 @@ export const TITLES: Record<string, string> = {
   "launch/launches-by-year": "Launches by year",
   "launch/launches-by-quarter": "Launches by quarter",
   "launch/launches-trailing": "Launches in any 12 months",
+  "launch/upcoming-launches": "Upcoming launches",
   "filings/filing-definitions": "SEC filing types",
 }
 
