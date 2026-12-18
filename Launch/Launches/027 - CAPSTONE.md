@@ -51,7 +51,7 @@ Electron is too small to reach the Moon by itself, so Rocket Lab added a [[Photo
 
 ### [[CAPSTONE]]
 
-![[CAPSTONE#Mission Details]]
+![[CAPSTONE#Summary]]
 
 ## Payload
 

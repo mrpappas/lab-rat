@@ -15,7 +15,7 @@ Pioneer is a highly configurable medium delta-V platform designed to support pay
 | --------------------- | -------- | -------- |
 | [[Varda W Missions]]  | Launched | 3        |
 | [[VICTUS HAZE]]       | Launched | 1        |
-| [[Viasat Echo]]       | Pending  | 1        |
+| [[Viasat Echo\|Maxwell (Viasat)]] | Launched | 1 |
 | [[Venus Life Finder]] | Pending  | 1        |
 ## Specifications
 

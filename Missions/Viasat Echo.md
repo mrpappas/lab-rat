@@ -1,46 +1,87 @@
 ---
-customer: "[[U.S. Space Force]]"
-contract: Communications Services Project
+title: Maxwell (Viasat)
+headline: "A Rocket Lab-built satellite that Viasat is using to show NASA that commercial networks can keep spacecraft connected. It launched in October 2026."
+status: In orbit
+role:
+  - Spacecraft
+  - Operations
+  - Components
+customer:
+  - "[[Viasat]]"
+  - "[[NASA]]"
+hardware:
+  - "[[Frontier Radio]]"
+contract: NASA Communications Services Project (CSP)
+announced: 2024-03-07
+launched: 2026-10-20
+launch_vehicle: "Falcon 9 (SpaceX)"
+launch_site: "Space Launch Complex 40, Cape Canaveral"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Viasat Echo
-## Mission Details
+## Summary
 
-**Customer**: [[Viasat]]
+Maxwell is a test satellite that [[Viasat]] is flying for [[NASA]]'s [Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). NASA plans to retire its own relay satellites and buy communications for its spacecraft near Earth from companies instead. CSP pays several companies to prove their networks can do the job.
 
-As a part of NASA's [Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/), Viasat Inc. was awarded a $53.3 million contract to demonstrate a commercial radio frequency Ka-band relay network that can provide high and low-rate communications services to spacecraft in low-Earth orbit (LEO). Viasat chose Rocket Lab to supply the [[Pioneer]] satellite bus and ground systems support for the mission. 
+Maxwell acts as the customer spacecraft in that test. From low Earth orbit it sends data up to Viasat's large satellites in high orbit and down to Viasat's ground stations, and the network picks the best route by itself.
+
+> [!note] About the name
+> NASA and Viasat call the spacecraft Maxwell. This page was created as "Viasat Echo", a name that could not be confirmed in any source.
+
+## Rocket Lab's role
+
+Viasat announced on March 7, 2024 that it had chosen Rocket Lab to build the spacecraft bus and support its operation. Rocket Lab built Maxwell in Long Beach. The bus gives the mission power, communications, propulsion and pointing. Neither company has said which Rocket Lab platform it is based on.
+
+Rocket Lab's own parts on board include star trackers, reaction wheels, solar panels, S-band radios, flight software and ground software. It also supplied a new L-band version of its [[Frontier Radio]], which links the spacecraft to Viasat's L-band network for commanding it at any point in its orbit. Rocket Lab began that radio in November 2022 for Inmarsat Government, which Viasat bought in 2023.
+
+The value of Rocket Lab's work has not been published. Viasat's two CSP awards from NASA total \$81 million.
 
 ## Launch
 
-Targeted for Early 2026. No provider selected.
+- **Vehicle**: Falcon 9 (SpaceX), on the Bandwagon-5 rideshare
+- **Location**: Space Launch Complex 40, Cape Canaveral Space Force Station, Florida
+- **Date**: 2026-10-20 11:04 UTC (7:04 a.m. Eastern)
 
-## Spacecraft & Payloads
+Rocket Lab did not launch it. When the work was announced, the launch was planned for early 2026.
 
-### [[Viasat#Echo|Viasat Echo]]
+## Spacecraft
 
-![[Viasat#Echo]]
+### [[Viasat#Maxwell|Maxwell]]
+
+![[Viasat#Maxwell]]
 
 ## Objectives
 
-✅ Demonstrate Ka-band real-time data relay from LEO through Viasat’s GEO satellite network using the RTSR terminal.
-✅ Validate L-band TT&C services using Viasat’s InCommand system and Rocket Lab’s new Frontier L-band radio.
-✅ Prove end-to-end integration with Viasat’s Integrated Space Access Network (ISAN), showing adaptive routing across Ka-, L-, S-, and X-bands.
-✅  NASA CSP goals of commercializing near-Earth comms as the TDRSS system is phased out.
+- Relay data in real time from low Earth orbit through Viasat's Ka-band satellites in high orbit.
+- Command and track the spacecraft at any point in its orbit over Viasat's L-band network, using Rocket Lab's new radio.
+- Send data straight to Viasat's ground stations in S-, X- and Ka-band.
+- Show that the network can switch between all of these by itself.
 
-## Mission  Phases
+## Timeline
 
-🚀 1.Launch & Commissioning - Deploy into LEO via TBD launcher; bus checkout, power-up, and comms validation using Rocket Lab subsystems.
-🟪 2. Relay Operations Demo - Conduct live Ka-band relay via RTSR and GEO network; validate low-latency, high-throughput data links.
-🟪 3. TT&C Demonstration - Demonstrate persistent telemetry, tracking, and command using L-band InCommand and new Frontier radio.
-🟪 4. Direct-to-Ground Validation - Utilize Viasat’s Real-Time Earth (RTE) ground stations across S-, X-, and Ka-bands to test hybrid transport.
-🟪 5. System Integration & Flex Testing - Evaluate routing, throughput, and cost balancing through ISAN with simulated mission operations.
+- 2022-04: NASA made its CSP awards, including to Viasat and to Inmarsat Government.
+- 2022-11-03: Inmarsat Government chose Rocket Lab to develop an L-band radio for its CSP work.
+- 2024-03-07: Viasat chose Rocket Lab to build the spacecraft bus.
+- 2026-10-20: Maxwell launched on a Falcon 9. Viasat's tests run for about five months, through March 2027.
 
 ## News
 
-### Mission Patch Leaked
+```dataview
+table published as "Published"
+from "News"
+where contains(mission, [[]])
+sort published desc
+```
+
+## Media
+
+Rocket Lab showed the mission patch on X in October 2024.
+
 ![](https://x.com/RocketLab/status/1850985036029538688)
 
 ## Links
 
-🔗 [Mission Brochure](https://www.nasa.gov/wp-content/uploads/2024/05/viasat-csp.pdf?emrc=67cefbd47d000)
-🔗 [Rocket Lab Selected as sub-contractor](https://www.viasat.com/news/latest-news/government/2023/viasat-and-rocket-lab-partner-to-showcase-on-demand-low-latency-data-relay-services-for-leo-satellites/)
-🔗 ['Leaked' Mission Patch](https://x.com/RocketLab/status/1850985036029538688/photo/1)
+[NASA: two commercial satellite communication demonstrations launch](https://nasa.gov/blogs/smallsatellites/2026/10/20/two-nasa-commercial-satellite-communication-demonstrations-launch)
+[Viasat: partnership with Rocket Lab](https://www.viasat.com/news/latest-news/government/2023/viasat-and-rocket-lab-partner-to-showcase-on-demand-low-latency-data-relay-services-for-leo-satellites/)
+[Viasat: launch announcement](https://finviz.com/news/405336/viasat-advances-nasa-communications-services-project-demonstration-with-successful-launch)
+[NASA: Viasat's CSP brochure](https://www.nasa.gov/wp-content/uploads/2024/05/viasat-csp.pdf?emrc=67cefbd47d000)

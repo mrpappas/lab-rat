@@ -20,7 +20,7 @@ tags:
 **Published:** 2022-05-24
 **Description:** *Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing*
 **Customer:** [[Varda Space Industries]]
-**Mission**: [[Varda W Missions#W-3|Varda W-4]]
+**Mission**: [[Varda W Missions|Varda W-4]]
 
 **Varda Space Industries Orders Fourth Photon Spacecraft from Rocket Lab to Enable In-Space Manufacturing**
 

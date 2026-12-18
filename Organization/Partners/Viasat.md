@@ -1,7 +1,7 @@
 ---
 name: Viasat
 website: https://www.viasat.com/
-headline: "American satellite internet company. Rocket Lab is building a spacecraft for its Echo test mission for NASA, and 160 Flatellite buses for Equatys."
+headline: "American satellite internet company. Rocket Lab built Maxwell, its test satellite for NASA, and is building 160 Flatellite buses for Equatys."
 partner_type:
   - Spacecraft customer
 ---
@@ -14,9 +14,9 @@ Viasat is a U.S.-based satellite communications company specializing in high-cap
 ![[Pasted image 20251211013749.png|300]]
 ## Space Systems
 
-### Echo
+### Maxwell
 
-Echo is a technology demonstrator spacecraft, built on Rocket Lab's [[Pioneer]] bus, intended to showcase real-time, multi-band space relay services under [NASA’s Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). Designed to support future LEO missions, Echo integrates Viasat’s Ka-band Real-Time Space Relay (RTSR) terminal and InCommand L-band TT&C system, enabling low-latency data transfer via GEO and direct-to-ground links. The spacecraft will validate Viasat’s Integrated Space Access Network (ISAN) for flexible, application-driven routing, and serves as a key step in replacing NASA’s legacy TDRSS architecture. Launch is scheduled for early 2026.
+Maxwell is a test satellite built by Rocket Lab for [[Viasat Echo|Viasat's demonstration]] under [NASA’s Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). From low Earth orbit it relays data through Viasat's Ka-band satellites in high orbit, is commanded over Viasat's L-band network through a new Rocket Lab [[Frontier Radio]], and sends data straight to Viasat's ground stations. It launched on a Falcon 9 on October 20, 2026. Neither company has said which Rocket Lab platform the bus is based on.
 
 ![[Pasted image 20250803005903.jpg]]
 ### Equatys Flatellite Buses
