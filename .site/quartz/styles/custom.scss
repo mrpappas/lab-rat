@@ -74,6 +74,7 @@ body[data-slug="index"] {
 .hero { padding-top: 1rem; }
 .top { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 3rem; align-items: end;
   h1 { font-size: clamp(2.1rem, 4vw, 3.25rem); font-weight: 760; font-stretch: 122%; line-height: 1.04; letter-spacing: -0.025em; margin: 0; }
+  .tally { margin: 0.9rem 0 0; max-width: none; color: var(--gray); font-size: 1.05rem; line-height: 1.45; }
 }
 .years { display: flex; align-items: flex-end; gap: 4px; height: 190px;
   button {
