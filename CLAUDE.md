@@ -36,7 +36,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - `.site/scripts/dataview.ts` covers the kinds of query the vault uses. If a new kind is needed, extend it there and check the result against Obsidian.
 - The quarterly report pages (`Financial/Quarterly Reports`) are designed by the website from each page's properties (`.site/scripts/earnings.ts`). See "Quarterly report properties" below.
 - After a build, look for "could not build a table" warnings. They name the page and the problem.
-- Links to other websites open in a new tab with `rel="noopener noreferrer"`. The last step of the build (`.site/scripts/external-links.ts`) adds this to every finished page, footer included, so never write `target` or `rel` by hand.
+- Links to other websites open in a new tab with `rel="noopener noreferrer"`. One of the last steps of the build (`.site/scripts/external-links.ts`) adds this to every finished page, footer included, so never write `target` or `rel` by hand.
 - If you rename or delete a page that was on the old Obsidian Publish site, add it to `MOVED` in `.site/scripts/prepare.ts` so old links keep working.
 
 ## Navigation and colors
@@ -57,7 +57,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Search shows what kind of page each result is, its date, and the sentence that was found, and opens the page there. It downloads nothing until someone opens it. Never load the text of the whole archive on every page.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color, and the section is always named in words too, because some of the colors look alike to color-blind readers.
 - A link preview uses the colors of the page it shows. Keep `.center` in the `body:has(.center ...)` rules in `custom.scss`: it stops a preview from restyling the page behind it.
-- Old addresses keep working. Cloudflare allows 2,000 forwarding rules, and the build prints how many are used. Rules with a `*` go last, or Cloudflare refuses to publish the site. After a change to them, wait for "Workers Builds" to pass on the pull request. Ask the owner before removing a page or changing an address.
+- Old addresses keep working. The build writes every forwarding rule, and `.site/scripts/redirects.ts` sorts them: the few whose old address is also a file of the website go in `_redirects` (Cloudflare reads at most 2,000, and the build prints how many are used), and all the others go in `redirects.json` for the redirect helper (`.site/worker/index.ts`). Cloudflare runs the helper only for addresses that have no page, and it has no limit. It also sends tags without a page of their own to News. After a change to them, wait for "Workers Builds" to pass on the pull request. Ask the owner before removing a page or changing an address.
 
 ## Quarterly report properties
 
@@ -186,3 +186,6 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - a new design for the hardware pages, so the specifications and information already in them are easier to find and read
    - the payload figures filled in where an official source gives them
    - a page for any hardware on Rocket Lab's website that the archive does not have yet
+   - made (2026-12-18), in pull requests to merge in order: the design (`hardware-1-design`), rockets, engines and spacecraft (`hardware-2-vehicles`), Heimdall, Phoenix and StarLite (`hardware-3-payloads`; Rocket Lab publishes no numbers for them), satellite parts and software (`hardware-4-parts`), and new pages for IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms and Composite Structures (`hardware-5-new`). Archimedes is left out with Neutron
+   - still missing: pictures for Phoenix, StarLite, the solar cells, Substrates & Panels, IMM-α, ST-HP, Gauss, Hawk, Robotics, Composite Structures, MAX GDS, InterMission and Maestro (Rocket Lab's site can't be downloaded from here), and a photo of Electron for the top of its page
+13. Done (2026-12-18): the redirect helper (the pull request from `redirect-helper`). Old addresses no longer count against Cloudflare's 2,000 rules: only 68 stay in `_redirects`

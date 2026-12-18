@@ -1,0 +1,31 @@
+/**
+ * The redirect helper. Cloudflare runs it only when no page of the website matches the address that was asked for.
+ * It looks the address up in redirects.json, which scripts/redirects.ts writes on every build, and sends the
+ * visitor to the page that replaced it. Anything it does not know gets the website's usual "page not found".
+ *
+ * Addresses are compared without their percent-encoding and without a slash at the end, so "/a%2Cb/" and "/a,b" are
+ * the same address. Old tag pages that have no page of their own lead to News.
+ */
+import rules from "../redirects.json"
+import { keyOf } from "./key"
+
+type Env = { ASSETS: { fetch: (request: Request) => Promise<Response> } }
+
+const table = rules as Record<string, string>
+
+export default {
+  async fetch(request: Request, env: Env): Promise<Response> {
+    const url = new URL(request.url)
+    const key = keyOf(url.pathname)
+    let to = table[key]
+    // every tag worth a page of its own is in the table; the rest were only used on press releases
+    if (!to && key.startsWith("/tags/")) to = "/news/"
+    if (to) {
+      const where = new URL(to, url)
+      // keep a question mark part such as ?year=2025, unless the new address brings its own
+      if (!where.search && url.search) where.search = url.search
+      return Response.redirect(where.toString(), 301)
+    }
+    return env.ASSETS.fetch(request)
+  },
+}
