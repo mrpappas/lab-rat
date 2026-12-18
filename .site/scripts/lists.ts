@@ -1,6 +1,6 @@
 /**
  * Builds the lists and landing pages that have no table of their own in the vault, or only a plain one:
- * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Funding, Locations, Explainers and "What is Rocket Lab?".
+ * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Funding, Explainers and "What is Rocket Lab?".
  * It also adds "In the archive" to pages such as Neutron or Launch Complex 3: everything that links to them, sorted by kind.
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
@@ -251,18 +251,6 @@ export function createLists(site: Site) {
     ].join("\n\n")
 
   // ---------- company ----------
-  const flownFrom = (p: Page) => site.launches.filter((l) => l.flown && target(String(l.p.data.location ?? "")) === fileName(p)).length
-  const locations = () => {
-    const isSite = (p: Page) => /^Launch Complex|^Wallops/.test(fileName(p))
-    const all = inDir("Locations").sort((x, y) => fileName(x).localeCompare(fileName(y)))
-    return [
-      lede("Where Rocket Lab launches from, tests and builds."),
-      "## Launch sites",
-      cards(all.filter(isSite).map((p) => card(url(p.dest), fileName(p), flownFrom(p) ? many(flownFrom(p), "launch", "launches") : ""))),
-      "## Factories and test sites",
-      cards(all.filter((p) => !isSite(p)).map((p) => card(url(p.dest), fileName(p)))),
-    ].join("\n\n")
-  }
   const explainers = () => {
     const xs = pages.filter((p) => place(p).kind === "Explainer")
     return [lede("Short pages that explain the terms used across the archive."), cards(xs.map((p) => card(url(p.dest), titleOf(p))))].join("\n\n")
@@ -392,7 +380,6 @@ export function createLists(site: Site) {
     extra: (): [string, string, string][] => [
       ["Financial/index.md", "Investors", investors()],
       ["Financial/Capital Raises/index.md", "Funding and early investors", funding()],
-      ["Locations/index.md", "Locations", locations()],
     ],
     /** Adds what the archive already holds about this page, under what its note says. */
     grow(p: Page, body: string, drawn = false, skip: string[] = []) {

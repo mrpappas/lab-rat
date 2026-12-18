@@ -7,7 +7,13 @@ import { flightName, type Flight } from "./emblem"
 import { listTitle } from "./sections"
 
 type Page = { src: string; data: Record<string, any>; body: string }
-type Site = { url: (dest: string) => string; patches: Map<string, string>; flights: Map<any, Flight> }
+type Site = {
+  url: (dest: string) => string
+  patches: Map<string, string>
+  flights: Map<any, Flight>
+  /** The town and time zone of a launch site, from its page in Locations. */
+  place?: (name: string) => { place: string; zone: string } | undefined
+}
 
 const esc = (s: unknown) =>
   String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
@@ -59,8 +65,9 @@ export function createLaunches(pages: Page[], site: Site) {
   function when(l: Launch) {
     const t = at(l.date)
     if (isNaN(+t)) return ""
-    const nz = /Complex 1/.test(String(l.p.data.location))
-    const zone = nz ? "Pacific/Auckland" : "America/New_York"
+    // the time zone comes from the launch site's own page (`timezone`), so a new site needs no change here
+    const nz = /Complex 1\b/.test(String(l.p.data.location))
+    const zone = site.place?.(String(l.p.data.location).match(/Launch Complex \d+/)?.[0] ?? "")?.zone || (nz ? "Pacific/Auckland" : "America/New_York")
     const there = t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: zone }).replace("AM", "am").replace("PM", "pm")
     const thereDay = t.toLocaleDateString("en-US", { month: "long", day: "numeric", timeZone: zone })
     const same = thereDay === day(t, "long", false)
@@ -113,7 +120,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const p = v.match(/Launch Pad (\w+)/)?.[1]
     const complex = v.match(/Launch Complex \d+/)?.[0]
     if (!complex) return tile("Launch site", notKnown("Not known"))
-    return tile("Launch site", `<div class="names">\n\n[[${complex}]]\n\n</div><div class="was">${p ? `Pad ${p}, ` : ""}${complex.endsWith(" 1") ? "Māhia, New Zealand" : "Wallops Island, Virginia"}</div>`)
+    return tile("Launch site", `<div class="names">\n\n[[${complex}]]\n\n</div><div class="was">${p ? `Pad ${p}, ` : ""}${esc(site.place?.(complex)?.place.replace(/, USA$/, "").replace(/ Peninsula/, "") || (complex.endsWith(" 1") ? "Māhia, New Zealand" : "Wallops Island, Virginia"))}</div>`)
   }
   /** Only shown when a recovery was really tried. Neutron is built to land, so it always gets the panel. */
   function recovery(l: Launch) {

@@ -17,6 +17,7 @@ import { createFilings } from "./filings"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
+import { createLocations } from "./locations"
 import { createMissions } from "./missions"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
@@ -412,6 +413,7 @@ const filings = createFilings(pages, {
 })
 const launchPages = createLaunches(pages, {
   url: newUrl,
+  place: (name) => locations.placeFor(name),
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
   flights,
 })
@@ -442,6 +444,19 @@ const hardware = createHardware(pages, {
   intro: INTRO,
 })
 const hardwarePictures = new Map(hardware.pictures().map(([p, img]) => [p.src, img]))
+const placePictures = new Map<string, string>() // file in assets/locations -> image in the vault
+const locations = createLocations(pages, {
+  url: newUrl,
+  clean: (p, body) => clean({ ...p, body }),
+  thumb: (p, picture) => {
+    const img = imagePath.get(picture.toLowerCase())
+    if (!img) return ""
+    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    placePictures.set(file, img)
+    return `/assets/locations/${file}`
+  },
+  launches,
+})
 const logos = new Map<string, string>() // file in assets/logos -> image in the vault
 const organization = createOrganization(pages, {
   url: newUrl,
@@ -479,7 +494,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || locations.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -506,6 +521,11 @@ for (const p of pages) {
     // every hardware page ends with "In the archive": the launches, news and filings that link to it
     // a rocket's page already shows its launches as patches
     if (p.src !== "Hardware.md") body = lists.grow(p, body, true, p.src.startsWith("Hardware/Launch Vehicles/") ? ["Launches"] : [])
+  }
+  else if (locations.applies(p)) {
+    body = locations.build(p, data)
+    // every location ends with "In the archive". Its launches are already there as patches, and the places near it as cards
+    if (locations.isItem(p)) body = lists.grow(p, body, true, ["Launches", "Locations"])
   }
   // a mission page ends with "In the archive" too; the list does not
   else if (missions.applies(p)) body = p.src === "Missions.md" ? missions.build(p, body, data) : lists.grow(p, missions.build(p, body, data))
@@ -601,6 +621,16 @@ for (const [file, img] of thumbs) {
     await whole.flatten({ background }).resize(480, 360, { fit: "contain", background }).webp({ quality: 82 }).toFile(cached)
   }
   fs.copyFileSync(cached, path.join(out, "assets/hardware", file))
+}
+// the coastlines for the maps on the Locations pages: drawn once by scripts/map/make-map.mjs, and copied as they are
+fs.mkdirSync(path.join(out, "assets/map"), { recursive: true })
+fs.copyFileSync(path.resolve("scripts/map/land.svg"), path.join(out, "assets/map/land.svg"))
+fs.mkdirSync(path.join(out, "assets/locations"), { recursive: true })
+for (const [file, img] of placePictures) {
+  // the small pictures on the Locations list: the middle of the picture, all the same shape
+  const cached = path.join(cache, "location-" + createHash("md5").update(img).digest("hex").slice(0, 8) + "-" + file)
+  if (!fs.existsSync(cached)) await sharp(path.join(vault, img)).rotate().resize(600, 450, { fit: "cover", position: "attention" }).webp({ quality: 80 }).toFile(cached)
+  fs.copyFileSync(cached, path.join(out, "assets/locations", file))
 }
 fs.mkdirSync(path.join(out, "assets/logos"), { recursive: true })
 for (const [file, img] of logos) {

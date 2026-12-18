@@ -132,6 +132,24 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - `![[Rutherford]]` shows a small card that leads to that page, not the whole page.
 - A rocket's launch numbers come from the launch pages (`vehicle`). Every page ends with "More ..." (the rest of its group) and "In the archive".
 
+## Location pages
+
+- The website designs the Locations list and every page in `Locations/` with `.site/scripts/locations.ts`. In the vault they stay plain notes, and `Locations.md` stays a set of Dataview tables.
+- The list is a map with a list under it. Both come from the properties of the pages, so a new page in the folder appears by itself, on the map too.
+- Only add a place that Rocket Lab itself names: on https://rocketlabcorp.com/contact/, on its careers page ("Where We Are"), in a news release or in the annual report. Sites of a company it has bought count once Rocket Lab lists them.
+- Properties: `headline` (one plain sentence), `site_type` (`Launch site`, `Test site`, `Factory` or `Office`), `status` (`Operating` or `Planned`), `place` (town, state or country, such as `Wallops Island, Virginia, USA`), `country`, `coordinates` and `opened`.
+- `coordinates` is `"latitude, longitude"` in decimal degrees, south and west as minus (`"-39.26, 177.86"`). Two decimals is enough. If Rocket Lab gives no address, use the town and say so in the text. Without coordinates a page is left off the map, and the build log names it.
+- `address` is optional: only as Rocket Lab publishes it. `subsidiary` is the company the site came with, such as `"[[SolAero Technologies]]"`. `picture` chooses the picture for the list, and `title` replaces the file name as the title without changing the address.
+- Launch sites also have `timezone` (such as `Pacific/Auckland`) and `launch_pads` (a number). The launch pages take the local time and the town from them, so a new launch site needs no change to the website.
+- `opened` follows the rule for dates on people's pages: the 1st of the month if only the month is known, and January 1 if only the year is.
+- Lines that are only a link become buttons at the top. Write them as `Official page: https://...`, `Wikipedia: https://...` or `Photos on Flickr: https://...`, with plain letters before the colon.
+- `## Key facts` is a table of two columns (`Fact` and `Detail`). `key_facts` names up to three of its rows to show as large numbers. Write `Unknown` for a fact Rocket Lab has not published: the page then lists it under "Rocket Lab has not published".
+- `## Facilities` has a `### Name` heading for each building or pad, then the text and one picture. Keep the headings `Launch Pad A`, `Launch Pad B` and `Launch Pad 0C`: the launch pages link to them (`[[Launch Complex 1#Launch Pad A|LC-1A]]`), and the website counts the launches from each pad under its heading.
+- `## History` is a list with one dated line each: `- 2022-02-28: What happened`. A month (`2022-02`) or a year (`2022`) also works.
+- `## Sources` lists where the facts come from. Link the news release or filing page in the archive where there is one.
+- The launch count, the first and latest launch and the patches come from the launch pages (`location`). The `## News` and `## Launches from ...` tables are for Obsidian and are left off the website, which shows the same things under "Launches from here" and "In the archive".
+- The maps are drawn by the website, not loaded from a map service. The coastlines are in `.site/scripts/map/land.svg`, made once by `.site/scripts/map/make-map.mjs` from Natural Earth data (public domain). Run it again only to add detail for a new part of the world: the note at the top of the script says how.
+
 ## People and partner pages
 
 - The website designs every page in `Organization/People` and `Organization/Partners`, and the lists `People`, `Board of Directors` and `Partners`, with `.site/scripts/organization.ts`. In the vault they stay plain notes and Dataview tables.
@@ -177,6 +195,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Interview transcripts, 3 to 5 at a time, from the raw text the owner attaches. Still without one: NewstalkZB (Morgan Connaughton on the Launch Cap), the 16th Annual Wells Fargo Industrials & Materials Conference, CNBC (Rocket Lab CEO on the Deal to Buy Iridium), Herald NOW Business (CEO of the Year) and NewstalkZB (Mike Hosking on Competing With Musk and Bezos). Der Spiegel waits for the text from the owner. Interview pages exist up to December 7, 2026.
 - No interview page on purpose: Payload Off World and TraderTV Live (no full recording; named under "Recordings we're looking for" in `Interviews.md`), and the second CNBC video of November 13 (1:06 long), which the owner found is a cut from `CNBC - Fastest Commercial Rocket to Reach 100 Launches`.
 - Launch pages: the orbit reached after 079, some photo albums, and the videos of 086, 095 and 102. Patches for 005, 011, 057, 071, 072, 086, 089 and 103. Rocket Lab does not state the payload mass on 033 (90 kg) or the pads on 065, 067 and 070.
+- Locations: pictures for Launch Complex 3, Launch Complex 4, the Long Beach headquarters, Auckland, Kopuku, Toronto, Silver Spring, Tucson, Pasadena, Munich and Washington (Rocket Lab's site can't be downloaded from here). Rocket Lab has not published the address of the Auckland Machine Complex, the Warkworth factory, the Neutron Assembly and Integration Complex or the Washington office, or the size of most of the sites it bought, so their pages say "Unknown". Iridium's sites have no pages yet: Rocket Lab's contact page did not list them on 2026-12-18.
 - Hardware: pictures for Phoenix, StarLite, the solar cells, Substrates & Panels, IMM-α, ST-HP, Gauss, Hawk, Robotics, Composite Structures, MAX GDS, InterMission and Maestro (Rocket Lab's site can't be downloaded from here), and a photo of Electron for the top of its page. Neutron and Archimedes get their own redesign later.
 - Company: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany. Five people have the group `Unconfirmed` (Lars Hoffman has left; the date is unknown). The longer texts of the launch customers were not all checked.
 - Text for the pages that have none, listed in the pull request from `nav-6-polish`.
@@ -196,3 +215,4 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - 2026-12-18: the Hardware list and pages redesigned, numbers checked against Rocket Lab's pages and data sheets, and new pages for IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms and Composite Structures.
 - 2026-12-18: the redirect helper. Only 68 forwarding rules stay in `_redirects`.
 - 2026-12-18: the launches chart on the home page no longer covers the top menu.
+- 2026-12-18: the Locations list (a map of every site) and pages redesigned, the eleven old pages filled in and checked against Rocket Lab's releases, website and 2025 annual report, and new pages for Launch Complex 4, the Engine Development Center, Kopuku, Warkworth, the Auckland Machine Complex, Albuquerque, Silver Spring, Tucson, Pasadena, Munich and Washington.
