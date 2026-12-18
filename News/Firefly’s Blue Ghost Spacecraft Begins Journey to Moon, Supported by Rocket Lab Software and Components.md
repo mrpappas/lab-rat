@@ -4,7 +4,9 @@ source: "https://rocketlabcorp.com/updates/fireflys-blue-ghost-spacecraft-begins
 author: "[[Rocket Lab]]"
 published: 2025-01-23
 customer: "[[Firefly Aerospace]]"
-mission: "[[Firefly Aerospace#🌍 Missions#Blue Ghost Mission 1]]"
+mission:
+  - "[[Firefly Aerospace#🌍 Missions#Blue Ghost Mission 1]]"
+  - "[[Blue Ghost Mission 1]]"
 tags:
  - space-systems
  - solar

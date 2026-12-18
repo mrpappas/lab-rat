@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-supports-significant-miles
 author:
   - "[[Rocket Lab]]"
 published: 2022-07-13
+mission: "[[Mandrake-2]]"
 description: "Mission Achieves Successful Optical Crosslinks Between the Two Satellites"
 customer:
  - "[[DARPA]]"
