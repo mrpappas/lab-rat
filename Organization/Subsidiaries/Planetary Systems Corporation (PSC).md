@@ -1,7 +1,7 @@
 ---
 
 name: Planetary Systems Corporation (PSC)
-website: https://www.rocketlabusa.com/space-systems/separation-systems/
+website: https://rocketlabcorp.com/space-systems/separation-systems/
 acquired: 2021-12-01
 cost: $42,000,000 in cash and 1,720,841 shares
 price: "$42 million and shares"
@@ -9,7 +9,7 @@ price_note: "1,720,841 shares, and up to 956,023 more"
 ---
 
 **Name:** Planetary Systems Corporation (PSC)
-**Website:** https://www.rocketlabusa.com/space-systems/separation-systems/
+**Website:** https://rocketlabcorp.com/space-systems/separation-systems/
 **Acquired:** 2021-12-01
 **Cost:** $42,000,000 in cash and 1,720,841 shares
 

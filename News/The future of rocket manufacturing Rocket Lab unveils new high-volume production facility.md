@@ -1,7 +1,7 @@
 ---
 
 title: "The future of rocket manufacturing: Rocket Lab unveils new high-volume production facility  "
-source: "https://www.rocketlabusa.com/updates/the-future-of-rocket-manufacturing-rocket-lab-unveils-new-high-volume-production-facility/"
+source: "https://rocketlabcorp.com/updates/the-future-of-rocket-manufacturing-rocket-lab-unveils-new-high-volume-production-facility/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-10-12
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron
 **Title:** The future of rocket manufacturing: Rocket Lab unveils new high-volume production facility  
-**Source:** https://www.rocketlabusa.com/updates/the-future-of-rocket-manufacturing-rocket-lab-unveils-new-high-volume-production-facility/
+**Source:** https://rocketlabcorp.com/updates/the-future-of-rocket-manufacturing-rocket-lab-unveils-new-high-volume-production-facility/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-10-12
 **Description:** The extensive facility expands Rocket Lab’s global footprint and enables rapid mass production of the Electron rocket

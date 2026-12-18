@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Finnish Satellite Developing Next-Generation Space Junk Removal Technologies "
-source: https://www.rocketlabusa.com/updates/new-blog-post-6/
+source: https://rocketlabcorp.com/updates/new-blog-post-6/
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-16
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Finnish Satellite Developing Next-Generation Space Junk Removal Technologies 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-6/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-6/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-16
 **Description:** AuroraSat-1 will test spacecraft hardware developed for sustainable space use including water-based propulsion jets and plasma brakes

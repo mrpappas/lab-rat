@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-onramped-to-multi-billion-dollar-u-s-and-u-k-defense-contracts-to-expand-hypersonic-technology-development-with-haste/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-onramped-to-multi-billion-dollar-u-s-and-u-k-defense-contracts-to-expand-hypersonic-technology-development-with-haste/"
 author: "[[Rocket Lab]]"
 published: 2025-04-14
 customer: 
@@ -14,7 +14,7 @@ tags:
 ---
 #HASTE
 
-🔗 https://www.rocketlabusa.com/updates/rocket-lab-onramped-to-multi-billion-dollar-u-s-and-u-k-defense-contracts-to-expand-hypersonic-technology-development-with-haste/
+🔗 https://rocketlabcorp.com/updates/rocket-lab-onramped-to-multi-billion-dollar-u-s-and-u-k-defense-contracts-to-expand-hypersonic-technology-development-with-haste/
 
 **Long Beach, California.****14 April, 2025.** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has been selected to provide hypersonic test launch capability with its HASTE launch vehicle, engineering expertise, and other services through its participation in two multi-billion dollar government development programs for the United States and the United Kingdom.
 

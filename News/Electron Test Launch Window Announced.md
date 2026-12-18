@@ -1,6 +1,6 @@
 ---
 title: "Electron Test Launch Window Announced  "
-source: https://www.rocketlabusa.com/updates/electron-test-window/
+source: https://rocketlabcorp.com/updates/electron-test-window/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-15
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Electron Test Launch Window Announced  
-**Source:** https://www.rocketlabusa.com/updates/electron-test-window/
+**Source:** https://rocketlabcorp.com/updates/electron-test-window/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-15
 **Description:** Here we go! We are about to open a 10 day launch attempt window from May 22, 2017, for the first launch attempt of our Electron rocket.

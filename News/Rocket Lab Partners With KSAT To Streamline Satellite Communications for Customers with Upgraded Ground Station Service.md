@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Partners With KSAT To Streamline Satellite Communications for Customers with Upgraded Ground Station Service "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-08-06
@@ -11,13 +11,13 @@ partner: "[[KSAT]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Partners With KSAT To Streamline Satellite Communications for Customers with Upgraded Ground Station Service 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-08-06
 **Description:** The new ground station service streamlines operations for Rocket Lab customers’ across a wide variety of missions – from satellite deorbit and re-entry missions to launches on Neutron for interplanetary missions.
 **Partner:** [[KSAT]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-partners-with-ksat-to-streamline-satellite-communications-for-customers-with-upgraded-ground-station-service/
 
 *The new ground station service streamlines operations for Rocket Lab customers’ across a wide variety of missions – from satellite deorbit and re-entry missions to launches on Neutron for interplanetary missions.* 
 

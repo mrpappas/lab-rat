@@ -22,7 +22,7 @@ The dedicated launch for HawkEye 360 will deploy four satellites built to extrac
 - Customer: HawkEye 360
 - Launch Window: Opens June 26 at 17:00 UTC / June 27, 2025 at 5:00 a.m. NZST
 - Launch Site: Launch Complex 1, New Zealand
-- Live launch broadcast: Live from around T-20 minutes on launch day [www.rocketlabusa.com/live-stream](http://www.rocketlabusa.com/live-stream)
+- Live launch broadcast: Live from around T-20 minutes on launch day [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/)
 - Images and video: [www.flickr.com/photos/rocketlab](http://www.flickr.com/photos/rocketlab)
 
 ENDS

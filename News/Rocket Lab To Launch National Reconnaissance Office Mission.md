@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab To Launch National Reconnaissance Office Mission  "
-source: https://www.rocketlabusa.com/updates/media-release-rocket-lab-to-launch-national-reconnaissance-office-mission/
+source: https://rocketlabcorp.com/updates/media-release-rocket-lab-to-launch-national-reconnaissance-office-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2020-01-20
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab To Launch National Reconnaissance Office Mission  
-**Source:** https://www.rocketlabusa.com/updates/media-release-rocket-lab-to-launch-national-reconnaissance-office-mission/
+**Source:** https://rocketlabcorp.com/updates/media-release-rocket-lab-to-launch-national-reconnaissance-office-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-01-20
 **Description:** *Rocket Lab To Launch National Reconnaissance Office Mission *

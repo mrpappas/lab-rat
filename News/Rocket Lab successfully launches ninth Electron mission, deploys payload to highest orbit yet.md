@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab successfully launches ninth Electron mission, deploys payload to highest orbit yet
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-ninth-electron-mission-deploys-payload-to-highest-orbit-yet/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-ninth-electron-mission-deploys-payload-to-highest-orbit-yet/
 author:
   - "[[Rocket Lab]]"
 published: 2019-10-17
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully launches ninth Electron mission, deploys payload to highest orbit yet
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-ninth-electron-mission-deploys-payload-to-highest-orbit-yet/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-ninth-electron-mission-deploys-payload-to-highest-orbit-yet/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-10-17
 **Description:** The successful mission brings the total count of satellites deployed by Rocket Lab to 40 and continues the company’s record of 100% mission success for customers

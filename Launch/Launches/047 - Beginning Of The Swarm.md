@@ -16,7 +16,7 @@ target_orbit: 520 km (Neonsat-1), 1,000 km (ACS3), 97°
 payload_mass: 115 kg
 recovery: No Attempt
 headline: "Electron carried two satellites to orbits about 500 km apart, for South Korea's KAIST and for NASA."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/beginning-of-the-swarm/
+mission_link: https://rocketlabcorp.com/missions/launches/beginning-of-the-swarm/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  047 - Beginning Of The Swarm
  
@@ -42,7 +42,7 @@ Afterwards, Electron's upper stage lowered its own orbit so that it would fall b
 | **Target Orbit**    | 520 km (Neonsat-1), 1,000 km (ACS3) \| 97°                                                                |
 | **Achieved Orbits** | **Neonsat-1**: 504 x 528 \| 97.41°<br>**ACS3**: 987 x 1020 km \| 97.41°                                   |
 | **Recovery**        | No Attempt                                                                                                |
-| **Mission Link**    | [Beginning Of The Swarm](https://www.rocketlabusa.com/missions/missions-launched/beginning-of-the-swarm/) |
+| **Mission Link**    | [Beginning Of The Swarm](https://rocketlabcorp.com/missions/launches/beginning-of-the-swarm/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/RL-F47-BeginningOfTheSwarm-PressKit-2.pdf)       |
 
 

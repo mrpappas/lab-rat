@@ -14,7 +14,7 @@ target_orbit: 600 km | 98°
 payload_mass: 150 kg
 recovery: No Attempt
 headline: "Electron carried a satellite built to fly up to an old rocket stage and inspect it."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/on-closer-inspection/
+mission_link: https://rocketlabcorp.com/missions/launches/on-closer-inspection/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  044 - On Closer Inspection
 
@@ -40,7 +40,7 @@ That made the launch unusually exact. Rocket Lab got the final orbit only 20 day
 | **Target Orbit** | 600 km \| 98°                                                                                         |
 | Achieved Orbit   | 533 x 597 km \| 98.20°                                                                                |
 | **Recovery**     | No Attempt                                                                                            |
-| **Mission Link** | [On Closer Inspection](https://www.rocketlabusa.com/missions/missions-launched/on-closer-inspection/) |
+| **Mission Link** | [On Closer Inspection](https://rocketlabcorp.com/missions/launches/on-closer-inspection/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F44-On-Closer-Inspection-Press-Kit-web.pdf)  |
 
 

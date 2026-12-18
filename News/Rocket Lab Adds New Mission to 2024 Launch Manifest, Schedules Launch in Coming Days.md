@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Adds New Mission to 2024 Launch Manifest, Schedules Launch in Coming Days "
-source: https://www.rocketlabusa.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
+source: https://rocketlabcorp.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
 author:
   - "[[Rocket Lab]]"
 published: 2024-10-16
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Adds New Mission to 2024 Launch Manifest, Schedules Launch in Coming Days 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-10-16
 **Description:** The introduction of this latest mission to Electron’s 2024 launch manifest, less than two months since the launch contract was signed, represents Rocket Lab’s fastest contract-to-launch turnaround ever.
 **Customer:** [[E-Space]]
 **Mission:** [[054 - Changes In Latitudes, Changes In Attitudes]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-adds-new-mission-to-2024-launch-manifest-schedules-launch-in-coming-days/
 
 *The introduction of this latest mission to Electron’s 2024 launch manifest, less than two months since the launch contract was signed, represents Rocket Lab’s fastest contract-to-launch turnaround ever.*
 

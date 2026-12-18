@@ -17,7 +17,7 @@ target_orbit: 500 km | 85°
 payload_mass: 45 kg
 recovery: No Attempt
 headline: "Electron carried seven payloads on its first commercial launch."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/its-business-time/
+mission_link: https://rocketlabcorp.com/missions/launches/its-business-time/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  003 - It's Business Time
  
@@ -38,7 +38,7 @@ Electron first reached a stretched-out orbit. Its small upper stage then lifted 
 | **Target Orbit** | 500 km &#124; 85°                                                                                |
 | **Payload Mass** | 45 kg                                                                                            |
 | **Recovery**     | No Attempt                                                                                       |
-| **Mission Link** | [It's Business Time](https://www.rocketlabusa.com/missions/missions-launched/its-business-time/) |
+| **Mission Link** | [It's Business Time](https://rocketlabcorp.com/missions/launches/its-business-time/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Its-Business-Time-Press-Kit7.pdf)       |
 
 ![[Pasted image 20250406130017.png|300]]

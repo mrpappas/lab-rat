@@ -1,7 +1,7 @@
 ---
 
 title: "Progress Update, June "
-source: "https://www.rocketlabusa.com/updates/progress-update-june/"
+source: "https://rocketlabcorp.com/updates/progress-update-june/"
 author:
   - "[[Rocket Lab]]"
 published: 2017-06-14
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** Progress Update, June 
-**Source:** https://www.rocketlabusa.com/updates/progress-update-june/
+**Source:** https://rocketlabcorp.com/updates/progress-update-june/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-06-14
 **Description:** *By Peter Beck, CEO*

@@ -14,7 +14,7 @@ target_orbit: 574 km | 97°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron carried a radar satellite for Synspective and closed a record year of 16 launches."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/owl-the-way-up/
+mission_link: https://rocketlabcorp.com/missions/launches/owl-the-way-up/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  058 - Owl The Way Up
 
@@ -38,7 +38,7 @@ It was Rocket Lab's sixth launch for Synspective, and its last of 2024. The year
 | **Target Orbit**   | 574 km \| 97°                                                                             |
 | **Achieved Orbit** | 554 x 581 km \| 97.56°                                                                    |
 | **Recovery**       | No Attempt                                                                                |
-| **Mission Link**   | [Owl The Way Up](https://www.rocketlabusa.com/missions/missions-launched/owl-the-way-up/) |
+| **Mission Link**   | [Owl The Way Up](https://rocketlabcorp.com/missions/launches/owl-the-way-up/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Owl-The-Way-Up-Press-Kit.pdf)    |
 
 

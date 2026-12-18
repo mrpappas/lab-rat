@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program "
-source: https://www.rocketlabusa.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
+source: https://rocketlabcorp.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
 author:
   - "[[Rocket Lab]]"
 published: 2023-07-17
@@ -17,14 +17,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-07-17
 **Description:** *Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program*
 **Customer:** [[NASA]], [[UTIAS Space Flight Laboratory]], [[Spire Global]]
 **Mission:** [[039 - Baby Come Back]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
+Source: https://rocketlabcorp.com/updates/rocket-lab-prepares-mix-of-nasa-and-commercial-satellites-and-takes-next-step-in-rocket-reusability-program-new-blog-post/
 
 **Rocket Lab Prepares to Launch Mix of NASA and Commercial Satellites, and Takes Next Step in Rocket Reusability Program**
 
@@ -49,7 +49,7 @@ Spire Global: Spire will launch two 3U satellites carrying Global Navigation Sat
 
 Baby Come Back will be Rocket Lab’s seventh Electron launch of 2023, 39<sup>th</sup> Electron launch overall, and the Company’s second recovery mission this year.  After launch, Electron’s first stage will return to Earth under a parachute and complete a soft splashdown in the Pacific Ocean. Rocket Lab’s marine recovery vessel will then move into position to extract the stage from the ocean and transport it back to Rocket Lab’s production complex for analysis. This Electron first stage features new recovery upgrades including waterproofing systems to protect key engine and avionics components. Rocket Lab’s transition to marine recovery away from mid-air capture has been informed by previous recovery missions that showed Electron components and engines passed requalification testing following ocean splashdowns, so this next mission represents near final maturation of the marine recovery system in preparation for reflight of a booster.
 
-Rocket Lab will host a live webcast available at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream) from around T-20 minutes on launch day.
+Rocket Lab will host a live webcast available at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/) from around T-20 minutes on launch day.
 
 ---
 

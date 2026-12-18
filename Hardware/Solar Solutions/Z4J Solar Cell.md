@@ -10,6 +10,6 @@ subsidiary: "[[SolAero Technologies]]"
 - 30.0% Minimum Average Efficiency for a typical GEO Telecom Mission, Z4J produces ~7% greater EOL power than ZTJ
 - Fully qualified to the AIAA-S111-2014 Qualification and Characterization Standard.
 
-https://www.rocketlabusa.com/space-systems/solar/space-solar-cellscics/
+https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ![[RL-SolAero-Data-Sheet-Z4J.pdf]]

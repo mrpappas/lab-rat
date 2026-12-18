@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Schedules Next Launch in Series of Multiple Missions for BlackSky"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-in-series-of-multiple-missions-for-blacksky/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-schedules-next-launch-in-series-of-multiple-missions-for-blacksky/"
 author: "[[Rocket Lab]]"
 published: 2025-05-22
 customer: "[[BlackSky]]"
@@ -21,7 +21,7 @@ Full Stream Ahead is the second in a series of four Electron launches booked by 
 
 Rocket Lab’s launch for BlackSky will be the seventh Electron mission of 2025, its 65 <sup>th</sup> launch overall, and will bring the total number of satellites delivered to space by Rocket Lab to 226.
 
-“Full Stream Ahead” mission information: [https://www.rocketlabusa.com/missions/next-mission](https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-in-series-of-multiple-missions-for-blacksky/[sitetree_link,id=])
+“Full Stream Ahead” mission information: [https://rocketlabcorp.com/missions/next-mission/](https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-in-series-of-multiple-missions-for-blacksky/[sitetree_link,id=])
 
 “Full Stream Ahead” launch window opens:
 

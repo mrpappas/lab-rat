@@ -7,7 +7,7 @@ subsidiary: "[[Sinclair Interplanetary]]"
 
 High-performance star tracker for small spacecraft. Extensively flown and tested, we have more than 90 on orbit right now.
 
-https://www.rocketlabusa.com/space-systems/satellite-components/star-trackers/
+https://rocketlabcorp.com/space-systems/satellite-components/star-trackers/
 
 ![[Pasted image 20250108215126.png]]
 

@@ -1,6 +1,6 @@
 ---
 title: "'It's a Test' - Media Advisory on Viewing a Launch of Rocket Lab's Electron Vehicle  "
-source: https://www.rocketlabusa.com/updates/advisory-on-viewing-a-launch-of-rocket-labs-electron-vehicle/
+source: https://rocketlabcorp.com/updates/advisory-on-viewing-a-launch-of-rocket-labs-electron-vehicle/
 author:
   - "[[Rocket Lab]]"
 published: 2017-05-19
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** 'It's a Test' - Media Advisory on Viewing a Launch of Rocket Lab's Electron Vehicle  
-**Source:** https://www.rocketlabusa.com/updates/advisory-on-viewing-a-launch-of-rocket-labs-electron-vehicle/
+**Source:** https://rocketlabcorp.com/updates/advisory-on-viewing-a-launch-of-rocket-labs-electron-vehicle/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-05-19
 **Description:** The window for the first test launch of Rocket Lab's Electron vehicle, named 'It's a Test', is planned for May 22 - June 2.

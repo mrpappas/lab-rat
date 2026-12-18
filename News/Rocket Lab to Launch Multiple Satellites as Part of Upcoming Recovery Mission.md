@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Multiple Satellites as Part of Upcoming Recovery Mission  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2023-06-22
@@ -17,14 +17,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab to Launch Multiple Satellites as Part of Upcoming Recovery Mission  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-06-22
 **Description:** The mission is the second marine recovery attempt of Electron this year after the success of the 35th mission.
 **Customer:** [[NASA]], [[UTIAS Space Flight Laboratory]], [[Spire Global]]
 **Mission:** [[039 - Baby Come Back]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-multiple-satellites-as-part-of-upcoming-recovery-mission/
 
 *The mission is the second marine recovery attempt of Electron this year after the success of the 35<sup>th</sup> mission.*
 

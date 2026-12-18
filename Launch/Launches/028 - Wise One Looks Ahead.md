@@ -14,7 +14,7 @@ target_orbit: 620 km | 40°
 payload_mass: Classified
 recovery: No Attempt
 headline: "Electron carried a secret satellite for the U.S. and Australia, the first of two launched three weeks apart."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/wise-one-looks-ahead/
+mission_link: https://rocketlabcorp.com/missions/launches/wise-one-looks-ahead/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  028 - Wise One Looks Ahead
  
@@ -38,7 +38,7 @@ This was mission NROL-162 for the [[National Reconnaissance Office (NRO)]], the 
 | **Target Orbit** | 620 km \| 40°                                                                                         |
 | Achieved Orbit   | 585 x 595 km \| 39.80°                                                                                |
 | **Recovery**     | No Attempt                                                                                            |
-| **Mission Link** | [Wise One Looks Ahead](https://www.rocketlabusa.com/missions/missions-launched/wise-one-looks-ahead/) |
+| **Mission Link** | [Wise One Looks Ahead](https://rocketlabcorp.com/missions/launches/wise-one-looks-ahead/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-28-Press-Kit-final.pdf)               |
 
 

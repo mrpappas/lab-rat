@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches Mission Designed to Investigate Removing Space Junk from Orbit "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2024-02-19
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches Mission Designed to Investigate Removing Space Junk from Orbit 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-02-19
 **Description:** Rocket Lab Successfully Launches Mission Designed to Investigate Removing Space Junk from Orbit
 **Customer:** [[Astroscale-Japan]]
 **Mission:** [[044 - On Closer Inspection]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
+Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-mission-designed-to-investigate-removing-space-junk-from-orbit/
 
 Rocket Lab Successfully Launches Mission Designed to Investigate Removing Space Junk from Orbit
 

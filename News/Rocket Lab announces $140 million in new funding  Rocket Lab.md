@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab announces $140 million in new funding "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-140-million-in-new-funding/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-140-million-in-new-funding/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-11-15
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #capital-raise
 **Title:** Rocket Lab announces $140 million in new funding 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-140-million-in-new-funding/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-140-million-in-new-funding/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-11-15
 **Description:** * Rocket Lab announces $140 million in new funding*

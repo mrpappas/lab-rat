@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch NASA Astrophysics Science Mission on Electron to Study Galaxy Evolution"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasa-astrophysics-science-mission-on-electron-to-study-galaxy-evolution/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasa-astrophysics-science-mission-on-electron-to-study-galaxy-evolution/"
 author: "[[Rocket Lab]]"
 published: 2025-05-14
 customer: "[[NASA]]"

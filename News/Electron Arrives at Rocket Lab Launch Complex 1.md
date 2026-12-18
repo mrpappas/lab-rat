@@ -1,7 +1,7 @@
 ---
 
 title: "Electron Arrives at Rocket Lab Launch Complex 1 "
-source: "https://www.rocketlabusa.com/updates/electronarriveslaunchcomplex1/"
+source: "https://rocketlabcorp.com/updates/electronarriveslaunchcomplex1/"
 author:
   - "[[Rocket Lab]]"
 published: 2017-02-16
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Electron Arrives at Rocket Lab Launch Complex 1 
-**Source:** https://www.rocketlabusa.com/updates/electronarriveslaunchcomplex1/
+**Source:** https://rocketlabcorp.com/updates/electronarriveslaunchcomplex1/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-02-16
 **Description:** Rocket Lab delivered its first Electron vehicle to Rocket Lab Launch Complex 1 late last night marking the beginning of preflight checkouts.

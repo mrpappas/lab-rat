@@ -14,7 +14,7 @@ target_orbit: 575 km | 42°
 payload_mass: 100 kg
 recovery: No Attempt
 headline: "Electron returned to flight after its September 2023 failure, with a radar satellite for Japan's iQPS."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/the-moon-god-awakes/
+mission_link: https://rocketlabcorp.com/missions/launches/the-moon-god-awakes/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  042 - The Moon God Awakens
 
@@ -40,7 +40,7 @@ The satellite separated from the rocket using Rocket Lab's own [[Motorized Light
 | **Target Orbit**   | 575 km \| 42°                                                                                        |
 | **Achieved Orbit** | 574 x 583 km \| 42.02°                                                                               |
 | **Recovery**       | No Attempt                                                                                           |
-| **Mission Link**   | [The Moon God Awakens](https://www.rocketlabusa.com/missions/missions-launched/the-moon-god-awakes/) |
+| **Mission Link**   | [The Moon God Awakens](https://rocketlabcorp.com/missions/launches/the-moon-god-awakes/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/The-Moon-God-Awakens-Press-Kit5.pdf)        |
 
 

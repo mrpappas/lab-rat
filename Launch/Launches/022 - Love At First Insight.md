@@ -16,7 +16,7 @@ target_orbit: 430 km | 42°
 payload_mass: 120 kg
 recovery: Success (Ocean Landing)
 headline: "Electron carried two BlackSky satellites while a helicopter practiced for a future booster catch."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/love-at-first-insight/
+mission_link: https://rocketlabcorp.com/missions/launches/love-at-first-insight/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  022 - Love At First Insight
  
@@ -40,7 +40,7 @@ The first stage came down by parachute, landed in the ocean and was recovered. F
 | **Target Orbit**    | 430 km \| 42°                                                                                                |
 | **Achieved Orbits** | **Global-14**: 428 x 439 km \| 42.02°<br>**Global-15**: 426 x 438 km \| 42.02°                               |
 | **Recovery**        | Success (Ocean Landing)                                                                                      |
-| **Mission Link**    | [Love At First Insight](https://www.rocketlabusa.com/missions/missions-launched/love-at-first-insight/)      |
+| **Mission Link**    | [Love At First Insight](https://rocketlabcorp.com/missions/launches/love-at-first-insight/)      |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-F22-Love-At-First-Insight-Press-Kit.pdf) |
 
 

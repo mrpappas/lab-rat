@@ -22,7 +22,7 @@ target_orbit: 450 km and 550 km | 45°
 payload_mass: Unknown
 recovery: No Attempt
 headline: "Electron carried six small satellites and a Rocket Lab spacecraft that rehearsed for a Moon mission."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/they-go-up-so-fast/
+mission_link: https://rocketlabcorp.com/missions/launches/they-go-up-so-fast/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  019 - They Go Up So Fast
  
@@ -45,7 +45,7 @@ The seventh was Rocket Lab's own. [[Photon]] Pathstone stayed in orbit to try ou
 | **Payload Mass** | Unknown                                                                                                                                                                               |
 | **Target Orbit** | 450 km and 550 km &#124; 45°                                                                                                                                                          |
 | **Recovery**     | No Attempt                                                                                                                                                                            |
-| **Mission Link** | [They Go Up So Fast](https://www.rocketlabusa.com/missions/missions-launched/they-go-up-so-fast/)                                                                                     |
+| **Mission Link** | [They Go Up So Fast](https://rocketlabcorp.com/missions/launches/they-go-up-so-fast/)                                                                                     |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-19-They-Go-Up-So-Fast-Press-Kit-small.pdf)                                                                            |
 
 ![[Pasted image 20250406133130.png|300]]

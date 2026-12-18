@@ -1,10 +1,10 @@
 ---
 title: Rocket Lab Successfully Launches 112th Satellite to Orbit
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-112th-satellite-to-orbit/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-112th-satellite-to-orbit/
 author:
   - "[[Rocket Lab]]"
 published: 2022-04-03
-description: "*Mahia, New Zealand. April 3, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB[https://investors.rocketlabusa.com/]), a leading launch and space systems company, has successfully deployed two satellites to orbit for real-time geospatial intelligence company BlackSky (NYSE: BKSY[https://ir.blacksky.com/]), bringing the total number of satellites deployed by Rocket Lab to 112."
+description: "*Mahia, New Zealand. April 3, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB[https://investors.rocketlabcorp.com/]), a leading launch and space systems company, has successfully deployed two satellites to orbit for real-time geospatial intelligence company BlackSky (NYSE: BKSY[https://ir.blacksky.com/]), bringing the total number of satellites deployed by Rocket Lab to 112."
 customer:
   - "[[BlackSky]]"
 mission:
@@ -16,10 +16,10 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches 112th Satellite to Orbit
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-112th-satellite-to-orbit/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-112th-satellite-to-orbit/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-04-03
-**Description:** *Mahia, New Zealand. April 3, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB[https://investors.rocketlabusa.com/]), a leading launch and space systems company, has successfully deployed two satellites to orbit for real-time geospatial intelligence company BlackSky (NYSE: BKSY[https://ir.blacksky.com/]), bringing the total number of satellites deployed by Rocket Lab to 112.
+**Description:** *Mahia, New Zealand. April 3, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB[https://investors.rocketlabcorp.com/]), a leading launch and space systems company, has successfully deployed two satellites to orbit for real-time geospatial intelligence company BlackSky (NYSE: BKSY[https://ir.blacksky.com/]), bringing the total number of satellites deployed by Rocket Lab to 112.
 **Customer:** [[BlackSky]]
 **Mission:** [[025 - Without Mission A Beat]]
 

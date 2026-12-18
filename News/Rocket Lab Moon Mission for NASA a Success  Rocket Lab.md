@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Moon Mission for NASA a Success "
-source: https://www.rocketlabusa.com/updates/rocket-lab-moon-mission-for-nasa-a-success/
+source: https://rocketlabcorp.com/updates/rocket-lab-moon-mission-for-nasa-a-success/
 author:
   - "[[Rocket Lab]]"
 published: 2022-07-04
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #launch
 **Title:** Rocket Lab Moon Mission for NASA a Success 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-moon-mission-for-nasa-a-success/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-moon-mission-for-nasa-a-success/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-07-04
 **Description:** Rocket Lab successfully deploys CAPSTONE satellite to lunar transfer orbit for NASA, charting a new path to the Moon. CAPSTONE is testing a never-before-flown orbit of the Moon and is the first mission of NASA’s Artemis program

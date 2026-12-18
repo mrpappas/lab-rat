@@ -1,6 +1,6 @@
 ---
 title: "Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch  "
-source: https://www.rocketlabusa.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
+source: https://rocketlabcorp.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
 author:
   - "[[Rocket Lab]]"
 published: 2024-12-09
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #launch #HASTE
 **Title:** Mission Success for Rocket Lab’s Latest Suborbital Hypersonic Launch  
-**Source:** https://www.rocketlabusa.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
+**Source:** https://rocketlabcorp.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-12-09
 **Description:** *Long Beach, Calif. 09 December, 2024.* Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it successfully launched a suborbital mission in November to test hypersonic technology for the Department of Defense.
@@ -23,7 +23,7 @@ tags:
 **Mission:** [[055 - HASTE A La Vista]]
 **Contract**: [[MACH-TB]]
 
-**Source**: https://www.rocketlabusa.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
+**Source**: https://rocketlabcorp.com/updates/mission-success-for-rocket-labs-latest-suborbital-hypersonic-launch/
 
 **Long Beach, Calif. 09 December, 2024.** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it successfully launched a suborbital mission in November to test hypersonic technology for the Department of Defense.
 

@@ -1,6 +1,6 @@
 ---
 title: "How to bring a rocket back from space  "
-source: https://www.rocketlabusa.com/updates/how-to-bring-a-rocket-back-from-space/
+source: https://rocketlabcorp.com/updates/how-to-bring-a-rocket-back-from-space/
 author:
   - "[[Rocket Lab]]"
 published: 2020-11-30
@@ -19,7 +19,7 @@ tags:
 >[!summary]
 #electron
 **Title:** How to bring a rocket back from space  
-**Source:** https://www.rocketlabusa.com/updates/how-to-bring-a-rocket-back-from-space/
+**Source:** https://rocketlabcorp.com/updates/how-to-bring-a-rocket-back-from-space/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-11-30
 **Description:** *Return to Sender Recovery Update*

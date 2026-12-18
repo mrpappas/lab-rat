@@ -667,7 +667,8 @@ export function createFilings(pages: Page[], site: Site) {
     `<div class="f-go">${gos.map(([page, name, about]) => a(listUrl(page), `<b>${esc(name)}</b><span>${esc(about)}</span>`)).join("")}</div>`
   const MORE = `<a href="https://investors.rocketlabcorp.com/financial-information/sec-filings">Rocket Lab’s investor page</a>`
   const newest = all.at(-1)
-  const fresh = newest ? `The newest filing here is from ${longDay(newest.date)}. For anything later, see ${MORE}.` : ""
+  /** Says how far the archive goes. It sits just above the table, beside the count. */
+  const fresh = newest ? `<p class="f-fresh">Filings up to ${longDay(newest.date)}. Newer ones are on ${MORE}.</p>` : ""
   const options = (xs: string[], every: string) => `<option value="">${every}</option>${xs.map((x) => `<option>${esc(x)}</option>`).join("")}`
   const tallies = (fs: Filing[], key: (f: Filing) => string) => {
     const m = new Map<string, number>()
@@ -714,11 +715,12 @@ export function createFilings(pages: Page[], site: Site) {
       )
       .join("")
     return (
-      `<p class="lede">The documents Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n<p class="what">${fresh}</p>\n\n${links(["Insider Sales", "Insider sales", "Who sold, how much and when"], ...(year ? [["SEC Filings (All)", "All SEC filings", "Every year in one list"] as Go] : []), ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
+      `<p class="lede">The documents Rocket Lab and its insiders ${year ? `filed with the SEC in ${year}` : "have filed with the SEC since 2020"}, readable on the page.</p>\n\n${links(["Insider Sales", "Insider sales", "Who sold, how much and when"], ...(year ? [["SEC Filings (All)", "All SEC filings", "Every year in one list"] as Go] : []), ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
       wrap(
         (year ? "" : bars("Filings by year", "Select a year to see only its filings.", yearsOf(fs).map((y) => [y, years.get(y) ?? 0, String(years.get(y) ?? 0)]))) +
           chips(order.map((g) => [g, g, groups.get(g) ?? 0]), fs.length) +
           controls(fs, "Everyone", !year) +
+          fresh +
           `<table class="f-list"><thead><tr><th scope="col" class="wide-only">Filed</th><th scope="col">Filing</th><th scope="col" class="wide-only">Type</th><th scope="col" class="wide-only">Filed by</th></tr></thead><tbody>${body}</tbody></table>`,
       ) +
       "\n"
@@ -775,11 +777,12 @@ export function createFilings(pages: Page[], site: Site) {
       ? ` Some insiders swapped shares for a stake in an exchange fund, which pools shares from many owners. The SEC forms use the sale code for these swaps, so other trackers may count them as sales. The dollar amounts on the chart leave them out: ${swaps.map((f) => a(url(f), `${esc(tidyWho(f.who))}, ${shortDay(f.when[0] ?? f.date)}`)).join(" and ")}.`
       : ""
     return (
-      `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n<p class="what">${fresh}</p>\n\n${links(["SEC Filings (All)", "All SEC filings", "Announcements, reports and more"], ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
+      `<p class="lede">Who sold or received Rocket Lab shares, from the forms that directors, executives and large investors must file.</p>\n\n${links(["SEC Filings (All)", "All SEC filings", "Announcements, reports and more"], ["Filings/Filing Definitions", "Filing types", "What each one means"])}\n\n` +
       wrap(
         bars(swaps.length ? "Shares sold or swapped, by year filed" : "Sold on the open market, by year filed", note, years, swaps.length ? ["Sold on the open market (the amount above each bar)", `Swapped into an exchange fund: ${swapYears}`] : undefined) +
           chips(names.map(([id, label]) => [id, label, n.get(id) ?? 0]), fs.length) +
           controls(fs, "Everyone", true) +
+          fresh +
           `<table class="f-list"><thead><tr><th scope="col" class="wide-only">Filed</th><th scope="col">Who</th><th scope="col" class="wide-only">What happened</th><th scope="col" class="r">Shares</th><th scope="col" class="r">Value</th></tr></thead><tbody>${body}</tbody></table>`,
       ) +
       `<p class="small">Only “Sold” is an open-market sale. Its value is shares × average price. Shares that were awarded, given away or passed to a fund’s investors have no price. The shares in a stake report are everything that investor owned.${swapNote}</p>\n`

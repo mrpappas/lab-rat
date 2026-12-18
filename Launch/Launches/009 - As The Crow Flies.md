@@ -14,7 +14,7 @@ target_orbit: 1200 km | 87.9°
 payload_mass: 20 kg
 recovery: No Attempt
 headline: "Electron carried one test satellite for Astro Digital to an unusually high orbit."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/as-the-crow-flies/
+mission_link: https://rocketlabcorp.com/missions/launches/as-the-crow-flies/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  009 - As The Crow Flies
  
@@ -35,7 +35,7 @@ The name refers to Corvus, Astro Digital's line of satellites. *Corvus* is also 
 | **Target Orbit** | 1200 km &#124; 87.9°                                                                                          |
 | **Payload Mass** | 20 kg                                                                                                         |
 | **Recovery**     | No Attempt                                                                                                    |
-| **Mission Link** | [As The Crow Flies](https://www.rocketlabusa.com/missions/missions-launched/as-the-crow-flies/)               |
+| **Mission Link** | [As The Crow Flies](https://rocketlabcorp.com/missions/launches/as-the-crow-flies/)               |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/MED19-003-Launch-Media-Kit-Flight-nine-complete.pdf) |
 
 ![[Pasted image 20250406131951.png|300]]

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Opens Archimedes Engine Test Stand at Stennis Space Center in Mississippi "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-04
@@ -14,13 +14,13 @@ tags:
 >[!summary]
 #archimedes #neutron
 **Title:** Rocket Lab Opens Archimedes Engine Test Stand at Stennis Space Center in Mississippi 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-04
 **Description:** The complex located at the Center’s A-3 Test Stand will be used to develop and test the Archimedes reusable engines, fast-tracking Rocket Lab’s development of the Neutron launch vehicle.
 **Location:** [[Archimedes Test Complex]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/
+Source: https://rocketlabcorp.com/updates/rocket-lab-opens-archimedes-engine-test-stand-at-stennis-space-center-in-mississippi/
 
 *The complex located at the Center’s A-3 Test Stand will be used to develop and test the Archimedes reusable engines, fast-tracking Rocket Lab’s development of the Neutron launch vehicle.*
 

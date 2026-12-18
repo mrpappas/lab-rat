@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Three Demonstration Satellites for E-Space "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-demonstration-satellites-for-e-space/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-demonstration-satellites-for-e-space/
 author:
   - "[[Rocket Lab]]"
 published: 2022-03-21
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to Launch Three Demonstration Satellites for E-Space 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-three-demonstration-satellites-for-e-space/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-three-demonstration-satellites-for-e-space/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-03-21
 **Description:** The launch is the first step in validating the technology behind E-Space’s mesh network of secure communication satellites designed to make space affordable and accessible.

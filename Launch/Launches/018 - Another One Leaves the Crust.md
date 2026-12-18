@@ -14,7 +14,7 @@ target_orbit: 1200 km | 90°
 payload_mass: 50 kg
 recovery: No Attempt
 headline: "Electron carried a communications satellite for Germany's OHB Group to an unusually high orbit."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/another-one-leaves-the-crust/
+mission_link: https://rocketlabcorp.com/missions/launches/another-one-leaves-the-crust/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  018 - Another One Leaves the Crust
  
@@ -38,7 +38,7 @@ The target was a circular orbit 1,200 km up, about 700 km higher than usual. To 
 | **Target Orbit**   | 1200 km \| 90°                                                                                                        |
 | **Achieved Orbit** | 1210 x 1217 km \| 90.00°                                                                                              |
 | **Recovery**       | No Attempt                                                                                                            |
-| **Mission Link**   | [Another One Leaves The Crust](https://www.rocketlabusa.com/missions/missions-launched/another-one-leaves-the-crust/) |
+| **Mission Link**   | [Another One Leaves The Crust](https://rocketlabcorp.com/missions/launches/another-one-leaves-the-crust/) |
 | **Press Kit**      | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Another-One-Leaves-The-Crust-Press-Kit2.pdf)      |
 
 ![[Pasted image 20250406133042.png|300]]

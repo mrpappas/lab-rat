@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Readies Launch Complex 2 for Electron Launches From U.S. Soil "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-readies-launch-complex-2-for-electron-launches-from-u-s-soil/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-readies-launch-complex-2-for-electron-launches-from-u-s-soil/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-09-18
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab Readies Launch Complex 2 for Electron Launches From U.S. Soil 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-readies-launch-complex-2-for-electron-launches-from-u-s-soil/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-readies-launch-complex-2-for-electron-launches-from-u-s-soil/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-09-18
 **Description:** *Rocket Lab Readies Launch Complex 2 for Electron Launches From U.S. Soil*

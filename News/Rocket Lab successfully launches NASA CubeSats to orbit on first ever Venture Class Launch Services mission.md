@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab successfully launches NASA CubeSats to orbit on first ever Venture Class Launch Services mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-nasa-cubesats-to-orbit-on-first-ever-venture-class-launch-services-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-nasa-cubesats-to-orbit-on-first-ever-venture-class-launch-services-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2018-12-16
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully launches NASA CubeSats to orbit on first ever Venture Class Launch Services mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-nasa-cubesats-to-orbit-on-first-ever-venture-class-launch-services-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-nasa-cubesats-to-orbit-on-first-ever-venture-class-launch-services-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-12-16
 **Description:** *Rocket Lab successfully launches NASA CubeSats to orbit on first ever Venture Class Launch Services mission*
@@ -37,7 +37,7 @@ Until now, launch opportunities for small satellites have mostly been limited to
 
 NASA ELaNa-19 Mission Manager Justin Treptow adds, “The CubeSats of ELaNa-19 represent a large variety of scientific objectives and technology demonstrations. With this the first launch of a Venture Class Launch Service on the Rocket Lab Electron, NASA now has an option to match our small satellite missions with a dedicated small launch vehicle to place these satellites in an optimal orbit to achieve big results.”
 
-The ELaNa-19 launch webcast can be viewed in full at http://youtu.be/F7Kr3664hJs and images from the mission are available in the media library at [www.rocketlabusa.com/news/updates/link-to-rocket-lab-imagery-and-video](https://www.rocketlabusa.com/news/updates/link-to-rocket-lab-imagery-and-video)
+The ELaNa-19 launch webcast can be viewed in full at http://youtu.be/F7Kr3664hJs and images from the mission are available in the media library at [www.rocketlabusa.com/news/updates/link-to-rocket-lab-imagery-and-video](https://rocketlabcorp.com/updates/link-to-rocket-lab-imagery-and-video/)
 
 The next Rocket Lab Electron vehicle will be on the pad at Launch Complex 1 in January 2019. For real-time updates and mission announcements, follow Rocket Lab on Twitter @RocketLab.
 

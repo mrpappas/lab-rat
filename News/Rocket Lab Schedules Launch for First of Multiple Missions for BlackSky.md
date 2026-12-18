@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Schedules Launch for First of Multiple Missions for BlackSky
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-launch-for-first-of-multiple-new-missions-for-blacksky/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-launch-for-first-of-multiple-new-missions-for-blacksky/
 author:
   - "[[Rocket Lab]]"
 published: 2025-02-10
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 > #electron #launch
 >Title: Rocket Lab Schedules Launch for First of Multiple Missions for BlackSky
->Source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-launch-for-first-of-multiple-new-missions-for-blacksky/
+>Source: https://rocketlabcorp.com/updates/rocket-lab-schedules-launch-for-first-of-multiple-new-missions-for-blacksky/
 >Author: Rocket Lab
 >Published: 2025-02-10
 >Customer: [[BlackSky]]

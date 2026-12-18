@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Welcomes Lt. Gen. Nina Armagno to Board of Directors "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-11-01
@@ -11,13 +11,13 @@ insider: "[[Nina Armagno]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Welcomes Lt. Gen. Nina Armagno to Board of Directors 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-11-01
 **Description:** *Long Beach, California. November 1, 2023* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced that retired U.S. Space Force Lt. Gen. Nina Armagno has been appointed to the Company’s Board of Directors.
 **Insider:** [[Nina Armagno]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/
+Source: https://rocketlabcorp.com/updates/rocket-lab-welcomes-lt-gen-nina-armagno-to-board-of-directors/
 
 **Long Beach, California. November 1, 2023** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced that retired U.S. Space Force Lt. Gen. Nina Armagno has been appointed to the Company’s Board of Directors.
 

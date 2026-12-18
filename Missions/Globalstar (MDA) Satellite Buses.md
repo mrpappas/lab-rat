@@ -20,7 +20,7 @@ Continuous satellite control and monitoring using Rocket Lab’s MAX GDS, a cons
 Satellite orbit determination, maneuver planning, collision avoidance, orbit maintenance, and propellant management.
 Satellite health analysis and reporting, anomaly resolution, performance trending, payload monitoring, management, and reconfiguration.
 
-https://www.rocketlabusa.com/missions/upcoming-missions/globalstar-constellation/
+https://rocketlabcorp.com/missions/launches/globalstar-constellation/
 
 ## Filings
 

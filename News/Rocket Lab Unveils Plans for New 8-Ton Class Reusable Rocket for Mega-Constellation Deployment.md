@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Unveils Plans for New 8-Ton Class Reusable Rocket for Mega-Constellation Deployment "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-unveils-plans-for-new-8-ton-class-reusable-rocket-for-mega-constellation-deployment/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-unveils-plans-for-new-8-ton-class-reusable-rocket-for-mega-constellation-deployment/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-03-01
@@ -12,7 +12,7 @@ tags:
 >[!summary]
 #neutron
 **Title:** Rocket Lab Unveils Plans for New 8-Ton Class Reusable Rocket for Mega-Constellation Deployment 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-unveils-plans-for-new-8-ton-class-reusable-rocket-for-mega-constellation-deployment/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-unveils-plans-for-new-8-ton-class-reusable-rocket-for-mega-constellation-deployment/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-03-01
 **Description:** *Rocket Lab Unveils Plans for New 8-Ton Class Reusable Rocket for Mega-Constellation Deployment*
@@ -35,4 +35,4 @@ Neutron launches will take place from Virginia’s Mid-Atlantic Regional Spacepo
 
 Rocket Lab is assessing locations across America to establish a new state-of-the-art factory to support large-scale Neutron manufacturing, adding hundreds of jobs to the Rocket Lab team.
 
-For more information on Rocket Lab, visit [www.rocketlabusa.com](https://www.rocketlabusa.com/) and join the conversation at [www.twitter.com/rocketlab](https://www.twitter.com/rocketlab)
+For more information on Rocket Lab, visit [www.rocketlabusa.com](https://rocketlabcorp.com/) and join the conversation at [www.twitter.com/rocketlab](https://www.twitter.com/rocketlab)

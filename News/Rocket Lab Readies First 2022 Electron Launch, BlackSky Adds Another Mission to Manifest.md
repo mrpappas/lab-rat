@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Readies First 2022 Electron Launch, BlackSky Adds Another Mission to Manifest "
-source: https://www.rocketlabusa.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
+source: https://rocketlabcorp.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
 author:
   - "[[Rocket Lab]]"
 published: 2022-01-18
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Readies First 2022 Electron Launch, BlackSky Adds Another Mission to Manifest 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-readies-first-2022-electron-launch-blacksky-adds-another-mission-to-manifest/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-01-18
 **Description:** This 24th Electron launch is the latest in a multi-launch deal with Spaceflight Inc. for BlackSky, which has secured an additional dedicated mission on Rocket Lab’s 2022 launch manifest following multiple successful missions last year.
@@ -25,7 +25,7 @@ tags:
 
 *This 24<sup>th</sup> Electron launch is the latest in a multi-launch deal with Spaceflight Inc. for BlackSky, which has secured an additional dedicated mission on Rocket Lab’s 2022 launch manifest following multiple successful missions last year.*
 
-**Long Beach, California. 18 January 2022** – Rocket Lab USA, Inc (Nasdaq: [RKLB](https://investors.rocketlabusa.com/)), a leading launch and space systems company, has today announced the launch window for its first Electron mission in 2022, a dedicated mission for BlackSky (NYSE: [BKSY](http://www.blacksky.com/)) through global launch services provider Spaceflight Inc.
+**Long Beach, California. 18 January 2022** – Rocket Lab USA, Inc (Nasdaq: [RKLB](https://investors.rocketlabcorp.com/)), a leading launch and space systems company, has today announced the launch window for its first Electron mission in 2022, a dedicated mission for BlackSky (NYSE: [BKSY](http://www.blacksky.com/)) through global launch services provider Spaceflight Inc.
 
 Electron is scheduled to launch the “Without Mission A Beat” mission from Rocket Lab Launch Complex 1 in New Zealand during a launch window that opens February 4, 2022 UTC. The “Without Mission A Beat” launch will be the fifth and sixth satellites delivered to space for BlackSky by Rocket Lab in the past three months. This dedicated mission will be Rocket Lab’s 24<sup>th</sup> Electron launch and first mission of 2022. Rocket Lab will not be attempting to recover Electron for this mission.
 

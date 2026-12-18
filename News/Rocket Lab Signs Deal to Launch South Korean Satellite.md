@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Signs Deal to Launch South Korean Satellite  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
+source: https://rocketlabcorp.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
 author:
   - "[[Rocket Lab]]"
 published: 2023-12-07
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #contract #electron
 **Title:** Rocket Lab Signs Deal to Launch South Korean Satellite  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-12-07
 **Description:** *KAIST’s NeonSat-1 will launch as the primary payload on an Electron rideshare mission with NASA in the first half of 2024.*
 **Customer:** [[KAIST]]
 **Mission:** [[047 - Beginning Of The Swarm]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
+Source: https://rocketlabcorp.com/updates/rocket-lab-signs-deal-to-launch-south-korean-satellite/
 
 ***KAIST’s NeonSat-1 will launch as the primary payload on an Electron rideshare mission with NASA in the first half of 2024.***
 

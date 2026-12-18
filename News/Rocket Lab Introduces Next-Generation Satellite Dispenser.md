@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Introduces Next-Generation Satellite Dispenser "
-source: "https://www.rocketlabusa.com/updates/new-blog-post-17/"
+source: "https://rocketlabcorp.com/updates/new-blog-post-17/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-08-05
@@ -12,12 +12,12 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Introduces Next-Generation Satellite Dispenser 
-**Source:** https://www.rocketlabusa.com/updates/new-blog-post-17/
+**Source:** https://rocketlabcorp.com/updates/new-blog-post-17/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-08-05
 **Description:** *Long Beach, Calif. August 5, 2024*– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, introduced its next generation satellite separation system, the Advanced Satellite Dispenser (ASD), at the Small Satellite Conference in Logan, Utah.
 
-**Source**: https://www.rocketlabusa.com/updates/new-blog-post-17/
+**Source**: https://rocketlabcorp.com/updates/new-blog-post-17/
 
 **Long Beach, Calif. August 5, 2024**– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, introduced its next generation satellite separation system, the [[Advanced Satellite Dispenser (ASD)]], at the Small Satellite Conference in Logan, Utah.
 
@@ -29,7 +29,7 @@ Innovating on its predecessor the CSD, the ASD provides customers with the optio
 
 Rocket Lab expanded its development and supply of satellite separation systems and dispenser when the Company acquired Planetary Systems Corporation in 2021, a Maryland-based leader in separation systems and satellite dispensers that has been trusted by the global space industry for more than 25 years. Today, Rocket Lab’s separation systems are used on most active U.S. launch vehicles and have successfully deployed more than 360 spacecraft to orbit.
 
-Learn more about Rocket Lab’s family of Satellite Dispensers and Separation Systems: [Separation Systems  (rocketlabusa.com)](https://www.rocketlabusa.com/space-systems/separation-systems/)
+Learn more about Rocket Lab’s family of Satellite Dispensers and Separation Systems: [Separation Systems  (rocketlabusa.com)](https://rocketlabcorp.com/space-systems/separation-systems/)
 
 ---
 

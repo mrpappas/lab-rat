@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Introduces Dedicated National Security Subsidiary "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-12-01
@@ -11,13 +11,13 @@ partner: "[[Rocket Lab National Security (RLNS)]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Introduces Dedicated National Security Subsidiary 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-12-01
 **Description:** Rocket Lab National Security will serve the U.S. and its allies with responsive and reliable launch services, spacecraft manufacturing, and space systems capabilities
 **Partner:** [[Rocket Lab National Security (RLNS)]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/
+Source: https://rocketlabcorp.com/updates/rocket-lab-introduces-dedicated-national-security-subsidiary/
 
 [[Rocket Lab National Security (RLNS)]] will serve the U.S. and its allies with responsive and reliable launch services, spacecraft manufacturing, and space systems capabilities*
 

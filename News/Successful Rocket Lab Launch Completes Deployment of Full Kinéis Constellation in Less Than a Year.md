@@ -1,6 +1,6 @@
 ---
 title: Successful Rocket Lab Launch Completes Deployment of Full Kinéis Constellation in Less Than a Year | Rocket Lab
-source: https://www.rocketlabusa.com/updates/successful-rocket-lab-launch-completes-deployment-of-full-kineis-constellation-in-less-than-a-year/
+source: https://rocketlabcorp.com/updates/successful-rocket-lab-launch-completes-deployment-of-full-kineis-constellation-in-less-than-a-year/
 author:
   - "[[Rocket Lab]]"
 published: 2025-03-18
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #launch #electron #rutherford
 **Title:** Successful Rocket Lab Launch Completes Deployment of Full Kinéis Constellation in Less Than a Year
-**Source:** https://www.rocketlabusa.com/updates/successful-rocket-lab-launch-completes-deployment-of-full-kineis-constellation-in-less-than-a-year/
+**Source:** https://rocketlabcorp.com/updates/successful-rocket-lab-launch-completes-deployment-of-full-kineis-constellation-in-less-than-a-year/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-18
 **Customer:** [[Kinéis]]

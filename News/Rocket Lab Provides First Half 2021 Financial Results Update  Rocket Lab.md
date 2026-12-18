@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Provides First Half 2021 Financial Results Update "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-provides-first-half-2021-financial-results-update/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-provides-first-half-2021-financial-results-update/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-09-08
@@ -9,7 +9,7 @@ description: "Revenue of $29.5M, representing 237% Year-on-Year revenue growth, 
 ---
 >[!summary]
 **Title:** Rocket Lab Provides First Half 2021 Financial Results Update 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-provides-first-half-2021-financial-results-update/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-provides-first-half-2021-financial-results-update/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-09-08
 **Description:** Revenue of $29.5M, representing 237% Year-on-Year revenue growth, accompanied by an expansion in gross margins from negative 67% to a positive 13%.
@@ -41,4 +41,4 @@ description: "Revenue of $29.5M, representing 237% Year-on-Year revenue growth, 
 
 **Conference Call Information**
 
-Rocket Lab will host a conference call for investors at 1:30 p.m. PT (4:30 p.m. ET) today to discuss these business highlights and financial results, and to provide our outlook for the third quarter ending September 30, 2021, fourth quarter ending December 31, 2021, and other updates. The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabusa.com/events-and-presentations/events](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&esheet=52488270&newsitemid=20210908006048&lan=en-US&anchor=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&index=1&md5=5cf9c106e33bf31089ca9dd19a9e87bb)
+Rocket Lab will host a conference call for investors at 1:30 p.m. PT (4:30 p.m. ET) today to discuss these business highlights and financial results, and to provide our outlook for the third quarter ending September 30, 2021, fourth quarter ending December 31, 2021, and other updates. The live webcast and a replay of the webcast will be available on Rocket Lab’s Investor Relations website: [https://investors.rocketlabcorp.com/events-presentations/events](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&esheet=52488270&newsitemid=20210908006048&lan=en-US&anchor=https%3A%2F%2Finvestors.rocketlabusa.com%2Fevents-and-presentations%2Fevents&index=1&md5=5cf9c106e33bf31089ca9dd19a9e87bb)

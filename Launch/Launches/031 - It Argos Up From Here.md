@@ -14,7 +14,7 @@ target_orbit: 750 km | 98°
 payload_mass: 118 kg
 recovery: No Attempt
 headline: "Electron carried a satellite that collects data from sensors all over the world, and set a new yearly record."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/it-argos-up-from-here/
+mission_link: https://rocketlabcorp.com/missions/launches/it-argos-up-from-here/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  031 - It Argos Up From Here
 
@@ -38,7 +38,7 @@ It was Rocket Lab's eighth launch of 2022, one more than its previous record of 
 | **Target Orbit** | 750 km \| 98°                                                                                           |
 | Achieved Orbit   | 744 x 761 km \| 98.32°                                                                                  |
 | **Recovery**     | No Attempt                                                                                              |
-| **Mission Link** | [It Argos Up From Here](https://www.rocketlabusa.com/missions/missions-launched/it-argos-up-from-here/) |
+| **Mission Link** | [It Argos Up From Here](https://rocketlabcorp.com/missions/launches/it-argos-up-from-here/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F31-It-Argos-Up-From-Here-Press-Kit-v4.pdf)    |
 
 

@@ -27,4 +27,4 @@ The funds were allocated to:
 >- **Advancing Launch Capabilities: Preparing for the test flight program of the Electron rocket, aiming to provide frequent and reliable access to space for small satellites.**
 
 ### Sources: 
-https://www.rocketlabusa.com/updates/series-d-financing
+https://rocketlabcorp.com/updates/series-d-financing/

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Secures A-Round Funding from Khosla Ventures "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-secures-a-round-funding-from-khosla-ventures/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-secures-a-round-funding-from-khosla-ventures/"
 author:
   - "[[Rocket Lab]]"
 published: 2013-10-01
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #capital-raise
 **Title:** Rocket Lab Secures A-Round Funding from Khosla Ventures 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-secures-a-round-funding-from-khosla-ventures/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-secures-a-round-funding-from-khosla-ventures/
 **Author:** [[Rocket Lab]]
 **Published:** 2013-10-01
 **Description:** Rocket Lab is excited to announce the successful raising of A-Round venture capital funding from Silicon Valley-based Khosla Ventures.

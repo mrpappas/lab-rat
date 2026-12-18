@@ -25,7 +25,7 @@ Brad Warezak ran information technology at Rocket Lab, from internal systems to 
 
 Before that he spent five years leading IT at Howmet Fastening Systems, 12 years at Broadcom, where he led the business applications team, and five years as a consultant at PeopleSoft and Oracle. He has an MBA from the University of Arizona and a bachelor's degree from Michigan State University.
 
-Source: [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/), from when he worked there
+Source: [Rocket Lab's team page](https://rocketlabcorp.com/about/team/), from when he worked there
 
 ## 💼 SEC Filings
 ```dataview

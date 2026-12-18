@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to launch rideshare mission for Spaceflight "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-rideshare-mission-for-spaceflight/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-rideshare-mission-for-spaceflight/
 author:
   - "[[Rocket Lab]]"
 published: 2019-05-10
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to launch rideshare mission for Spaceflight 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-rideshare-mission-for-spaceflight/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-rideshare-mission-for-spaceflight/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-05-10
 **Description:** *Rocket Lab to launch rideshare mission for Spaceflight*

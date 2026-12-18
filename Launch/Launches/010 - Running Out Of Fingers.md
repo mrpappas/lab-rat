@@ -17,7 +17,7 @@ target_orbit: 385 x 400 km | 97°
 payload_mass: 77 kg
 recovery: Controlled (Atmosphere Test)
 headline: "Electron carried seven satellites, and its booster was guided back through the atmosphere for the first time."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/running-out-of-fingers/
+mission_link: https://rocketlabcorp.com/missions/launches/running-out-of-fingers/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  010 - Running Out Of Fingers
 
@@ -38,7 +38,7 @@ On top were six tiny satellites, based on 5 cm cubes, from [[Alba Orbital]]. The
 | **Target Orbit** | 385 x 400 km &#124; 97°                                                                                   |
 | **Payload Mass** | 77 kg                                                                                                     |
 | **Recovery**     | Controlled (Atmosphere Test)                                                                              |
-| **Mission Link** | [Running Out Of Fingers](https://www.rocketlabusa.com/missions/missions-launched/running-out-of-fingers/) |
+| **Mission Link** | [Running Out Of Fingers](https://rocketlabcorp.com/missions/launches/running-out-of-fingers/) |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/F10-Running-Out-of-Fingers-Presskit.pdf)         |
 
 ![[Pasted image 20250406132111.png|300]]

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Launch Date for 50th Electron Mission, Prepares to Deploy Five Satellites for Kinéis "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
 author:
   - "[[Rocket Lab]]"
 published: 2024-06-07
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Sets Launch Date for 50th Electron Mission, Prepares to Deploy Five Satellites for Kinéis 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-06-07
 **Description:** The milestone mission is the first of five dedicated launches to deploy a 25-satellite constellation for French Internet-of-Things company Kinéis
 **Customer:** [[Kinéis]]
 **Mission:** [[050 - No Time Toulouse]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
+Source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-50th-electron-mission-prepares-to-deploy-five-satellites-for-kineis/
 
 *The milestone mission is the first of five dedicated launches to deploy a 25-satellite constellation for French Internet-of-Things company Kinéis*
 
@@ -53,7 +53,7 @@ The ‘No Time Toulouse’ mission will mark:
 - 190 satellites launched by Electron.
 - Eighth Electron mission of 2024.
 
-The launch will broadcast live at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream)
+The launch will broadcast live at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/)
 
 ---
 

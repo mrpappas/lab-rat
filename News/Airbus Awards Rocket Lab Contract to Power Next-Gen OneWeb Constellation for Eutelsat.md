@@ -1,6 +1,6 @@
 ---
 title: "Airbus Awards Rocket Lab Contract to Power Next-Gen OneWeb Constellation for Eutelsat | Rocket Lab"
-source: "https://www.rocketlabusa.com/updates/airbus-awards-rocket-lab-contract-to-power-next-gen-oneweb-constellation-for-eutelsat/"
+source: "https://rocketlabcorp.com/updates/airbus-awards-rocket-lab-contract-to-power-next-gen-oneweb-constellation-for-eutelsat/"
 author: "[[Rocket Lab]]"
 published: 2025-03-12
 customer: 
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 > #space-systems #solar
 **Title:** Airbus Awards Rocket Lab Contract to Power Next-Gen OneWeb Constellation for Eutelsat
-**Source:** https://www.rocketlabusa.com/updates/airbus-awards-rocket-lab-contract-to-power-next-gen-oneweb-constellation-for-eutelsat/
+**Source:** https://rocketlabcorp.com/updates/airbus-awards-rocket-lab-contract-to-power-next-gen-oneweb-constellation-for-eutelsat/
 **Author:** [[Rocket Lab]]
 **Published:** 2025-03-12
 **Customer**: [[Airbus]], [[Eutelsat Group]]
@@ -30,5 +30,5 @@ Brad Clevenger, Vice President of Space Systems at Rocket Lab, stated, "We’re 
 
 In 2021, Rocket Lab provided more than 450 shipsets of solar array panels to Airbus for their first fleet of OneWeb satellites. Airbus is set to build the first batch of their next-gen 100 satellites with delivery targeted for 2026.
 
-Learn more about Rocket Lab’s Space Solar Solutions: [Solar Solutions | Rocket Lab](https://www.rocketlabusa.com/updates/airbus-awards-rocket-lab-contract-to-power-next-gen-oneweb-constellation-for-eutelsat/space-systems/solar/) 
+Learn more about Rocket Lab’s Space Solar Solutions: [Solar Solutions | Rocket Lab](https://rocketlabcorp.com/space-systems/solar/) 
 

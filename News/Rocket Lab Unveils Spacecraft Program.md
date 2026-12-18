@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Unveils Spacecraft Program "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-unveils-spacecraft-program/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-unveils-spacecraft-program/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-04-08
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #space-systems #photon
 **Title:** Rocket Lab Unveils Spacecraft Program 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-unveils-spacecraft-program/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-unveils-spacecraft-program/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-04-08
 **Description:** *Rocket Lab Unveils Spacecraft Program *

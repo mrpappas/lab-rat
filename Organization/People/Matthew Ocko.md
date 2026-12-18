@@ -23,7 +23,7 @@ Matthew Ocko co-founded the venture capital firm [[DCVC]] in 2010 and helps run 
 
 He was an investor at several other firms before that, including VantagePoint Ventures and Sevin Rosen Funds. From 1984 to 1991 he helped found and run Da Vinci Systems, an email software maker. He has a physics degree from Yale University.
 
-Sources: [[11-10-25 8-K - Q3 2025 Results and Matt Ocko Resignation|SEC filing]], [Rocket Lab's team page](https://www.rocketlabusa.com/about/team/)
+Sources: [[11-10-25 8-K - Q3 2025 Results and Matt Ocko Resignation|SEC filing]], [Rocket Lab's team page](https://rocketlabcorp.com/about/team/)
 
 ## 💼 SEC Filings
 ```dataview

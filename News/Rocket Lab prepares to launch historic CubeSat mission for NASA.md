@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab prepares to launch historic CubeSat mission for NASA  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-prepares-to-launch-historic-small-satellite-mission-for-nasa/
+source: https://rocketlabcorp.com/updates/rocket-lab-prepares-to-launch-historic-small-satellite-mission-for-nasa/
 author:
   - "[[Rocket Lab]]"
 published: 2018-12-04
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab prepares to launch historic CubeSat mission for NASA  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-prepares-to-launch-historic-small-satellite-mission-for-nasa/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-prepares-to-launch-historic-small-satellite-mission-for-nasa/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-12-04
 **Description:** *Rocket Lab prepares to launch historic CubeSat mission for NASA *

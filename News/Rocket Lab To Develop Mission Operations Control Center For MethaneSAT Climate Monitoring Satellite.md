@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab To Develop Mission Operations Control Center For MethaneSAT Climate Monitoring Satellite "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-develop-mission-operations-control-center-for-methanesat-climate-monitoring-satellite/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-develop-mission-operations-control-center-for-methanesat-climate-monitoring-satellite/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-04-22
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab To Develop Mission Operations Control Center For MethaneSAT Climate Monitoring Satellite 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-develop-mission-operations-control-center-for-methanesat-climate-monitoring-satellite/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-develop-mission-operations-control-center-for-methanesat-climate-monitoring-satellite/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-04-22
 **Description:** *Long Beach, California. April 22nd , 2021 –* Rocket Lab, the global leader in launch and space systems, will play a critical role in an international climate change mission by developing a Mission Operations Control Center (MOCC) for MethaneSAT, a unique satellite mission created to foster and accelerate reductions in the emissions of methane, a potent greenhouse gas responsible for at least a quarter of today’s planetary warming.

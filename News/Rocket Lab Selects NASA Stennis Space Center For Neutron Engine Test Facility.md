@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Selects NASA Stennis Space Center For Neutron Engine Test Facility  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/"
 author:
   - "[[Rocket Lab]]"
 published: 2022-09-21
@@ -14,13 +14,13 @@ tags:
 >[!summary]
 #archimedes #neutron
 **Title:** Rocket Lab Selects NASA Stennis Space Center For Neutron Engine Test Facility  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-09-21
 **Description:** *<br />*
 **Location:** [[Archimedes Test Complex]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/
+Source: https://rocketlabcorp.com/updates/rocket-lab-selects-nasa-stennis-space-center-for-neutron-engine-test-facility/
 
 Long Beach, California. September 21, 2022 – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab”, or “the Company”), a leading launch and space systems company, today revealed it has selected NASA’s historic Stennis Space Center in Mississippi as the location of its engine test facility for its reusable rocket, Neutron.
 

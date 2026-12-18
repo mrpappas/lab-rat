@@ -15,7 +15,7 @@ target_orbit: 550 km | 32°
 payload_mass: 10 kg
 recovery: No Attempt
 headline: "Electron carried the last two of NASA's four TROPICS satellites, which watch hurricanes form."
-mission_link: https://www.rocketlabusa.com/missions/missions-launched/coming-to-a-storm-near-you/
+mission_link: https://rocketlabcorp.com/missions/launches/coming-to-a-storm-near-you/
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span>  037 - Coming To A Storm Near You
  
@@ -40,7 +40,7 @@ TROPICS is a group of four small satellites that pass over tropical storms again
 | **Target Orbit**    | 550 km \| 32°                                                                                                     |
 | **Achieved Orbits** | **TROPICS SV03**: 538 x 555 km \| 32.73°<br>**TROPICS SV07**: 536 x 556 km \| 32.73°                              |
 | **Recovery**        | No Attempt                                                                                                        |
-| **Mission Link**    | [Coming To A Storm Near You](https://www.rocketlabusa.com/missions/missions-launched/coming-to-a-storm-near-you/) |
+| **Mission Link**    | [Coming To A Storm Near You](https://rocketlabcorp.com/missions/launches/coming-to-a-storm-near-you/) |
 | **Press Kit**       | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/TROPICS-PRESS-KIT-F36-F37.pdf)                           |
 
 ![[Pasted image 20250406141023.png|300]]

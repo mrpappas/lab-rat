@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab successfully launches three R&D satellites to orbit for the U.S. Air Force "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-three-r-and-d-satellites-to-orbit-for-the-u-s-air-force/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-three-r-and-d-satellites-to-orbit-for-the-u-s-air-force/
 author:
   - "[[Rocket Lab]]"
 published: 2019-05-05
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab successfully launches three R&D satellites to orbit for the U.S. Air Force 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-three-r-and-d-satellites-to-orbit-for-the-u-s-air-force/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-three-r-and-d-satellites-to-orbit-for-the-u-s-air-force/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-05-05
 **Description:** *Rocket Lab successfully launches three R&amp;D satellites to orbit for the U.S. Air Force*
