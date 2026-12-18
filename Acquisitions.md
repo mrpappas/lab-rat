@@ -4,17 +4,17 @@
 | Company                                 | Closed           | Price                                         | Source |
 | --------------------------------------- | ---------------- | --------------------------------------------- | ------ |
 | [[Iridium]]                             | December 17 2026 | About $8.0 billion with debt. $27.00 in cash and 0.4 Rocket Lab shares for each Iridium share | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000175392626002444/g086077_ex99-1.htm) |
-| Motiv Space Systems                     | May 26 2026      | $44.5 million                                 | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm) |
+| [[Motiv Space Systems]]                 | May 26 2026      | $44.5 million                                 | [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm) |
 | [[Mynaric]]                             | April 14 2026    | $155.3 million, almost all in shares          | [[04-14-26 8-K - Mynaric Acquisition Completed\|SEC filing]] |
-| Precision Components Limited            | February 26 2026 | Unknown                                       | [News release](https://investors.rocketlabcorp.com/node/12076/pdf) |
-| Optical Support Inc.                    | February 2026    | Unknown                                       | [[2025 Q4\|2025 Q4 report]] |
+| [[Precision Components Limited]]        | February 2026    | Not disclosed                                    | [News release](https://investors.rocketlabcorp.com/node/12076/pdf) |
+| [[Optical Support Inc]]                 | February 2026    | Not disclosed                                    | [[2025 Q4\|2025 Q4 report]] |
 | [[Geost]]                               | August 12 2025   | $275 million in cash and shares, and up to $50 million more | [[08-12-25 8-K - Geost Acquisition Completed\|SEC filing]] |
 | [[SolAero Technologies]]                | January 18 2022  | $80 million                                   | [[1-19-22 8-K - SolAero Acquisition\|SEC filing]] |
 | [[Planetary Systems Corporation (PSC)]] | December 1 2021  | $42 million and 1,720,841 shares, and up to 956,023 more shares | [[Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation\|News release]] |
 | [[Advanced Solutions Inc]]              | October 12 2021  | $40 million, and up to $5.5 million more      | [[10-12-21 8-K - Acquisition Agreement with ASI Aerospace LLC\|SEC filing]] |
 | [[Sinclair Interplanetary]]             | April 30 2020    | Undisclosed                                   | [[Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary\|News release]] |
 
-Planetary Systems and Sinclair are listed with the day Rocket Lab announced that the purchase had closed.
+Planetary Systems and Sinclair are listed with the day Rocket Lab announced that the purchase had closed. Precision Components and Optical Support were announced on February 26, 2026, and Rocket Lab did not say which day they closed.
 
 ## Asset Purchases
 ### Virgin Orbit
