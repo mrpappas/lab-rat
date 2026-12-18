@@ -41,7 +41,8 @@ const KIND: Record<string, string> = {
   "Separation Systems": "Separation system",
   "Solar Solutions": "Solar power",
   "Star Trackers": "Star tracker",
-  "Optical Communication": "Laser communication",
+  "Optical Communication": "Laser terminal",
+  "Electric Propulsion": "Electric thruster",
   Robotics: "Robotics",
   Structures: "Structures",
   Software: "Software",
@@ -52,6 +53,7 @@ const IDS: Record<string, string> = {
   engines: "propulsion",
   "solar power": "solar-solutions",
   "satellite parts": "satellite-parts",
+  "laser communication": "optical-communication",
 }
 const SHOWN_SPECS = 4
 const PATCHES = 12
