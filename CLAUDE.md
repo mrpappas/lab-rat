@@ -124,6 +124,18 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - `![[Rutherford]]` shows a small card that leads to that page, not the whole page.
 - A rocket's launch numbers come from the launch pages (`vehicle`). Every page ends with "More ..." (the rest of its group) and "In the archive".
 
+## Mission pages
+
+- A mission is anything Rocket Lab works on that is more than a launch contract: spacecraft it builds, programs it supplies parts or software for, its own test spacecraft, and studies and proposals. Parts-only programs get a page only if Rocket Lab put out a release that names them. Aspera and STP-S30 are launch-only and stay for now; the owner may move them later.
+- The website does not design these pages yet. They are plain notes that end with "In the archive". The owner is looking at a mockup (2026-12-18). Until it is approved, change no website code for them.
+- Properties: `headline` (one or two plain sentences), `status` (`Proposed`, `In development`, `Awaiting launch`, `In orbit`, `Completed`, `Ended` or `Unknown`), `role` (a list of what Rocket Lab does: `Spacecraft`, `Launch`, `Operations`, `Solar power`, `Software`, `Components`, `Ground systems`, `Study`), `customer`, `hardware`, `subsidiary`, `contract`, `contract_value` (short, such as `"$515 million"`; leave it out if it was not disclosed), `announced`, `launched` (the UTC day) or `launch_window` (the announced wording, such as `"No earlier than late 2027"`), `launch` (the launch page, if Rocket Lab flew it), `launch_vehicle`, `launch_site`, and `last_checked` (the day the facts were last compared with their sources).
+- `title` is optional and replaces the file name as the title, without changing the address. It is used where a mission was renamed: GLIDE, NOAA SWFO-L1 and Viasat Echo (the spacecraft is called Maxwell).
+- Sections, in this order: `## Summary`, `## Rocket Lab's role`, `## Launch`, `## Spacecraft`, `## Objectives`, `## Timeline`, `## News`, `## Media`, `## Links`. Leave out the ones that don't apply.
+- `## Timeline` is a list with one dated step per line, such as `- 2025-11-13: Launched on New Glenn.` Write `2025-11` or `2025` if the day is not known.
+- Always say plainly what Rocket Lab did and did not do (build, launch, operate), and write "not confirmed" for anything a source does not give. Numbers from slides or forums are marked "(unofficial)".
+- Other pages show parts of these pages: `![[CAPSTONE#Summary]]`, `![[LOXSAT#LOXSAT-1]]`, `![[VICTUS HAZE#VICTUS HAZE 2 (Rocket Lab Pioneer)]]`, and links to `Varda W Missions#W-1` to `#W-3`. Renaming those headings breaks them.
+- The news table on a mission page lists the releases whose `mission` property links to it, so add the mission to each new release about it.
+
 ## People and partner pages
 
 - The website designs every page in `Organization/People` and `Organization/Partners`, and the lists `People`, `Board of Directors` and `Partners`, with `.site/scripts/organization.ts`. In the vault they stay plain notes and Dataview tables.
@@ -165,7 +177,8 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
    - How the list stays true. Dates slip and missions are renamed or dropped, so each entry needs its source and the date it was last checked.
    - Where it shows: probably the launch lists and the home page.
    - What exists already: a launch page with `outcome: ⌛` says "Not flown yet", and the launch lists name such pages in a "Not flown yet" line (`.site/scripts/launch-lists.ts`). No page uses it today. `Missions/LOXSAT.md` and `Missions/Aspera.md` exist, and still link to rocketlabusa.com.
-2. **Last: automation.** A scheduled task that drafts updates for the owner to review.
+2. **Mission pages and list: the design.** The owner has a mockup (2026-12-18): a header with the picture, headline and buttons, four tiles (status, Rocket Lab's part, launch, contract), the timeline as dated rows, and a list grouped by status with buttons for the kind of mission. Build it only after the owner approves, in `.site/scripts/missions.ts`, from the properties under "Mission pages".
+3. **Last: automation.** A scheduled task that drafts updates for the owner to review.
 
 ### Loose ends, waiting for a source or the owner
 
@@ -178,6 +191,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Company: logos for Motiv, Precision Components, Optical Support and Rocket Lab Germany. Five people have the group `Unconfirmed` (Lars Hoffman has left; the date is unknown). The longer texts of the launch customers were not all checked.
 - Text for the pages that have none, listed in the pull request from `nav-6-polish`.
 - Old links that have no match, listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`.
+- Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-21), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. The owner has not yet said whether to rename `Viasat Echo` to Maxwell. No page yet for the Space Based Interceptor work with Raytheon (one line in the Q1 2026 results is the only source). The 2026 releases about Heimdall GEO, SB-AMTI, Globalstar and Maxwell have no News page.
 
 ### Done
 
@@ -193,3 +207,4 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - 2026-12-18: the Hardware list and pages redesigned, numbers checked against Rocket Lab's pages and data sheets, and new pages for IMM-α, ST-HP, Gauss, CONDOR Mk3.1, Hawk, Robotics and Mechanisms and Composite Structures.
 - 2026-12-18: the redirect helper. Only 68 forwarding rules stay in `_redirects`.
 - 2026-12-18: the launches chart on the home page no longer covers the top menu.
+- 2026-12-18: Missions: the 15 existing pages checked against their sources and rewritten in one layout, and 15 pages added (five spacecraft programs, two Photon demos, two Mars proposals and six parts-only programs).
