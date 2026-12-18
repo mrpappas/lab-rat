@@ -1,0 +1,60 @@
+# Keeps the share pictures of the filing pages ready, so the website's build doesn't have to draw them.
+#
+# After every change to main, this draws the pictures that are new or changed (usually none or one or two),
+# and saves the whole set as one file, share-pictures.tar, on the GitHub release "share-pictures".
+# Cloudflare's build downloads that file (scripts/share-card.ts) and only draws what is still missing.
+# Nothing is added to the vault or to main. To redo it by hand: Actions > Share pictures > Run workflow.
+name: Share pictures
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write # to update the release
+
+concurrency:
+  group: share-pictures
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .site/package-lock.json
+
+      - name: Install
+        working-directory: .site
+        run: npm ci
+
+      - name: Draw the pictures that are new or changed
+        working-directory: .site
+        env:
+          SHARE_STASH_OUT: ${{ runner.temp }}/share-pictures
+        run: npx tsx scripts/prepare.ts ..
+
+      - name: Save them on the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ ! -f "$RUNNER_TEMP/share-pictures.changed" ]; then
+            echo "The pictures on the release are already up to date."
+            exit 0
+          fi
+          cd "$RUNNER_TEMP/share-pictures"
+          tar -cf "$RUNNER_TEMP/share-pictures.tar" card-*.png
+          if ! gh release view share-pictures >/dev/null 2>&1; then
+            gh release create share-pictures --prerelease --latest=false \
+              --title "Share pictures (kept up to date automatically)" \
+              --notes "The share pictures of the filing pages, for the website's build. Made by .github/workflows/share-pictures.yml after every change to main. Please don't delete it: without it, each build draws every picture again (slower, but nothing breaks)."
+          fi
+          gh release upload share-pictures "$RUNNER_TEMP/share-pictures.tar" --clobber
+          echo "Saved $(ls card-*.png | wc -l) pictures."

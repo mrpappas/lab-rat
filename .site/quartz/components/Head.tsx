@@ -49,7 +49,11 @@ export default (() => {
     const usesCustomOgImage = ctx.cfg.plugins.emitters.some((e) => e.name === "CustomOgImages")
     // the Fonts plugin (configuration.fonts, on by default) loads the fonts itself
     const fontsPluginOn = ctx.cfg.plugins.emitters.some((e) => e.name === "Fonts")
-    const ogImageDefaultPath = `https://${cfg.baseUrl}/static/og-image.png`
+    // a page can name its own preview picture with `socialImage` (the filing pages do: scripts/filings.ts)
+    const ownImage = fileData.frontmatter?.socialImage as string | undefined
+    const ogImageDefaultPath = ownImage
+      ? `https://${cfg.baseUrl}/${encodeURI(ownImage.replace(/^\/+/, ""))}`
+      : `https://${cfg.baseUrl}/static/og-image.png`
 
     const coreStylesheet = css[0]?.content
     const coreScript = js.find(
@@ -88,7 +92,7 @@ export default (() => {
         <meta property="og:description" content={description} />
         <meta property="og:image:alt" content={description} />
 
-        {!usesCustomOgImage && (
+        {(!usesCustomOgImage || ownImage) && (
           <>
             <meta property="og:image" content={ogImageDefaultPath} />
             <meta property="og:image:url" content={ogImageDefaultPath} />
@@ -97,6 +101,8 @@ export default (() => {
               property="og:image:type"
               content={`image/${getFileExtension(ogImageDefaultPath) ?? "png"}`}
             />
+            {ownImage && <meta property="og:image:width" content="1200" />}
+            {ownImage && <meta property="og:image:height" content="630" />}
           </>
         )}
 

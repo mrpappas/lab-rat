@@ -95,6 +95,9 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - The official list is SEC company number 1819994: `https://data.sec.gov/submissions/CIK0001819994.json`. Name each PDF after the filing's SEC number, such as `0001628280-25-038900.pdf`.
 - If the same document was filed several times on one day, once per registration, make one page and say so in the notes. A Form 425 that copies an 8-K gets a short page that links to it and uses the same PDF.
 - Keep `$` and full stops out of file names.
+- Share pictures: every Form 4 and Form 144 page gets a picture of its key facts, with the title and the one-sentence summary above them (`.site/scripts/share-card.ts`, 1200 × 630, dark colors from `palette.scss`). It is drawn on every build from the same numbers as the page, so a corrected filing page corrects its picture too. The page's Share button posts the title and summary with the link (X and Bluesky then show the picture as the preview), copies the link or saves the picture; on a phone it opens the phone's own share menu with the picture. Link previews use it through `socialImage` (`Head.tsx`).
+- The finished pictures are kept between builds as one file on the GitHub release `share-pictures`, which the Action `.github/workflows/share-pictures.yml` updates after every change to `main`. The website's build downloads it and only draws pictures that are new or changed, so it stays fast. Don't delete that release: the site still works without it, but every build then draws all the pictures again (about a minute). To refresh it by hand: Actions > Share pictures > Run workflow.
+- The pictures use plain copies of Archivo in `.site/scripts/share/`, made by `make-fonts.py`. Run it again only to change a weight or width.
 - The yearly notes, such as `SEC Filings (2025).md`, are for Obsidian. On the website their addresses lead to the main list with that year chosen.
 
 ## Launch pages
@@ -230,5 +233,6 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - 2026-12-18: the redirect helper. Only 68 forwarding rules stay in `_redirects`.
 - 2026-12-18: the launches chart on the home page no longer covers the top menu.
 - 2026-12-18: Missions: the 15 existing pages checked against their sources and rewritten in one layout, and 15 pages added (five spacecraft programs, two Photon demos, two Mars proposals and six parts-only programs).
+- 2026-12-18: share pictures and a Share button for every Form 4 and Form 144 page.
 - 2026-12-18: Missions moved out of the Launches menu into a section of its own, with a violet color and a panel on the home page.
 - 2026-12-18: the Locations list (a map of every site) and pages redesigned, the eleven old pages filled in and checked against Rocket Lab's releases, website and 2025 annual report, and new pages for Launch Complex 4, the Engine Development Center, Kopuku, Warkworth, the Auckland Machine Complex, Albuquerque, Silver Spring, Tucson, Pasadena, Munich and Washington.

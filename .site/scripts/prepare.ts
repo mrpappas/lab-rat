@@ -14,6 +14,7 @@ import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
+import { renderCards } from "./share-card"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
@@ -623,6 +624,23 @@ for (const [name, file] of portraits) {
       .webp({ quality: 82 })
       .toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
+}
+// the share pictures of the Form 4 and Form 144 pages, with the person's photo from above
+{
+  const started = Date.now()
+  const cards = filings.cards()
+  const photos = new Map<string, string>() // person -> small photo, made once per person
+  for (const c of cards) {
+    if (!c.who) continue
+    const name = c.who.photo ?? ""
+    const file = portraits.get(name)
+    if (file && !photos.has(name)) photos.set(name, `data:image/png;base64,${(await sharp(path.join(cache, "photo-" + file)).resize(184, 184).png().toBuffer()).toString("base64")}`)
+    c.who.photo = photos.get(name)
+  }
+  const twice = cards.map((c) => c.file).filter((f, i, all) => all.indexOf(f) !== i)
+  if (twice.length) console.warn("two share pictures would have the same name:", twice.join(", "))
+  const { made, fetched } = await renderCards(cards, cache, path.join(out, "assets/share"), (s) => createHash("md5").update(s).digest("hex"))
+  console.log(`${cards.length} share pictures: ${made} drawn, ${fetched} downloaded, the rest already here, in ${((Date.now() - started) / 1000).toFixed(1)} s`)
 }
 fs.mkdirSync(path.join(out, "assets/hardware"), { recursive: true })
 for (const [file, img] of thumbs) {
