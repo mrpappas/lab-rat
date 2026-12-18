@@ -76,6 +76,8 @@ body[data-slug="index"] {
   h1 { font-size: clamp(2.1rem, 4vw, 3.25rem); font-weight: 760; font-stretch: 122%; line-height: 1.04; letter-spacing: -0.025em; margin: 0; }
   .tally { margin: 0.9rem 0 0; max-width: none; color: var(--gray); font-size: 1.05rem; line-height: 1.45; }
 }
+/* the headline stays on one line where there is room; "Rocket Lab" is never split */
+@media (width >= 1100px) { .top { grid-template-columns: auto minmax(0, 1fr); h1 { white-space: nowrap; } } }
 .years { display: flex; align-items: flex-end; gap: 4px; height: 190px;
   button {
     flex: 1 1 0; min-width: 0; height: 100%; padding: 0; border: 0; background: none; color: var(--gray); font: inherit; font-size: 0.95rem; line-height: 1.3;
