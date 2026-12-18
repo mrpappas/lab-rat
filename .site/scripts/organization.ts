@@ -38,6 +38,8 @@ type Site = {
 
 const PEOPLE = "Organization/People/"
 const PARTNERS = "Organization/Partners/"
+/** Companies Rocket Lab owns: the ones it bought and the ones it set up. */
+const COMPANIES = "Organization/Subsidiaries/"
 const SHOWN = 5
 const PATCHES = 12
 
@@ -87,7 +89,7 @@ const loose = (d: string) =>
 
 // ---------- reading a page as it was written ----------
 const FACT =
-  /^\s*(?:>\s*)?(?:\*\*)?(?:🔗\s*)?(?:Name|Role|Shares Owned|Joined|Left|Linked ?in|Website)\s*:?\s*(?:\*\*)?\s*:?.*$/i
+  /^\s*(?:>\s*)?(?:\*\*)?(?:🔗\s*)?(?:Name|Role|Shares Owned|Joined|Left|Linked ?in|Website|Acquired|Announced|Established|Cost|Price)\s*:?\s*(?:\*\*)?\s*:?.*$/i
 const DRAWN = /^(?:SEC Filings|Interviews|News|Launches)$/i
 /** Splits the text of a page: the start, then each "##" section. Parts the website draws itself are left out. */
 function read(p: Page) {
@@ -273,7 +275,7 @@ export function createOrganization(pages: Page[], site: Site) {
     return [start, ...named].filter((s) => s.trim()).join("\n\n")
   }
   const section = (p: Page, s: { name: string; text: string }) => {
-    if (p.src.startsWith(PARTNERS) && SYSTEMS.test(s.name)) {
+    if ((p.src.startsWith(PARTNERS) || p.src.startsWith(COMPANIES)) && SYSTEMS.test(s.name)) {
       const body = systems(p, s.text)
       return body && `## ${s.name}\n\n${body}\n`
     }
@@ -471,19 +473,39 @@ export function createOrganization(pages: Page[], site: Site) {
     if (line) data.description ??= plain(line)
     data.cssclasses = [...list(data.cssclasses), "org"]
     const kinds = kindsOf(p)
+    // a company Rocket Lab owns: when it was bought or set up, and for how much
+    const own = p.src.startsWith(COMPANIES)
+    const bought = ymd(p.data.acquired)
+    const founded = ymd(p.data.established)
+    const told = ymd(p.data.announced)
+    const since = bought || founded
+    const owned = !own
+      ? ""
+      : bought
+        ? `Part of Rocket Lab since ${loose(bought) || bought.slice(0, 4)}`
+        : founded
+          ? `Set up by Rocket Lab in ${loose(founded).replace(/ \d+,/, "") || founded.slice(0, 4)}`
+          : "A Rocket Lab company"
     return (
       [
         header(
           esc(
-            full && full !== name && full !== short(name)
-              ? full
-              : kinds.length
-                ? kinds.join(", ")
-                : "Partner",
+            own
+              ? [full && !name.toLowerCase().includes(full.toLowerCase()) ? full : "", owned].filter(Boolean).join(". ")
+              : full && full !== name && full !== short(name)
+                ? full
+                : kinds.length
+                  ? kinds.join(", ")
+                  : "Partner",
           ),
         ),
         top(logo(p, "o-logo"), line, [button("Website", p.data.website ?? p.data[" website"])]),
         tiles([
+          own && since ? tile(bought ? "Bought" : "Set up", since.slice(0, 4), loose(since), "main") : "",
+          own && bought
+            ? tile("Price", esc(plain(p.data.price) || "Not disclosed"), rich(plain(p.data.price_note)))
+            : "",
+          own && told ? tile("Announced", told.slice(0, 4), loose(told)) : "",
           flown.length
             ? tile(
                 "Launches",
@@ -515,7 +537,7 @@ export function createOrganization(pages: Page[], site: Site) {
           ? `## Launches\n\n<ul class="o-patches">${newest.slice(0, PATCHES).map(patch).join("")}</ul>${all.length > PATCHES ? `<details class="o-more"><summary>Show all ${all.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(patch).join("")}</ul></details>` : ""}\n`
           : "",
         ...sections.map((s) => section(p, s)),
-        items("News", news, "all % releases"),
+        own ? "" : items("News", news, "all % releases"),
         !line && !start && !sections.length && !all.length && !news.length
           ? `<p class="small">There is nothing here yet beyond the name. If you know more, it can be added in the vault.</p>`
           : "",
@@ -687,7 +709,7 @@ export function createOrganization(pages: Page[], site: Site) {
   }
   const isPerson = (p: Page) => p.src.startsWith(PEOPLE)
   return {
-    applies: (p: Page) => isPerson(p) || p.src.startsWith(PARTNERS) || p.src in LISTS,
+    applies: (p: Page) => isPerson(p) || p.src.startsWith(PARTNERS) || p.src.startsWith(COMPANIES) || p.src in LISTS,
     build: (p: Page, data: Record<string, any>) =>
       p.src in LISTS ? LISTS[p.src]() : isPerson(p) ? person(p, data) : partner(p, data),
   }

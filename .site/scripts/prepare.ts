@@ -369,6 +369,14 @@ const MOVED: Record<string, string> = {
   "Filings/2022/Form 4/3-16-22 Form 4 - Bessemer Venture Partners.md": "Filings/2022/Form 4/3-07-22 Form 4 - Bessemer Venture Partners.md",
   "Filings/2023/Form 3/11-02-23 Form 3 - Nina Armagno.md": "Filings/2023/Form 3/11-01-23 Form 3 - Nina Armagno.md",
   "Filings/2023/Form 4/11-02-23 Form 4 - Nina Armagno.md": "Filings/2023/Form 4/11-01-23 Form 4 - Nina Armagno.md",
+  "Organization/Partners/Geost.md": "Organization/Subsidiaries/Geost.md",
+  "Organization/Partners/Mynaric.md": "Organization/Subsidiaries/Mynaric.md",
+}
+/** Pages moved since the new website opened: the address they had on it -> the page now. */
+const MOVED_HERE: Record<string, string> = {
+  "Organization/Partners/Geost.md": "Organization/Subsidiaries/Geost.md",
+  "Organization/Partners/Mynaric.md": "Organization/Subsidiaries/Mynaric.md",
+  "Organization/Partners/Iridium.md": "Organization/Subsidiaries/Iridium.md",
 }
 /** The address Obsidian Publish used: spaces become +, and "&" and "," become %26 and %2C. */
 const oldUrl = (src: string) =>
@@ -464,7 +472,11 @@ for (const p of pages) {
   else if (lists.applies(p)) body = lists.build(p)
   else if (earnings.applies(p)) body = earnings.build(p, body)
   else if (filings.applies(p)) body = filings.build(p, data)
-  else if (organization.applies(p)) body = organization.build(p, data)
+  else if (organization.applies(p)) {
+    body = organization.build(p, data)
+    // a company Rocket Lab owns also gets "In the archive": the filings, reports, news and interviews that mention it
+    if (p.src.startsWith("Organization/Subsidiaries/")) body = lists.grow(p, body, true)
+  }
   else if (p.src.startsWith("Interviews/")) body = interviewPage(p, body)
   else if (p.src.startsWith("News/")) {
     body = neighbours(p, newsItems, newsTitle) + newsPage(p, body)
@@ -582,6 +594,11 @@ const withPage = new Set([...pages.map((p) => p.dest), ...lists.extra().map(([fi
 const parents = new Set<string>()
 for (const p of pages) for (let d = path.dirname(p.dest); d !== "."; d = path.dirname(d)) parents.add(d)
 for (const d of parents) if (!withPage.has(d)) forwards.push([newUrl(d + "/index.md").replace(/\/$/, ""), "/" + encodeURI(forwardOf(slug(d + "/index.md").replace(/\/index$/, "")))])
+for (const [from, to] of Object.entries(MOVED_HERE)) {
+  const page = pages.find((p) => p.src === to)
+  if (page) forwards.push([newUrl(from), newUrl(page.dest)])
+  else console.warn("MOVED_HERE points to a page that does not exist:", to)
+}
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
 redirects.push(...forwarded, ...looseRedirects)

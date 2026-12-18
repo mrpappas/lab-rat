@@ -2,10 +2,12 @@
 name: Mynaric
 website: https://mynaric.com/
 headline: "German maker of laser links that let satellites talk to each other. Rocket Lab bought it in April 2026."
-partner_type:
-  - Bought by Rocket Lab
+acquired: 2026-04-14
+announced: 2025-03-11
+price: "$155.3 million"
+price_note: "Almost all in shares"
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Mynaric
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Mynaric
 
 **Website**: https://mynaric.com/
 

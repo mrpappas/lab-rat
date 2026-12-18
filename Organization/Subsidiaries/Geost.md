@@ -2,10 +2,12 @@
 name: Geost
 website: https://www.geost.com/
 headline: "Makes cameras and sensors that spot missiles and track objects in space. Rocket Lab bought it in August 2025."
-partner_type:
-  - Bought by Rocket Lab
+acquired: 2025-08-12
+announced: 2025-05-27
+price: "$275 million"
+price_note: "$125 million in cash and 3,057,588 shares, and up to $50 million more"
 ---
-[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Partners]] <span style="color: LightSlateGray">></span> Geost
+[[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Geost
 
 **Website**: https://rocketlabcorp.com/space-systems/payloads/
 **Acquired**: August 12 2025
