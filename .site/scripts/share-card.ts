@@ -1,0 +1,186 @@
+/**
+ * Draws the share pictures of the filing pages: the "Key facts" block, with the title and the one-sentence summary above it.
+ * One picture per Form 4 and Form 144 page, 1200 × 630 (the size X, Bluesky and others show in a link preview).
+ *
+ * The numbers come from scripts/filings.ts (`cards()`), worked out by the same code as the page, so the two always agree.
+ * The colors are the dark theme's, read from quartz/styles/palette.scss and quartz.config.yaml, so no color is written here.
+ * The fonts are plain copies of Archivo made by scripts/share/make-fonts.py, because Satori can't read the website's WOFF2.
+ */
+import fs from "node:fs"
+import path from "node:path"
+import satori from "satori"
+import sharp from "sharp"
+import YAML from "yaml"
+
+export type CardTile = { label: string; value: string; under?: string; words?: boolean }
+export type Card = {
+  /** the picture's file name, without ".png" */
+  file: string
+  kind: string
+  title: string
+  lede: string
+  filed: string
+  lead: {
+    label: string
+    value: string
+    unit?: string
+    change?: { text: string; good: boolean }
+    note?: string
+    bar?: { kept: number; part: number; keptLabel: string; partLabel: string; down: boolean }
+  }
+  who?: { name: string; label: string; role: string; photo?: string }
+  tiles: CardTile[]
+}
+
+const W = 1200
+const H = 630
+const here = path.dirname(new URL(import.meta.url).pathname)
+
+/** The dark theme's colors: the variables in palette.scss, dark overrides last, plus the page colors from quartz.config.yaml. */
+function colors() {
+  const scss = fs.readFileSync(path.join(here, "../quartz/styles/palette.scss"), "utf8")
+  const vars: Record<string, string> = {}
+  // every block that sets variables, in the file's order, so the dark theme's blocks (which come after) win
+  for (const [, body] of scss.matchAll(/:root(?:\[saved-theme="dark"\])?\s*\{([^}]*)\}/g))
+    for (const [, k, v] of body.matchAll(/--([\w-]+):\s*([^;]+);/g)) vars[k] = v.trim()
+  const dark = YAML.parse(fs.readFileSync(path.join(here, "../quartz.config.yaml"), "utf8")).configuration.theme.colors.darkMode
+  const c = (k: string) => {
+    const v = vars[k]
+    if (!v || !/^#[0-9a-f]{3,8}$/i.test(v)) throw new Error(`share-card: palette.scss has no plain color for --${k}`)
+    return v
+  }
+  return {
+    band: c("band"),
+    page: dark.light as string,
+    text: dark.dark as string,
+    soft: dark.darkgray as string,
+    gray: c("gray"),
+    fill: c("c-money"),
+    tile: c("tile"),
+    lead: c("f-lead"),
+    kept: c("f-kept"),
+    lost: c("lost"),
+    won: c("won"),
+  }
+}
+
+type Node = { type: string; props: Record<string, unknown> }
+const h = (type: string, style: Record<string, unknown>, ...children: (Node | string | null | false | undefined)[]): Node => ({
+  type,
+  props: { style: { display: "flex", ...style }, children: children.filter((x) => x !== null && x !== false && x !== undefined) },
+})
+/** The small up or down triangle beside a change, as on the page. */
+const arrow = (up: boolean, color: string): Node => ({
+  type: "img",
+  props: { width: 14, height: 14, src: `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 11"><path d="${up ? "M5.5 1 10 9H1z" : "M5.5 10 1 2h9z"}" fill="${color}"/></svg>`)}` },
+})
+const text = (style: Record<string, unknown>, s: string) => ({ type: "div", props: { style: { display: "block", ...style }, children: s } })
+
+export async function renderCards(cards: Card[], cacheDir: string, outDir: string, hash: (s: string) => string) {
+  if (!cards.length) return 0
+  const K = colors()
+  const font = (f: string) => fs.readFileSync(path.join(here, "share", f))
+  const fonts = [
+    { name: "Archivo", data: font("archivo-450.ttf"), weight: 400 as const, style: "normal" as const },
+    { name: "Archivo", data: font("archivo-620.ttf"), weight: 600 as const, style: "normal" as const },
+    { name: "Archivo Wide", data: font("archivo-wide-740.ttf"), weight: 700 as const, style: "normal" as const },
+    { name: "Archivo Wide", data: font("archivo-wide-800.ttf"), weight: 800 as const, style: "normal" as const },
+  ]
+  const version = hash(fs.readFileSync(new URL(import.meta.url)).toString() + fonts.map((f) => f.data.length).join())
+  fs.mkdirSync(outDir, { recursive: true })
+  let made = 0
+  for (const card of cards) {
+    // the cache key covers the drawing code and the fonts too, so a change to the layout draws every picture again
+    const key = hash(JSON.stringify([card, K]) + version)
+    const cached = path.join(cacheDir, `card-${key}.png`)
+    if (!fs.existsSync(cached)) {
+      const svg = await satori(draw(card, K) as any, { width: W, height: H, fonts })
+      await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(cached)
+      made++
+    }
+    fs.copyFileSync(cached, path.join(outDir, `${card.file}.png`))
+  }
+  return made
+}
+
+function draw(c: Card, K: ReturnType<typeof colors>): Node {
+  const long = c.title.length > 34
+  const label = { fontFamily: "Archivo", fontWeight: 600, fontSize: 21, color: K.text }
+  const under = { fontFamily: "Archivo", fontWeight: 400, fontSize: 18, color: K.gray, lineHeight: 1.35 }
+  const tile = (t: CardTile) =>
+    h(
+      "div",
+      { flex: 1, flexDirection: "column", background: K.tile, borderRadius: 8, padding: "16px 22px", minWidth: 0 },
+      text(label, t.label),
+      text(t.words ? { fontFamily: "Archivo", fontWeight: 600, fontSize: 25, color: K.text, lineHeight: 1.25, marginTop: 6, lineClamp: 2 } : { fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 46, color: K.text, letterSpacing: -1, marginTop: 2 }, t.value),
+      t.under ? text({ ...under, fontSize: 17, lineHeight: 1.3, marginTop: 4, lineClamp: 2 }, t.under) : null,
+    )
+  const L = c.lead
+  const bar = L.bar
+    ? h(
+        "div",
+        { flexDirection: "column", marginTop: 14 },
+        h("div", { height: 14, gap: 3, borderRadius: 3, overflow: "hidden" },
+          L.bar.kept ? h("div", { flexGrow: L.bar.kept, background: K.kept }) : null,
+          h("div", { flexGrow: L.bar.part, flexBasis: 0, minWidth: 10, background: L.bar.down ? K.lost : K.won }),
+        ),
+        h("div", { gap: 26, marginTop: 9, alignItems: "center" },
+          h("div", { alignItems: "center", gap: 8 }, h("div", { width: 12, height: 12, background: K.kept }), text({ ...under, color: K.text }, L.bar.keptLabel)),
+          h("div", { alignItems: "center", gap: 8 }, h("div", { width: 12, height: 12, background: L.bar.down ? K.lost : K.won }), text({ ...under, color: K.text }, L.bar.partLabel)),
+        ),
+      )
+    : null
+  const lead = h(
+    "div",
+    { flex: 2, flexDirection: "column", background: K.lead, borderRadius: 8, padding: "16px 24px", minWidth: 0 },
+    text(label, L.label),
+    h("div", { alignItems: "baseline", gap: 14, marginTop: 2 },
+      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 68, color: K.text, letterSpacing: -2, lineHeight: 1.05 }, L.value),
+      L.unit ? text({ fontFamily: "Archivo Wide", fontWeight: 700, fontSize: 32, color: K.text }, L.unit) : null,
+    ),
+    L.change
+      ? h("div", { alignItems: "center", gap: 8, marginTop: 4 },
+          L.change.text.startsWith("First") ? null : arrow(L.change.good, L.change.good ? K.won : K.lost),
+          text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 20, color: L.change.good ? K.won : K.lost }, L.change.text),
+        )
+      : null,
+    L.note ? text({ ...under, marginTop: 6, lineClamp: 2 }, L.note) : null,
+    bar,
+  )
+  const who = c.who
+    ? h(
+        "div",
+        { flex: 1, flexDirection: "column", justifyContent: "flex-end", background: K.tile, borderRadius: 8, padding: "20px 22px", minWidth: 0 },
+        c.who.photo ? { type: "img", props: { src: c.who.photo, width: 92, height: 92, style: { borderRadius: 46, marginBottom: "auto" } } } : null,
+        text({ ...under, marginTop: 10 }, c.who.label),
+        text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 28, color: K.text, lineHeight: 1.2, lineClamp: 2 }, c.who.name),
+        c.who.role ? text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 19, color: K.text, lineHeight: 1.3, lineClamp: 2 }, c.who.role) : null,
+      )
+    : null
+  return h(
+    "div",
+    { width: W, height: H, flexDirection: "column", background: K.page, fontFamily: "Archivo" },
+    // the title band, as on the page
+    h(
+      "div",
+      { flexDirection: "column", background: K.band, padding: "22px 44px 20px", borderBottom: `7px solid ${K.fill}` },
+      h("div", { justifyContent: "space-between", alignItems: "center" },
+        text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 22, color: K.text }, "RKLB Wiki"),
+        text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 19, color: K.fill }, `${c.kind}, ${c.filed}`),
+      ),
+      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: long ? 42 : 50, color: K.text, letterSpacing: -1, lineHeight: 1.1, marginTop: 10, lineClamp: 2 }, c.title),
+      c.lede ? text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 21, color: K.soft, lineHeight: 1.35, marginTop: 8, lineClamp: 2 }, c.lede) : null,
+    ),
+    // the key facts
+    h(
+      "div",
+      { flex: 1, flexDirection: "column", gap: 12, padding: "16px 44px 0", minHeight: 0, overflow: "hidden" },
+      h("div", { flex: 1.4, gap: 12, minHeight: 0 }, lead, who),
+      c.tiles.length ? h("div", { flex: 1, gap: 12, minHeight: 0 }, ...c.tiles.slice(0, 3).map(tile)) : null,
+    ),
+    h("div", { justifyContent: "space-between", padding: "10px 44px 12px" },
+      text({ ...under, fontSize: 16 }, "rklb.wiki · an independent Rocket Lab archive"),
+      text({ ...under, fontSize: 16 }, "Not investing advice"),
+    ),
+  )
+}

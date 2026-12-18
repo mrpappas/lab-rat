@@ -6,6 +6,7 @@
  * The optional properties are listed in CLAUDE.md. A fact that is missing is left out or shown as "Not confirmed".
  */
 import path from "node:path"
+import type { Card, CardTile } from "./share-card"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Site = {
@@ -397,10 +398,14 @@ export function createFilings(pages: Page[], site: Site) {
   const bracket = (s: string | undefined) => {
     const t = plain(s).match(/\(([^)]*)\)/)?.[1] ?? ""
     const u = t.replace(/\d{4}-\d\d-\d\d/g, (d) => shortDay(d))
-    return u ? esc(u[0].toUpperCase() + u.slice(1)) : ""
+    return u ? u[0].toUpperCase() + u.slice(1) : ""
   }
 
-  function form4Tiles(f: Filing) {
+  /**
+   * The numbers of a Form 4's key facts, for the page and for its share picture alike.
+   * Each fact is [name, value, line under it] in plain text; the page escapes and styles them.
+   */
+  function form4Facts(f: Filing) {
     const d = f.deal!
     const on = dayList(f.when)
     // "Holdings Before" is only needed when a sale and another change are in the same filing
@@ -411,45 +416,98 @@ export function createFilings(pages: Page[], site: Site) {
     const down = d.way < 0
     const bar =
       d.way && given === null && before !== null && f.left !== null && f.shares !== null && before >= 0
-        ? (() => {
-            const whole = Math.max(before, f.left)
-            const part = Math.max(1, Math.min(100, (f.shares / whole) * 100)).toFixed(1)
-            const other = Math.min(before, f.left)
-            return (
-              `<div class="split-bar ${down ? "down" : "up"}" aria-hidden="true">${other ? `<i style="width:${(100 - +part).toFixed(1)}%"></i>` : ""}<i class="part" style="width:${other ? part : 100}%"></i></div>` +
-              `<div class="split-key ${down ? "down" : "up"}"><span>${down ? "Kept" : "Already held"} <b>${count(other)}</b></span><span class="part">${esc(d.did)} <b>${count(f.shares)}</b></span></div>`
-            )
-          })()
-        : ""
-    const lead: Tile = {
-      lead: true,
-      html:
-        `<div class="top"><span>${esc(d.did)}${on ? ` on ${on}` : ""}</span></div>` +
-        (f.shares === null ? `<div class="say">${d.id === "other" && d !== UNKNOWN ? "No shares changed hands" : "Not confirmed"}</div>` : `<div class="num">${count(f.shares)} <small>shares</small></div>`) +
-        (d.way && pct
-          ? `<span class="change ${down ? "bad" : "good"}">${arrow(!down)} ${down ? `${pct}% of the reported holding` : `${pct}% more than before`}</span>`
-          : d.way > 0 && before === 0
-            ? `<span class="change good">First holding reported</span>`
-            : "") +
-        bar,
-    }
-    const price = f.facts.get("Transaction Price")
+        ? { part: Math.max(1, Math.min(100, (f.shares / Math.max(before, f.left)) * 100)), other: Math.min(before, f.left), shares: f.shares }
+        : null
+    const change = d.way && pct ? { text: down ? `${pct}% of the reported holding` : `${pct}% more than before`, good: !down } : d.way > 0 && before === 0 ? { text: "First holding reported", good: true } : null
     const sold = d.id === "sold"
-    return grid([
-      lead,
-      f.who ? whoTile(f.who, people.get(f.who)?.src.startsWith("Financial/") ? "Investor" : "Insider") : null,
-      sold ? tile("Total value", f.value === null ? unknown : num(money(f.value)), "Shares × average price") : null,
+    const unsure = "Not confirmed"
+    const rest: ([string, string, string] | null)[] = [
+      sold ? ["Total value", f.value === null ? unsure : money(f.value), "Shares × average price"] : null,
       f.shares === null
         ? null
         : sold
-          ? tile("Price per share", f.price === null ? unknown : num(`$${f.price.toFixed(2)}`), bracket(price))
+          ? ["Price per share", f.price === null ? unsure : `$${f.price.toFixed(2)}`, bracket(f.facts.get("Transaction Price"))]
           : d.id === "fund" && f.price
-            ? tile("Value per share", num(`$${f.price.toFixed(2)}`), "Used for the swap")
-            : tile("Price paid", num("$0"), "No money changed hands"),
-      f.left === null ? (f.shares === null ? null : tile("Holdings left", unknown)) : tile(down ? "Holdings left" : "Holdings now", num(big(f.left)), `${f.left >= 999_500 ? `${count(f.left)} shares. ` : ""}${bracket(f.facts.get("Remaining Holdings")).replace(/^Direct( ownership)?$/i, "Held directly").replace(/^Indirect( ownership)?$/i, "Held indirectly")}`.replace(/\. $/, "")),
-      sold || !f.when[0] ? null : tile("Reported", words(longDay(f.date)), later(f.when.at(-1), f.date)),
+            ? ["Value per share", `$${f.price.toFixed(2)}`, "Used for the swap"]
+            : ["Price paid", "$0", "No money changed hands"],
+      f.left === null
+        ? f.shares === null ? null : ["Holdings left", unsure, ""]
+        : [down ? "Holdings left" : "Holdings now", big(f.left), `${f.left >= 999_500 ? `${count(f.left)} shares. ` : ""}${bracket(f.facts.get("Remaining Holdings")).replace(/^Direct( ownership)?$/i, "Held directly").replace(/^Indirect( ownership)?$/i, "Held indirectly")}`.replace(/\. $/, "")],
+      sold || !f.when[0] ? null : ["Reported", longDay(f.date), later(f.when.at(-1), f.date)],
+    ]
+    return {
+      d,
+      down,
+      label: `${d.did}${on ? ` on ${on}` : ""}`,
+      say: f.shares === null ? (d.id === "other" && d !== UNKNOWN ? "No shares changed hands" : "Not confirmed") : "",
+      change,
+      bar,
+      rest: rest.filter((x) => x !== null),
+    }
+  }
+
+  function form4Tiles(f: Filing) {
+    const x = form4Facts(f)
+    const { d, down } = x
+    const bar = x.bar
+      ? `<div class="split-bar ${down ? "down" : "up"}" aria-hidden="true">${x.bar.other ? `<i style="width:${(100 - +x.bar.part.toFixed(1)).toFixed(1)}%"></i>` : ""}<i class="part" style="width:${x.bar.other ? x.bar.part.toFixed(1) : 100}%"></i></div>` +
+        `<div class="split-key ${down ? "down" : "up"}"><span>${down ? "Kept" : "Already held"} <b>${count(x.bar.other)}</b></span><span class="part">${esc(d.did)} <b>${count(x.bar.shares)}</b></span></div>`
+      : ""
+    const lead: Tile = {
+      lead: true,
+      html:
+        `<div class="top"><span>${esc(x.label)}</span></div>` +
+        (x.say ? `<div class="say">${x.say}</div>` : `<div class="num">${count(f.shares!)} <small>shares</small></div>`) +
+        (x.change ? `<span class="change ${x.change.good ? "good" : "bad"}">${x.change.good && x.change.text.startsWith("First") ? "" : `${arrow(x.change.good)} `}${x.change.text}</span>` : "") +
+        bar,
+    }
+    return grid([
+      lead,
+      f.who ? whoTile(f.who, people.get(f.who)?.src.startsWith("Financial/") ? "Investor" : "Insider") : null,
+      ...x.rest.map(([name, value, under]) => tile(name, value === "Not confirmed" ? unknown : name === "Reported" ? words(value) : num(value), esc(under))),
     ])
   }
+
+  /** The share picture of a Form 4 or Form 144, or null for other filings. */
+  function cardOf(f: Filing, lede: string): Card | null {
+    const role = (name: string) => plain(people.get(name)?.data.role ?? "")
+    const who = f.who ? { name: tidyWho(f.who), label: people.get(f.who)?.src.startsWith("Financial/") ? "Investor" : "Insider", role: role(f.who), photo: f.who } : undefined
+    const base = { file: path.posix.basename(f.p.dest, ".md"), kind: `${f.amended ? "Amended " : ""}${f.kind.name}`, title: f.title, lede, filed: `filed ${longDay(f.date)}`, who }
+    if (f.kind === KINDS.f4 && f.deal) {
+      const x = form4Facts(f)
+      return {
+        ...base,
+        lead: {
+          label: x.label,
+          value: x.say || count(f.shares!),
+          unit: x.say ? undefined : "shares",
+          change: x.change ?? undefined,
+          bar: x.bar ? { kept: x.bar.other, part: f.shares!, keptLabel: `${x.down ? "Kept" : "Already held"} ${count(x.bar.other)}`, partLabel: `${x.d.did} ${count(f.shares!)}`, down: x.down } : undefined,
+        },
+        tiles: x.rest.map(([label, value, under]): CardTile => ({ label, value, under, words: label === "Reported" || value === "Not confirmed" })),
+      }
+    }
+    if (f.kind === KINDS.f144) {
+      const fact = (k: string) => plain(f.facts.get(k) ?? "")
+      const tiles: CardTile[] = [{ label: "Market value", value: f.value === null ? "Not confirmed" : money(f.value), under: "When the notice was filed", words: f.value === null }]
+      if (fact("Nature of Acquisition Transaction")) tiles.push({ label: "How they got the shares", value: fact("Nature of Acquisition Transaction"), words: true })
+      const got = f.facts.get("Date Shares Acquired")
+      if (got) tiles.push({ label: "Date acquired", value: dayList(days(got)) || plain(got), words: true })
+      if (fact("Name of Broker")) tiles.push({ label: "Broker", value: fact("Name of Broker"), words: true })
+      return {
+        ...base,
+        lead: {
+          label: `Planned to sell${f.when[0] ? ` around ${longDay(f.when[0])}` : ""}`,
+          value: f.shares === null ? "Not confirmed" : count(f.shares),
+          unit: f.shares === null ? undefined : "shares",
+          note: "A plan, not proof of a sale. The Form 4 that follows shows what happened.",
+        },
+        tiles: tiles.slice(0, 3),
+      }
+    }
+    return null
+  }
+  const cards: Card[] = []
 
   function form144Tiles(f: Filing) {
     return grid([
@@ -548,7 +606,7 @@ export function createFilings(pages: Page[], site: Site) {
       const ds = days(v)
       const n = first(v)
       const only = /^[$\d,.]+(\s*\([^)]*\))?$/.test(plain(v))
-      return ds.length === 1 && plain(v).length < 20 ? tile(esc(k), words(longDay(ds[0]))) : n !== null && only && n >= 1000 ? tile(esc(k), num(plain(v).startsWith("$") ? money(n) : big(n)), [n >= 999_500 ? `${count(n)}` : "", bracket(v)].filter(Boolean).join(". ")) : tile(esc(k), words(rich(v)))
+      return ds.length === 1 && plain(v).length < 20 ? tile(esc(k), words(longDay(ds[0]))) : n !== null && only && n >= 1000 ? tile(esc(k), num(plain(v).startsWith("$") ? money(n) : big(n)), [n >= 999_500 ? `${count(n)}` : "", esc(bracket(v))].filter(Boolean).join(". ")) : tile(esc(k), words(rich(v)))
     })
     return grid(f.who ? [whoTile(f.who, people.get(f.who)?.src.startsWith("Organization/People") ? "Insider" : "Investor"), ...ts] : ts)
   }
@@ -639,6 +697,17 @@ export function createFilings(pages: Page[], site: Site) {
     const lede = ledeOf(f)
     const what = short.get(f.kind.heading)
     const tiles = tilesOf(f)
+    // Form 4 and Form 144 pages get a share picture of their key facts. It is also the picture in a link preview.
+    const card = tiles ? cardOf(f, lede) : null
+    if (card) {
+      card.file = url(f).split("/").pop()!.replace(/\./g, "")
+      cards.push(card)
+      data.socialImage = `assets/share/${card.file}.png`
+      if (lede) data.socialDescription = lede
+    }
+    const share = card
+      ? `<div class="f-share"><button type="button" class="share-btn" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(lede ? `${f.title}. ${lede}` : f.title)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
+      : ""
     // a link to another filing shows that filing's title instead of its file name
     const notes = [f.notes, f.rest].filter(Boolean).join("\n\n").replace(/\[\[([^\]|#]+)\]\]/g, (link, to: string) => {
       const other = byName.get(to.trim())
@@ -650,7 +719,7 @@ export function createFilings(pages: Page[], site: Site) {
         `<div class="quarter-nav"><p>${step(row[i - 1], (s) => `← ${s}, ${shortDay(row[i - 1].date, row[i - 1].year !== f.year)}`) || "<span>This is the first one</span>"}</p><p>${step(row[i + 1], (s) => `${s}, ${shortDay(row[i + 1].date, row[i + 1].year !== f.year)} →`) || "<span>This is the latest one</span>"}</p></div>`,
         lede ? `<p class="lede">${esc(lede)}</p>` : "",
         what ? `<p class="what"><b>${esc(f.kind.name)}:</b> ${esc(what)} ${a(site.url(DEFINITIONS), "All filing types")}</p>` : "",
-        tiles ? `## Key facts\n\n${tiles}\n` : "",
+        tiles ? `## Key facts\n\n${share}${tiles}\n` : "",
         notes ? `## Notes\n\n<div class="f-notes">\n\n${notes}\n\n</div>\n` : "",
         document(f),
         related(f),
@@ -806,7 +875,7 @@ export function createFilings(pages: Page[], site: Site) {
       .flatMap((f) => {
         const stake = f.kind === KINDS.d13 || f.kind === KINDS.g13
         const left = stake ? f.shares : f.kind === KINDS.f4 ? f.left : null
-        return left === null ? [] : [{ date: f.date, url: url(f), form: f.kind.name, left, detail: bracket(f.facts.get("Remaining Holdings")) }]
+        return left === null ? [] : [{ date: f.date, url: url(f), form: f.kind.name, left, detail: esc(bracket(f.facts.get("Remaining Holdings"))) }]
       })
   return {
     homeSales,
@@ -817,6 +886,8 @@ export function createFilings(pages: Page[], site: Site) {
     titleOf: (p: Page) => of.get(p)?.title ?? nameOf(p),
     holdings,
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
+    /** The share pictures to draw, once every page is built (scripts/share-card.ts). */
+    cards: () => cards,
     build(p: Page, data: Record<string, any>) {
       if (of.has(p)) return build(p, data)
       const year = yearList(p.src)
@@ -839,6 +910,65 @@ export const filterScript = `document.addEventListener("nav", () => {
     const to = new URL(a.href)
     to.searchParams.set("year", a.dataset.listYear)
     a.href = to.href
+  }
+  // the Share button above a filing's key facts. On a phone it opens the phone's own share menu with the picture;
+  // elsewhere a small menu: post on X or Bluesky (their link preview shows the same picture), copy the link, or save the picture
+  for (const btn of document.querySelectorAll(".share-btn")) {
+    if (btn.dataset.ready) continue
+    btn.dataset.ready = "1"
+    const box = btn.parentElement
+    const page = location.origin + location.pathname
+    const text = btn.dataset.shareText
+    const img = btn.dataset.shareImg
+    const name = btn.dataset.shareName
+    const menu = document.createElement("div")
+    menu.className = "share-menu"
+    menu.hidden = true
+    menu.setAttribute("role", "menu")
+    const go = (href, label) => '<a role="menuitem" data-no-popover="true" data-router-ignore target="_blank" rel="noopener noreferrer" href="' + href + '">' + label + "</a>"
+    menu.innerHTML =
+      go("https://x.com/intent/post?text=" + encodeURIComponent(text) + "&url=" + encodeURIComponent(page), "Post on X") +
+      go("https://bsky.app/intent/compose?text=" + encodeURIComponent(text + " " + page), "Post on Bluesky") +
+      '<button type="button" role="menuitem" data-copy>Copy link</button>' +
+      '<a role="menuitem" data-no-popover="true" data-router-ignore download="' + name + '" href="' + img + '">Save picture</a>' +
+      (navigator.canShare ? '<button type="button" role="menuitem" data-more>More ways to share</button>' : "")
+    box.append(menu)
+    const show = (open) => {
+      menu.hidden = !open
+      btn.setAttribute("aria-expanded", String(open))
+    }
+    const native = async () => {
+      try {
+        const blob = await (await fetch(img)).blob()
+        const file = new File([blob], name, { type: "image/png" })
+        const data = navigator.canShare({ files: [file] }) ? { files: [file], text: text + " " + page } : { text: text, url: page }
+        await navigator.share(data)
+        return true
+      } catch (e) {
+        return e && e.name === "AbortError"
+      }
+    }
+    btn.addEventListener("click", async () => {
+      if (menu.hidden && navigator.canShare && matchMedia("(pointer: coarse)").matches && (await native())) return
+      show(menu.hidden)
+    })
+    menu.addEventListener("click", async (e) => {
+      const t = e.target.closest("a, button")
+      if (!t) return
+      if (t.hasAttribute("data-copy")) {
+        e.preventDefault()
+        try { await navigator.clipboard.writeText(page); t.textContent = "Link copied" } catch { t.textContent = page }
+        setTimeout(() => { t.textContent = "Copy link"; show(false) }, 1400)
+        return
+      }
+      if (t.hasAttribute("data-more")) { e.preventDefault(); await native() }
+      show(false)
+    })
+    const away = (e) => { if (!box.contains(e.target)) show(false) }
+    const esc = (e) => { if (e.key === "Escape" && !menu.hidden) { show(false); btn.focus() } }
+    document.addEventListener("click", away)
+    document.addEventListener("keydown", esc)
+    window.addCleanup?.(() => { document.removeEventListener("click", away); document.removeEventListener("keydown", esc) })
   }
   // a kind of mission on the home page opens the Missions list with that button pressed
   for (const a of document.querySelectorAll("a[data-list-kind]")) {
