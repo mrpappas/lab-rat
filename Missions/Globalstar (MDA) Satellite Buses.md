@@ -57,7 +57,7 @@ Globalstar first expected the satellites to launch by the end of 2025. It said i
 
 ## Filings
 
-[[2-24-22 8-K - \$143 Million MDA Subcontract|8-K - \$143 Million MDA Subcontract]]
+[[2-24-22 8-K - $143 Million MDA Subcontract|8-K - $143 Million MDA Subcontract]]
 [[2-24-22 424B3 - Prospectus Supplement 1|424B3 - Prospectus Supplement 1]]
 [[2-24-22 424B3 - Prospectus Supplement 2|424B3 - Prospectus Supplement 2]]
 

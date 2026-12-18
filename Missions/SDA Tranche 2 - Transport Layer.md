@@ -69,7 +69,7 @@ Rocket Lab named the companies supplying the payloads and ground system on May 6
 
 ## Filings
 
-[[12-21-23 8-K - \$515 million contract|8-K - \$515 million contract]]
+[[12-21-23 8-K - $515 million contract|8-K - $515 million contract]]
 
 ## News
 
