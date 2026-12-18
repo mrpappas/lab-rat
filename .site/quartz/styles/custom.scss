@@ -619,6 +619,7 @@ article ul.a-rows { list-style: none; max-width: none; margin: 0; padding: 0; .l
   .note { text-align: right; }
   .face { display: grid; place-items: center; width: 48px; height: 48px; margin: 0; border-radius: 50%; object-fit: cover; font-style: normal; }
 }
+.a-list.upcoming ul.a-rows li { grid-template-columns: 12rem minmax(0, 1fr) auto; b { color: var(--dark); font-weight: 630; } }
 article p.aside { max-width: none; margin: 0.6rem 0 0; color: var(--gray); }
 article p.lede + .responsive-video, article div:has(> p.lede) + div > .responsive-video { margin-top: 1rem; }
 article p.no-words { max-width: none; padding: 0.9rem 1.1rem; border-radius: 6px; background: var(--tile); color: var(--darkgray); }
@@ -646,6 +647,7 @@ article p.newhere { display: flex; flex-wrap: wrap; align-items: center; justify
 @media (width <= 640px) {
   article ul.a-rows { li, li.two { grid-template-columns: minmax(0, 1fr); } .when { order: 2; } .note { text-align: left; order: 3; }
     &.faces li { grid-template-columns: 48px minmax(0, 1fr); .when { grid-column: 2; text-align: left; } } }
+  .a-list.upcoming ul.a-rows li { grid-template-columns: minmax(0, 1fr); }
   .a-list .find { flex: 1 1 100%; max-width: none; }
   .a-list .f-pick label:not(.find) { flex: 1 1 40%; min-width: 0; }
   .q-bars { .wide-only { display: none; } .narrow { display: inline; } > div { gap: 3px; } }
