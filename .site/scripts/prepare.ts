@@ -317,7 +317,7 @@ description: "An open archive of Rocket Lab's launches, SEC filings, interviews 
 ---
 <section class="hero">
 <div class="top">
-<div><h1>The Rocket Lab archive</h1><p class="tally">${n(flown.length)} launches, ${n(filed)} SEC filings, ${n(interviews.length)} interviews and ${n(newsItems.length)} news releases.</p></div>
+<div><h1>The Rocket&nbsp;Lab archive</h1><p class="tally">${n(flown.length)} launches, ${n(filed)} SEC filings, ${n(interviews.length)} interviews and ${n(newsItems.length)} news releases.</p></div>
 <div class="years" role="group" aria-label="Launches by year">${bars}</div>
 </div>
 ${lists.now()}
