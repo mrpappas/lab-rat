@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Attempt Next Mid-Air Helicopter Rocket Catch During Next Mission "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-01
@@ -15,14 +15,14 @@ tags:
 >[!summary]
 #launch #electron #reusability
 **Title:** Rocket Lab to Attempt Next Mid-Air Helicopter Rocket Catch During Next Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-01
 **Description:** *Long Beach, California. November 01, 2022* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today confirmed that it will attempt to catch an Electron rocket with a helicopter as it returns to Earth from space during the Company’s next launch.
 **Customer:** [[Swedish National Space Agency]]
 **Mission:** [[032 - Catch Me If You Can]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-attempt-next-mid-air-helicopter-rocket-catch-during-next-mission/
 
 Long Beach, California. November 01, 2022 – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today confirmed that it will attempt to catch an Electron rocket with a helicopter as it returns to Earth from space during the Company’s next launch. 
 

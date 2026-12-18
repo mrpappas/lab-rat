@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Completes Latest Launch for Synspective "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2024-08-03
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Completes Latest Launch for Synspective 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-08-03
 **Description:** The mission was the fifth of 16 Electron launches for Synspective to deploy a Synthetic Aperture Radar (SAR) satellite constellation.
 **Customer:** [[Synspective]]
 **Mission:** [[051 - Owl For One, One For Owl]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-successfully-completes-latest-launch-for-synspective/
 
 *The mission was the fifth of 16 Electron launches for Synspective to deploy a Synthetic Aperture Radar (SAR) satellite constellation.*
 

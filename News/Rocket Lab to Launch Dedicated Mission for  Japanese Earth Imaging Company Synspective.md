@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Dedicated Mission for  Japanese Earth Imaging Company Synspective  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-earth-imaging-company-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-earth-imaging-company-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2020-11-24
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Dedicated Mission for  Japanese Earth Imaging Company Synspective  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-earth-imaging-company-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-earth-imaging-company-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-11-24
 **Description:** *Long Beach, California. 24 November 2020* – Rocket Lab, a space technology company and global leader in dedicated small satellite launch, has today announced Japanese Earth-imaging company Synspective as the customer for Rocket Lab’s 17th Electron launch, and its seventh mission of the year.

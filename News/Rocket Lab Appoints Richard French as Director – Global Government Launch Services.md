@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Appoints Richard French as Director – Global Government Launch Services "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-richard-french-as-director-global-government-launch-servicesnew-blog-post/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-richard-french-as-director-global-government-launch-servicesnew-blog-post/"
 author:
   - "[[Rocket Lab]]"
 published: 2019-09-05
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** Rocket Lab Appoints Richard French as Director – Global Government Launch Services 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-richard-french-as-director-global-government-launch-servicesnew-blog-post/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-richard-french-as-director-global-government-launch-servicesnew-blog-post/
 **Author:** [[Rocket Lab]]
 **Published:** 2019-09-05
 **Description:** The award-winning engineer brings more than a decade of experience at NASA to lead Rocket Lab’s government services in the United States and international markets

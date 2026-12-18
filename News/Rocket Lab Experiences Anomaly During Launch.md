@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Experiences Anomaly During Launch "
-source: https://www.rocketlabusa.com/updates/rocket-lab-experiences-anomaly-during-launch/
+source: https://rocketlabcorp.com/updates/rocket-lab-experiences-anomaly-during-launch/
 author:
   - "[[Rocket Lab]]"
 published: 2021-05-17
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch #anomaly
 **Title:** Rocket Lab Experiences Anomaly During Launch 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-experiences-anomaly-during-launch/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-experiences-anomaly-during-launch/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-05-17
 **Description:** *Auckland, New Zealand. May 16, 2021*: Following a successful lift-off, first stage burn, and stage separation, Rocket Lab experienced an anomaly during its 20th Electron mission ‘Running Out Of Toes.’

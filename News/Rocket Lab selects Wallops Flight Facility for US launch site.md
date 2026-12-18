@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab selects Wallops Flight Facility for US launch site "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-selects-wallops-flight-facility-for-us-launch-site/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-selects-wallops-flight-facility-for-us-launch-site/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-10-17
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #neutron
 **Title:** Rocket Lab selects Wallops Flight Facility for US launch site 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-selects-wallops-flight-facility-for-us-launch-site/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-selects-wallops-flight-facility-for-us-launch-site/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-10-17
 **Description:** *Rocket Lab builds on existing launch capability with second orbital launch complex to enable more than 130 launches annually*

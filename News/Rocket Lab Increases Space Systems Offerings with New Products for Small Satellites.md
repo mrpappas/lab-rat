@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Increases Space Systems Offerings with New Products for Small Satellites "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-02-08
@@ -12,12 +12,12 @@ tags:
 >[!summary]
 #space-systems
 **Title:** Rocket Lab Increases Space Systems Offerings with New Products for Small Satellites 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-02-08
 **Description:** New interplanetary radio and reaction wheel for constellations to close key gaps in the supply chain.
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/
+Source: https://rocketlabcorp.com/updates/rocket-lab-increases-space-systems-offerings-with-new-products-for-small-satellites/
 
 *New interplanetary radio and reaction wheel for constellations to close key gaps in the supply chain.*
 
@@ -45,8 +45,8 @@ Rocket Lab’s reaction wheels have been used in more than 100 satellites to dat
 
 For information about Rocket Lab’s Space Systems products, visit rocketlabusa.com.
 
-- [Reaction Wheels](https://www.rocketlabusa.com/space-systems/satellite-components/reaction-wheels/)
-- [Software Defined Radios](https://www.rocketlabusa.com/space-systems/radios/)
+- [Reaction Wheels](https://rocketlabcorp.com/space-systems/satellite-components/reaction-wheels/)
+- [Software Defined Radios](https://rocketlabcorp.com/space-systems/radios/)
 
 ---
 

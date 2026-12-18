@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Completes Final Launch Rehearsal Ahead of First Electron Mission from U.S. Soil "
-source: https://www.rocketlabusa.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
+source: https://rocketlabcorp.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
 author:
   - "[[Rocket Lab]]"
 published: 2022-11-21
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Completes Final Launch Rehearsal Ahead of First Electron Mission from U.S. Soil 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-11-21
 **Description:** *With rocket and launch pad checkouts complete, Rocket Lab is ready for its first mission from U.S. soil at Launch Complex 2 in Virginia*
 **Customer:** [[HawkEye 360]]
 **Mission:** [[033 - Virginia is for Launch Lovers]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
+Source: https://rocketlabcorp.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/
 
 ***With rocket and launch pad checkouts complete, Rocket Lab is ready for its first mission from U.S. soil at Launch Complex 2 in Virginia***
 
@@ -41,8 +41,8 @@ The “Virginia Is For Launch Lovers” mission will be the first of three Elect
 
 **Where to watch launch:**
 
-Launch fans eager to watch Electron take to Virginia skies for the first time can visit viewing locations including Robert Reed Park on Main Street or Beach Road spanning the area between Chincoteague and Assateague Islands. The Virginia, Maryland and Delaware Atlantic beaches also provide good viewing locations. The NASA Visitor Center at Wallops will be open for this launch. A live launch webcast will also be available at [www.rocketlabusa.com/live-stream](https://www.rocketlabusa.com/live-stream) from around T-40 minutes.
+Launch fans eager to watch Electron take to Virginia skies for the first time can visit viewing locations including Robert Reed Park on Main Street or Beach Road spanning the area between Chincoteague and Assateague Islands. The Virginia, Maryland and Delaware Atlantic beaches also provide good viewing locations. The NASA Visitor Center at Wallops will be open for this launch. A live launch webcast will also be available at [www.rocketlabusa.com/live-stream](https://rocketlabcorp.com/live-stream/) from around T-40 minutes.
 
-Media may apply for credentials to cover the launch by emailing a request to [media@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/)
+Media may apply for credentials to cover the launch by emailing a request to [media@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-completes-final-launch-rehearsal-ahead-of-first-electron-mission-from-u-s-soil/)
 
 Image credit: Trevor Mahlmann

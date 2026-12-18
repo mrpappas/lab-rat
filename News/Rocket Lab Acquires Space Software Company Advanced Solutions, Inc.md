@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Acquires Space Software Company Advanced Solutions, Inc "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-acquires-space-software-company-advanced-solutions-inc/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-acquires-space-software-company-advanced-solutions-inc/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-10-12
@@ -13,7 +13,7 @@ tags:
 >[!summary]
 #acquisition
 **Title:** Rocket Lab Acquires Space Software Company Advanced Solutions, Inc 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-acquires-space-software-company-advanced-solutions-inc/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-acquires-space-software-company-advanced-solutions-inc/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-10-12
 **Description:** *The Acquisition Accelerates Growth of Rocket Lab's Space Systems Business and Strengthens Position as Leading End-to-End Space Company*

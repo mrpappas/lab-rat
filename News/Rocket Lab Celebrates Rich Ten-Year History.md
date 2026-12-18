@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Celebrates Rich Ten-Year History "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-celebrates-rich-ten-year-history/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/"
 author:
   - "[[Rocket Lab]]"
 published: 2016-06-30
@@ -9,7 +9,7 @@ description: "Rocket Lab is this week celebrating its ten-year anniversary. Foun
 ---
 >[!summary]
 **Title:** Rocket Lab Celebrates Rich Ten-Year History 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-celebrates-rich-ten-year-history/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-celebrates-rich-ten-year-history/
 **Author:** [[Rocket Lab]]
 **Published:** 2016-06-30
 **Description:** Rocket Lab is this week celebrating its ten-year anniversary. Founded in June 2006 as a center for advanced space systems, Rocket Lab is best known for its Electron orbital launch program.

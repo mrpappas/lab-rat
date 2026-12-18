@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 19th Electron, Deploys 100th Satellite  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-19th-electron-deploys-100th-satellite/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-19th-electron-deploys-100th-satellite/
 author:
   - "[[Rocket Lab]]"
 published: 2021-03-23
@@ -23,7 +23,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches 19th Electron, Deploys 100th Satellite  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-19th-electron-deploys-100th-satellite/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-19th-electron-deploys-100th-satellite/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-03-23
 **Description:** The successful rideshare mission brings the total count of satellites deployed by Rocket Lab to 104

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Announces Redemption of All Outstanding Warrants "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/"
 author:
   - "[[Rocket Lab]]"
 published: 2021-12-22
@@ -10,7 +10,7 @@ description: "*Rocket Lab Announces Redemption of All Outstanding Warrants*"
 ---
 >[!summary]
 **Title:** Rocket Lab Announces Redemption of All Outstanding Warrants 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-announces-redemption-of-all-outstanding-warrants/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-12-22
 **Description:** *Rocket Lab Announces Redemption of All Outstanding Warrants*
@@ -27,6 +27,6 @@ Any Warrants that remain unexercised at 5:00 p.m. New York City time on the Rede
 
 None of the Company, its board of directors or employees has made or is making any representation or recommendation to any holder of the Warrants as to whether to exercise or refrain from exercising any Warrants.
 
-A combined prospectus dated as of October 7, 2021, as supplemented from time to time, covering the Common Stock issuable upon the exercise of the Warrants is included as part of a registration statement (Registration No. 333-257440) initially filed with the Securities and Exchange Commission (the “SEC”) on June 25, 2021 and originally declared effective by the SEC on July 21, 2021 and amended by a post-effective amendment pursuant to Rule 429 under the Securities Act of 1933, as amended, that became automatically effective with the Company’s registration statement (Registration No. 333-259797) declared effective by the SEC on October 7, 2021.  The SEC maintains an Internet website that contains a copy of this prospectus.  The address of that site is www.sec.gov.  Alternatively, you can obtain a copy of the prospectus from the Company’s investor relations website at https://investors.rocketlabusa.com.
+A combined prospectus dated as of October 7, 2021, as supplemented from time to time, covering the Common Stock issuable upon the exercise of the Warrants is included as part of a registration statement (Registration No. 333-257440) initially filed with the Securities and Exchange Commission (the “SEC”) on June 25, 2021 and originally declared effective by the SEC on July 21, 2021 and amended by a post-effective amendment pursuant to Rule 429 under the Securities Act of 1933, as amended, that became automatically effective with the Company’s registration statement (Registration No. 333-259797) declared effective by the SEC on October 7, 2021.  The SEC maintains an Internet website that contains a copy of this prospectus.  The address of that site is www.sec.gov.  Alternatively, you can obtain a copy of the prospectus from the Company’s investor relations website at https://investors.rocketlabcorp.com/.
 
 This press release does not and will not constitute an offer to sell, or the solicitation of an offer to buy, Warrants, any shares of Rocket Lab Common Stock, or any other securities, nor will there be any sale of the Warrants or any such shares or other securities, in any state or other jurisdiction in which such offer, sale or solicitation would be unlawful.

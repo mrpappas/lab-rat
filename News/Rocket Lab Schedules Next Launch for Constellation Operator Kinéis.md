@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Schedules Next Launch for Constellation Operator Kinéis "
-source: https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
+source: https://rocketlabcorp.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-12
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Schedules Next Launch for Constellation Operator Kinéis 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-11-12
 **Description:** *The mission will be the third of five dedicated Electron launches booked by the French Internet-of-Things constellation operator*
 **Customer:** [[Kinéis]]
 **Mission:** [[056 - Ice AIS Baby]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-schedules-next-launch-for-constellation-operator-kineis/
 
 **The mission will be the third of five dedicated Electron launches booked by the French Internet-of-Things constellation operator**
 

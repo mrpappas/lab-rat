@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Appoints Chief Operations Officer to Support Company Growth  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/"
 author:
   - "[[Rocket Lab]]"
 published: 2024-09-10
@@ -11,13 +11,13 @@ insider: "[[Frank Klein]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Appoints Chief Operations Officer to Support Company Growth  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-09-10
 **Description:** *Long Beach, California. September 10, 2024* - Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced the appointment of Frank Klein as its new Chief Operations Officer (COO), effective September 16th, 2024.
 **Insider:** [[Frank Klein]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-appoints-chief-operations-officer-to-support-company-growth/
 
 **Long Beach, California. September 10, 2024** - Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced the appointment of [[Frank Klein]] as its new Chief Operations Officer (COO), effective September 16<sup>th</sup>, 2024. 
 

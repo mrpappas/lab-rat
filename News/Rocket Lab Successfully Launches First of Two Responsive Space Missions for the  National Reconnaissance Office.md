@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches First of Two Responsive Space Missions for the  National Reconnaissance Office  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
 author:
   - "[[Rocket Lab]]"
 published: 2022-07-13
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches First of Two Responsive Space Missions for the  National Reconnaissance Office  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-07-13
 **Description:** *Long Beach, California. July 13, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, has successfully launched the first of two responsive space missions for the National Reconnaissance Office (NRO).
 **Customer:** [[National Reconnaissance Office (NRO)]]
 **Mission:** [[028 - Wise One Looks Ahead]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
+Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-first-of-two-responsive-space-missions-for-the-national-reconnaissance-office/
 
 Long Beach, California. July 13, 2022 – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, has successfully launched the first of two responsive space missions for the National Reconnaissance Office (NRO).  
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to open ‘Still Testing’ launch window on January 20 "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-open-still-testing-launch-window-on-january-20/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-open-still-testing-launch-window-on-january-20/
 author:
   - "[[Rocket Lab]]"
 published: 2018-01-12
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab to open ‘Still Testing’ launch window on January 20 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-open-still-testing-launch-window-on-january-20/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-open-still-testing-launch-window-on-january-20/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-01-12
 **Description:** *Friday January 12, 2018:* Rocket Lab, a US aerospace company with operations in New Zealand, will open a nine-day launch window from Saturday January 20, 2018 (NZDT) to carry out the company’s second test launch of the Electron rocket. During this time a four-hour launch window will open daily from 2:30 p.m. NZDT.
@@ -38,7 +38,7 @@ Peter Beck, Founder and CEO of Rocket Lab, says the test is an important next st
 
 The test launch attempt will only proceed if conditions are ideal for launch. Due to the nature of launching rockets, planned lift-offs are often subject to multiple and subsequent postponements, or scrubs, to allow for small, technical modifications and to wait for ideal weather conditions.
 
-The Still Testing launch attempt will be live streamed to the public. A live video stream will be available approximately 15 minutes prior to a launch attempt and will be viewable on YouTube and at [www.rocketlabusa.com](https://www.rocketlabusa.com/)  
+The Still Testing launch attempt will be live streamed to the public. A live video stream will be available approximately 15 minutes prior to a launch attempt and will be viewable on YouTube and at [www.rocketlabusa.com](https://rocketlabcorp.com/)  
 
 For real time updates, follow Rocket Lab on Twitter [@RocketLab](https://twitter.com/RocketLab)
 

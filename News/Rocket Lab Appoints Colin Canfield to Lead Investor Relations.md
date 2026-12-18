@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Appoints Colin Canfield to Lead Investor Relations  "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/"
 author:
   - "[[Rocket Lab]]"
 published: 2023-02-13
@@ -11,13 +11,13 @@ insider: "[[Colin Canfield]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Appoints Colin Canfield to Lead Investor Relations  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-02-13
 **Description:** *Rocket Lab Appoints Colin Canfield to Lead Investor Relations*
 **Insider:** [[Colin Canfield]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/
+Source: https://rocketlabcorp.com/updates/rocket-lab-appoints-colin-canfield-to-lead-investor-relations/
 
 **Rocket Lab Appoints [[Colin Canfield]] to Lead Investor Relations**
 

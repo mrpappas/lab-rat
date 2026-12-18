@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches 15th Mission, Deploys Satellites for Planet, Canon Electronics Inc. "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-15th-mission-deploys-satellites-for-planet-canon-electronics-inc/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-15th-mission-deploys-satellites-for-planet-canon-electronics-inc/
 author:
   - "[[Rocket Lab]]"
 published: 2020-10-29
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Successfully Launches 15th Mission, Deploys Satellites for Planet, Canon Electronics Inc. 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-15th-mission-deploys-satellites-for-planet-canon-electronics-inc/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-15th-mission-deploys-satellites-for-planet-canon-electronics-inc/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-10-29
 **Description:** *Mahia, New Zealand. 29 October 2020* – Rocket Lab, a space systems company and the global leader in dedicated small satellite launch, has successfully launched its 15th Electron mission and deployed Earth-imaging satellites for Planet and Spaceflight Inc. customer Canon Electronics. The mission was Rocket Lab’s fifth for this year, making Electron the second-most frequently flown U.S. launch vehicle in 2020.

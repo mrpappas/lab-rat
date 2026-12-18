@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Launch Window to Deploy Synspective Satellites  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
 author:
   - "[[Rocket Lab]]"
 published: 2024-12-05
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Sets Launch Window to Deploy Synspective Satellites  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-12-05
 **Description:** The mission will be Rocket Lab’s sixth launch for Synspective, out of a total of 16 missions booked on Electron by the Japanese Earth observation company.
 **Customer:** [[Synspective]]
 **Mission:** [[058 - Owl The Way Up]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-window-to-deploy-synspective-satellites/
 
 *The mission will be Rocket Lab’s sixth launch for Synspective, out of a total of 16 missions booked on Electron by the Japanese Earth observation company.*
 

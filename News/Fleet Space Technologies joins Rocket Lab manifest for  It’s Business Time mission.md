@@ -1,6 +1,6 @@
 ---
 title: "Fleet Space Technologies joins Rocket Lab manifest for  It’s Business Time mission  "
-source: https://www.rocketlabusa.com/updates/fleet-space-technologies-joins-rocket-lab-manifest-for-its-business-time-mission/
+source: https://rocketlabcorp.com/updates/fleet-space-technologies-joins-rocket-lab-manifest-for-its-business-time-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2018-10-29
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Fleet Space Technologies joins Rocket Lab manifest for  It’s Business Time mission  
-**Source:** https://www.rocketlabusa.com/updates/fleet-space-technologies-joins-rocket-lab-manifest-for-its-business-time-mission/
+**Source:** https://rocketlabcorp.com/updates/fleet-space-technologies-joins-rocket-lab-manifest-for-its-business-time-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-10-29
 **Description:** *Fleet’s two ‘Proxima’ satellites are the first scheduled launch of commercial CubeSats from an Australian company*

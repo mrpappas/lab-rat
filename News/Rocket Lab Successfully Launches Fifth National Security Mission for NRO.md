@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Successfully Launches Fifth National Security Mission for NRO "
-source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
+source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
 author:
   - "[[Rocket Lab]]"
 published: 2024-03-21
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Successfully Launches Fifth National Security Mission for NRO 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-03-21
 **Description:** *The mission was Rocket Lab’s first launch for the National Reconnaissance Office from U.S. soil following four previous successful launches for the agency from New Zealand*
 **Customer:** [[National Reconnaissance Office (NRO)]]
 **Mission:** [[046 - Live And Let Fly]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
+Source: https://rocketlabcorp.com/updates/rocket-lab-successfully-launches-fifth-national-security-mission-for-nro/
 
 ***The mission was Rocket Lab’s first launch for the National Reconnaissance Office from U.S. soil following four previous successful launches for the agency from New Zealand***
 

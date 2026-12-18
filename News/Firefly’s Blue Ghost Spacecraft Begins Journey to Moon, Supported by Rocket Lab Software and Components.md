@@ -1,6 +1,6 @@
 ---
 title: "Firefly’s Blue Ghost Spacecraft Begins Journey to Moon, Supported by Rocket Lab Software and Components"
-source: "https://www.rocketlabusa.com/updates/fireflys-blue-ghost-spacecraft-begins-journey-to-moon-supported-by-rocket-lab-software-and-components/"
+source: "https://rocketlabcorp.com/updates/fireflys-blue-ghost-spacecraft-begins-journey-to-moon-supported-by-rocket-lab-software-and-components/"
 author: "[[Rocket Lab]]"
 published: 2025-01-23
 customer: "[[Firefly Aerospace]]"
@@ -14,13 +14,13 @@ tags:
 >[!summary]
 > #space-systems #solar #software
 >**Title**: "Firefly’s Blue Ghost Spacecraft Begins Journey to Moon, Supported by Rocket Lab Software and Components"
-**Source**: "https://www.rocketlabusa.com/updates/fireflys-blue-ghost-spacecraft-begins-journey-to-moon-supported-by-rocket-lab-software-and-components/"
+**Source**: "https://rocketlabcorp.com/updates/fireflys-blue-ghost-spacecraft-begins-journey-to-moon-supported-by-rocket-lab-software-and-components/"
 **Author**: [[Rocket Lab]]
 **Published**: 2025-01-23
 **Customer**: [[Firefly Aerospace]]
 **Mission**: [[Firefly Aerospace#🌍 Missions#Blue Ghost Mission 1|Blue Ghost Mission 1]]
 
-**Long Beach, Calif. January 23, 2025** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, celebrates the successful launch of Firefly Aerospace’s Blue Ghost Mission 1 on January 15. Rocket Lab is supporting Blue Ghost’s 45-day journey to the Moon with the Company’s [MAX Flight and MAX Ground Data Software suites](https://www.rocketlabusa.com/space-systems/space-software/).
+**Long Beach, Calif. January 23, 2025** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, celebrates the successful launch of Firefly Aerospace’s Blue Ghost Mission 1 on January 15. Rocket Lab is supporting Blue Ghost’s 45-day journey to the Moon with the Company’s [MAX Flight and MAX Ground Data Software suites](https://rocketlabcorp.com/space-systems/space-software/).
 
 Rocket Lab also provided three high-efficiency photovoltaic assemblies, comprising our interconnected space-grade solar cells, mounted on the lander’s sides and top deck, providing 400 W of power over 1,470 operational hours to support the lander during its journey to the lunar surface.
 

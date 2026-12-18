@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab confirms three launches with Spaceflight, including missions for Canon Electronics and BlackSky "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-confirms-three-launches-with-spaceflight-including-missions-for-canon-electronics-and-blacksky/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-confirms-three-launches-with-spaceflight-including-missions-for-canon-electronics-and-blacksky/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-06-11
@@ -17,7 +17,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab confirms three launches with Spaceflight, including missions for Canon Electronics and BlackSky 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-confirms-three-launches-with-spaceflight-including-missions-for-canon-electronics-and-blacksky/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-confirms-three-launches-with-spaceflight-including-missions-for-canon-electronics-and-blacksky/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-06-11
 **Description:** *Rocket Lab confirms three launches with Spaceflight, including missions for Canon Electronics and BlackSky*
@@ -27,7 +27,7 @@ tags:
 
 Huntington Beach, California, 11 June 2018:
 
-[Rocket Lab](https://www.rocketlabusa.com/), a US orbital launch provider for the small satellite industry, has today announced a partnership with satellite rideshare and mission management provider, [Spaceflight](http://spaceflight.com/), for three orbital launches across 2018/19.
+[Rocket Lab](https://rocketlabcorp.com/), a US orbital launch provider for the small satellite industry, has today announced a partnership with satellite rideshare and mission management provider, [Spaceflight](http://spaceflight.com/), for three orbital launches across 2018/19.
 
 The first mission, scheduled for the end of 2018, will launch a [BlackSky](https://www.blacksky.com/) microsat along with several rideshare customers. The second launch will be a commercial rideshare mission in early 2019. Rocket Lab and Spaceflight have also signed a letter of agreement, which is expected to be finalized in the next few weeks, for a third mission to fly a Canon spacecraft in late 2019.
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Completes Post-Flight Analysis for Electron 'Its a Test'  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-completes-post-flight-analysis/
+source: https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/
 author:
   - "[[Rocket Lab]]"
 published: 2017-08-07
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Completes Post-Flight Analysis for Electron 'Its a Test'  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-completes-post-flight-analysis/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-completes-post-flight-analysis/
 **Author:** [[Rocket Lab]]
 **Published:** 2017-08-07
 **Description:** Rocket Lab has completed an internal review of data from its May 25 test flight of its Electron rocket. The review found the launch had to be terminated due to an independent contractor’s ground equipment issue, rather than an issue with the rocket. Rocket Lab’s investigation board has identified the root causes and corrective actions.

@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab to expand launch capability with US launch site   "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-to-expand-launch-capability-with-us-launch-site/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-to-expand-launch-capability-with-us-launch-site/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-07-10
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron
 **Title:** Rocket Lab to expand launch capability with US launch site   
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-expand-launch-capability-with-us-launch-site/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-expand-launch-capability-with-us-launch-site/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-07-10
 **Description:** Huntington Beach, California. 10 July 2018.

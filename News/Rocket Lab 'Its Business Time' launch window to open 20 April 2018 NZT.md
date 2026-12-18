@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab 'Its Business Time' launch window to open 20 April 2018 NZT "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-first-commercial-mission-this-month/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-first-commercial-mission-this-month/
 author:
   - "[[Rocket Lab]]"
 published: 2018-04-03
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab 'Its Business Time' launch window to open 20 April 2018 NZT 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-first-commercial-mission-this-month/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-first-commercial-mission-this-month/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-04-03
 **Description:** *Huntington Beach, California, 3 April 2018:*

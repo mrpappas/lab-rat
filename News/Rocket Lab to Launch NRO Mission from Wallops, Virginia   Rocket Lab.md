@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch NRO Mission from Wallops, Virginia  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
 author:
   - "[[Rocket Lab]]"
 published: 2024-02-21
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab to Launch NRO Mission from Wallops, Virginia  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-02-21
 **Description:** The mission will be Rocket Lab’s first NRO launch from Wallops, Virginia, following four previous successful launches for the agency from New Zealand
 **Customer:** [[National Reconnaissance Office (NRO)]]
 **Mission:** [[046 - Live And Let Fly]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/
 
 *The mission will be Rocket Lab’s first NRO launch from Wallops, Virginia, following four previous successful launches for the agency from New Zealand* 
 
@@ -33,7 +33,7 @@ The NROL-123 mission, called ‘Live and Let Fly’, will be Rocket Lab’s firs
 
 The ‘Live and Let Fly’ launch service was acquired using NRO’s Rapid Acquisition of a Small Rocket (RASR) contract. RASR enables the NRO to explore new opportunities for launching small satellites through a streamlined, commercial approach. NRO missions provide critical information to more than a half-million government users, including every member of the Intelligence Community, two dozen domestic agencies, the military, lawmakers, and decision makers.  
 
-The launch will broadcast live at www.rocketlabusa.com/live-stream. Media may apply for credentials to cover the pre-launch and launch activities at Wallops by emailing[media@rocketlabusa.com](https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/) by March 14, 2024.  
+The launch will broadcast live at www.rocketlabusa.com/live-stream. Media may apply for credentials to cover the pre-launch and launch activities at Wallops by emailing[media@rocketlabusa.com](https://rocketlabcorp.com/updates/rocket-lab-to-launch-nro-mission-from-wallops-virginia/) by March 14, 2024.  
 
 The mission is scheduled to be Rocket Lab’s fourth launch of 2024 and 46th Electron launch overall. 
 

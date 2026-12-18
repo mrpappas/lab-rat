@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Launch Date for Second Dedicated Kinéis Mission to Deploy IoT Constellation  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
 author:
   - "[[Rocket Lab]]"
 published: 2024-09-03
@@ -14,14 +14,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Sets Launch Date for Second Dedicated Kinéis Mission to Deploy IoT Constellation  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
 **Author:** [[Rocket Lab]]
 **Published:** 2024-09-03
 **Description:** The upcoming mission will be the second in a series of five dedicated Electron launches for Kinéis, designed to provide global Internet of Things (IoT) accessibility worldwide.
 **Customer:** [[Kinéis]]
 **Mission:** [[053 - Kinéis Killed the RadIOT Star]]
 
-**Source**: https://www.rocketlabusa.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
+**Source**: https://rocketlabcorp.com/updates/rocket-lab-sets-launch-date-for-second-dedicated-kineis-mission-to-deploy-iot-constellation/
 
 *The upcoming mission will be the second in a series of five dedicated Electron launches for Kinéis, designed to provide global Internet of Things (IoT) accessibility worldwide.* 
 

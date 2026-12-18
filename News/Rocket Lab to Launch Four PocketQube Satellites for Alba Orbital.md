@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Four PocketQube Satellites for Alba Orbital "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-four-pocketqube-satellites-for-alba-orbital/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-four-pocketqube-satellites-for-alba-orbital/
 author:
   - "[[Rocket Lab]]"
 published: 2021-08-18
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Four PocketQube Satellites for Alba Orbital 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-four-pocketqube-satellites-for-alba-orbital/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-four-pocketqube-satellites-for-alba-orbital/
 **Author:** [[Rocket Lab]]
 **Published:** 2021-08-18
 **Description:** *Rocket Lab to Launch Four PocketQube Satellites for Alba Orbital*

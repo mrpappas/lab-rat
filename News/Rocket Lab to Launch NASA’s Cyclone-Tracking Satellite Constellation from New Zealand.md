@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch NASA’s Cyclone-Tracking Satellite Constellation from New Zealand "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
 author:
   - "[[Rocket Lab]]"
 published: 2023-04-10
@@ -16,14 +16,14 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab to Launch NASA’s Cyclone-Tracking Satellite Constellation from New Zealand 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-04-10
 **Description:** To ensure the constellation is in orbit for the 2023 storm season, Rocket Lab will launch NASA’s four TROPICS satellites from Launch Complex 1 in New Zealand across two dedicated Electron missions in May
 **Customer:** [[NASA]]
 **Mission:** [[036 - Rocket Like A Hurricane]], [[037 - Coming To A Storm Near You]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
+Source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-nasas-cyclone-tracking-satellite-constellation-from-new-zealand/
 
 *To ensure the constellation is in orbit for the 2023 storm season, Rocket Lab will launch NASA’s four TROPICS satellites from Launch Complex 1 in New Zealand across two dedicated Electron missions in May* 
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Sets Date for Second NASA TROPICS Launch to Deploy Storm Monitoring Constellation  "
-source: https://www.rocketlabusa.com/updates/rocket-lab-sets-date-for-second-nasa-tropics-launch-to-deploy-storm-monitoring-constellation/
+source: https://rocketlabcorp.com/updates/rocket-lab-sets-date-for-second-nasa-tropics-launch-to-deploy-storm-monitoring-constellation/
 author:
   - "[[Rocket Lab]]"
 published: 2023-05-15
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #launch #electron
 **Title:** Rocket Lab Sets Date for Second NASA TROPICS Launch to Deploy Storm Monitoring Constellation  
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-sets-date-for-second-nasa-tropics-launch-to-deploy-storm-monitoring-constellation/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-sets-date-for-second-nasa-tropics-launch-to-deploy-storm-monitoring-constellation/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-05-15
 **Description:** *Rocket Lab is preparing to launch the second half of NASA’s TROPICS satellite constellation as early as May 22, just two weeks after successfully completing the first launch*

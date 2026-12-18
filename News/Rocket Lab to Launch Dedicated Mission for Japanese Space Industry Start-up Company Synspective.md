@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab to Launch Dedicated Mission for Japanese Space Industry Start-up Company Synspective "
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-space-industry-start-up-company-synspective/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-space-industry-start-up-company-synspective/
 author:
   - "[[Rocket Lab]]"
 published: 2020-04-14
@@ -16,7 +16,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab to Launch Dedicated Mission for Japanese Space Industry Start-up Company Synspective 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-space-industry-start-up-company-synspective/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-to-launch-dedicated-mission-for-japanese-space-industry-start-up-company-synspective/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-04-14
 **Description:** *Rocket Lab to Launch Dedicated Mission for Japanese Space Industry Start-up Company Synspective*

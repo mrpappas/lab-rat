@@ -1,7 +1,7 @@
 ---
 
 title: "The Kick Stage: Responsible Orbital Deployment  "
-source: "https://www.rocketlabusa.com/updates/the-kick-stage-responsible-orbital-deployment/"
+source: "https://rocketlabcorp.com/updates/the-kick-stage-responsible-orbital-deployment/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-12-16
@@ -14,7 +14,7 @@ tags:
 >[!summary]
 #electron #curie #kick-stage
 **Title:** The Kick Stage: Responsible Orbital Deployment  
-**Source:** https://www.rocketlabusa.com/updates/the-kick-stage-responsible-orbital-deployment/
+**Source:** https://rocketlabcorp.com/updates/the-kick-stage-responsible-orbital-deployment/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-12-16
 **Description:** BLOG: The kick stage is a nimble but powerful extra stage on Electron, designed to circularize the orbits of small satellites. It takes small satellites exactly where they want to go, offering unmatched precision and flexibility for orbital deployment.

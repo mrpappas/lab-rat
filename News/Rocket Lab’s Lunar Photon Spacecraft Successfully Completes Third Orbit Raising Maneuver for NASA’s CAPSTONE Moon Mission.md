@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab’s Lunar Photon Spacecraft Successfully Completes Third Orbit Raising Maneuver for NASA’s CAPSTONE Moon Mission "
-source: https://www.rocketlabusa.com/updates/rocket-labs-lunar-photon-spacecraft-successfully-completes-third-orbit-raising-maneuver-for-nasas-capstone-moon-mission/
+source: https://rocketlabcorp.com/updates/rocket-labs-lunar-photon-spacecraft-successfully-completes-third-orbit-raising-maneuver-for-nasas-capstone-moon-mission/
 author:
   - "[[Rocket Lab]]"
 published: 2022-06-29
@@ -18,7 +18,7 @@ tags:
 >[!summary]
 #space-systems #electron
 **Title:** Rocket Lab’s Lunar Photon Spacecraft Successfully Completes Third Orbit Raising Maneuver for NASA’s CAPSTONE Moon Mission 
-**Source:** https://www.rocketlabusa.com/updates/rocket-labs-lunar-photon-spacecraft-successfully-completes-third-orbit-raising-maneuver-for-nasas-capstone-moon-mission/
+**Source:** https://rocketlabcorp.com/updates/rocket-labs-lunar-photon-spacecraft-successfully-completes-third-orbit-raising-maneuver-for-nasas-capstone-moon-mission/
 **Author:** [[Rocket Lab]]
 **Published:** 2022-06-29
 **Description:** *Long Beach, California. June 29, 2022 *- Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced its Lunar Photon spacecraft has successfully completed the third of seven planned orbit raising maneuvers, bringing the CAPSTONE spacecraft closer to the Moon.

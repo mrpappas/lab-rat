@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Awarded New HASTE Launch Contract for the DOD by Kratos"
-source: "https://www.rocketlabusa.com/updates/rocket-lab-awarded-new-haste-launch-contract-for-the-dod-by-kratos/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-awarded-new-haste-launch-contract-for-the-dod-by-kratos/"
 author: "[[Rocket Lab]]"
 published: 2025-04-23
 customer: "[[Kratos]]"
@@ -12,7 +12,7 @@ tags:
 
 **Long Beach, California. April 23, 2025.** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has been selected by Kratos to launch a full-scale hypersonic test flight for the Department of Defense (DOD) under the Multi-Service Advanced Capability Hypersonic Test Bed (MACH-TB) 2.0 program. The mission will launch on Rocket Lab’s HASTE rocket from Rocket Lab Launch Complex 2 on Wallops Island, Virginia no earlier than Q1, 2026.
 
-The launch agreement is the first full-scale flight test to be awarded by Kratos under the MACH-TB 2.0 contract, a $1.45 billion program designed to rapidly expand the number and frequency of opportunities to test hypersonic technologies for the nation. [Rocket Lab was selected to join the Kratos-led team of subcontractors for MACH-TB 2.0](https://www.rocketlabusa.com/updates/rocket-lab-awarded-new-haste-launch-contract-for-the-dod-by-kratos/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/) in January this year after previously delivering multiple successful hypersonic test launches for the first iteration of the MACH-TB program from 2023. Successful missions to date include three launches for the DOD – including twice within just 21 days – from Rocket Lab’s Launch Complex 2 in Virginia.
+The launch agreement is the first full-scale flight test to be awarded by Kratos under the MACH-TB 2.0 contract, a $1.45 billion program designed to rapidly expand the number and frequency of opportunities to test hypersonic technologies for the nation. [Rocket Lab was selected to join the Kratos-led team of subcontractors for MACH-TB 2.0](https://rocketlabcorp.com/updates/rocket-lab-selected-by-kratos-to-deliver-hypersonic-test-launches-for-dod-with-haste-rocket/) in January this year after previously delivering multiple successful hypersonic test launches for the first iteration of the MACH-TB program from 2023. Successful missions to date include three launches for the DOD – including twice within just 21 days – from Rocket Lab’s Launch Complex 2 in Virginia.
 
 Operating at an unmatched commercial price, capability, and launch cadence, HASTE is uniquely qualified to meet the needs of the MACH-TB mission. A suborbital variant of Electron - the world’s most frequently launched small orbital rocket - HASTE includes much of the same innovative technology as Electron, including carbon fiber composite structures and 3D printed rocket engines, but has a modified upper Kick Stage tailored for hypersonic technology tests and a larger payload capacity of up to 700 kg / 1,540 lbs. HASTE can deploy technologies at speeds of more than 7.5km per second to test air-breathing, glide, and ballistic payloads, as well as technologies to re-enter Earth’s atmosphere from space. Combined, Rocket Lab’s HASTE and Electron launch vehicles have deployed 200+ payloads to date.
 

@@ -1,6 +1,6 @@
 ---
 title: "Rocket Lab Launch Update "
-source: https://www.rocketlabusa.com/updates/rocket-lab-launch-update/
+source: https://rocketlabcorp.com/updates/rocket-lab-launch-update/
 author:
   - "[[Rocket Lab]]"
 published: 2023-09-19
@@ -15,14 +15,14 @@ tags:
 >[!summary]
 #launch #electron #anomaly
 **Title:** Rocket Lab Launch Update 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launch-update/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launch-update/
 **Author:** [[Rocket Lab]]
 **Published:** 2023-09-19
 **Description:** *Mahia, New Zealand. Sept. 19, 2023* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), today experienced an issue during the launch of the Company’s 41st mission. Following lift-off from Launch Complex 1, the rocket successfully completed a first stage burn and stage separation as planned, before an issue was experienced at around T+ 2 minutes and 30 seconds into flight, resulting in the end of the mission.
 **Customer:** [[Capella Space]]
 **Mission:** [[041 - We Will Never Desert You]]
 
-Source: https://www.rocketlabusa.com/updates/rocket-lab-launch-update/
+Source: https://rocketlabcorp.com/updates/rocket-lab-launch-update/
 
 **Mahia, New Zealand. Sept. 19, 2023** – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), today experienced an issue during the launch of the Company’s 41<sup>st</sup> mission. Following lift-off from Launch Complex 1, the rocket successfully completed a first stage burn and stage separation as planned, before an issue was experienced at around T+ 2 minutes and 30 seconds into flight, resulting in the end of the mission.
 

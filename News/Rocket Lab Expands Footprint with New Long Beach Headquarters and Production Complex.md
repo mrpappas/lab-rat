@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab Expands Footprint with New Long Beach Headquarters and Production Complex "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-expands-footprint-with-new-long-beach-headquarters-and-production-complex/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-expands-footprint-with-new-long-beach-headquarters-and-production-complex/"
 author:
   - "[[Rocket Lab]]"
 published: 2020-01-14
@@ -10,7 +10,7 @@ location: "[[Long Beach Complex]]"
 ---
 >[!summary]
 **Title:** Rocket Lab Expands Footprint with New Long Beach Headquarters and Production Complex 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-expands-footprint-with-new-long-beach-headquarters-and-production-complex/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-expands-footprint-with-new-long-beach-headquarters-and-production-complex/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-01-14
 **Description:** *Rocket Lab Expands Footprint with New Long Beach Headquarters and Production Complex*

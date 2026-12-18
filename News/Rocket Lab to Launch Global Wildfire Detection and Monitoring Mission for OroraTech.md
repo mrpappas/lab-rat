@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab to Launch Global Wildfire Detection and Monitoring Mission for OroraTech
-source: https://www.rocketlabusa.com/updates/rocket-lab-to-launch-global-wildfire-detection-and-monitoring-mission-for-ororatech-2/
+source: https://rocketlabcorp.com/updates/rocket-lab-to-launch-global-wildfire-detection-and-monitoring-mission-for-ororatech-2/
 author:
   - "[[Rocket Lab]]"
 published: 2025-01-22
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 >#launch #electron
 >Title: "Rocket Lab to Launch Global Wildfire Detection and Monitoring Mission for OroraTech"
-Source: "https://www.rocketlabusa.com/updates/rocket-lab-to-launch-global-wildfire-detection-and-monitoring-mission-for-ororatech-2/"
+Source: "https://rocketlabcorp.com/updates/rocket-lab-to-launch-global-wildfire-detection-and-monitoring-mission-for-ororatech-2/"
 Author: [[Rocket Lab]]
 Published: 2025-01-22
 Customer: [[OroraTech]]

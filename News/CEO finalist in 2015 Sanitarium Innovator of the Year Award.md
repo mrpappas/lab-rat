@@ -1,7 +1,7 @@
 ---
 
 title: "CEO finalist in 2015 Sanitarium Innovator of the Year Award "
-source: "https://www.rocketlabusa.com/updates/ceo-finalist-in-2015-sanitarium-innovator-of-the-year-award/"
+source: "https://rocketlabcorp.com/updates/ceo-finalist-in-2015-sanitarium-innovator-of-the-year-award/"
 author:
   - "[[Rocket Lab]]"
 published: 2015-08-18
@@ -11,7 +11,7 @@ insider:
 ---
 >[!summary]
 **Title:** CEO finalist in 2015 Sanitarium Innovator of the Year Award 
-**Source:** https://www.rocketlabusa.com/updates/ceo-finalist-in-2015-sanitarium-innovator-of-the-year-award/
+**Source:** https://rocketlabcorp.com/updates/ceo-finalist-in-2015-sanitarium-innovator-of-the-year-award/
 **Author:** [[Rocket Lab]]
 **Published:** 2015-08-18
 **Description:** Rocket Lab CEO, Peter Beck, has been named a finalist for innovator of the year at the 2015 New Zealander of the Year Awards.

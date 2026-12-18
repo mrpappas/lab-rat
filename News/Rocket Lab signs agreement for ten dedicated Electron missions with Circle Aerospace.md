@@ -1,7 +1,7 @@
 ---
 
 title: "Rocket Lab signs agreement for ten dedicated Electron missions with Circle Aerospace "
-source: "https://www.rocketlabusa.com/updates/rocket-lab-signs-agreement-for-ten-dedicated-electron-missions-with-circle-aerospace/"
+source: "https://rocketlabcorp.com/updates/rocket-lab-signs-agreement-for-ten-dedicated-electron-missions-with-circle-aerospace/"
 author:
   - "[[Rocket Lab]]"
 published: 2018-08-07
@@ -15,7 +15,7 @@ tags:
 >[!summary]
 #electron #contract
 **Title:** Rocket Lab signs agreement for ten dedicated Electron missions with Circle Aerospace 
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-signs-agreement-for-ten-dedicated-electron-missions-with-circle-aerospace/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-signs-agreement-for-ten-dedicated-electron-missions-with-circle-aerospace/
 **Author:** [[Rocket Lab]]
 **Published:** 2018-08-07
 **Description:** *Logan, Utah. 7 August 2018:* US orbital launch provider Rocket Lab has signed an agreement with Circle Aerospace for ten dedicated Electron launches, with the first launch scheduled to lift off in Q4 2019.

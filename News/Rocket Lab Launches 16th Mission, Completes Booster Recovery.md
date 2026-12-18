@@ -1,6 +1,6 @@
 ---
 title: Rocket Lab Launches 16th Mission, Completes Booster Recovery
-source: https://www.rocketlabusa.com/updates/rocket-lab-launches-16th-mission-completes-booster-recovery/
+source: https://rocketlabcorp.com/updates/rocket-lab-launches-16th-mission-completes-booster-recovery/
 author:
   - "[[Rocket Lab]]"
 published: 2020-11-22
@@ -20,7 +20,7 @@ tags:
 >[!summary]
 #electron #launch
 **Title:** Rocket Lab Launches 16th Mission, Completes Booster Recovery
-**Source:** https://www.rocketlabusa.com/updates/rocket-lab-launches-16th-mission-completes-booster-recovery/
+**Source:** https://rocketlabcorp.com/updates/rocket-lab-launches-16th-mission-completes-booster-recovery/
 **Author:** [[Rocket Lab]]
 **Published:** 2020-11-22
 **Description:** Rocket Lab Launches 16th Mission, Completes Booster Recovery
