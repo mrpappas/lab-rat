@@ -528,6 +528,7 @@ article ul.o-patches { list-style: none; max-width: none; margin: 0; padding: 0;
 .o-more .o-patches { margin-top: 0.6rem; }
 
 .org-list { h2 { margin-top: 2.4rem; small { color: var(--gray); font-size: 1em; font-weight: 450; } } [hidden] { display: none !important; } }
+.org-list .o-note { margin: 0 0 0.9rem; max-width: 46rem; color: var(--gray); font-size: 0.94rem; }
 .org-list ul.o-people, .org-list ul.o-partners { list-style: none; max-width: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px;
   li { margin: 0; padding: 0; display: grid; }
   a.internal { background: var(--q-tile); border-radius: 8px; color: var(--darkgray); font-size: 0.94rem; font-weight: 450; line-height: 1.35; text-decoration: none; &:hover b { text-decoration: underline; } }
