@@ -16,7 +16,8 @@ import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
-import { createLists } from "./lists"
+import { createHardware } from "./hardware"
+import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf } from "./sections"
 import { createOrganization, imageOf } from "./organization"
@@ -424,6 +425,21 @@ const lists = createLists({
   filings,
 })
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
+const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
+const hardware = createHardware(pages, {
+  url: newUrl,
+  clean: (p, body) => clean({ ...p, body }),
+  thumb: (p) => {
+    const img = imagePath.get(hardwarePictures.get(p.src)?.toLowerCase() ?? "")
+    if (!img) return ""
+    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    thumbs.set(file, img)
+    return `/assets/hardware/${file}`
+  },
+  launches,
+  intro: INTRO,
+})
+const hardwarePictures = new Map(hardware.pictures().map(([p, img]) => [p.src, img]))
 const logos = new Map<string, string>() // file in assets/logos -> image in the vault
 const organization = createOrganization(pages, {
   url: newUrl,
@@ -461,7 +477,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -483,6 +499,11 @@ for (const p of pages) {
     if (data.published) data.date = String(data.published).slice(0, 10)
   }
   else if (p.src === "Acquisitions.md") body = lists.acquisitions(body)
+  else if (hardware.applies(p)) {
+    body = hardware.build(p, data)
+    // every hardware page ends with "In the archive": the launches, news and filings that link to it
+    if (p.src !== "Hardware.md") body = lists.grow(p, body, true)
+  }
   else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
@@ -562,6 +583,19 @@ for (const [name, file] of portraits) {
       .webp({ quality: 82 })
       .toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
+}
+fs.mkdirSync(path.join(out, "assets/hardware"), { recursive: true })
+for (const [file, img] of thumbs) {
+  // the small pictures on the Hardware list: the whole picture, on the color of its own corner
+  const cached = path.join(cache, "hardware-" + file)
+  if (!fs.existsSync(cached)) {
+    const whole = sharp(path.join(vault, img)).rotate().ensureAlpha()
+    const px = await whole.clone().raw().toBuffer()
+    const [r, g, b, alpha] = [px[0], px[1], px[2], px[3]]
+    const background = alpha > 200 ? { r, g, b } : { r: 255, g: 255, b: 255 }
+    await whole.flatten({ background }).resize(480, 360, { fit: "contain", background }).webp({ quality: 82 }).toFile(cached)
+  }
+  fs.copyFileSync(cached, path.join(out, "assets/hardware", file))
 }
 fs.mkdirSync(path.join(out, "assets/logos"), { recursive: true })
 for (const [file, img] of logos) {

@@ -549,7 +549,7 @@ article ul.o-patches { list-style: none; max-width: none; margin: 0; padding: 0;
   .o-logo { font-size: 1.15rem; box-sizing: border-box; box-shadow: inset 0 0 0 1px var(--lightgray); border-radius: 8px 8px 0 0; img { mix-blend-mode: normal; } }
 }
 .org-list ul.o-names { list-style: none; max-width: none; margin: 0; padding: 0; columns: 3; column-gap: 1.75rem; li { margin: 0; padding: 0.3rem 0; break-inside: avoid; line-height: 1.35; } }
-body article.popover-hint:is(.org, :has(.org-list)) { container: report / inline-size; }
+body article.popover-hint:is(.org, :has(.org-list), :has(.hw-list)) { container: report / inline-size; }
 @container report (width <= 640px) {
   .o-top { flex-direction: column; gap: 1.1rem; > div { flex: none; width: 100%; } .o-logo { width: 210px; } }
   .o-face, article img.o-face { width: 150px; height: 150px; }
@@ -668,3 +668,45 @@ article div:has(> p.lede) + div > ul.a-rows { margin-top: 1rem; }
     td:first-child { color: var(--gray); font-size: 0.86rem; } td:last-child { color: var(--dark); font-weight: 560; line-height: 1.4; } }
   @media (max-width: 800px) { &.pictured { grid-template-columns: minmax(0, 1fr); } .sat-pic { order: -1; } .sat-specs tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.1rem; } }
 }
+
+/* ---------- hardware (built by scripts/hardware.ts) ---------- */
+.hw-list { margin-top: 1.4rem; [hidden] { display: none !important; }
+  .find { flex: 1 1 15rem; max-width: 26rem; }
+  input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 0.8rem; border: 1px solid var(--lightgray); border-radius: 5px; background: var(--light); color: var(--dark); font: inherit; font-size: 1rem; }
+  .hw-band { scroll-margin-top: 5rem; h2 { margin-top: 2.4rem; } }
+  .hw-group { scroll-margin-top: 5rem; h3 { margin: 1.6rem 0 0.7rem; } }
+  :is(h2, h3) small { color: var(--gray); font-size: 1em; font-weight: 450; }
+  .a-none { margin-top: 2rem; color: var(--gray); }
+}
+article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(14rem, 1fr)); gap: 12px;
+  .list-bullet { display: none; }
+  li { margin: 0; padding: 0; display: grid; }
+  a.internal { display: flex; flex-direction: column; overflow: hidden; background: var(--q-tile); border-radius: 8px; color: var(--darkgray); font-size: 0.92rem; font-weight: 450; line-height: 1.35; text-decoration: none;
+    &:hover b { text-decoration: underline; }
+    > span { display: block; padding: 0.65rem 0.85rem 0.8rem; }
+    > span > span { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+  }
+  img, .hw-none { display: block; width: 100%; aspect-ratio: 4 / 3; margin: 0; border-radius: 8px 8px 0 0; object-fit: contain; box-shadow: inset 0 0 0 1px var(--lightgray); }
+  .hw-none { display: grid; place-items: center; color: var(--gray); font-size: 2rem; font-style: normal; font-weight: 700; }
+  b { display: block; margin-bottom: 0.2rem; color: var(--dark); font-size: 1.05rem; font-weight: 660; }
+  small { display: block; margin-top: 0.35rem; color: var(--gray); font-size: 0.86rem; }
+  &.small { grid-template-columns: repeat(auto-fill, minmax(11rem, 1fr)); a.internal > span > span { display: none; } }
+  &.one { grid-template-columns: minmax(0, 15rem); margin: 0.5rem 0 1.2rem; }
+}
+.hw-top { .hw-pic { flex: none; width: 300px; p { margin: 0; } img { display: block; width: 100%; height: auto; max-height: 18rem; margin: 0; border-radius: 8px; object-fit: contain; object-position: top; } } }
+.hw-tiles .num { overflow-wrap: anywhere; }
+.hw-tiles.tiles .tile-num .num a { color: inherit; }
+.sat.hw-specs { margin-top: 0.4rem; }
+.sat.pic-only .sat-pic img { max-width: 20rem; }
+.hw-more { margin-top: 2.4rem; }
+@container report (width <= 640px) {
+  .hw-top .hw-pic { width: 100%; img { max-height: 15rem; } }
+  .hw-tiles .num { font-size: 1.25rem; }
+  article ul.hw-cards:is(*, .small, .one) { grid-template-columns: minmax(0, 1fr); gap: 8px;
+    a.internal { flex-direction: row; align-items: center; > span { padding: 0.55rem 0.8rem; } }
+    img, .hw-none { flex: none; width: 104px; border-radius: 8px 0 0 8px; }
+    .hw-none { height: 78px; }
+    a.internal > span > span { -webkit-line-clamp: 2; }
+  }
+}
+@media (max-width: 640px) { .hw-list .find { flex: 1 1 100%; max-width: none; } }
