@@ -77,7 +77,7 @@ Over 30 missions on Falcon 9, [[Electron]], Atlas V, Antares, Minotaur IV, and m
 
 >[!info] Diagram from official Data Sheet.
 
-![[Pasted image 20250313191052.png]]
+![[Pasted image 20250313191052.png|wide]]
 
 ## Accessories
 

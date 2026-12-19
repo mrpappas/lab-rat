@@ -61,7 +61,7 @@ SOLIS is a commercial plug-in to the [ANSYS, Inc Systems ToolKit (STKTM)](https:
 	Independent validation and sensitivity/margin analysis
 
 
-![[Pasted image 20250312190058.png]]
+![[Pasted image 20250312190058.png|wide]]
 
 <div class="responsive-video">
 <iframe src="https://www.youtube.com/embed/DxgVA5zfLIc" title="Introduction to SOLIS | ASI by Rocket Lab" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>

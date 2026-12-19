@@ -21,7 +21,7 @@ last_checked: 2026-12-18
 
 Orbital Services Program-4 (OSP-4) is the contract the [[U.S. Space Force]] uses to buy launches for payloads of about 400 pounds (180 kg) or more, with the launch 12 to 24 months after the order. It can be used faster than that for Tactically Responsive Space missions. The Rocket Systems Launch Program, an office of Space Systems Command at Kirtland Air Force Base in New Mexico, runs it.
 
-It is a program, not a single deal. The companies on it compete for each launch, and all the orders together can be worth at most $986 million. When it began, the Air Force expected to buy about 20 launches over nine years.
+It is a program, not a single deal. The companies on it compete for each launch, and all the orders together can be worth at most \$986 million. When it began, the Air Force expected to buy about 20 launches over nine years.
 
 Eight companies were chosen on October 10, 2019: Rocket Lab, SpaceX, United Launch Alliance, Northrop Grumman, Firefly, VOX Space, X-Bow and Aevum. ABL Space Systems, Astra and Relativity Space were added in August 2021, and Blue Origin and Stoke Space in July 2024.
 
@@ -31,14 +31,14 @@ Eight companies were chosen on October 10, 2019: Rocket Lab, SpaceX, United Laun
 - [[Neutron]] is also on it: Rocket Lab said so in January 2025. The date it was added is not confirmed.
 - Rocket Lab has won one order that it has named, [[STP-S30]].
 
-The same office awarded Rocket Lab a separate $266 million contract for suborbital launches in July 2026. It is not confirmed whether that is an order under OSP-4.
+The same office awarded Rocket Lab a separate \$266 million contract for suborbital launches in July 2026: see [[Space Force Suborbital Launch Contract 2026]]. It is not confirmed whether that is an order under OSP-4.
 
 ## Orders
 
 ### STP-S30
 
 - **Ordered**: 2024-04-08
-- **Value**: $14.49 million
+- **Value**: \$14.49 million
 - **Launches**: [[078 - Don't Be Such A Square]]
 - **Status**: Complete
 

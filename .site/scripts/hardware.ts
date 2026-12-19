@@ -9,6 +9,7 @@
  * - the first table of two columns in "Specs" or "Specifications" becomes a grid of numbers
  * - a "###" block with a picture or a table of two columns is laid out like a satellite on a partner page
  * - the list under "Timeline" (`- 2025-08-28: What happened`) is drawn as dated rows
+ * - a picture written "![[chart.png|wide]]" (a chart or diagram) is shown across the whole page, under the text
  * Properties: `headline` (one plain sentence), `subsidiary` (the Rocket Lab company that makes it),
  * `key_specs` (names of rows in the specifications table, shown as large numbers) and `title`.
  * A rocket that has not flown yet, such as Neutron, also has `status`, `first_launch` and `last_checked`.
@@ -88,6 +89,7 @@ const day = (d: string) => {
 const ymd = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).match(/^\d{4}-\d\d-\d\d/)?.[0] ?? ""
 const EMOJI = /[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu
 const PICTURE = /!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))(?:\|[^\]]*)?\]\]/i
+const WIDE = /!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))\|\s*wide\s*\]\]/i
 const PDF = /^!?\[\[([^\]|]+\.pdf)(?:\|([^\]]*))?\]\]$/i
 const TWO_COLUMNS = /^\|\s*:?-{3,}[-\s:]*\|\s*:?-{3,}[-\s:]*\|\s*$/
 const SPECS = /^(?:specs|specifications?|key specs)$/i
@@ -203,7 +205,20 @@ export function createHardware(pages: Page[], site: Site) {
   // ---------- parts of a page ----------
   const grid = (p: Page, table: string[]) => `<div class="sat hw-specs"><div class="sat-specs">\n\n${site.clean(p, table.join("\n"))}\n\n</div></div>`
   /** One "###" block, laid out like a satellite on a partner page if it has a picture or numbers. */
-  function block(p: Page, text: string) {
+  function block(p: Page, text: string): string {
+    // a chart or diagram written "![[file.png|wide]]" on a line of its own is shown across the whole page, where it is written
+    const isWide = (l: string) => WIDE.test(l.trim()) && l.trim().replace(WIDE, "") === ""
+    const lines = text.split("\n")
+    if (lines.some(isWide)) {
+      const out: string[] = []
+      let run: string[] = []
+      const flush = () => (run.join("\n").trim() && out.push(block(p, run.join("\n").trim())), (run = []))
+      for (const l of lines)
+        if (isWide(l)) flush(), out.push(`<div class="hw-wide">\n\n![[${l.trim().match(WIDE)![1]}]]\n\n</div>`)
+        else run.push(l)
+      flush()
+      return out.join("\n\n")
+    }
     const { before, table, after } = cutTable(text)
     const pictures: string[] = []
     let rest = before

@@ -18,7 +18,7 @@ The Ministry of Defence's announcement: https://des.mod.uk/des-to-award-contract
 
 The Hypersonic Technologies & Capability Development Framework (HTCDF) is how the [[UK Ministry of Defence]] buys the research, development and testing for the UK's first hypersonic missile. Ninety companies and universities were accepted when it opened in May 2024, and it takes on new suppliers from time to time.
 
-It is a program, not a single deal. Suppliers bid for contracts in eight areas, called lots, which include design and integration, modelling and testing, propulsion and on-board computing. All the contracts together can be worth at most £1 billion (about $1.3 billion) over seven years.
+It is a program, not a single deal. Suppliers bid for contracts in eight areas, called lots, which include design and integration, modelling and testing, propulsion and on-board computing. All the contracts together can be worth at most £1 billion (about \$1.3 billion) over seven years.
 
 ## Rocket Lab's part
 

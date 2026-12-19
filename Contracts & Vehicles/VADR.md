@@ -21,7 +21,7 @@ NASA's VADR page: https://www.nasa.gov/vadr-venture-class-acquisition-of-dedicat
 
 VADR (Venture-Class Acquisition of Dedicated and Rideshare) is the contract [[NASA]] uses to buy launches for small satellites, from CubeSats up to its lower-cost "Class D" science missions. NASA accepts more risk on these launches and asks for less paperwork than on its larger missions, which keeps the price down.
 
-It is a program, not a single deal. NASA chose 13 launch companies in 2022, Rocket Lab among them, and added three more in 2024. Being on the contract earns nothing by itself: NASA puts each launch out to those companies, and the winner gets a fixed-price order. All the orders together can be worth at most $300 million.
+It is a program, not a single deal. NASA chose 13 launch companies in 2022, Rocket Lab among them, and added three more in 2024. Being on the contract earns nothing by itself: NASA puts each launch out to those companies, and the winner gets a fixed-price order. All the orders together can be worth at most \$300 million.
 
 The contract started with a five-year ordering period, which NASA gave as running to February 3, 2027. In June 2026 NASA described the ordering period as 10 years. It has not published the new end date.
 
@@ -36,7 +36,7 @@ The contract started with a five-year ordering period, which NASA gave as runnin
 ### TROPICS
 
 - **Ordered**: 2022-11-23
-- **Value**: Not disclosed. $12.99 million according to procurement databases quoted by SpaceNews (unofficial)
+- **Value**: Not disclosed. \$12.99 million according to procurement databases quoted by SpaceNews (unofficial)
 - **Launches**: [[036 - Rocket Like A Hurricane]] and [[037 - Coming To A Storm Near You]]
 - **Status**: Complete
 
@@ -115,5 +115,6 @@ sort published desc
 - [SpaceNews on the PREFIRE order, with the TROPICS value](https://spacenews.com/rocket-lab-to-launch-pair-of-nasa-earth-science-cubesats)
 - [NASA: the Aspera order](https://www.nasa.gov/news-release/nasa-awards-launch-service-task-order-for-asperas-galaxy-mission/)
 - [NASA: the PolSIR and TSIS-2 orders](https://www.nasa.gov/missions/tsis-2/nasa-selects-rocket-lab-to-launch-sun-earth-science-missions)
+- [[NASA Selects Rocket Lab to Launch Sun, Earth Sciences Missions]]
 - [[Rocket Lab Selected to Provide Venture Class Launch Services for NASA]]
 - [[Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract]]

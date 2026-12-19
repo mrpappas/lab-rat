@@ -4,6 +4,7 @@ source: "https://investors.rocketlabcorp.com/news-releases/news-release-details/
 author: "[[Rocket Lab Corporation]]"
 published: 2025-09-29
 customer: "[[Synspective]]"
+contract: "[[Synspective Ten Launch Contract 2025]]"
 mission: "[[073 - Owl New World]]"
 tags:
  - contract
