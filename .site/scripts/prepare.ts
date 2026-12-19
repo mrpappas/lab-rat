@@ -700,6 +700,9 @@ for (const [from, to] of Object.entries(MOVED_HERE)) {
   else console.warn("MOVED_HERE points to a page that does not exist:", to)
 }
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
+// short links for sharing, such as /s/k7m2xq9 (scripts/filings.ts). /s/ is kept for them: no page may live there.
+if (pages.some((p) => /^s\//i.test(p.dest))) console.warn("a page is in a folder named s, which is kept for short links")
+for (const [code, to] of filings.shortLinks()) forwards.push([`/s/${code}`, to])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
 redirects.push(...forwarded, ...looseRedirects)
 // tags without a page of their own lead to News: the redirect helper does that, in place of a rule with a *
