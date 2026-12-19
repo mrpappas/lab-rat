@@ -8,9 +8,11 @@
  * - lines that are only a link (Rocket Lab's page, a data sheet, Wikipedia) become buttons
  * - the first table of two columns in "Specs" or "Specifications" becomes a grid of numbers
  * - a "###" block with a picture or a table of two columns is laid out like a satellite on a partner page
+ * - the list under "Timeline" (`- 2025-08-28: What happened`) is drawn as dated rows
  * - a picture written "![[chart.png|wide]]" (a chart or diagram) is shown across the whole page, under the text
  * Properties: `headline` (one plain sentence), `subsidiary` (the Rocket Lab company that makes it),
  * `key_specs` (names of rows in the specifications table, shown as large numbers) and `title`.
+ * A rocket that has not flown yet, such as Neutron, also has `status`, `first_launch` and `last_checked`.
  * The rules are in CLAUDE.md under "Hardware pages".
  */
 import path from "node:path"
@@ -28,8 +30,8 @@ type Site = {
   intro: Record<string, string>
 }
 
-/** Pages built elsewhere: Neutron and its engine wait for their own redesign, and Spacecraft.md is an old list. */
-const LEFT_OUT = new Set(["Hardware/Launch Vehicles/Neutron.md", "Hardware/Propulsion/Archimedes.md", "Hardware/Spacecraft/Spacecraft.md"])
+/** Pages built elsewhere: Neutron's engine waits for its own page, and Spacecraft.md is an old list. */
+const LEFT_OUT = new Set(["Hardware/Propulsion/Archimedes.md", "Hardware/Spacecraft/Spacecraft.md"])
 const LIST = "Hardware.md"
 /** What one thing of each folder is called, in the line under the title. */
 const KIND: Record<string, string> = {
@@ -70,6 +72,7 @@ const plain = (v: unknown) =>
     .replace(/\[\[([^\]]+)\]\]/g, (_, l: string) => l.split("|").pop()!.split("#")[0])
     .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1")
     .replace(/\*\*|<[^>]+>|\\(?=\|)/g, "")
+    .replace(/\\\$/g, "$")
     .trim()
 const target = (v: unknown) => String(v ?? "").match(/\[\[([^\]|#]+)/)?.[1].trim() ?? ""
 const slugOf = (s: string) => s.toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "")
@@ -78,6 +81,11 @@ const count = (n: number) => n.toLocaleString("en-US")
 const many = (n: number, one: string, more = one + "s") => `${count(n)} ${n === 1 ? one : more}`
 const MONTHS = "Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec".split(" ")
 const month = (d: string) => (/^\d{4}-\d\d/.test(d) ? `${MONTHS[+d.slice(5, 7) - 1]} ${d.slice(0, 4)}` : "")
+/** "2025-08-28" -> "Aug 28, 2025", "2025-08" -> "Aug 2025", "2025" stays. */
+const day = (d: string) => {
+  const m = d.match(/^(\d{4})(?:-(\d\d))?(?:-(\d\d))?$/)
+  return !m ? d : m[3] ? `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}` : m[2] ? `${MONTHS[+m[2] - 1]} ${m[1]}` : m[1]
+}
 const ymd = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).match(/^\d{4}-\d\d-\d\d/)?.[0] ?? ""
 const EMOJI = /[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu
 const PICTURE = /!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))(?:\|[^\]]*)?\]\]/i
@@ -240,6 +248,11 @@ export function createHardware(pages: Page[], site: Site) {
     })
   function section(p: Page, s: { name: string; text: string }, top: [string, string][]) {
     let text = embeds(s.text)
+    // "- 2025-08-28: Opened" -> a dated row, as on the mission pages
+    if (/^timeline$/i.test(s.name)) {
+      const rows = text.replace(/^- (\d{4}(?:-\d\d){0,2}): /gm, (_, d: string) => `- <span class="when">${day(d)}</span> `)
+      if (rows !== text) return `## ${s.name}\n\n<div class="m-timeline">\n\n${site.clean(p, rows.trim())}\n\n</div>\n`
+    }
     if (SPECS.test(s.name)) {
       const [kept, links] = sources(text)
       top.push(...links)
@@ -371,7 +384,13 @@ export function createHardware(pages: Page[], site: Site) {
     const flights = isRocket ? site.launches.filter((l) => l.flown && l.vehicle.toLowerCase() === nameOf(p).toLowerCase()) : []
     const won = flights.filter((l) => l.ok).length
     const maker = makerOf(p)
+    // a rocket that has not flown yet says so, with the date Rocket Lab plans
+    const status = String(p.data.status ?? "").trim()
+    const waiting = isRocket && !flights.length && !!status
+    const checked = ymd(p.data.last_checked)
     const facts = tiles([
+      waiting ? tile("Status", esc(status), checked ? `Checked ${day(checked)}` : "", status.length > 12 ? "main long" : "main") : "",
+      waiting ? tile("First launch", esc(String(p.data.first_launch ?? "Not confirmed")), "Not flown yet", String(p.data.first_launch ?? "").length > 14 ? "long" : "") : "",
       flights.length ? tile("Launches", count(flights.length), `${count(won)} successful`, "main") : "",
       flights.length ? tile("Success rate", `${((won / flights.length) * 100).toFixed(1).replace(/\.0$/, "")}%`, `${many(flights.length - won, "failure")}`) : "",
       flights.length ? tile("First flight", month(flights[0].date), esc(flights[0].name)) : "",
@@ -386,7 +405,7 @@ export function createHardware(pages: Page[], site: Site) {
     ])
     const pic = picture ? `<div class="hw-pic">\n\n![[${picture}]]\n\n</div>` : ""
     return [
-      `<div class="filed-by"><p>${esc(makerLine(p))}</p></div>`,
+      `<div class="filed-by"><p>${esc(makerLine(p))}${waiting ? ` · ${esc(status)}` : ""}</p></div>`,
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",

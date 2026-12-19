@@ -134,6 +134,17 @@ Every checklist starts with the same two lines, so they are written once here:
 - Look for the official source first. If there is one, the event is that source, not the tip.
 - If there is none, record only what the rules in `CLAUDE.md` allow, mark it "(unofficial)", link the tip, and add the property names to `unconfirmed`.
 
+### Neutron news (a test, a new launch date, a launch deal)
+
+`Hardware/Launch Vehicles/Neutron.md` is typed by hand, so it goes stale unless each event updates it:
+
+- "Development status": the checklist, the "Hardware status" table and the date in "Checked on".
+- "First launch schedule": a new row whenever Rocket Lab changes or restates the date, and `first_launch` in the properties.
+- "Launch contracts": a new row for a launch deal, and "Launches sold" in the specifications. Create the customer's partner page if it is missing.
+- `## Timeline`: one dated line, linking the news page or filing.
+- `last_checked`.
+- `Locations/Launch Complex 3.md` (History), if hardware arrives or is tested there.
+
 ## The report in the pull request
 
 ```
