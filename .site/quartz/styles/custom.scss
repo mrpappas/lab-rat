@@ -842,7 +842,7 @@ article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; }
   article ul.a-rows.m-rows { li { grid-template-columns: minmax(0, 1fr); } .note { white-space: normal; padding-top: 0.3rem; } }
 }
 
-/* the Share button on a Form 4 or Form 144 page: on the line of the "Key facts" heading, at the right (scripts/filings.ts) */
+/* the Share button on a Form 4, Form 144 or launch page: on the line of the "Key facts" heading, at the right (scripts/filings.ts, scripts/launches.ts) */
 .f-share { position: relative; height: 0; z-index: 20;
   .share-btn { position: absolute; right: 0; bottom: 0.35rem; display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0 0.95rem; border: 0; border-radius: 5px; background: var(--fill); color: var(--ink); font: inherit; font-weight: 620; cursor: pointer;
     svg { width: 17px; height: 17px; }

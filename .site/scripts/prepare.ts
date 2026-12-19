@@ -432,6 +432,7 @@ const launchPages = createLaunches(pages, {
   place: (name) => locations.placeFor(name),
   patches: new Map(launches.filter((l) => l.patch).map((l) => [l.p.src, webpName(l.patch![1])])),
   flights,
+  taken: filings.takenCodes,
 })
 const lists = createLists({
   pages,
@@ -625,10 +626,18 @@ for (const [name, file] of portraits) {
       .toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
 }
-// the share pictures of the Form 4 and Form 144 pages, with the person's photo from above
+// the share pictures of the Form 4 and Form 144 pages, with the person's photo from above,
+// and of the launch pages, with the mission patch (or badge) from above
 {
   const started = Date.now()
-  const cards = filings.cards()
+  const cards = [...filings.cards(), ...launchPages.cards()]
+  for (const c of cards) {
+    if (!c.emblem) continue
+    const patch = launches.find((l) => l.no === c.emblem)
+    const svg = patch && !patch.patch ? emblemSvg(flights.get(patch.p)!) : ""
+    const cached = patch && path.join(cache, patch.patch ? `patch-${patch.no}.webp` : `badge-${createHash("md5").update(svg).digest("hex")}.webp`)
+    c.emblem = cached && fs.existsSync(cached) ? `data:image/png;base64,${(await sharp(cached).resize(160, 160, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer()).toString("base64")}` : undefined
+  }
   const photos = new Map<string, string>() // person -> small photo, made once per person
   for (const c of cards) {
     if (!c.who) continue
@@ -702,7 +711,7 @@ for (const [from, to] of Object.entries(MOVED_HERE)) {
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
 // short links for sharing, such as /s/k7m2xq9 (scripts/filings.ts). /s/ is kept for them: no page may live there.
 if (pages.some((p) => /^s\//i.test(p.dest))) console.warn("a page is in a folder named s, which is kept for short links")
-for (const [code, to] of filings.shortLinks()) forwards.push([`/s/${code}`, to])
+for (const [code, to] of [...filings.shortLinks(), ...launchPages.shortLinks()]) forwards.push([`/s/${code}`, to])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
 redirects.push(...forwarded, ...looseRedirects)
 // tags without a page of their own lead to News: the redirect helper does that, in place of a rule with a *

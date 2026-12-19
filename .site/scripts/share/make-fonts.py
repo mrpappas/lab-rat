@@ -1,7 +1,8 @@
 """
 Makes the fonts for the share pictures (scripts/share-card.ts), once.
 The picture maker (Satori) can't read the website's variable WOFF2 font, so this cuts plain TTF copies
-of Archivo at the weights and widths the pictures use. Run it again only to change those:
+of Archivo at the weights and widths the pictures use, with the accented letters of Western European languages
+(so Kinéis and 97° are drawn). The website's font has no ā or other macron letters, so share-card.ts writes those plainly. Run it again only to change those:
 
     pip install fonttools brotli
     python3 scripts/share/make-fonts.py
@@ -22,7 +23,7 @@ for name, (wght, wdth) in CUTS.items():
     opts = subset.Options()
     opts.layout_features = ["kern", "liga", "tnum", "lnum"]
     sub = subset.Subsetter(opts)
-    sub.populate(unicodes=list(range(0x20, 0x7F)) + [0xA0, 0xB7, 0xD7, 0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x2026, 0x2192, 0x2190])
+    sub.populate(unicodes=list(range(0x20, 0x7F)) + list(range(0xA0, 0x100)) + [0x2013, 0x2014, 0x2018, 0x2019, 0x201C, 0x201D, 0x2026, 0x2192, 0x2190])
     sub.subset(font)
     font.flavor = None
     font.save(f"scripts/share/{name}")
