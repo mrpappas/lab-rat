@@ -89,7 +89,7 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
     name: "Company",
     href: "rocket-lab",
     lists: [
-      ["rocket-lab", "What is Rocket Lab?", "Start here if you are new"],
+      ["rocket-lab", "Overview", "What it builds, launches and operates"],
       ["people", "People", "Executives, board and founders"],
       ["partners", "Partners", "Customers, agencies and suppliers"],
       ["contracts/", "Contracts", "Launch deals, programs and awards"],
@@ -123,7 +123,7 @@ export const listTitle = (s: string) => s.replace(/^mission success\b/i, "Missio
 
 /** Titles for lists whose note has another name in the vault. */
 export const TITLES: Record<string, string> = {
-  "rocket-lab": "What is Rocket Lab?",
+  "rocket-lab": "Rocket Lab",
   "earnings-calls": "Quarterly reports",
   "sec-filings-(all)": "SEC filings",
   "insider-sales": "Insider sales",

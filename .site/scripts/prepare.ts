@@ -22,6 +22,7 @@ import { createLocations } from "./locations"
 import { createMissions } from "./missions"
 import { createContracts } from "./contracts"
 import { createCapital } from "./capital"
+import { createOverview } from "./overview"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
@@ -342,7 +343,7 @@ ${lists.now()}
 ${fleets}
 <p class="all"><a href="${to("Launches.md")}">See all ${flown.length} launches in one list</a></p>
 </section>
-<p class="newhere"><span>New to Rocket Lab? See what it does, who runs it and where to start.</span><a href="./rocket-lab">What is Rocket Lab?</a></p>
+<p class="newhere"><span>Rocket Lab on one page: what it builds, launches and operates, with the numbers.</span><a href="./rocket-lab">Company overview</a></p>
 <section class="panels">
 <div class="panel s-filings wide">${head("SEC Filings (All).md", "SEC filings", `${n(filed)} documents since 2020, readable in the page`)}<div class="split filed"><div><h3>Most common types</h3><ul class="bars">${types.map(([t, k]) => bar(t, k, types[0][1])).join("")}</ul></div><div>${filings.homeSales()}</div></div></div>
 <div class="panel s-money">${head("Earnings Calls.md", "Quarterly reports", "Results, charts and the call for every quarter")}<div class="quarters">${qYears
@@ -467,6 +468,7 @@ const missions = createMissions(pages, {
 })
 const contracts = createContracts(pages, { url: newUrl, launches })
 const capital = createCapital(pages, { url: newUrl })
+const overview = createOverview(pages, { url: newUrl, launches })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
 const hardware = createHardware(pages, {
   url: newUrl,
@@ -532,7 +534,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || locations.applies(p) || capital.isList(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -553,6 +555,8 @@ for (const p of pages) {
     body = neighbours(p, newsItems, newsTitle) + newsPage(p, body)
     if (data.published) data.date = String(data.published).slice(0, 10)
   }
+  // the Company overview is drawn from the rest of the archive
+  else if (overview.applies(p)) body = overview.build(p, data)
   // Acquisitions gets its charts from the pages of the companies, and the raises that paid for them
   else if (p.src === "Acquisitions.md") body = lists.acquisitions(capital.acquisitions(body))
   // a raise page ends with "In the archive" too; the list does not
