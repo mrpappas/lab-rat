@@ -134,6 +134,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Put the numbers under `## Specifications` in a table of two columns. Lines that are only a link (Rocket Lab's page, a data sheet, Wikipedia) become buttons at the top.
 - Variants, and spacecraft built on a platform: a `### Name` heading, then the text, one picture and a table of two columns, as on partner pages.
 - `![[Rutherford]]` shows a small card that leads to that page, not the whole page.
+- A chart or diagram with small writing is written `![[file.png|wide]]`. It is then shown across the whole page, under the text of its section, at no more than its own size, instead of in the narrow column beside the text. Use it for charts, cutaways and diagrams, not for photos. `Electron.md` is the example.
 - A rocket's launch numbers come from the launch pages (`vehicle`). Every page ends with "More ..." (the rest of its group) and "In the archive".
 
 ## Mission pages
