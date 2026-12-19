@@ -16,6 +16,7 @@ on:
   pull_request:
     paths:
       - .site/automation/watch-sec.mjs
+      - .site/automation/lib.mjs
       - .github/workflows/watch-sec.yml
 
 permissions:
