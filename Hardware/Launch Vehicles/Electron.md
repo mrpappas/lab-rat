@@ -10,7 +10,8 @@ Electron is a two-stage, partially reusable orbital launch vehicle developed by 
 🚀 https://rocketlabcorp.com/launch/electron/
 🔗 https://en.wikipedia.org/wiki/Rocket_Lab_Electron
 
-![[Pasted image 20250818181800.png]]
+![[Pasted image 20250104035021.jpg]]
+
 ## Specifications
 
 📊 [Payload User's Guide](https://rocketlabcorp.com/assets/Rocket-Lab-Electron-Payload-User-Guide-8.0.pdf)
@@ -30,6 +31,10 @@ Electron is a two-stage, partially reusable orbital launch vehicle developed by 
 | **Propellant**             | LOX / Kerosene                            |
 | **ASP**                    | ~$8.4 Million (~28k / kg)                 |
 
+### Inside Electron
+
+![[Pasted image 20250818181800.png|wide]]
+
 ## Propulsion
 
 **First Stage**: x9 [[Rutherford]]
@@ -37,12 +42,14 @@ Electron is a two-stage, partially reusable orbital launch vehicle developed by 
 
 ![[Rutherford]]
 
+![[Pasted image 20241229134729.jpg]]
+
 
 ## Performance
 
 Electron is designed to place payloads of up to 200 kg into a circular SSO at 500 km altitude, but can also accommodate a wide range of different payload and orbit requirements.
 
-![[Pasted image 20250711223143.png]]
+![[Pasted image 20250711223143.png|wide]]
 
 ## Kick Stage
 
@@ -75,7 +82,7 @@ Rocket Lab has also developed a derivative spacecraft of the kick stage, [[Photo
 - Electron was developed for only $100 million ($123 million inflation-adjusted), putting development costs on par with Falcon 1's $90 million ($131 million inflation-adjusted)
 - Electron was developed in 2.8 years and is the fastest commercially developed rocket to reach 50 launches (7.1 years after first launch). 
 
-![[Pasted image 20250818181326.png]]
+![[Pasted image 20250818181326.png|wide]]
 
 
 ## Fairing & Payload Configurations
@@ -84,8 +91,8 @@ Electron can support multiple fairing and payload configurations:
 
 ### Payloads
 
-![[Pasted image 20250818181556.png]]
+![[Pasted image 20250818181556.png|wide]]
 
 ### Fairings
 
-![[Pasted image 20250218222249.png]]
+![[Pasted image 20250218222249.png|wide]]

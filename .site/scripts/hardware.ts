@@ -8,6 +8,7 @@
  * - lines that are only a link (Rocket Lab's page, a data sheet, Wikipedia) become buttons
  * - the first table of two columns in "Specs" or "Specifications" becomes a grid of numbers
  * - a "###" block with a picture or a table of two columns is laid out like a satellite on a partner page
+ * - a picture written "![[chart.png|wide]]" (a chart or diagram) is shown across the whole page, under the text
  * Properties: `headline` (one plain sentence), `subsidiary` (the Rocket Lab company that makes it),
  * `key_specs` (names of rows in the specifications table, shown as large numbers) and `title`.
  * The rules are in CLAUDE.md under "Hardware pages".
@@ -80,6 +81,7 @@ const month = (d: string) => (/^\d{4}-\d\d/.test(d) ? `${MONTHS[+d.slice(5, 7) -
 const ymd = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).match(/^\d{4}-\d\d-\d\d/)?.[0] ?? ""
 const EMOJI = /[\p{Extended_Pictographic}\u{FE0F}\u{200D}]/gu
 const PICTURE = /!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))(?:\|[^\]]*)?\]\]/i
+const WIDE = /!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))\|\s*wide\s*\]\]/i
 const PDF = /^!?\[\[([^\]|]+\.pdf)(?:\|([^\]]*))?\]\]$/i
 const TWO_COLUMNS = /^\|\s*:?-{3,}[-\s:]*\|\s*:?-{3,}[-\s:]*\|\s*$/
 const SPECS = /^(?:specs|specifications?|key specs)$/i
@@ -195,7 +197,15 @@ export function createHardware(pages: Page[], site: Site) {
   // ---------- parts of a page ----------
   const grid = (p: Page, table: string[]) => `<div class="sat hw-specs"><div class="sat-specs">\n\n${site.clean(p, table.join("\n"))}\n\n</div></div>`
   /** One "###" block, laid out like a satellite on a partner page if it has a picture or numbers. */
-  function block(p: Page, text: string) {
+  function block(p: Page, text: string): string {
+    // a chart or diagram written "![[file.png|wide]]" is shown across the whole page, under the rest of the block
+    const wide: string[] = []
+    const narrow = text
+      .split("\n")
+      .filter((l) => !(WIDE.test(l.trim()) && l.trim().replace(WIDE, "") === "" && wide.push(l.trim().match(WIDE)![1])))
+      .join("\n")
+      .trim()
+    if (wide.length) return [narrow && block(p, narrow), ...wide.map((i) => `<div class="hw-wide">\n\n![[${i}]]\n\n</div>`)].filter(Boolean).join("\n\n")
     const { before, table, after } = cutTable(text)
     const pictures: string[] = []
     let rest = before
