@@ -148,6 +148,20 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Other pages show parts of these pages: `![[CAPSTONE#Summary]]`, `![[LOXSAT#LOXSAT-1]]`, `![[VICTUS HAZE#VICTUS HAZE 2 (Rocket Lab Pioneer)]]`, and links to `Varda W Missions#W-1` to `#W-3`. Renaming those headings breaks them.
 - The news table on a mission page lists the releases whose `mission` property links to it, so add the mission to each new release about it.
 
+## Contract pages
+
+The owner agreed these rules on 2026-12-18. The audit sheet with every contract and decision: https://claude.ai/artifact/QE5MYkTQoANwxynrt5WCZh
+
+- What gets a page in `Contracts & Vehicles`: a program Rocket Lab can bid on (VADR, NSSL), a government award that is not one mission, and a customer deal for more than one launch. One page per deal, not per customer.
+- No contract page for: a single launch bought on its own (it stays on its launch and news pages), and a spacecraft award that already has a mission page (the mission page is its home, with `contract_value`). Work that is not a launch deal gets a mission page.
+- An order inside a program (TROPICS under VADR, the Leidos launches under MACH-TB) is a `### Name` section under `## Orders` on the program page, with the lines `- **Ordered**:`, `- **Value**:`, `- **Launches**:` and `- **Status**:`. Its launches keep linking `contract` to the program.
+- Grants are not contracts. A large one (the CHIPS Act money) gets a page with `kind: Funding` that says so in words. Small ones stay as news.
+- Properties: `headline`, `kind` (`Program`, `Award`, `Deal` or `Funding`), `status` (`Open` for a program still taking orders, `Active`, `Complete`, `Ended` or `Unknown`), `customer`, `ceiling` (programs) or `value` (awards and deals), written short such as `"$986 million"` and left out if not disclosed, `awarded` (for a program, the day Rocket Lab was added), `period`, `vehicle`, `launches` (how many a deal covers) and `last_checked`. No tags.
+- Sections, in this order: `## Summary`, `## Rocket Lab's part`, `## Orders`, `## Timeline` (one dated line each), `## Launches`, `## Missions`, `## News` (Dataview tables; leave out the first two when they would be empty) and `## Links`. `VADR.md` is the example.
+- Say plainly that a program earns nothing by itself, and write "Not disclosed" or "not confirmed" where no official source gives a fact. A value from a procurement database or the press is marked "(unofficial)".
+- Never type a launch date or a count of flights on a contract page: link the launches, and the tables show them.
+- The website has no design for these pages yet. It comes after the data, with a mockup for the owner. The website already calls the section "Contracts". The owner is open to dropping "Vehicles" from the folder's name and address, which needs forwarding (`MOVED`).
+
 ## Location pages
 
 - The website designs the Locations list and every page in `Locations/` with `.site/scripts/locations.ts`. In the vault they stay plain notes, and `Locations.md` stays a set of Dataview tables.
@@ -226,14 +240,13 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 ### Next, in this order
 
 3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Then the SEC watcher (the pull request from `automation-3-sec-watcher`). Then the launch watcher (the pull request from `automation-4-launch-watcher`). Then news by email (the pull request from `automation-5-news-by-email`) and the inbox agent's instructions (the pull request from `automation-6-inbox-agent`). Next: the owner switches the scheduled task on, and later the weekly sweep.
-4. **Contracts: a full review.** The owner asked for this on 2026-12-18 and wants to go through the data thoroughly, so agree the scope with them before changing pages. What a first look found:
-   - The 11 pages in `Contracts & Vehicles` were mostly written in mid-2025 and have not been checked against their sources since. Some still give plans as the future: MACH-TB has flights due in "Q4 2025" and "Q1 2026", and the PWSA entry has awards "expected October 2025".
-   - Missing pages. Known: the U.S. Space Force's $266 million Rocket Systems Launch Program contract (July 2026; 12 suborbital launches and up to six more), which also has no News page for its award. Launch 103 was its first flight: once the page exists, add it as `contract` on 103 and on the December 18, 2026 release. To find the others, go through the 62 news pages tagged `contract` or `award`, and the 8-Ks.
-   - `contract` on mission, launch and news pages: about 35 link to a page, about 16 are plain text with no page (such as `SIMPLEx`, `NASA SBIR Phase III`, `Next Generation Overhead Persistent Infrared (Next-Gen OPIR)`, `Space Systems Command`), and 4 are empty. Decide for each: a new page, a link to an existing one, or leave as text.
-   - What gets a page. The folder mixes programs Rocket Lab can bid on (VADR, NSSL Phase 3), single awards (the AFRL Archimedes award) and one customer deal (the iQPS four-launch contract). Decide the rule, as was done for missions.
-   - Facts typed twice. `Contracts & Vehicles.md` repeats each page's ceiling and period by hand, and MACH-TB counts its flights by hand ("1/4"). These could come from properties (`value`, `ceiling`, `period`, `awarded`, `status`, `last_checked`) and from the launch pages' `contract`, as the other sections do.
-   - The pages have no `headline` and no design of their own yet, and the tags are written three different ways.
-   - The ripple map's "A contract is won or grows" checklist should be updated to match whatever is decided.
+4. **Contracts: a full review.** Scope agreed on 2026-12-18: see "Contract pages" and the audit sheet linked there, which lists every contract, what the archive has and what to do. In batches of about five pages:
+   - Done: VADR, OSP-4, NSSL Phase 3, EWAAC and HTCDF checked and rewritten (the pull request from `contracts-1-programs`).
+   - Next: MACH-TB, PWSA, REGAL, the AFRL and SSC awards and the iQPS page. MACH-TB needs the $190 million order of March 2026 and its flights sorted out.
+   - Then the 2026 government awards with their missing news pages (the $266 million Space Force contract first: add it as `contract` on launch 103 and the December 18, 2026 release), Synspective and iQPS, the other customers and the Neutron deals, and the older programs (NRO RASR, DIU HyCAT).
+   - Then: clear or fix `contract` on the mission pages as the sheet says, update "A contract is won or grows" in the ripple map, add a check to `check.ts`, and rebuild `Contracts & Vehicles.md` from properties.
+   - Then a second sweep for contracts the sheet missed (the owner asked for this): Rocket Lab's releases of December 10 to 31, 2025 and January 1 to 21, 2026, the 10-K and 10-Q contract notes, and the Defense Department's daily contract announcements.
+   - Last: the design mockup for the list and the pages, and the question of the folder's name.
 
 ### Loose ends, waiting for a source or the owner
 

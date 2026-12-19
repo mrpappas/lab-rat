@@ -1,53 +1,73 @@
 ---
+headline: "The U.S. Space Force's contract for ordering small launches at short notice. Rocket Lab has been on it since it began in 2019 and has flown one order, STP-S30."
+kind: Program
+status: Open
 customer: "[[U.S. Space Force]]"
-tags:
-  - Electron
-  - Neutron
+ceiling: "$986 million"
+awarded: 2019-10-10
+period: "Orders through October 2028"
+vehicle:
+  - "[[Electron]]"
+  - "[[Neutron]]"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts & Vehicles]]</span>  <span style="color: LightSlateGray">></span>  OSP-4
 
->[!summary] Orbital Services Program-4 (OSP-4)
->**Customer**: [[U.S. Space Force]]  
->**Contract Value**: $986 Million
->**Type**: IDIQ  
->**Period**: Orders through **October 2028**
->**Vehicle**: [[Electron]], [[Neutron]] 
->
->Orbital Services Program-4 (OSP-4) is [Space Systems Command](https://www.ssc.spaceforce.mil/)’s small-launch contract vehicle under the Rocket Systems Launch Program (RSLP). It lets DoD customers order orbital or sub-orbital launch services for payloads ≥ 400 lb (≈ 181 kg) with a 12-to-24-month launch timeline, and can be accelerated for Tactically Responsive Space (TacRS) missions (like [[VICTUS HAZE]]).
->
-[[OSP-4_Starts_Here (2).pdf|🔗 RFP]]
-🔗 [GovTribe Link](https://govtribe.com/award/federal-vehicle/orbital-services-program-4)
+[[OSP-4_Starts_Here (2).pdf|The request for proposals (PDF)]]
 
 ![[Pasted image 20250803155409.png|300]]
-## Activity
 
-### Initial Contract Award - 10 Oct 2019
-Rocket Lab’s **Electron** was one of eight vehicles on the original OSP-4 award, making the company eligible to compete for every task order.
-### [[STP-S30]] Task Order - 8 Apr 2024
-SSC awarded Rocket Lab a **$14.49 M** launch-service task order to fly **[[STP-S30]]** from LC-2 (Wallops, VA). The flight will carry the [DISKSat VLEO demonstrator](https://www.nasa.gov/smallspacecraft/disksat/) and other DoD experiments NET 2026.
-### Path to Medium-Class Missions
-Rocket Lab has signaled that **Neutron** will be offered on future OSP-4 on-ramps, expanding its coverage to payloads up to ~13 t (reusable).
+## Summary
 
-## Launch-Readiness Timeline
+Orbital Services Program-4 (OSP-4) is the contract the [[U.S. Space Force]] uses to buy launches for payloads of about 400 pounds (180 kg) or more, with the launch 12 to 24 months after the order. It can be used faster than that for Tactically Responsive Space missions. The Rocket Systems Launch Program, an office of Space Systems Command at Kirtland Air Force Base in New Mexico, runs it.
 
-OSP-4 task orders require providers to deliver spacecraft **within 12-24 months** of award; timelines can be compressed further for TacRS needs.
+It is a program, not a single deal. The companies on it compete for each launch, and all the orders together can be worth at most $986 million. When it began, the Air Force expected to buy about 20 launches over nine years.
 
-## Awardees & On-Ramps
+Eight companies were chosen on October 10, 2019: Rocket Lab, SpaceX, United Launch Alliance, Northrop Grumman, Firefly, VOX Space, X-Bow and Aevum. ABL Space Systems, Astra and Relativity Space were added in August 2021, and Blue Origin and Stoke Space in July 2024.
 
-| Award Phase                | Providers Added                                                                       | Notes                                                          |
-| -------------------------- | ------------------------------------------------------------------------------------- | -------------------------------------------------------------- |
-| **Original (Oct 2019)**    | **Rocket Lab**, SpaceX, ULA, Northrop Grumman, Firefly Black, VOX Space, X-Bow, Aevum | Base vendor pool for small-lift launches                       |
-| **1st On-Ramp (Aug 2021)** | ABL Space Systems, Astra, Relativity Space                                            | Added emerging small-launch vehicles (RS1, Rocket 4, Terran 1) |
-| **2nd On-Ramp (Jul 2024)** | Blue Origin, Stoke Space                                                              | Added medium-class **New Glenn** & **Nova** launchers          |
+## Rocket Lab's part
 
-## Selected Task Orders
+- [[Electron]] has been on the contract since it began.
+- [[Neutron]] is also on it: Rocket Lab said so in January 2025. The date it was added is not confirmed.
+- Rocket Lab has won one order that it has named, [[STP-S30]].
 
-| Mission         | Awardee (Vehicle)                | Value        | Award Date                                                                                                                         | Objective                                                                          |
-| --------------- | -------------------------------- | ------------ | ---------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- |
-| **[[STP-S30]]** | 🚀 **Rocket Lab ([[Electron]])** | **$14.49 M** | [08 Apr 2024](https://rocketlabcorp.com/updates/u-s-space-force-awards-rocket-lab-launch-contract-for-space-test-program-stp-s30/) | *[DISKSat](https://www.nasa.gov/smallspacecraft/disksat/)* VLEO demo + experiments |
-| STP-S28         | VOX Space (LauncherOne)          | $35 M        | 10 Apr 2020                                                                                                                        | 44 tech-demo cubesats                                                              |
-| TacRL-2         | Northrop Grumman (Pegasus XL)    | -            | Jun 2021                                                                                                                           | Rapid TacRS demo                                                                   |
-| STP-S29A        | Northrop Grumman (Minotaur IV)   | $29.9 M      | 03 Oct 2022                                                                                                                        | ESPA-class sat + cubesats                                                          |
+The same office awarded Rocket Lab a separate $266 million contract for suborbital launches in July 2026. It is not confirmed whether that is an order under OSP-4.
+
+## Orders
+
+### STP-S30
+
+- **Ordered**: 2024-04-08
+- **Value**: $14.49 million
+- **Launches**: [[078 - Don't Be Such A Square]]
+- **Status**: Complete
+
+One Electron launch from [[Launch Complex 2]] in December 2025 for the Space Test Program. See [[STP-S30]].
+
+## Timeline
+
+- 2019-10-10: Rocket Lab chosen for OSP-4 with Electron.
+- 2024-04-08: The Space Force orders the STP-S30 launch.
+- 2025-01-09: Rocket Lab says Neutron is on the contract too.
+- 2025-12-18: STP-S30 launches.
+
+## Launches
+
+```dataview
+table launch_date as "Date", location as "Location", vehicle as "Vehicle", outcome as "Outcome"
+from "Launch/Launches"
+where contains(contract, [[]])
+sort launch_date desc
+```
+
+## Missions
+
+```dataview
+table status as "Status", announced as "Announced"
+from "Missions"
+where contains(contract, [[]])
+sort announced desc
+```
 
 ## News
 
@@ -57,3 +77,10 @@ from "News"
 where contains(contract, [[]])
 sort published desc
 ```
+
+## Links
+
+- [Space Force: the 2019 award](https://www.losangeles.spaceforce.mil/News/Article-Display/Article/1990400/space-and-missile-systems-center-awards-orbital-services-program-osp-4-contracts/)
+- [SpaceNews: the three companies added in 2021](https://spacenews.com/?p=117616)
+- [GovCon Wire: Blue Origin and Stoke Space added in 2024](https://www.govconwire.com/2024/07/space-force-selects-blue-origin-stoke-space-as-additional-launch-providers-under-2nd-on-ramp-to-osp-4-contract/)
+- [[U.S. Space Force Awards Rocket Lab Launch Contract for Space Test Program (STP)-S30]]
