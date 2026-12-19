@@ -593,9 +593,18 @@ article:has(> .markdown-rendered .tiles), article:has(> .tiles) { container: rep
 @media all and ($mobile) {
   .patch { float: none; width: 190px; margin: 0 0 1.25rem; }
   .top, .split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
-  .years { height: 150px; button { font-size: 0.875rem; } .y span { display: none; } }
-  .fleet-head { grid-template-columns: auto minmax(0, 1fr); min-height: 8rem; }
+  /* On a phone the year chart sits right on top of the patches it changes, under the "Latest" tiles,
+     so picking a year shows its patches on the same screen. The script scrolls them in if they are not. */
+  .hero { display: flex; flex-direction: column; }
+  .hero .top { display: contents; }
+  .hero .now { order: 1; margin-top: 1.5rem; }
+  .years { order: 2; height: 120px; margin-top: 2rem; button { font-size: 0.875rem; } .y span { display: none; } }
+  .fleet { order: 3; margin-top: 1rem; }
+  .hero .all { order: 4; }
+  .fleet-head { grid-template-columns: auto minmax(0, 1fr); min-height: 0; padding-top: 0.6rem; margin-bottom: 0.75rem; h2 { font-size: 1.6rem; } }
   .readout { grid-column: 1 / -1; display: grid; justify-content: start; text-align: left; margin-top: 0.5rem; }
+  /* touch screens can't hover, and a tap opens the launch, so the readout would never change */
+  @media (hover: none) { .readout { display: none; } }
   .patches { grid-template-columns: repeat(auto-fill, minmax(var(--m), 1fr)); gap: 6px; }
   .panel { padding: 1.25rem; }
   .filed { grid-template-columns: minmax(0, 1fr); gap: 1.75rem; }
