@@ -217,7 +217,7 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 - Planned, in this order: (1) the news watcher by email; (2) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (3) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
 - The repo is public, so the agent only works on issues opened by the owner or by the watchers.
 - Tips (a launch tracker such as Space Launch Now, or X if a way to read it is found) open an issue as a clue. They are never a source on their own: see "A tip" in the ripple map.
-- Not automated: how the filing PDFs are made is not automated either: the SEC publishes web pages, not PDFs.
+- Not automated: making the PDF of a filing. The SEC publishes web pages, not PDFs.
 
 ## Plan (one section per chat)
 
