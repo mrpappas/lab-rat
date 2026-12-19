@@ -197,13 +197,25 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Work through a long transcript in parts, then compare the finished text with the raw text by script, and look at every place where words are missing or new.
 - Never commit the raw text.
 
+## Automation
+
+The owner agreed this plan on 2026-12-18. Only the first step is built.
+
+- One event, one pull request. An event is a news release, an SEC filing, or a change on Rocket Lab's website. Its pull request holds every page the event changes, in any section. `.site/automation/ripple-map.md` has the checklist for each kind of event and the layout of the pull request's report. Follow it for every event, by hand or automated.
+- Most of the ripple is automatic, because lists and related pages build themselves from properties. The checklists cover what is typed by hand in more than one place.
+- New news pages get `event_type`. A page with facts from unofficial sources gets `unconfirmed`, a list of those properties, so the page can be found when an official source arrives. Both are explained in the ripple map. The website does not show either.
+- Planned, in this order: (1) a checker in the build that fails on contradictions, such as a flown launch still in Upcoming Launches or an SEC filing without a page; (2) watchers: scheduled GitHub Actions, without AI, that compare the SEC's filing list, Rocket Lab's news page and its launch list with the vault every 10 to 15 minutes and open a GitHub issue for each new item; (3) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (4) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
+- The repo is public, so the agent only works on issues opened by the owner or by the watchers.
+- Tips (a launch tracker such as Space Launch Now, or X if a way to read it is found) open an issue as a clue. They are never a source on their own: see "A tip" in the ripple map.
+- Not tested yet: whether GitHub's servers can download Rocket Lab's pages, and an email address on rklb.wiki (Cloudflare Email Routing) that starts the watchers the moment Rocket Lab's email alert arrives.
+
 ## Plan (one section per chat)
 
 ### Next, in this order
 
 1. **Upcoming launches.** First version made on 2026-12-18 (the pull request from `upcoming-launches`): one list, not a page per launch, as the owner decided. See "Upcoming launches" under "Launch pages". A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
 2. **Mission pages and list: the design.** The owner approved the mockup on 2026-12-18. It is built in the pull request from `missions-5-design` (`.site/scripts/missions.ts`). See "Mission pages".
-3. **Last: automation.** Several scheduled agents, each watching one part of the archive (launches, upcoming launches, news releases, SEC filings and so on) and drafting updates as pull requests for the owner to review.
+3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). Next: the checker, then the SEC watcher.
 
 ### Loose ends, waiting for a source or the owner
 

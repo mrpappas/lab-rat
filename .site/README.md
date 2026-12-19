@@ -25,6 +25,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `quartz/styles/palette.scss` holds every colour. `quartz/styles/custom.scss` holds the layout.
 - `quartz.config.yaml` holds the site settings.
 - `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.
+- `automation/ripple-map.md` is the checklist of which pages change for each kind of event (a launch, a release, a filing). It is not part of the build.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
 ## Cloudflare settings (Workers)
