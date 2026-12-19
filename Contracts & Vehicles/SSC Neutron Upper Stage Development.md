@@ -13,9 +13,9 @@ last_checked: 2026-12-18
 
 ## Summary
 
-In September 2021 Space Systems Command, the buying arm of the [[U.S. Space Force]], awarded Rocket Lab $24.35 million toward developing the upper stage of [[Neutron]]. Rocket Lab had announced Neutron earlier that year.
+In September 2021 Space Systems Command, the buying arm of the [[U.S. Space Force]], awarded Rocket Lab \$24.35 million toward developing the upper stage of [[Neutron]]. Rocket Lab had announced Neutron earlier that year.
 
-The award came from a $75 million research program that Congress approved to improve the upper stages of American rockets. It was made as a prototype project through the Space Enterprise Consortium, a route the Space Force uses to fund new technology quickly.
+The award came from a \$75 million research program that Congress approved to improve the upper stages of American rockets. It was made as a prototype project through the Space Enterprise Consortium, a route the Space Force uses to fund new technology quickly.
 
 ## Rocket Lab's part
 

@@ -6,6 +6,7 @@ mission_name: Blizzard
 launch_date: 2026-12-16 20:39
 outcome: "✅"
 customer: "[[U.S. Space Force]]"
+contract: "[[Space Force Suborbital Launch Contract 2026]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC-2]]"
 vehicle: "[[HASTE]]"
 orbit_type: "n/a"
@@ -32,6 +33,7 @@ Rocket Lab gives the day, the launch site, the customer and the result, but no m
 | **Launch Date**  | 2026-12-16 20:39 UTC (unofficial)                    |
 | **Outcome**      | ✅ Success                                            |
 | **Customer**     | [[U.S. Space Force]]                                 |
+| **Contract**     | [[Space Force Suborbital Launch Contract 2026]]       |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                   |
 | **Vehicle**      | [[HASTE]]                                            |
 | **Orbit Type**   | n/a                                                  |

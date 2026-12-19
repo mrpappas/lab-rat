@@ -13,7 +13,7 @@ last_checked: 2026-12-18
 
 ## Summary
 
-In November 2024 the Air Force Research Laboratory, part of the [[U.S. Air Force]], gave Rocket Lab a contract worth up to $8 million. It pays Rocket Lab to show its engineering methods on [[Archimedes]], the engine being developed for [[Neutron]].
+In November 2024 the Air Force Research Laboratory, part of the [[U.S. Air Force]], gave Rocket Lab a contract worth up to \$8 million. It pays Rocket Lab to show its engineering methods on [[Archimedes]], the engine being developed for [[Neutron]].
 
 "Digital engineering" means designing and testing a machine in computer models before and while building it. The laboratory wants to learn from how Rocket Lab does this, as part of a wider effort to cut the cost, time and risk of Space Force programs.
 
