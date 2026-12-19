@@ -36,7 +36,7 @@ export type Card = {
     tone?: "won" | "lost"
     bar?: { kept: number; part: number; keptLabel: string; partLabel: string; down: boolean }
   }
-  who?: { name: string; label: string; role: string; photo?: string }
+  who?: { name: string; label: string; role: string; photo?: string; more?: { label: string; name: string }[] }
   tiles: CardTile[]
 }
 
@@ -166,12 +166,14 @@ function draw(c: Card, K: ReturnType<typeof colors>): Node {
   const accent = c.accent === "launch" ? K.launch : K.fill
   const label = { fontFamily: "Archivo", fontWeight: 600, fontSize: 21, color: K.text }
   const under = { fontFamily: "Archivo", fontWeight: 400, fontSize: 18, color: K.gray, lineHeight: 1.35 }
+  // up to four tiles in the bottom row; with four, each is a little narrower, so its number is a little smaller
+  const four = c.tiles.length > 3
   const tile = (t: CardTile) =>
     h(
       "div",
-      { flex: 1, flexDirection: "column", background: K.tile, borderRadius: 8, padding: "16px 22px", minWidth: 0 },
+      { flex: 1, flexDirection: "column", background: K.tile, borderRadius: 8, padding: four ? "16px 18px" : "16px 22px", minWidth: 0 },
       text(label, t.label),
-      text(t.words ? { fontFamily: "Archivo", fontWeight: 600, fontSize: 25, color: K.text, lineHeight: 1.25, marginTop: 6, lineClamp: 2 } : { fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 46, color: K.text, letterSpacing: -1, marginTop: 2 }, t.value),
+      text(t.words ? { fontFamily: "Archivo", fontWeight: 600, fontSize: four ? 23 : 25, color: K.text, lineHeight: 1.25, marginTop: 6, lineClamp: 2 } : { fontFamily: "Archivo Wide", fontWeight: 800, fontSize: four ? 40 : 46, color: K.text, letterSpacing: -1, marginTop: 2 }, t.value),
       t.under ? text({ ...under, fontSize: 17, lineHeight: 1.3, marginTop: 4, lineClamp: 2 }, t.under) : null,
     )
   const L = c.lead
@@ -214,6 +216,11 @@ function draw(c: Card, K: ReturnType<typeof colors>): Node {
         text({ ...under, marginTop: 10 }, c.who.label),
         text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 28, color: K.text, lineHeight: 1.2, lineClamp: 2 }, c.who.name),
         c.who.role ? text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 19, color: K.text, lineHeight: 1.3, lineClamp: 2 }, c.who.role) : null,
+        // more facts under the first, such as a launch's payload under its customer
+        ...(c.who.more ?? []).flatMap((m) => [
+          text({ ...under, marginTop: 12 }, m.label),
+          text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 23, color: K.text, lineHeight: 1.2, lineClamp: 2 }, m.name),
+        ]),
       )
     : null
   return h(
@@ -240,7 +247,7 @@ function draw(c: Card, K: ReturnType<typeof colors>): Node {
       "div",
       { flex: 1, flexDirection: "column", gap: 12, padding: "16px 44px 0", minHeight: 0, overflow: "hidden" },
       h("div", { flex: 1.4, gap: 12, minHeight: 0 }, lead, who),
-      c.tiles.length ? h("div", { flex: 1, gap: 12, minHeight: 0 }, ...c.tiles.slice(0, 3).map(tile)) : null,
+      c.tiles.length ? h("div", { flex: 1, gap: 12, minHeight: 0 }, ...c.tiles.slice(0, 4).map(tile)) : null,
     ),
     h("div", { justifyContent: "space-between", padding: "10px 44px 12px" },
       text({ ...under, fontSize: 16 }, "rklb.wiki · an independent Rocket Lab archive"),
