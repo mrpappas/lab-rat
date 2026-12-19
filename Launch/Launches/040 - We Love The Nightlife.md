@@ -8,6 +8,7 @@ mission_name: We Love The Nightlife
 launch_date: 2023-08-23 23:45
 outcome: ✅
 customer: "[[Capella Space]]"
+contract: "[[Capella Space Four Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -32,6 +33,7 @@ The satellite was the first of a new type, called Acadia, for [[Capella Space]].
 | **Launch Date**    | 2023-08-23 23:45 UTC                                                                                 |
 | **Outcome**        | ✅ Success                                                                                            |
 | **Customer**       | [[Capella Space]]                                                                                    |
+| **Contract**       | [[Capella Space Four Launch Contract 2023]]                                                          |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                    |
 | **Vehicle**        | [[Electron]]                                                                                         |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                       |

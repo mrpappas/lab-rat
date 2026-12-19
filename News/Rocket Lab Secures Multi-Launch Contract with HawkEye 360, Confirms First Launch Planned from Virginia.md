@@ -7,6 +7,7 @@ author:
 published: 2022-04-19
 description: "*Rocket Lab Secures Multi-Launch Contract with HawkEye 360, Confirms First Launch Planned from Virginia*"
 customer: "[[HawkEye 360]]"
+contract: "[[HawkEye 360 Three Launch Contract 2022]]"
 tags: 
  - electron
  - contract

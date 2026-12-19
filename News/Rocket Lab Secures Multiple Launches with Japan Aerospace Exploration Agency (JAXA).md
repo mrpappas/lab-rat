@@ -4,6 +4,7 @@ source: https://rocketlabcorp.com/updates/rocket-lab-secures-multiple-launches-w
 author: "[[Rocket Lab]]"
 published: 2025-10-10
 customer: "[[JAXA]]"
+contract: "[[JAXA Two Launch Contract 2025]]"
 mission: "[[077 - RAISE and Shine]]"
 tags:
   - electron

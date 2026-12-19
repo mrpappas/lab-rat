@@ -7,6 +7,7 @@ mission_name: Fasten Your Space Belts
 launch_date: 2025-02-18 23:17
 outcome: ✅
 customer: "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ It was Rocket Lab's ninth launch for BlackSky since 2019, and came ten days afte
 | **Launch Date**    | 2025-02-18 23:17 UTC                                                                                        |
 | **Outcome**        | ✅ Success                                                                                                   |
 | **Customer**       | [[BlackSky]]                                                                                                |
+| **Contract**       | [[BlackSky Five Launch Contract 2023]]                                                                      |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                           |
 | **Vehicle**        | [[Electron]]                                                                                                |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                              |

@@ -7,6 +7,7 @@ mission_name: A Sky Full Of SARs
 launch_date: 2024-08-11 13:18
 outcome: ✅
 customer: "[[Capella Space]]"
+contract: "[[Capella Space Four Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ It was Rocket Lab's fifth launch for Capella since 2020, and the first since [[0
 | **Launch Date**    | 2024-08-11 13:18                                                                                  |
 | **Outcome**        | ✅ Success                                                                                         |
 | **Customer**       | [[Capella Space]]                                                                                 |
+| **Contract**       | [[Capella Space Four Launch Contract 2023]]                                                       |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                 |
 | **Vehicle**        | [[Electron]]                                                                                      |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                    |

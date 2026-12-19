@@ -8,6 +8,7 @@ published: 2021-03-25
 description: "The deployment of nine of BlackSky’s latest-generation small sats across five Electron missions represents the largest number of satellites BlackSky has committed to a single launch provider to date."
 customer:
  - "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2021]]"
 tags:
  - electron
  - contract

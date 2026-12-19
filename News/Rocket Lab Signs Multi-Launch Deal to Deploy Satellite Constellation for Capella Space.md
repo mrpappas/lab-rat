@@ -7,6 +7,7 @@ author:
 published: 2023-02-28
 description: "The deal will see Rocket Lab launch four dedicated Electron missions for satellite and Earth imaging company Capella Space, in addition to a standalone mission scheduled for launch this month"
 customer: "[[Capella Space]]"
+contract: "[[Capella Space Four Launch Contract 2023]]"
 tags:
   - "electron"
   - "contract"

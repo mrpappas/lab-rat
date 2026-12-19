@@ -6,6 +6,7 @@ mission_name: Kakushin Rising
 launch_date: 2026-04-23 03:09
 outcome: "✅"
 customer: "[[JAXA]]"
+contract: "[[JAXA Two Launch Contract 2025]]"
 location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -32,6 +33,7 @@ The mission was Rocket Lab's 8th launch of 2026 and 87th launch overall.
 | **Launch Date**  | 2026-04-23 03:09 UTC                                                                             |
 | **Outcome**      | ✅ Success                                                                                        |
 | **Customer**     | [[JAXA]]                                                                                         |
+| **Contract**     | [[JAXA Two Launch Contract 2025]]                                                                |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                |
 | **Vehicle**      | [[Electron]]                                                                                     |
 | **Orbit Type**   | [[Orbits#SSO]]                                                                                   |

@@ -6,6 +6,7 @@ mission_name: Get The Hawk Outta Here
 launch_date: 2025-06-26 17:28
 outcome: ✅
 customer: "[[HawkEye 360]]"
+contract: "[[HawkEye 360 Three Launch Contract 2022]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -30,6 +31,7 @@ It was the second of three launches in HawkEye 360's order, after [[033 - Virgin
 | **Launch Date**     | 2025-06-26 17:28 UTC                                                                                                                                           |
 | **Outcome**         | ✅ Success                                                                                                                                                      |
 | **Customer**        | [[HawkEye 360]]                                                                                                                                                |
+| **Contract**        | [[HawkEye 360 Three Launch Contract 2022]]                                                                                                                     |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                                                                              |
 | **Vehicle**         | [[Electron]]                                                                                                                                                   |
 | **Orbit Type**      | [[Orbits#SSO]]                                                                                                                                                 |

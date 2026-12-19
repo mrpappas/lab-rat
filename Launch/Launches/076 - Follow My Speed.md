@@ -6,6 +6,7 @@ mission_name: Follow My Speed
 launch_date: 2025-11-20 12:43
 outcome: "✅"
 customer: "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -30,6 +31,7 @@ It was Rocket Lab's 18th launch of 2025, beating its 2024 record of 16. It came 
 | **Launch Date**    | 2025-11-20 12:43 UTC                                                                     |
 | **Outcome**        | ✅ Success                                                                                |
 | **Customer**       | [[BlackSky]]                                                                             |
+| **Contract**       | [[BlackSky Five Launch Contract 2023]]                                                   |
 | **Location**       | [[Launch Complex 1#Launch Pad A]]                                                        |
 | **Vehicle**        | [[Electron]]                                                                             |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                           |

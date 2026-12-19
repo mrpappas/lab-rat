@@ -7,6 +7,7 @@ mission_name: Virginia is for Launch Lovers
 launch_date: 2023-01-24 23:00
 outcome: ✅
 customer: "[[HawkEye 360]]"
+contract: "[[HawkEye 360 Three Launch Contract 2022]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ Electron carried three satellites for [[HawkEye 360]], a U.S. company that finds
 | **Launch Date**     | 2023-01-24 23:00                                                                                                  |
 | **Outcome**         | ✅ Success                                                                                                         |
 | **Customer**        | [[HawkEye 360]]                                                                                                   |
+| **Contract**        | [[HawkEye 360 Three Launch Contract 2022]]                                                                        |
 | **Location**        | [[Launch Complex 2#Launch Pad 0C]]                                                                                |
 | **Vehicle**         | [[Electron]]                                                                                                      |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                    |
