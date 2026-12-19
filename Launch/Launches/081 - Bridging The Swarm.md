@@ -3,7 +3,7 @@ tags:
   - launch
   - electron
 mission_name: Bridging The Swarm
-launch_date: 2026-01-30 01:21:39
+launch_date: 2026-01-30 01:21
 outcome: ✅
 customer: "[[KAIST]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"

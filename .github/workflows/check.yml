@@ -1,0 +1,41 @@
+# Runs the checker (.site/scripts/check.ts) on every pull request and after every change to main.
+#
+# The checker looks for pages that contradict each other, such as a flown launch that is still
+# listed as upcoming. A red cross here means it found a PROBLEM: open the run to read which page
+# and what to do. It changes nothing, and the website still builds either way.
+# To run it by hand: Actions > Check the archive > Run workflow.
+name: Check the archive
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: check-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: .site/package-lock.json
+
+      - name: Install
+        working-directory: .site
+        run: npm ci
+
+      - name: Check the archive
+        working-directory: .site
+        run: npm run check

@@ -12,7 +12,7 @@ It is in `.site`, so Obsidian and the website leave it alone. Read it on GitHub.
 4. **Search the vault** for every name in the source: mission, customer, people, hardware, sites, contract, dollar figures. The search shows pages the checklist can't know about.
 5. **Go down the checklist.** Every line ends as one of three: changed, checked and nothing to change, or not sure.
 6. **Stay inside the event.** A gap that the event only reveals (a missing contract page, an older release nobody added) goes in the pull request and in "Loose ends" in `CLAUDE.md`. It is not fixed in the same pull request.
-7. **Build the site** (`npm ci` and `npm run site` in `.site`) and look at each changed page.
+7. **Build the site** (`npm ci` and `npm run site` in `.site`) and look at each changed page. The build starts with the checker: fix every `PROBLEM` it prints, and name each `LOOK` you leave in the report.
 8. **Write the report** in the pull request, in the layout at the end of this file.
 
 ## What updates itself
