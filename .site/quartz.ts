@@ -70,6 +70,10 @@ const script = `document.addEventListener("nav", () => {
       b.addEventListener("click", () => {
         for (const x of buttons) x.setAttribute("aria-pressed", String(x === b))
         for (const f of hero.querySelectorAll(".fleet")) f.hidden = f.dataset.year !== b.dataset.year
+        // On a short screen the patches can sit below the chart's screen: bring the chart to the top, with the patches under it.
+        const patches = hero.querySelector('.fleet:not([hidden]) .patches')
+        if (patches && patches.getBoundingClientRect().top > innerHeight - 140)
+          hero.querySelector(".years").scrollIntoView({ block: "start", behavior: matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth" })
       })
     for (const fleet of hero.querySelectorAll(".fleet")) {
       const out = fleet.querySelector(".readout")
