@@ -16,42 +16,17 @@
 import { execFileSync } from "node:child_process"
 import fs from "node:fs"
 import path from "node:path"
+import { askedBefore, get, openIssues } from "./lib.mjs"
 
 const CIK = "1819994" // Rocket Lab's company number at the SEC
-/** The SEC asks every automated reader to say who it is and how to reach it. */
-const USER_AGENT = "RKLB Wiki (https://rklb.wiki) alerts@rklb.wiki"
 /** Only filings from the last so many days. Older gaps are a job for a person, not a flood of issues. */
 const WINDOW_DAYS = +(process.env.WINDOW_DAYS ?? 60)
-/** At most this many new issues in one run. The rest follow in the next run. */
-const MAX_NEW = 10
 /** Left out of the archive on purpose: letters between Rocket Lab and the SEC, and drafts. */
 const SKIP_FORMS = /^(UPLOAD|CORRESP|DRS|DRS\/A|DRSLTR)$/
-const LABELS = { inbox: ["inbox", "An item from a watcher, waiting to be worked on"], kind: ["sec-filing", "A new SEC filing"] }
+const LABEL = ["sec-filing", "A new SEC filing", "5319e7"]
 
 const vault = path.resolve(process.argv[2] ?? ".")
-const dry = !!process.env.DRY_RUN
-const repo = process.env.GITHUB_REPOSITORY
-const token = process.env.GITHUB_TOKEN
 const NUMBER = /\d{10}-\d{2}-\d{6}/g
-
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms))
-async function get(url, headers) {
-  for (let attempt = 1; ; attempt++) {
-    try {
-      const res = await fetch(url, { headers })
-      if (res.ok) return res
-      throw new Error(`${res.status} ${res.statusText}`)
-    } catch (e) {
-      if (attempt === 3) throw new Error(`Could not download ${url}: ${e.message}`)
-      await sleep(attempt * 5000)
-    }
-  }
-}
-const github = (url, init = {}) =>
-  fetch(url.startsWith("http") ? url : `https://api.github.com/repos/${repo}${url}`, {
-    ...init,
-    headers: { Authorization: `Bearer ${token}`, Accept: "application/vnd.github+json", "X-GitHub-Api-Version": "2022-11-28", "Content-Type": "application/json" },
-  })
 
 // ---------- what the archive has ----------
 const have = new Set()
@@ -74,7 +49,7 @@ walk(path.join(vault, "Filings"))
 if (have.size < 100) throw new Error(`Only ${have.size} SEC numbers found in the vault. Something is wrong with the checkout, so nothing was opened.`)
 
 // ---------- what the SEC has ----------
-const data = await (await get(`https://data.sec.gov/submissions/CIK${CIK.padStart(10, "0")}.json`, { "User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate" })).json()
+const data = await (await get(`https://data.sec.gov/submissions/CIK${CIK.padStart(10, "0")}.json`, { "Accept-Encoding": "gzip, deflate" })).json()
 const r = data.filings.recent
 const since = new Date(Date.now() - WINDOW_DAYS * 864e5).toISOString().slice(0, 10)
 const filings = r.accessionNumber
@@ -88,16 +63,7 @@ if (!missing.length) {
 }
 
 // ---------- what was asked already ----------
-const asked = new Set()
-if (repo && token) {
-  for (let page = 1; page <= 10; page++) {
-    const res = await github(`/issues?labels=${LABELS.kind[0]}&state=all&per_page=100&page=${page}`)
-    if (!res.ok) throw new Error(`Could not read the issues: ${res.status} ${await res.text()}`)
-    const issues = await res.json()
-    for (const issue of issues) for (const m of issue.title.match(NUMBER) ?? []) asked.add(m)
-    if (issues.length < 100) break
-  }
-} else if (!dry) throw new Error("GITHUB_REPOSITORY and GITHUB_TOKEN are needed to open issues. Use DRY_RUN=1 to only print.")
+const asked = new Set((await askedBefore(LABEL[0])).flatMap((t) => t.match(NUMBER) ?? []))
 const fresh = missing.filter((f) => !asked.has(f.number))
 console.log(`${missing.length} not in the archive, ${missing.length - fresh.length} of them already have an issue.`)
 
@@ -129,19 +95,4 @@ const body = (f) =>
     .join("\n")
 const title = (f) => `SEC filing: ${f.form}, filed ${f.filed} (${f.number})`
 
-if (!dry) for (const [name, description] of Object.values(LABELS)) await github("/labels", { method: "POST", body: JSON.stringify({ name, description, color: name === "inbox" ? "1d76db" : "5319e7" }) }) // already there: fine
-
-let opened = 0
-for (const f of fresh.slice(0, MAX_NEW)) {
-  if (dry) {
-    console.log(`\nWould open: ${title(f)}\n${body(f)}`)
-    continue
-  }
-  const res = await github("/issues", { method: "POST", body: JSON.stringify({ title: title(f), body: body(f), labels: [LABELS.inbox[0], LABELS.kind[0]] }) })
-  if (!res.ok) throw new Error(`Could not open the issue for ${f.number}: ${res.status} ${await res.text()}`)
-  console.log(`Opened: ${title(f)}`)
-  opened++
-  await sleep(1500) // GitHub asks for a pause between new issues
-}
-if (fresh.length > MAX_NEW) console.log(`${fresh.length - MAX_NEW} more will follow in the next run.`)
-console.log(dry ? `Dry run: nothing was opened.` : `${opened} opened.`)
+await openIssues(fresh.map((f) => ({ title: title(f), body: body(f) })), [LABEL])

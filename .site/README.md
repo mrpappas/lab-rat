@@ -14,6 +14,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.
 - `scripts/redirects.ts` is the last step of the build. It sorts the forwarding rules from old addresses: the few that must come before a page go in `_redirects`, and the rest in `redirects.json`.
 - `worker/index.ts` is the redirect helper. It also serves the short links for sharing (`/s/...`, made in `scripts/filings.ts`). Cloudflare runs it only when no page matches an address, and it forwards old addresses using `redirects.json`.
+- `worker/mail.ts` receives the email sent to `alerts@rklb.wiki`. It forwards every email to the owner, and opens a GitHub issue when Rocket Lab sends a news alert. `automation/news-by-email.md` says how it is set up, and `worker/mail.check.ts` tests it.
 - `scripts/external-links.ts` runs just before `scripts/redirects.ts`. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group).
 - `scripts/locations.ts` builds the Locations list (a map of every site, with a list under it) and the location pages (a small map, key facts, facilities, history and the launches from each launch site). `scripts/map/land.svg` holds the coastlines for the maps. `scripts/map/make-map.mjs` drew it, and is not part of the build.
@@ -27,6 +28,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.
 - `scripts/check.ts` is the checker. It looks for pages that contradict each other (a flown launch still listed as upcoming, a filing whose date and file name differ) and prints them in plain words. `npm run site` runs it first and only prints. `npm run check` fails if there is a problem, and `.github/workflows/check.yml` runs that on every pull request.
 - `automation/watch-sec.mjs` is the SEC watcher. Every 15 minutes `.github/workflows/watch-sec.yml` runs it, and it opens a GitHub issue for each new SEC filing the archive has no page for. It is not part of the build.
+- `automation/watch-launches.mjs` is the launch watcher. Once an hour `.github/workflows/watch-launches.yml` runs it. It asks a launch tracker, and opens an issue when a Rocket Lab launch has flown or is close and the archive doesn't show it. `automation/lib.mjs` holds what the watchers share.
 - `automation/ripple-map.md` is the checklist of which pages change for each kind of event (a launch, a release, a filing). It is not part of the build.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
