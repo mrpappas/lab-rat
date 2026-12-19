@@ -454,7 +454,17 @@ const lists = createLists({
   filings,
 })
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
-const missions = createMissions(pages, { url: newUrl })
+const missionPictures = new Map<string, string>() // file in assets/missions -> image in the vault
+const missions = createMissions(pages, {
+  url: newUrl,
+  thumb: (p, picture) => {
+    const img = imagePath.get(path.basename(picture).toLowerCase())
+    if (!img) return ""
+    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    missionPictures.set(file, img)
+    return `/assets/missions/${file}`
+  },
+})
 const contracts = createContracts(pages, { url: newUrl, launches })
 const capital = createCapital(pages, { url: newUrl })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
@@ -689,6 +699,13 @@ for (const [file, img] of placePictures) {
   const cached = path.join(cache, "location-" + createHash("md5").update(img).digest("hex").slice(0, 8) + "-" + file)
   if (!fs.existsSync(cached)) await sharp(path.join(vault, img)).rotate().resize(600, 450, { fit: "cover", position: "attention" }).webp({ quality: 80 }).toFile(cached)
   fs.copyFileSync(cached, path.join(out, "assets/locations", file))
+}
+fs.mkdirSync(path.join(out, "assets/missions"), { recursive: true })
+for (const [file, img] of missionPictures) {
+  // the small pictures on the Missions list: the middle of the picture, all the same shape
+  const cached = path.join(cache, "mission-" + createHash("md5").update(img).digest("hex").slice(0, 8) + "-" + file)
+  if (!fs.existsSync(cached)) await sharp(path.join(vault, img)).rotate().resize(336, 252, { fit: "cover", position: "attention" }).webp({ quality: 80 }).toFile(cached)
+  fs.copyFileSync(cached, path.join(out, "assets/missions", file))
 }
 fs.mkdirSync(path.join(out, "assets/logos"), { recursive: true })
 for (const [file, img] of logos) {
