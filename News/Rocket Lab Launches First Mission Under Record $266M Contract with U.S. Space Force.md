@@ -4,6 +4,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-launches-first-mission-und
 author: "[[Rocket Lab]]"
 published: 2026-12-18
 customer: "[[U.S. Space Force]]"
+contract: "[[Space Force Suborbital Launch Contract 2026]]"
 mission: "[[103 - Blizzard]]"
 insider: "[[Brian Rogers]]"
 location: "[[Launch Complex 2]]"

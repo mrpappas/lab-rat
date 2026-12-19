@@ -16,7 +16,7 @@ last_checked: 2026-12-18
 
 National Security Space Launch (NSSL) is how the [[U.S. Space Force]] buys launches for military and intelligence satellites. Phase 3 has two lanes. Lane 2 is for the most critical payloads and the hardest orbits. Lane 1, the one Rocket Lab is on, covers lighter payloads, easier orbits and missions where the government accepts more risk, and it is open to newer rockets.
 
-It is a program, not a single deal. The companies on Lane 1 compete for each launch, and all the orders together can be worth at most $5.6 billion. Rocket Lab says the program plans to award at least 30 missions by 2029.
+It is a program, not a single deal. The companies on Lane 1 compete for each launch, and all the orders together can be worth at most \$5.6 billion. Rocket Lab says the program plans to award at least 30 missions by 2029.
 
 SpaceX, United Launch Alliance and Blue Origin were chosen for Lane 1 in 2024. Rocket Lab and Stoke Space were added on March 27, 2025.
 
@@ -31,7 +31,7 @@ SpaceX, United Launch Alliance and Blue Origin were chosen for Lane 1 in 2024. R
 ### Capability assessment
 
 - **Ordered**: 2025-03-27
-- **Value**: $5 million
+- **Value**: \$5 million
 - **Status**: Not confirmed
 
 A study, not a launch. It came with joining the contract. Rocket Lab assesses what Neutron can do and sets out its approach to mission assurance, the checks the Space Force relies on before a launch. Stoke Space received the same order.
@@ -39,7 +39,7 @@ A study, not a launch. It came with joining the contract. Rocket Lab assesses wh
 ## Timeline
 
 - 2021-09-27: The Space Force funds work on Neutron's upper stage. See [[SSC Neutron Upper Stage Development]].
-- 2025-03-27: Neutron added to Lane 1, with the $5 million order.
+- 2025-03-27: Neutron added to Lane 1, with the \$5 million order.
 - 2026-10-14: Rocket Lab moves Neutron's first launch to 2027 at the earliest.
 
 

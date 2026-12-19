@@ -17,6 +17,11 @@ A collection of multi-award contracts and frameworks that Rocket Lab is on (or c
 8. [[REGAL]] - U.S. Air Force + USTRANSCOM
 9. [[AFRL Archimedes Digital Engineering Award]] - U.S. Air Force Research Laboratory
 10. [[SSC Neutron Upper Stage Development]] - U.S. Space Force SSC
+11. [[iQPS Four Launch Contract 2024]] - iQPS
+12. [[Space Force Suborbital Launch Contract 2026]] - U.S. Space Force
+13. [[NITE-STAR]] - U.S. Space Force
+14. [[Space Data Network Consortium]] - U.S. Space Force
+15. [[Anduril Three HASTE Launches 2026]] - Anduril
 
 ## VADR
 

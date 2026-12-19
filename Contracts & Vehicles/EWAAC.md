@@ -20,7 +20,7 @@ The Air Force's EWAAC site: https://www.ewaacportal.com/
 
 The Enterprise-Wide Agile Acquisition Contract (EWAAC) belongs to the [[U.S. Air Force]]'s armament office. It lets the Air Force order new technology, engineering and technical services from a large pool of approved companies without running a full competition each time. The aim is to place orders faster than the usual process allows.
 
-It is a program, not a single deal. All the orders together can be worth at most $46 billion, and the contract runs through 2031. Being on the contract earns nothing by itself.
+It is a program, not a single deal. All the orders together can be worth at most \$46 billion, and the contract runs through 2031. Being on the contract earns nothing by itself.
 
 ## Rocket Lab's part
 
