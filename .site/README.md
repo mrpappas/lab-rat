@@ -10,7 +10,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/filings.ts` builds the SEC filing pages and lists (header, key facts, PDF buttons, related filings and filters).
 - `scripts/share-card.ts` draws the share picture of each Form 4, Form 144 and launch page (its key facts, for link previews and the Share button). `scripts/short-links.ts` makes the short links they share, such as `rklb.wiki/s/k7m2xq9`. `scripts/share/` holds its fonts. The finished pictures are downloaded from the GitHub release `share-pictures` (kept up to date by `.github/workflows/share-pictures.yml`), so a build only draws the new ones.
 - `scripts/emblem.ts` draws a badge, such as "HASTE 10", for launches that have no mission patch.
-- `scripts/lists.ts` builds the other lists (interviews, news, quarterly reports and more), the Investors and "What is Rocket Lab?" pages, and "In the archive" on pages such as Neutron.
+- `scripts/lists.ts` builds the other lists (interviews, news, quarterly reports and more) and the Investors page, and "In the archive" on pages such as Neutron.
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.
 - `scripts/redirects.ts` is the last step of the build. It sorts the forwarding rules from old addresses: the few that must come before a page go in `_redirects`, and the rest in `redirects.json`.
 - `worker/index.ts` is the redirect helper. It also serves the short links for sharing (`/s/...`, made in `scripts/short-links.ts`). Cloudflare runs it only when no page matches an address, and it forwards old addresses using `redirects.json`.
@@ -21,6 +21,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists, and the pages of the companies Rocket Lab owns. Share counts come from the newest SEC filing.
+- `scripts/overview.ts` builds the Company overview (`Rocket Lab.md`): key numbers, how the parts, spacecraft, rockets and operations fit together, the rockets drawn to scale, launches and revenue over time, and a timeline.
 - `scripts/capital.ts` builds the Capital raises list and pages (totals, the chart of money raised each year, the line of time and the bar of each share sale program) and the charts on Acquisitions (when each company was bought, what it cost and how it was paid).
 - `scripts/sections.ts` says which section every page belongs to. The menu, breadcrumbs and colours follow it.
 - `quartz/components/frames/WikiFrame.tsx` draws the menu, title band, breadcrumbs, previous and next, and footer around every page, with `quartz/styles/frame.scss`.

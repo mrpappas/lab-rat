@@ -54,7 +54,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - "On this page" is on the right on a computer, and folded at the top on a phone. It only shows on pages with three or more headings.
 - Lists: one sentence at the top, then buttons for kinds, a search box, a year, and a count with "Clear filters". Newest first, grouped by year, with "Show more" for long lists.
 - A hardware, mission, location, contract or funding page ends with "In the archive": every page that links to it, sorted by kind. A page without text of its own, such as `Neutron.md`, is built from news, filings, quarterly reports and interviews until someone writes it. Its text then comes first.
-- `headline` on `Rocket Lab.md` replaces the introduction of "What is Rocket Lab?".
+- `Rocket Lab.md` is the Company overview, the first tab of Company. See "Company overview".
 - Every list must work at phone width without scrolling sideways.
 - Search shows what kind of page each result is, its date, and the sentence that was found, and opens the page there. It downloads nothing until someone opens it. Never load the text of the whole archive on every page.
 - All colors are in `.site/quartz/styles/palette.scss`. Never write a color anywhere else. One section has one color (Missions is violet), and the section is always named in words too, because some of the colors look alike to color-blind readers, such as violet and steel blue.
@@ -231,6 +231,16 @@ The owner asked for this section on 2026-12-19: everything Rocket Lab has done t
 - The checker fails a raise page with a wrong `kind` or `status`, money that is not a plain number, `raised` above `limit`, and a link in `acquisitions` that is not a company in `Organization/Subsidiaries`.
 - The four chart colors are `--k-1` to `--k-4` in `palette.scss`, checked for color-blind readers in both modes. Every mark is also named in words.
 
+## Company overview
+
+The owner asked on 2026-12-19 to redo "What is Rocket Lab?" as a technical page that is good to look at, written for a reader who knows space, and to call it "Overview".
+
+- `Rocket Lab.md` is drawn by `.site/scripts/overview.ts` from the rest of the archive, so it stays right by itself: six key numbers, "How the pieces fit" (parts, spacecraft, launch, operations), "Rockets to scale", "Numbers over time" (launches each year, revenue each quarter by segment), a timeline and links to the sections.
+- Only two things are typed in the note. `headline` is the introduction: plain and technical, with the usual terms and no brochure language. `## Timeline` holds one dated line each (`- 2009: What happened. See [[page]]`) for events that have no page of their own, with a link to the page that backs each one. Everything else on the timeline is worked out: the first launch, the first to reach orbit, the first from each launch site, the first HASTE and Neutron flights, every 25th launch up to 100 and then every 50th, each purchase (`acquired`) and the public listing.
+- "How the pieces fit" follows `Hardware.md`: its groups are the rows, and the maker beside each row is the `subsidiary` that most of its pages name. A row without one names no maker. The launch sites are the location pages with `site_type: Launch site` that have launches or are named "Launch Complex". The network in the last column is any bought company whose `headline` says network or constellation.
+- "Rockets to scale" reads `Height` and `Diameter` from the `## Specifications` table of Electron and Neutron (HASTE uses Electron's), and the other rows by name: `Payload to LEO`, `Propellant`, `Wet Mass` or `Lift-off mass`, and so on. Renaming a row in those tables drops it from this page. The outlines are simplified drawings of our own, and a rocket that has not flown is dashed.
+- The charts use `--k-1` to `--k-4` from `palette.scss`, and every mark is named in words.
+
 ## Interview pages
 
 - Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published. For TV it is the day it aired, which can be a few days before the YouTube upload. For New Zealand programs it is the New Zealand date, which can be a day later than YouTube says.
@@ -332,3 +342,4 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 - 2026-12-19: the Missions list: a small picture, a colored status label and the contract value on every mission, and a bar of statuses at the top (the pull request from `missions-list-cards`). 22 of the 32 missions have no picture of their own yet and show a drawn sign.
 - 2026-12-19: Capital raises: a page for every share sale program, the convertible notes and capped call, every loan and the public listing since 2021, a list with charts in place of "Funding", and charts on Acquisitions, with the two linked (the pull request from `capital-raises-and-acquisitions`). Acquisitions was checked against the annual and quarterly reports: Sinclair's price ($12.3 million) and closing day, and the closing day of Planetary Systems, were corrected.
 - 2026-12-19: the Presentations list redesigned: the latest results slides at the top, a grid of quarters with each quarter's revenue and links to its slides and its report, and the other decks as a dated list. The Iridium investor presentation of June 2026 was added (the pull request from `presentations-list`).
+- 2026-12-19: "What is Rocket Lab?" replaced by the Company overview: key numbers, how the pieces fit, rockets to scale, launches and revenue over time, and a timeline since 2006, all drawn from the archive (the pull request from `company-overview`). The tab is now "Overview" and the page is titled "Rocket Lab".

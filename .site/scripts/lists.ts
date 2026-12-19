@@ -1,6 +1,6 @@
 /**
  * Builds the lists and landing pages that have no table of their own in the vault, or only a plain one:
- * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Explainers and "What is Rocket Lab?".
+ * Interviews, News, the Mynaric archive, Quarterly reports, Investors and Explainers.
  * It also adds "In the archive" to pages such as Neutron or Launch Complex 3: everything that links to them, sorted by kind.
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
@@ -324,38 +324,6 @@ export function createLists(site: Site) {
         .filter((l) => /^\s*[-*] /.test(l) && plain(l).includes(name))
         .map((l) => ({ date: dateOf(p), text: plain(l.replace(/^\s*[-*] /, "")).replace(/\\\$/g, "$"), p })),
     )
-  const start = (p: Page) => {
-    const [q] = quarters
-    const flown = site.launches.filter((l) => l.flown)
-    const share = q.data.space_systems_revenue && revenue(q) ? Math.round((q.data.space_systems_revenue / revenue(q)!) * 100) : null
-    const neutron = flown.filter((l) => l.vehicle.includes("Neutron")).length
-    const haste = flown.filter((l) => l.vehicle.includes("HASTE")).length
-    return [
-      lede(esc(p.data.headline ?? "Rocket Lab launches small satellites on its Electron rocket, and builds spacecraft and parts for other people’s missions. It is also developing a larger rocket, Neutron. Peter Beck founded the company in New Zealand in 2006, and its shares trade as RKLB.")),
-      cards([
-        `<a data-no-popover="true" href="/launches"><b>Launches so far</b><span class="big">${flown.length}</span><span>since the first test in ${flown[0].date.slice(0, 4)}</span></a>`,
-        `<a data-no-popover="true" href="${url(q.dest)}"><b>Revenue, ${quarter(q)}</b><span class="big">${M(revenue(q)!)}</span>${share ? `<span>${share}% from spacecraft and parts, ${100 - share}% from launches</span>` : ""}</a>`,
-        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The medium-lift launch vehicle. ${many(neutron, "launch", "launches")} so far` : "The medium-lift launch vehicle, in development. What it is, how it works and where it stands"),
-      ]),
-      "## What it does",
-      cards([
-        card("/hardware/launch-vehicles/electron", "Electron", `The small rocket behind ${flown.length - haste} launches so far`),
-        card("/hardware/launch-vehicles/haste", "HASTE", `Electron, changed to test hypersonic technology. ${many(haste, "flight")}`),
-        card("/hardware/#spacecraft", "Spacecraft", "Satellites built for space agencies, the U.S. military and companies"),
-        card("/partners", "Who it works with", `${inDir("Organization/Partners").length} customers, agencies and suppliers`),
-        card("/people", "Who runs it", "Executives, board and leadership"),
-        card("/acquisitions", "What it has bought", "The Iridium satellite network, and makers of solar panels, star trackers, sensors and more"),
-      ]),
-      "## Where to go next",
-      rowsOf([
-        ["", `<a href="/launches">See every launch</a>`, ""],
-        ["", `<a href="/financial/">Follow the business: results, filings and insider sales</a>`, ""],
-        ...site.interviews.slice(0, 1).map((i): [string, string, string] => ["", `${a(i, `Read the latest interview: ${fileName(i)}`)}`, ""]),
-        ["", `<a href="/resources">Look up a term</a>`, ""],
-      ]).replace('class="a-rows"', 'class="a-rows plain"'),
-    ].join("\n\n")
-  }
-
   // ---------- "In the archive": what links to a page, sorted by kind ----------
   const SORTED: [string, string][] = [["Launch", "Launches"], ["Mission", "Missions"], ["Hardware", "Hardware"], ["Software", "Software"], ["Contract", "Contracts"], ["Partner", "Partners"], ["Person", "People"], ["Location", "Locations"], ["Funding", "Funding"], ["Subsidiary", "Subsidiaries"], ["News", "News"], ["Filing", "SEC filings"], ["Quarterly report", "Quarterly reports"], ["Interview", "Interviews"]]
   const HUBS = new Set(["Hardware", "Software", "Mission", "Location", "Contract", "Subsidiary", "Other company", "Funding", "Explainer"])
@@ -412,7 +380,6 @@ export function createLists(site: Site) {
     "Financial/Quarterly Reports/Investor Presentations.md": presentations,
     [UPCOMING]: upcoming,
     "Resources.md": explainers,
-    "Rocket Lab.md": start,
   }
   return {
     applies: (p: Page) => p.src in LISTS,
