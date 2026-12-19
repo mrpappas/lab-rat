@@ -6,7 +6,6 @@ role:
 customer:
   - "[[NASA]]"
 subsidiary: "[[SolAero Technologies]]"
-contract: NASA Jet Propulsion Laboratory
 announced: 2022-10-14
 last_checked: 2026-12-18
 ---

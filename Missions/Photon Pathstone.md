@@ -9,7 +9,6 @@ customer:
   - Rocket Lab
 hardware:
   - "[[Photon]]"
-contract: Internal Project
 announced: 2021-02-09
 launched: 2021-03-22
 launch: "[[019 - They Go Up So Fast]]"

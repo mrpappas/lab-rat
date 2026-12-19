@@ -8,7 +8,6 @@ customer:
   - "[[Varda Space Industries]]"
 hardware:
   - "[[Pioneer]]"
-contract: Varda W Missions
 announced: 2021-08-11
 launched: 2023-06-12
 launch_vehicle: "Falcon 9 (SpaceX)"

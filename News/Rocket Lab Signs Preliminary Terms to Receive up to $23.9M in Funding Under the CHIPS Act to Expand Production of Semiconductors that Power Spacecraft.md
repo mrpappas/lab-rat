@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-signs-preliminary-terms-to
 author:
   - "[[Rocket Lab]]"
 published: 2024-06-11
+contract: "[[CHIPS Act Award]]"
 description: "*Rocket Lab Signs Preliminary Terms to Receive up to $23.9M in Funding Under the CHIPS Act to Expand Production of Semiconductors that Power Spacecraft*"
 tags:
   - "solar"

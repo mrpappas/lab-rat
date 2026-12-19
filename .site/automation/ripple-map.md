@@ -80,8 +80,13 @@ Every checklist starts with the same two lines, so they are written once here:
 
 ### A contract is won or grows (`contract`)
 
-- The contract page in `Contracts & Vehicles`: create or update it, and its entry in `Contracts & Vehicles.md`.
-- The mission page, if Rocket Lab builds or operates something: create or update it (`contract`, `contract_value`, `customer`, `announced`).
+- First decide where it lives (see "Contract pages" in `CLAUDE.md`): a program, a government award that is not one mission, or a customer deal for more than one launch gets a page in `Contracts & Vehicles`. A single launch bought on its own gets none. A spacecraft award lives on its mission page.
+- A new order inside a program (a NASA launch under VADR): no new page. Add a `### Name` section under `## Orders` on the program page, and a dated line under `## Timeline`.
+- A new contract page: `kind`, `status`, `customer`, `value` or `ceiling`, `awarded`, `launches` and `last_checked`. `Contracts & Vehicles.md` lists it by itself from those properties.
+- The news page: `contract` links the contract page, so the release shows in its News table.
+- A launch page gets `contract` (and its Contract row) only when Rocket Lab's own words tie that launch to that deal. Never by counting.
+- The mission page, if Rocket Lab builds or operates something: create or update it (`contract_value`, `customer`, `announced`). `contract` there is the name of the outside program the work falls under, or a link to a program page; leave it empty if there is none.
+- A Neutron launch deal: also the "Launch contracts" table on `Neutron.md` (see "Neutron" below).
 - `Launch/Upcoming Launches.md`: new launches the contract brings, once Rocket Lab lists them.
 - The partner page: create it if missing; `partner_type`.
 - Hardware pages: only if the release gives new facts about the product.

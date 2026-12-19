@@ -3,6 +3,7 @@ title: "Rocket Lab Announces Expanded U.S. Investments for National Security Pro
 source: "https://rocketlabcorp.com/updates/rocket-lab-announces-expanded-u-s-investments-for-national-security-programs-and-semiconductor-manufacturing/"
 author: "[[Rocket Lab]]"
 published: 2025-08-22
+contract: "[[CHIPS Act Award]]"
 tags:
  - solar
 ---

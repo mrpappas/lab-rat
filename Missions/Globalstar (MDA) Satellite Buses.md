@@ -10,7 +10,6 @@ customer:
 hardware:
   - "[[Lightning]]"
   - "[[MAX Ground Data System]]"
-contract: Globalstar (MDA) Satellite Buses
 contract_value: "$143 million"
 announced: 2022-02-24
 launched: 2026-08-16
