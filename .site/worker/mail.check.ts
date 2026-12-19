@@ -75,7 +75,20 @@ assert.match(await handleMail(m.message, env), /^forwarded; no issue, because of
 assert.deepEqual(m.forwarded, ["owner@example.com"])
 
 // no address to forward to, or forwarding fails: it says so loudly (Cloudflare then reports the email as failed)
+const refuse = async () => { throw new Error("not allowed to be forwarded") } // prettier-ignore
 await assert.rejects(handleMail(mail({ from: "a@b.c", subject: "x" }, "").message, {}), /FORWARD_TO is not set/)
-await assert.rejects(handleMail(mail({ from: "a@b.c", subject: "x" }, "", async () => { throw new Error("not verified") }).message, env), /not verified/) // prettier-ignore
+await assert.rejects(handleMail(mail({ from: "a@b.c", subject: "x" }, "", refuse).message, env), /NOT forwarded \(not allowed to be forwarded\)/)
+// a sign-up email from the alert sender that can't be forwarded also fails, so the sender tries again
+await assert.rejects(handleMail(mail({ from: "no-reply@alert.gcs-web.com", subject: "Please confirm your email alert subscriptions for Rocket Lab Corporation" }, "", refuse).message, env), /NOT forwarded.*about the sign-up/)
+
+// a news alert that can't be forwarded still opens its issue, and is then not reported as failed
+const posted: any[] = []
+globalThis.fetch = (async (url: any, init: any = {}) => {
+  if (init.method === "POST" && String(url).endsWith("/issues")) posted.push(JSON.parse(init.body))
+  return new Response(JSON.stringify(init.method === "POST" ? {} : []), { status: init.method === "POST" ? 201 : 200 })
+}) as typeof fetch
+assert.ok(isAlertSender("alert.gcs-web.com"))
+assert.equal(await handleMail(mail({ from: "Rocket Lab <no-reply@alert.gcs-web.com>", subject: "Rocket Lab Announces Something" }, QP, refuse).message, env), "NOT forwarded (not allowed to be forwarded); issue opened")
+assert.equal(posted.length, 1)
 
 console.log("mail.ts: every check passed.")

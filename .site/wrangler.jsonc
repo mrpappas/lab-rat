@@ -10,6 +10,8 @@
     "binding": "ASSETS",
     "not_found_handling": "404-page"
   },
+  // Keeps the worker's log lines, so "what happened to that email?" can be answered: Workers & Pages > rklb-wiki > Logs
+  "observability": { "enabled": true },
   // Lets Cloudflare build a preview copy of the site for each pull request. It can stay empty.
   "previews": {}
 }

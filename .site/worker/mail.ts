@@ -16,7 +16,8 @@
  */
 export const REPO = "mrpappas/lab-rat"
 /** Email from these domains (or their subdomains) is treated as an alert from Rocket Lab. Add a sender here once its first email has arrived. */
-export const ALERT_SENDERS = ["rocketlabcorp.com", "rocketlabusa.com", "globenewswire.com", "notified.com", "q4inc.com"]
+// alert.gcs-web.com is the service that sends the alerts of investors.rocketlabcorp.com (seen on 2026-12-18)
+export const ALERT_SENDERS = ["gcs-web.com", "rocketlabcorp.com", "rocketlabusa.com", "globenewswire.com", "notified.com", "q4inc.com"]
 /** Only links to these sites are copied into the issue. */
 export const LINK_HOSTS = ["rocketlabcorp.com", "investors.rocketlabcorp.com", "www.rocketlabcorp.com", "www.globenewswire.com", "globenewswire.com"]
 /** Emails about the sign-up itself are forwarded but open no issue. */
@@ -133,21 +134,36 @@ export async function openIssue(token: string, title: string, body: string): Pro
 }
 
 export async function handleMail(message: Mail, env: MailEnv): Promise<string> {
-  // 1. the owner gets every email, whatever happens after this line
+  // 1. the owner gets every email. If that fails, it is remembered and dealt with at the end.
   if (!env.FORWARD_TO) throw new Error("FORWARD_TO is not set in Cloudflare, so the email can't be passed on.")
-  await message.forward(env.FORWARD_TO)
+  let notForwarded = ""
+  try {
+    await message.forward(env.FORWARD_TO)
+  } catch (e) {
+    notForwarded = (e as Error).message || "unknown reason"
+  }
+  const sent = notForwarded ? `NOT forwarded (${notForwarded})` : "forwarded"
 
   // 2. an alert from Rocket Lab also opens an issue. Nothing here may stop the email, so every failure is only noted.
+  let result = ""
+  let opened = false
   try {
     const domain = domainOf(message.headers.get("from"))
     const subject = readSubject(message.headers.get("subject"))
-    if (!isAlertSender(domain)) return `forwarded; no issue, because ${domain || "the sender"} is not on the list of alert senders`
-    if (!subject || NOT_NEWS.test(subject)) return "forwarded; no issue, because it is about the sign-up, not news"
-    if (!env.GITHUB_TOKEN) return "forwarded; no issue, because GITHUB_TOKEN is not set in Cloudflare"
-    const raw = message.rawSize <= MAX_BODY ? await new Response(message.raw).text() : ""
-    const result = await openIssue(env.GITHUB_TOKEN, titleOf(subject), bodyOf(subject, domain, message.headers.get("date") ?? "", readLinks(raw)))
-    return `forwarded; ${result}`
+    if (!isAlertSender(domain)) result = `no issue, because ${domain || "the sender"} is not on the list of alert senders`
+    else if (!subject || NOT_NEWS.test(subject)) result = "no issue, because it is about the sign-up, not news"
+    else if (!env.GITHUB_TOKEN) result = "no issue, because GITHUB_TOKEN is not set in Cloudflare"
+    else {
+      const raw = message.rawSize <= MAX_BODY ? await new Response(message.raw).text() : ""
+      result = await openIssue(env.GITHUB_TOKEN, titleOf(subject), bodyOf(subject, domain, message.headers.get("date") ?? "", readLinks(raw)))
+      opened = /^(issue opened|an issue with this title exists already)$/.test(result)
+    }
   } catch (e) {
-    return `forwarded; no issue, because of an error: ${(e as Error).message}`
+    result = `no issue, because of an error: ${(e as Error).message}`
   }
+
+  // 3. an email that reached neither the owner nor the inbox is reported as failed, so the sender tries again.
+  //    A news alert that opened its issue has done its job, even if Cloudflare would not pass the email on.
+  if (notForwarded && !opened) throw new Error(`${sent}; ${result}`)
+  return `${sent}; ${result}`
 }
