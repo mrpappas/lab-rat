@@ -47,6 +47,17 @@
   --lost: #b3261e;
   --lost-tint: #f9dedb;
 }
+/* the status of a mission on the Missions list (scripts/missions.ts). Each one is also named in words,
+   and "Proposed" and "Not confirmed" are rings, not filled dots. They follow the colors above in both modes. */
+:root, :root[saved-theme="dark"] {
+  --m-orbit: var(--won);
+  --m-waiting: var(--a-interviews);
+  --m-building: var(--a-missions);
+  --m-done: var(--a-news);
+  --m-ended: var(--gray);
+  --m-proposed: var(--a-missions);
+  --m-unknown: var(--gray);
+}
 :root[saved-theme="dark"] {
   --a-launch: #ff8a6b;
   --a-missions: #c6a9ff;

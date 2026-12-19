@@ -408,6 +408,7 @@ export const listScript = `document.addEventListener("nav", () => {
     for (const r of rows) r.words = plain(r.dataset.words)
     const chips = [...box.querySelectorAll(".f-chips button")]
     const picks = [...box.querySelectorAll("[data-by]")]
+    const stats = [...box.querySelectorAll("button[data-status]")] // the Missions list: a button for each status
     const more = box.querySelector(".f-more")
     const clear = box.querySelector(".f-clear")
     const unit = box.dataset.unit.split("|")
@@ -432,6 +433,7 @@ export const listScript = `document.addEventListener("nav", () => {
         c.querySelector("small").textContent = rows.filter((r) => fits(r, "kind") && (!c.dataset.kind || r.dataset.kind === c.dataset.kind)).length
       }
       for (const p of picks) if (p.value !== on[p.dataset.by]) p.value = on[p.dataset.by]
+      for (const b of stats) b.setAttribute("aria-pressed", String(b.dataset.status === on.year))
       const left = hits.length - open.size
       more.hidden = left <= 0
       more.textContent = "Show " + Math.min(step, left) + " more"
@@ -445,6 +447,7 @@ export const listScript = `document.addEventListener("nav", () => {
     }
     const set = (change) => { Object.assign(on, change); shown = step; draw() }
     for (const c of chips) c.addEventListener("click", () => set({ kind: c.dataset.kind }))
+    for (const b of stats) b.addEventListener("click", () => set({ year: on.year === b.dataset.status ? "" : b.dataset.status }))
     for (const p of picks) p.addEventListener("input", () => set({ [p.dataset.by]: p.value }))
     clear.addEventListener("click", () => set({ kind: "", words: "", who: "", year: "" }))
     more.addEventListener("click", () => { shown += step; draw() })

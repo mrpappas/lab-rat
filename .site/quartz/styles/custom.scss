@@ -834,12 +834,48 @@ article .m-timeline ul { list-style: none; max-width: none; margin: 0; padding: 
 // a checklist on a hardware page ("- [x] Done"): a finished step stays easy to read, so it is not struck through
 body[data-section="hardware"] .center article li:has(> input[type="checkbox"]) { margin: 0.5rem 0; }
 body[data-section="hardware"] .center article li:has(> input[type="checkbox"]:checked) { text-decoration: none; color: inherit; }
-// the list: the name, what it is and who it is for on the left, the date on the right
-article ul.a-rows.m-rows li { grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0 1.4rem; }
-article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; } .m-meta { font-size: 0.85rem; } .note { white-space: nowrap; font-size: 0.88rem; padding-top: 0.15rem; } }
+// the list: a small picture, then the name, its status, what it is and who it is for, and the contract value and the date on the right
+@each $s in (orbit, waiting, building, done, ended, proposed, unknown) { .s-#{$s} { --s: var(--m-#{$s}); } }
+.m-dot { display: inline-block; flex: none; box-sizing: border-box; width: 0.62em; height: 0.62em; border-radius: 50%; background: var(--s); }
+:is(.s-proposed, .s-unknown) > .m-dot { background: none; border: 2px solid var(--s); }
+.s-unknown > .m-dot { border-style: dashed; }
+.m-st { display: inline-flex; align-items: center; gap: 0.4em; margin-left: 0.6rem; padding: 0.08rem 0.6rem; border-radius: 999px; background: color-mix(in srgb, var(--s) 13%, var(--light)); color: var(--s); font-style: normal; font-size: 0.78rem; font-weight: 650; white-space: nowrap; vertical-align: 0.1em; }
+.m-over { margin-bottom: 1.3rem; }
+.m-bar { display: flex; gap: 3px; height: 14px; i { flex: 1 0 6px; border-radius: 3px; background: var(--s); } i:first-child { border-radius: 7px 3px 3px 7px; } i:last-child { border-radius: 3px 7px 7px 3px; }
+  :is(.s-proposed, .s-unknown) { background: color-mix(in srgb, var(--s) 35%, var(--light)); } }
+.m-key { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 0.7rem;
+  button { display: inline-flex; align-items: center; gap: 0.45em; min-height: 40px; padding: 0 0.8rem; border: 1px solid var(--lightgray); border-radius: 999px; background: var(--light); color: var(--darkgray); font: inherit; font-size: 0.92rem; cursor: pointer;
+    b { color: var(--dark); font-weight: 680; }
+    &:hover { border-color: var(--s); }
+    &[aria-pressed="true"] { border-color: var(--s); background: color-mix(in srgb, var(--s) 13%, var(--light)); color: var(--dark); box-shadow: inset 0 0 0 1px var(--s); }
+  }
+}
+.a-list h2 > .m-dot { margin-right: 0.5rem; vertical-align: 0.08em; }
+article ul.a-rows.m-rows li { grid-template-columns: 7rem minmax(0, 1fr) auto; align-items: start; gap: 0 1.1rem; padding: 0.9rem 0; }
+article ul.a-rows.m-rows {
+  div > span { margin-top: 0.2rem; line-height: 1.4; }
+  .m-meta { font-size: 0.85rem; }
+  .m-thumb { display: grid; place-items: center; overflow: hidden; aspect-ratio: 4 / 3; border-radius: 8px; background: color-mix(in srgb, var(--fill) 16%, var(--light)); color: var(--accent); box-shadow: inset 0 0 0 1px var(--lightgray);
+    img { display: block; width: 100%; height: 100%; margin: 0; border-radius: 0; object-fit: cover; }
+    &.patch img { width: 70%; height: 88%; object-fit: contain; }
+    svg { width: 44%; height: auto; opacity: 0.85; }
+  }
+  li:hover .m-thumb { box-shadow: inset 0 0 0 2px var(--accent); }
+  .m-side { min-width: 7.5rem; text-align: right; line-height: 1.3;
+    .m-value { display: block; color: var(--dark); font-size: 1.12rem; font-weight: 680; font-variant-numeric: tabular-nums; white-space: nowrap; }
+    small { display: block; color: var(--gray); font-size: 0.8rem; }
+    .note { display: block; font-size: 0.88rem; padding-top: 0.15rem; }
+    .m-value ~ .note { padding-top: 0.45rem; }
+  }
+}
 @media (max-width: 700px) {
   article .m-timeline ul { li { padding-left: 0; } .when { position: static; display: block; width: auto; margin-bottom: 0.1rem; } }
-  article ul.a-rows.m-rows { li { grid-template-columns: minmax(0, 1fr); } .note { white-space: normal; padding-top: 0.3rem; } }
+  // on a phone: the picture on the left, and the value and date under the text
+  article ul.a-rows.m-rows { li { grid-template-columns: 5.2rem minmax(0, 1fr); gap: 0 0.8rem; }
+    .m-st { margin: 0.25rem 0 0; display: flex; width: fit-content; }
+    .m-side { grid-column: 2; min-width: 0; padding-top: 0.4rem; text-align: left; display: flex; flex-wrap: wrap; align-items: baseline; gap: 0 0.5rem; .m-value { font-size: 1rem; } .note, .m-value ~ .note { flex-basis: 100%; padding-top: 0.1rem; text-align: left; } }
+  }
+  .m-key button { padding: 0 0.65rem; font-size: 0.88rem; }
 }
 
 /* the Share button on a Form 4, Form 144 or launch page: on the line of the "Key facts" heading, at the right (scripts/filings.ts, scripts/launches.ts) */
