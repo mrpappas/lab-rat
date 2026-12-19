@@ -6,6 +6,10 @@ acquired: 2025-08-12
 announced: 2025-05-27
 price: "$275 million"
 price_note: "$125 million in cash and 3,057,588 shares, and up to $50 million more"
+paid_cash: 136.178
+paid_shares: 137.653
+paid_later: 18.258
+shares_issued: 3057588
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Geost
 

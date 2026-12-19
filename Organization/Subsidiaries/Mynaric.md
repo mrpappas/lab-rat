@@ -5,7 +5,9 @@ headline: "German maker of laser links that let satellites talk to each other. R
 acquired: 2026-04-14
 announced: 2025-03-11
 price: "$155.3 million"
-price_note: "Almost all in shares"
+price_note: "A token cash payment and 2,277,002 new shares"
+paid_shares: 160.802
+shares_issued: 2277002
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Mynaric
 

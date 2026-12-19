@@ -6,6 +6,7 @@ cost: $80,000,000
 price: "$80 million"
 headline: "Albuquerque maker of solar cells and panels for spacecraft. Rocket Lab bought it in January 2022 for $80 million."
 announced: 2021-12-13
+paid_cash: 80
 ---
 
 **Name:** SolAero

@@ -6,6 +6,8 @@ acquired: 2026-12-17
 announced: 2026-06-29
 price: "About $8.0 billion"
 price_note: "Including debt. $27.00 in cash and 0.4 Rocket Lab shares for each Iridium share"
+paid_debt: 1775
+shares_note: "0.4 shares for each Iridium share"
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Iridium
 

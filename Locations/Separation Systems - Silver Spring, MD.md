@@ -6,7 +6,7 @@ place: "Silver Spring, Maryland, USA"
 country: United States
 address: "2303 Kansas Avenue, Silver Spring, MD 20910"
 coordinates: "39.01, -77.05"
-opened: 2021-12-01
+opened: 2021-11-30
 subsidiary: "[[Planetary Systems Corporation (PSC)]]"
 key_facts: ["Makes", "Part of Rocket Lab since"]
 ---
@@ -23,13 +23,13 @@ Official page: https://rocketlabcorp.com/space-systems/separation-systems/
 | Fact | Detail |
 | --- | --- |
 | Makes | Separation systems and satellite dispensers |
-| Part of Rocket Lab since | December 1, 2021 |
+| Part of Rocket Lab since | November 30, 2021 |
 | Phone | +1 (301) 495-0737 |
 | Size | Unknown |
 
 ## History
 
-- 2021-12-01: Rocket Lab completed the purchase of PSC: [[Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation]].
+- 2021-11-30: Rocket Lab completed the purchase of PSC, and announced it the next day: [[Rocket Lab Closes Acquisition Of Space Hardware Company Planetary Systems Corporation]].
 
 ## Sources
 

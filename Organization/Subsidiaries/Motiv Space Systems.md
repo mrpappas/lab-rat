@@ -5,6 +5,9 @@ headline: "Maker of robotic arms and precision mechanisms for spacecraft, in Pas
 acquired: 2026-05-26
 announced: 2026-05-07
 price: "$44.5 million"
+price_note: "$38.9 million in cash, and up to $20 million more in shares if targets are met"
+paid_cash: 38.885
+paid_later: 5.654
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Acquisitions]] <span style="color: LightSlateGray">></span> Motiv Space Systems
 

@@ -6,7 +6,7 @@ place: "Toronto, Ontario, Canada"
 country: Canada
 address: "517A Wellington Street West, Suite 100, Toronto, Ontario M5V 1G1"
 coordinates: "43.64, -79.40"
-opened: 2020-04-30
+opened: 2020-04-28
 subsidiary: "[[Sinclair Interplanetary]]"
 key_facts: ["Makes", "Part of Rocket Lab since"]
 ---
@@ -23,14 +23,14 @@ Official page: https://rocketlabcorp.com/space-systems/satellite-components/
 | Fact | Detail |
 | --- | --- |
 | Makes | Reaction wheels and star trackers |
-| Part of Rocket Lab since | April 30, 2020 |
+| Part of Rocket Lab since | April 28, 2020 |
 | Phone | +1 (416) 477-3924 |
 | Size | Unknown |
 
 ## History
 
 - 2001: Doug Sinclair founded Sinclair Interplanetary in Toronto.
-- 2020-04-30: Rocket Lab completed the purchase: [[Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary]].
+- 2020-04-28: Rocket Lab completed the purchase, and announced it two days later: [[Rocket Lab Closes Acquisition of Satellite Hardware Manufacturer Sinclair Interplanetary]].
 
 ## Sources
 

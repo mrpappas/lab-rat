@@ -21,6 +21,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists, and the pages of the companies Rocket Lab owns. Share counts come from the newest SEC filing.
+- `scripts/capital.ts` builds the Capital raises list and pages (totals, the chart of money raised each year, the line of time and the bar of each share sale program) and the charts on Acquisitions (when each company was bought, what it cost and how it was paid).
 - `scripts/sections.ts` says which section every page belongs to. The menu, breadcrumbs and colours follow it.
 - `quartz/components/frames/WikiFrame.tsx` draws the menu, title band, breadcrumbs, previous and next, and footer around every page, with `quartz/styles/frame.scss`.
 - `quartz/styles/palette.scss` holds every colour. `quartz/styles/custom.scss` holds the layout.
