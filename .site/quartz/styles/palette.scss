@@ -32,6 +32,10 @@
   --loc-test: #2f9e44;
   --loc-factory: #2f6fb7;
   --loc-office: #8a6d1d;
+  /* the progress dots on Contracts: flown, and flown without a named deal (the same red, faded) */
+  --dot-flown: #a52a0c;
+  --dot-unsure: #e3ab9b;
+  --dot-ring: #8f8a80;
   --won: #23702a;
   --won-tint: #e3f5e1;
   --lost: #b3261e;
@@ -53,6 +57,9 @@
   --loc-test: #7edb78;
   --loc-factory: #62a2dc;
   --loc-office: #dbb662;
+  --dot-flown: #ff7a57;
+  --dot-unsure: #8a4a3b;
+  --dot-ring: #8b8b93;
   --won: #a4e2a0;
   --won-tint: #2c3d2d;
   --lost: #ff9d8f;

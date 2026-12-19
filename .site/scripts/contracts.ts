@@ -8,7 +8,7 @@
  * - a program: one dot per launch ordered so far (`ordered`), filled the same way.
  * - a spacecraft contract (a mission page with `contract_value`): a bar of five steps, from the mission's `status`.
  * Rocket Lab does not always say which deal a launch flew under. Those launches are grey dots on the
- * customer's card: flown, deal not stated. They are never given to a deal by counting.
+ * customer's card, in a faded red: flown, deal not stated. They are never given to a deal by counting.
  * The rules are in CLAUDE.md under "Contract pages".
  */
 import path from "node:path"
@@ -20,10 +20,10 @@ type Site = { url: (dest: string) => string; launches: Launch[] }
 const LIST = "Contracts.md"
 const DIR = "Contracts/"
 const KINDS: [string, string, string, string][] = [
-  ["Deal", "deal", "Launch deals", "One card for each customer, newest deal first. Each dot is one launch the customer has paid for. A grey dot has flown, but Rocket Lab has not said which deal it belongs to."],
-  ["Program", "program", "Programs", "Contracts that several companies are on. Being on one earns nothing by itself: the customer orders launch by launch. The dots are the launches ordered so far."],
-  ["Award", "award", "Awards", "Government contracts given to Rocket Lab alone, for a set of launches or a piece of work."],
-  ["Spacecraft", "spacecraft", "Spacecraft", "Contracts to build satellites or their parts. Each has a mission page, and the bar shows where the spacecraft are."],
+  ["Deal", "deal", "Launch deals", "One card for each customer, the largest first. Each dot is one launch the customer has paid for. A faded dot has flown, but Rocket Lab has not said which of the customer's deals it belongs to."],
+  ["Program", "program", "Programs", "Contracts that several companies are on. Being on one earns nothing by itself: the customer orders launch by launch. The dots are the launches ordered so far, the most first."],
+  ["Award", "award", "Awards", "Government contracts given to Rocket Lab alone, for a set of launches or a piece of work. The largest first."],
+  ["Spacecraft", "spacecraft", "Spacecraft", "Contracts to build satellites or their parts, the largest first. Each has a mission page, and the bar shows where the spacecraft are."],
   ["Funding", "funding", "Funding", "Grants. They pay Rocket Lab to build something for itself, and are not contracts for work."],
 ]
 const STATUS: Record<string, [string, string]> = { Open: ["Taking orders", "running"], Active: ["Running", "running"], Complete: ["Complete", "finished"], Ended: ["Ended", "finished"], Unknown: ["Not confirmed", "unknown"] }
@@ -42,6 +42,11 @@ const day = (v: unknown): string => {
   const m = iso(v).match(/^(\d{4})(?:-(\d\d))?(?:-(\d\d))?/)
   if (!m) return iso(v)
   return m[3] ? `${MONTHS[+m[2] - 1]} ${+m[3]}, ${m[1]}` : m[2] ? `${MONTHS[+m[2] - 1]} ${m[1]}` : m[1]
+}
+/** "$1.45 billion" -> 1450, "Up to $36.8 million" -> 36.8, in millions of dollars. Anything else is 0. */
+const worth = (v: unknown) => {
+  const m = String(v ?? "").match(/([\d.,]+)\s*(billion|million)/i)
+  return m ? +m[1].replace(/,/g, "") * (/b/i.test(m[2]) ? 1000 : 1) : 0
 }
 const many = (n: number, one: string, more = one + "s") => `${n} ${n === 1 ? one : more}`
 
@@ -62,7 +67,7 @@ export function createContracts(pages: Page[], site: Site) {
 
   // ---------- dots ----------
   /** f flown, x flown and failed, g flown but the deal is not stated, o still to fly, u not known */
-  const WORD: Record<string, string> = { f: "flown", x: "flown, failed", g: "flown, deal not stated", o: "still to fly", u: "not known" }
+  const WORD: Record<string, string> = { f: "flown", x: "failed", g: "flown, deal not stated", o: "still to fly", u: "not known" }
   const dots = (seq: string, label: string) => (seq ? `<span class="c-dots" role="img" aria-label="${esc(label)}">${[...seq].map((c) => `<i class="d-${c}" title="${WORD[c]}"></i>`).join("")}</span>` : "")
   /** One contract with a set number of launches: the dots, and the same thing in words. */
   function progress(p: Page) {
@@ -108,15 +113,16 @@ export function createContracts(pages: Page[], site: Site) {
   const chip = (p: Page) => `<em class="c-st s-${STATUS[statusOf(p)][1]}">${STATUS[statusOf(p)][0]}</em>`
   const short = (p: Page) => {
     const n = +(p.data.launches ?? 0)
-    const rocket = list(p.data.vehicle).map(plain).filter((v) => v !== "Electron")
-    return `${many(n, "launch", "launches")}${rocket.length ? ` on ${rocket.join(" and ")}` : ""}, ${iso(p.data.awarded).slice(0, 4)}`
+    const rocket = list(p.data.vehicle).map(plain)
+    const named = rocket.length > 1 || rocket[0] !== "Electron"
+    return `${many(n, "launch", "launches")}${named ? ` on ${rocket.join(" and ")}` : ""}`
   }
   /** One deal as a row: on a customer's card, and under "Other deals" on a deal page. */
   const dealRow = (p: Page, loose: number) => {
     const d = progress(p)
-    const note = d.words || "Launches not counted"
-    const more = loose && statusOf(p) === "Active" && d.rest ? ` · some may have flown: see the grey dots` : ""
-    return `<div class="c-deal"><div>${a(p, esc(short(p)))}${chip(p)}<span>Signed ${day(p.data.awarded)}${p.data.value ? ` · ${esc(String(p.data.value))}` : ""}</span></div><div>${d.html}<span>${esc(note)}${more}</span></div></div>`
+    const unsure = loose > 0 && statusOf(p) === "Active" && d.rest > 0
+    const note = unsure ? (d.mine.length ? `${d.mine.length} of ${d.total} named by Rocket Lab so far` : "Launches not named yet") : d.words || "Launches not counted"
+    return `<div class="c-deal"><div>${a(p, esc(short(p)))}${chip(p)}<span>Signed ${day(p.data.awarded)}${p.data.value ? ` · ${esc(String(p.data.value))}` : ""}</span></div><div>${unsure && !d.mine.length ? "" : d.html}<span>${esc(note)}</span></div></div>`
   }
 
   // ---------- one page ----------
@@ -169,11 +175,14 @@ export function createContracts(pages: Page[], site: Site) {
   function index() {
     const li = (kind: string, state: string, words: string, html: string, cls = "") => `<li${cls ? ` class="${cls}"` : ""} data-kind="${kind}" data-year="${state}" data-who="" data-words="${esc(words.toLowerCase())}">${html}</li>`
     const cards = customers
-      .sort((x, y) => iso(y.own[0].data.awarded).localeCompare(iso(x.own[0].data.awarded)))
+      .sort((x, y) => y.total - x.total || y.own.length - x.own.length || iso(y.own[0].data.awarded).localeCompare(iso(x.own[0].data.awarded)))
       .map((c) => {
         const title = c.named ? anchor(c.name) : "Customer not named"
-        const head = `<div class="c-head"><div><h3>${title}</h3><span>${many(c.own.length, "deal")}${c.own.length > 1 ? ` since ${iso(c.own.at(-1)!.data.awarded).slice(0, 4)}` : ""}</span></div><div><b>${esc(c.words)}</b>${dots(c.seq, c.words)}</div></div>`
-        return li("deal", c.running, `${c.name} ${c.own.map(nameOf).join(" ")}`, head + c.own.map((p) => dealRow(p, c.grey.length)).join(""), "c-card")
+        const one = c.own.length === 1 ? c.own[0] : null
+        const under = one ? `${a(one, esc(short(one)))}${chip(one)}</span><span>Signed ${day(one.data.awarded)}${one.data.value ? ` · ${esc(String(one.data.value))}` : ""}` : `${many(c.own.length, "deal")} since ${iso(c.own.at(-1)!.data.awarded).slice(0, 4)}`
+        const faded = c.grey.length ? `<span class="c-why">${many(c.grey.length, "faded dot")}: flown, deal not stated</span>` : ""
+        const head = `<div class="c-head"><div><h3>${title}</h3><span>${under}</span></div><div><b>${esc(c.words)}</b>${dots(c.seq, c.words)}${faded}</div></div>`
+        return li("deal", c.running, `${c.name} ${c.own.map(nameOf).join(" ")}`, head + (one ? "" : c.own.map((p) => dealRow(p, c.grey.length)).join("")), `c-card${one ? " one" : ""}`)
       })
     const row = (p: Page, kind: string, right: string) =>
       li(kind, STATUS[statusOf(p)][1], `${nameOf(p)} ${list(p.data.customer).map(plain).join(" ")} ${plain(String(p.data.headline ?? ""))}`, `<div>${a(p, esc(nameOf(p)))}${chip(p)}<span>${[list(p.data.customer).map(plain).join(", "), p.data.ceiling ? `ceiling ${p.data.ceiling}` : p.data.value, p.data.awarded ? `since ${iso(p.data.awarded).slice(0, 4)}` : ""].filter(Boolean).map((s) => esc(String(s))).join(" · ")}</span></div><div>${right}</div>`)
@@ -182,14 +191,18 @@ export function createContracts(pages: Page[], site: Site) {
       const d = progress(p)
       if (d.total) return `${d.html}<span>${esc(d.words)}${d.extra ? ` · ${d.extra} more can be ordered` : ""}</span>`
       // "no launch ordered" only makes sense for a program that buys launches
-      return p.data.kind === "Program" ? (list(p.data.vehicle).length ? `<span><b>No launch ordered yet.</b></span>` : `<span>Orders are for spacecraft and other work, not launches</span>`) : `<span>${esc(String(p.data.period ?? ""))}</span>`
+      return p.data.kind === "Program" ? `<span>${list(p.data.vehicle).length ? "No launch ordered yet" : "Its orders are for spacecraft and other work, not launches"}</span>` : `<span>${esc(String(p.data.period ?? ""))}</span>`
     }
-    const programs = newest(all.filter((p) => p.data.kind === "Program")).map((p) => row(p, "program", launchesOf(p)))
-    const awards = newest(all.filter((p) => p.data.kind === "Award")).map((p) => row(p, "award", launchesOf(p)))
+    const programs = newest(all.filter((p) => p.data.kind === "Program"))
+      .sort((x, y) => +(y.data.ordered ?? 0) - +(x.data.ordered ?? 0))
+      .map((p) => row(p, "program", launchesOf(p)))
+    const awards = newest(all.filter((p) => p.data.kind === "Award"))
+      .sort((x, y) => worth(y.data.value) - worth(x.data.value))
+      .map((p) => row(p, "award", launchesOf(p)))
     const funding = newest(all.filter((p) => p.data.kind === "Funding")).map((p) => row(p, "funding", `<span>${esc(String(p.data.period ?? ""))}</span>`))
     const craft = pages
       .filter((p) => p.src.startsWith("Missions/") && p.data.contract_value)
-      .sort((x, y) => iso(y.data.announced).localeCompare(iso(x.data.announced)))
+      .sort((x, y) => worth(y.data.contract_value) - worth(x.data.contract_value) || iso(y.data.announced).localeCompare(iso(x.data.announced)))
       .map((p) => {
         const s = String(p.data.status ?? "Unknown")
         const n = STEP_OF[s] ?? 0
@@ -202,13 +215,13 @@ export function createContracts(pages: Page[], site: Site) {
       })
     const groups: [string, string[]][] = [["deal", cards], ["program", programs], ["award", awards], ["spacecraft", craft], ["funding", funding]]
     const total = groups.reduce((n, [, xs]) => n + xs.length, 0)
-    const count = (n: number) => many(n, "contract")
+    const count = (n: number) => many(n, "entry", "entries")
     const inDeals = customers.reduce((n, c) => n + c.total, 0)
     const flownInDeals = customers.reduce((n, c) => n + c.done, 0)
     const numTile = (n: number, what: string, under: string) => `<div class="tile-num"><div class="num">${n}</div><div class="was">${esc(what)}</div><div class="was">${esc(under)}</div></div>`
     const tiles = [
-      numTile(deals.length, "launch deals", `${deals.filter((p) => statusOf(p) === "Active").length} still running`),
-      numTile(inDeals, "launches in those deals", `${flownInDeals} flown`),
+      numTile(customers.length, "customers with launch deals", `${deals.length} deals, ${deals.filter((p) => statusOf(p) === "Active").length} still running`),
+      numTile(inDeals, "launches in those deals", `${flownInDeals} flown, ${inDeals - flownInDeals} to go`),
       numTile(programs.length, "programs it can win orders from", `${all.filter((p) => p.data.kind === "Program" && +(p.data.ordered ?? 0) > 0).length} have ordered launches`),
       numTile(craft.length, "spacecraft contracts with a published value", `${pages.filter((p) => p.src.startsWith("Missions/") && p.data.contract_value && p.data.status === "In orbit").length} in orbit`),
     ]
@@ -231,7 +244,7 @@ export function createContracts(pages: Page[], site: Site) {
     return [
       `<p class="lede">Every deal Rocket Lab has signed for more than one launch, every government program it can win orders from, and every spacecraft it has been paid to build, with how far along each one is.</p>`,
       `<div class="tiles o-tiles c-nums">${tiles.join("")}</div>`,
-      `<div class="a-list c-list" data-shown="200" data-unit="contract|contracts">${chips}${picks}${legend}${sections}<p class="a-none" hidden>Nothing matches. Try fewer words, or clear the filters.</p><button type="button" class="f-more" hidden>Show more</button></div>`,
+      `<div class="a-list c-list" data-shown="200" data-unit="entry|entries">${chips}${picks}${legend}${sections}<p class="a-none" hidden>Nothing matches. Try fewer words, or clear the filters.</p><button type="button" class="f-more" hidden>Show more</button></div>`,
     ].join("\n\n")
   }
 
