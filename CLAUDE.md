@@ -224,8 +224,6 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 
 ### Next, in this order
 
-1. **Upcoming launches.** First version made on 2026-12-18 (the pull request from `upcoming-launches`): one list, not a page per launch, as the owner decided. See "Upcoming launches" under "Launch pages". A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
-2. **Mission pages and list: the design.** The owner approved the mockup on 2026-12-18. It is built in the pull request from `missions-5-design` (`.site/scripts/missions.ts`). See "Mission pages".
 3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Then the SEC watcher (the pull request from `automation-3-sec-watcher`). Then the launch watcher (the pull request from `automation-4-launch-watcher`). Next: the news watcher by email, once the owner agrees, then the scheduled task that works through the issues.
 4. **Contracts: a full review.** The owner asked for this on 2026-12-18 and wants to go through the data thoroughly, so agree the scope with them before changing pages. What a first look found:
    - The 11 pages in `Contracts & Vehicles` were mostly written in mid-2025 and have not been checked against their sources since. Some still give plans as the future: MACH-TB has flights due in "Q4 2025" and "Q1 2026", and the PWSA entry has awards "expected October 2025".
@@ -268,3 +266,5 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 - 2026-12-18: share pictures and a Share button for every Form 4 and Form 144 page.
 - 2026-12-18: Missions moved out of the Launches menu into a section of its own, with a violet color and a panel on the home page.
 - 2026-12-18: the Locations list (a map of every site) and pages redesigned, the eleven old pages filled in and checked against Rocket Lab's releases, website and 2025 annual report, and new pages for Launch Complex 4, the Engine Development Center, Kopuku, Warkworth, the Auckland Machine Complex, Albuquerque, Silver Spring, Tucson, Pasadena, Munich and Washington.
+- 2026-12-18: upcoming launches: one list, not a page per launch, as the owner decided (the Upcoming tab of Launches; see "Upcoming launches" under "Launch pages"). A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
+- 2026-12-18: the design of the mission pages and the Missions list (`.site/scripts/missions.ts`), from the mockup the owner approved. See "Mission pages".
