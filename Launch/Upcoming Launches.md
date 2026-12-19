@@ -4,7 +4,7 @@ Launches Rocket Lab has announced but not flown yet, copied from its list of upc
 
 | Mission | Customer | Rocket | Launch site | Date | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[LOXSAT]] | [[NASA]], [[Eta Space]] | [[Electron]] | [[Launch Complex 1]] | 2026 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/loxsat/) | 2026-12-18 |
+| [[LOXSAT]] | [[NASA]], [[Eta Space]] | [[Electron]] | [[Launch Complex 1]] | 2026 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/loxsat/) | 2026-12-19 |
 | [[Aspera]] | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | 2026 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/aspera/) | 2026-12-18 |
 | TSIS-2 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/tsis-2/) | 2026-12-18 |
 | HASTE | [[Lockheed Martin]] | [[HASTE]] | [[Launch Complex 2]] | NET February 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-5/) | 2026-12-18 |
