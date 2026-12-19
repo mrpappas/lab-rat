@@ -7,6 +7,7 @@ author:
 published: 2023-07-13
 description: "*Rocket Lab Signs Multi-Launch Deal to Further Deploy Synspective Constellation*"
 customer: "[[Synspective]]"
+contract: "[[Synspective Two Launch Contract 2023]]"
 tags:
   - "electron"
   - "contract"

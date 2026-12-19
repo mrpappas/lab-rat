@@ -7,6 +7,7 @@ author:
 published: 2024-06-18
 description: "*The deal is Rocket Lab’s largest Electron launch agreement to date and continues a long-standing partnership with Japanese Earth observation company Synspective*"
 customer: "[[Synspective]]"
+contract: "[[Synspective Ten Launch Contract 2024]]"
 tags:
   - "contract"
   - "electron"
