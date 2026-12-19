@@ -9,6 +9,7 @@ description: "This latest dedicated HASTE contract is the seventh mission to be 
 customer: 
  - "[[Hypersonix]]"
  - "[[U.S. Department of Defense]]"
+contract: "[[HyCAT]]"
 tags:
   - "contract"
   - "HASTE"

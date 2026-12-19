@@ -7,6 +7,7 @@ published: 2022-07-05
 description: "*Long Beach, California. July 5, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, today announced its next two launches will be responsive space missions for the United States Government’s National Reconnaissance Office."
 customer:
   - "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission:
   - "[[028 - Wise One Looks Ahead]]"
   - "[[029 - Antipodean Adventure]]"

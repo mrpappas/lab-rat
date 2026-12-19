@@ -6,6 +6,7 @@ author:
 published: 2024-02-21
 description: The mission will be Rocket Lab’s first NRO launch from Wallops, Virginia, following four previous successful launches for the agency from New Zealand
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission: "[[046 - Live And Let Fly]]"
 tags:
   - launch

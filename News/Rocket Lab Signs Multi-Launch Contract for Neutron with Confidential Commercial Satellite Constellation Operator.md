@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-signs-multi-launch-contrac
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-12
+contract: "[[Confidential Neutron Two Launch Contract 2024]]"
 description: "*Long Beach, California. November 12, 2024.* Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today announced it has signed a multi-launch agreement with a confidential commercial satellite constellation operator for its new medium-lift rocket Neutron."
 tags:
   - "neutron"

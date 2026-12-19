@@ -7,6 +7,7 @@ published: 2020-01-31
 description: Mahia Peninsula, 31 January 2020 -* *Rocket Lab, a space technology company and global leader in dedicated small satellite launch, has successfully deployed a payload to orbit for the National Reconnaissance Office (NRO) in the company’s 11th Electron mission.
 customer:
   - "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission:
   - "[[011 - Birds of a Feather]]"
 tags:

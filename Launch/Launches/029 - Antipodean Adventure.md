@@ -7,6 +7,7 @@ mission_name: Antipodean Adventure
 launch_date: 2022-08-04 05:00
 outcome: ✅
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ It followed [[028 - Wise One Looks Ahead]] by 22 days. The NRO ordered the pair 
 | **Launch Date**    | 2022-08-04 05:00                                                                                      |
 | **Outcome**        | ✅ Success                                                                                             |
 | **Customer**       | [[National Reconnaissance Office (NRO)]]                                                              |
+| **Contract**       | [[NRO RASR]]                                                                                          |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                     |
 | **Vehicle**        | [[Electron]]                                                                                          |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                        |

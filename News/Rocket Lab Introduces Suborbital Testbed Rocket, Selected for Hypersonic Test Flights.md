@@ -8,7 +8,9 @@ published: 2023-04-17
 customer: 
  - "[[Leidos]]"
  - "[[Hypersonix]]"
-contract: "[[MACH-TB]]"
+contract:
+  - "[[MACH-TB]]"
+  - "[[HyCAT]]"
 description: "*Rocket Lab Introduces Suborbital Testbed Rocket, Selected for Hypersonic Test Flights *"
 tags:
   - "HASTE"

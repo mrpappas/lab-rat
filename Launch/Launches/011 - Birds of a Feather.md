@@ -7,6 +7,7 @@ mission_name: Birds of a Feather
 launch_date: 2020-01-31 02:56
 outcome: ✅
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -29,6 +30,7 @@ Electron's first stage was guided back through the atmosphere, as on [[010 - Run
 | **Launch Date**  | 2020-01-31 02:56                                                                                    |
 | **Outcome**      | ✅ Success                                                                                           |
 | **Customer**     | [[National Reconnaissance Office (NRO)]]                                                            |
+| **Contract**     | [[NRO RASR]]                                                                                        |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                   |
 | **Vehicle**      | [[Electron]]                                                                                        |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                   |

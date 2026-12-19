@@ -169,13 +169,13 @@ Rocket Lab said on November 9, 2026 that 16 Neutron launches were on its books, 
 
 | Customer | Neutron launches | Planned for | Announced |
 | --- | --- | --- | --- |
-| A confidential satellite constellation operator | 2 | From mid-2026, as announced | 2024-11-12 |
+| A confidential satellite constellation operator ([[Confidential Neutron Two Launch Contract 2024|deal]]) | 2 | From mid-2026, as announced | 2024-11-12 |
 | U.S. Air Force Research Laboratory ([[REGAL]]) | 1 | No earlier than 2026, as announced | 2025-05-08 |
-| A confidential customer | 5, with 3 on [[Electron]] | 2026 to 2029, as announced | 2026-05-07 |
-| [[ICEYE]] | 3 | From late 2028 | 2026-11-09 |
-| [[Muon Space]] | 2 | 2029 and 2030 | 2026-11-09 |
+| A confidential customer ([[Confidential Neutron and Electron Launch Contract 2026|deal]]) | 5, with 3 on [[Electron]] | 2026 to 2029, as announced | 2026-05-07 |
+| [[ICEYE]] ([[ICEYE Three Neutron Launch Contract 2026|deal]]) | 3 | From late 2028 | 2026-11-09 |
+| [[Muon Space]] ([[Muon Space Two Neutron Launch Contract 2026|deal]]) | 2 | 2029 and 2030 | 2026-11-09 |
 | [[Starcloud]] | 1 | 2029 | 2026-11-09 |
-| [[Kepler Communications]] | 1 | Not given | 2026-11-09 |
+| [[Kepler Communications]] | 1 | No earlier than 2028 | 2026-08-10 |
 | [[U.S. Space Force]], for [[SB-AMTI]] | 1 | Not given | 2026-11-09 |
 
 The dates in the first three rows were given before the first launch moved to 2027, and Rocket Lab has not given new ones. The eight launches in the last five rows were all signed in the third quarter of 2026 and are worth more than \$515 million together.
@@ -222,12 +222,13 @@ In November 2026 Spice discussed a \$150 million loan offered by the Pentagon’
 - 2025-12-08: The Hungry Hippo fairing is qualified for flight: [[Hungry Hippo Fairing Successfully Qualified Rocket Lab Clears Significant Milestone on Path to First Neutron Launch|release]].
 - 2026-01-21: The first stage tank bursts in a pressure test: [[01-22-26 8-K - Neutron Tank Test Failure|filing]].
 - 2026-02-26: First launch moves to the fourth quarter of 2026. The thrust structure is qualified: [[2025 Q4|results]].
-- 2026-05-07: A confidential customer buys five Neutron launches, Rocket Lab’s largest launch deal: [[2026 Q1|results]].
+- 2026-05-07: A confidential customer buys five Neutron launches, Rocket Lab’s largest launch deal: [[Rocket Lab's Biggest Launch Deal Yet Confidential Customer Books Multiple Neutron and Electron Launches|release]].
 - 2026-08-04: Rocket Lab wins the \$397 million [[SB-AMTI]] contract, with its satellites to launch on Neutron.
 - 2026-09: The fairing finishes its pre-flight tests in Virginia, and a test stand for the second stage is set up at Launch Complex 3.
 - 2026-10-14: First launch moves to 2027 after voids are found in the forward dome: [[Rocket Lab - Neutron Update|Peter Beck’s video]].
 - 2026-10: The second stage and the thrust structure are shipped by barge from Maryland to Launch Complex 3.
-- 2026-11-09: Eight launches worth more than \$515 million are announced, for 16 on the books: [[2026 Q3|results]].
+- 2026-08-10: [[Kepler Communications]] books one launch, no earlier than 2028: [[Rocket Lab Inks Neutron Launch Deal with Kepler Communications|release]].
+- 2026-11-09: Eight launches worth more than \$515 million are announced, for 16 on the books: [[Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3|release]].
 - 2026-11: The new forward dome is built and cured.
 - 2026-12-03: The new forward dome passes its inspection.
 
