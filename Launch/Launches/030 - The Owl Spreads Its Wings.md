@@ -7,6 +7,7 @@ mission_name: The Owl Spreads Its Wings
 launch_date: 2022-09-15 20:38
 outcome: ✅
 customer: "[[Synspective]]"
+contract: "[[Synspective Three Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -31,6 +32,7 @@ The launch passed three milestones for Rocket Lab: its 30th Electron, its 150th 
 | **Launch Date**    | 2022-09-15 20:38 UTC                                                                                            |
 | **Outcome**        | ✅ Success                                                                                                       |
 | **Customer**       | [[Synspective]]                                                                                                 |
+| **Contract**       | [[Synspective Three Launch Contract 2021]]                                                                      |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                               |
 | **Vehicle**        | [[Electron]]                                                                                                    |
 | **Orbit Type**     | [[Orbits#SSO]]                                                                                                  |

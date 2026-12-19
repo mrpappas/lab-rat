@@ -7,6 +7,7 @@ published: 2021-12-07
 description: "*Rocket Lab to Launch Three Dedicated Electron Missions for Earth Imaging Company Synspective *"
 customer:
   - "[[Synspective]]"
+contract: "[[Synspective Three Launch Contract 2021]]"
 mission:
   - "[[024 - The Owl's Night Continues]]"
   - "[[030 - The Owl Spreads Its Wings]]"

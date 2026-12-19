@@ -7,6 +7,7 @@ mission_name: The Owl's Night Continues
 launch_date: 2022-02-28 20:37
 outcome: ✅
 customer: "[[Synspective]]"
+contract: "[[Synspective Three Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -31,6 +32,7 @@ This was also the first launch from Pad B, the second pad at [[Launch Complex 1]
 | **Launch Date**     | 2022-02-28 20:37                                                                                               |
 | **Outcome**         | ✅ Success                                                                                                      |
 | **Customer**        | [[Synspective]]                                                                                                |
+| **Contract**        | [[Synspective Three Launch Contract 2021]]                                                                     |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                              |
 | **Vehicle**         | [[Electron]]                                                                                                   |
 | **Orbit Type**      | [[Orbits#SSO]]                                                                                                 |
