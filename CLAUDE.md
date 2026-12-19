@@ -199,7 +199,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ## Automation
 
-The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC watcher and the launch watcher are built.
+The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC watcher, the launch watcher and news by email are built.
 
 - One event, one pull request. An event is a news release, an SEC filing, or a change on Rocket Lab's website. Its pull request holds every page the event changes, in any section. `.site/automation/ripple-map.md` has the checklist for each kind of event and the layout of the pull request's report. Follow it for every event, by hand or automated.
 - Most of the ripple is automatic, because lists and related pages build themselves from properties. The checklists cover what is typed by hand in more than one place.
@@ -214,8 +214,8 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 - The launch watcher (`.site/automation/watch-launches.mjs`, run once an hour by `.github/workflows/watch-launches.yml`) therefore asks Launch Library, the free schedule of The Space Devs behind Space Launch Now (at most 15 requests an hour; it makes 2). It opens an issue with the labels `inbox`, `launch` and `tip` when a Rocket Lab launch has flown and no launch page is dated within 36 hours of it, or when a launch gets a day within the next 14 days that no row of Upcoming Launches has. It asks once per launch for each. It is a tip, never a source: see "A tip" in the ripple map.
 - `.site/automation/lib.mjs` holds what the watchers share: the name they give, downloading with three tries, and opening issues.
 - The watchers tell the SEC and other sites who they are with the address `alerts@rklb.wiki`. Cloudflare Email Routing forwards it to the owner's own inbox. There is no separate mailbox to check.
-- News releases have no watcher yet, because of the block above. An 8-K with the release attached reaches the SEC watcher, but most releases have no 8-K. The plan, waiting for the owner's go-ahead: sign `alerts@rklb.wiki` up for Rocket Lab's email alerts, and have Cloudflare hand each of those emails to a small piece of code (an Email Worker) that opens the issue. That needs a GitHub token stored in Cloudflare.
-- Planned, in this order: (1) the news watcher by email; (2) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (3) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
+- News releases can't be watched by a script, because of the block above. An 8-K with the release attached reaches the SEC watcher, but most releases have no 8-K. So releases come by email instead: see "News by email" above.
+- Planned, in this order: (1) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (2) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
 - The repo is public, so the agent only works on issues opened by the owner or by the watchers.
 - Tips (a launch tracker such as Space Launch Now, or X if a way to read it is found) open an issue as a clue. They are never a source on their own: see "A tip" in the ripple map.
 - Not automated: making the PDF of a filing. The SEC publishes web pages, not PDFs.
@@ -224,7 +224,7 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 
 ### Next, in this order
 
-3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Then the SEC watcher (the pull request from `automation-3-sec-watcher`). Then the launch watcher (the pull request from `automation-4-launch-watcher`). Next: the news watcher by email, once the owner agrees, then the scheduled task that works through the issues.
+3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Then the SEC watcher (the pull request from `automation-3-sec-watcher`). Then the launch watcher (the pull request from `automation-4-launch-watcher`). Then news by email (the pull request from `automation-5-news-by-email`), which starts working once the owner has done the setup steps in `.site/automation/news-by-email.md`. Next: the scheduled task that works through the issues.
 4. **Contracts: a full review.** The owner asked for this on 2026-12-18 and wants to go through the data thoroughly, so agree the scope with them before changing pages. What a first look found:
    - The 11 pages in `Contracts & Vehicles` were mostly written in mid-2025 and have not been checked against their sources since. Some still give plans as the future: MACH-TB has flights due in "Q4 2025" and "Q1 2026", and the PWSA entry has awards "expected October 2025".
    - Missing pages. Known: the U.S. Space Force's $266 million Rocket Systems Launch Program contract (July 2026; 12 suborbital launches and up to six more), which also has no News page for its award. Launch 103 was its first flight: once the page exists, add it as `contract` on 103 and on the December 18, 2026 release. To find the others, go through the 62 news pages tagged `contract` or `award`, and the 8-Ks.
