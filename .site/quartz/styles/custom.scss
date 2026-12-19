@@ -859,35 +859,40 @@ article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; }
 
 /* ---------- Contracts: the progress of each contract (scripts/contracts.ts) ----------
    One dot is one launch. Every row of dots also says its count in words, so nobody has to tell the colors apart. */
-.c-dots { display: inline-flex; flex-wrap: wrap; gap: 4px; vertical-align: middle; }
-.c-gap { display: inline-block; width: 10px; }
-:is(.c-dots, .c-legend, .c-slot) i { flex: none; display: inline-block; box-sizing: border-box; width: 13px; height: 13px; border-radius: 50%; border: 2px solid var(--gray);
-  &.d-f { border: 0; background: var(--a-launch); }
-  &.d-x { border-color: var(--a-launch); background: linear-gradient(45deg, transparent 40%, var(--a-launch) 40%, var(--a-launch) 60%, transparent 60%), linear-gradient(-45deg, transparent 40%, var(--a-launch) 40%, var(--a-launch) 60%, transparent 60%); }
-  &.d-g { border: 0; background: var(--f-kept); }
-  &.d-u { border: 2px dotted var(--gray); }
+.c-dots { display: inline-flex; flex-wrap: wrap; gap: 5px; max-width: 470px; vertical-align: middle; } // 25 dots to a row
+.c-gap { display: inline-block; width: 12px; }
+:is(.c-dots, .c-legend, .c-slot) i { flex: none; display: inline-block; box-sizing: border-box; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--dot-ring);
+  &.d-f { border: 0; background: var(--dot-flown); }
+  &.d-x { border: 2px solid var(--dot-flown); background: linear-gradient(45deg, transparent 42%, var(--dot-flown) 42%, var(--dot-flown) 58%, transparent 58%), linear-gradient(-45deg, transparent 42%, var(--dot-flown) 42%, var(--dot-flown) 58%, transparent 58%); }
+  &.d-g { border: 0; background: var(--dot-unsure); }
+  &.d-u { border-style: dashed; }
 }
-.c-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.2rem; margin: 0.2rem 0 0; color: var(--gray); font-size: 0.88rem; span { display: inline-flex; align-items: center; gap: 0.4rem; } }
-.c-st { display: inline-block; margin-left: 0.55rem; padding: 0.05rem 0.55rem; border-radius: 999px; font-style: normal; font-size: 0.78rem; font-weight: 650; white-space: nowrap; background: var(--o-lead); color: var(--a-org);
+.c-legend { display: flex; flex-wrap: wrap; gap: 0.35rem 1.4rem; margin: 0.9rem 0 0; padding: 0.7rem 0.9rem; border-radius: 6px; background: var(--tile); color: var(--darkgray); font-size: 0.9rem; span { display: inline-flex; align-items: center; gap: 0.45rem; } }
+.c-st { display: inline-block; margin-left: 0.55rem; padding: 0.05rem 0.55rem; border-radius: 999px; font-style: normal; font-size: 0.78rem; font-weight: 650; white-space: nowrap; vertical-align: 0.08em; background: var(--o-lead); color: var(--a-org);
   &.s-finished { background: var(--won-tint); color: var(--won); }
   &.s-unknown { background: var(--tile); color: var(--gray); }
 }
-:is(.c-steps, article ul.a-rows .c-steps) { display: flex; gap: 4px; margin-bottom: 0.35rem; i { flex: 1; height: 8px; border-radius: 4px; background: var(--lightgray); &.on { background: var(--a-missions); } } }
-.c-nums.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1.2rem 0 0.4rem; .tile-num { background: var(--tile); .num { font-size: 2rem; } .was + .was { color: var(--gray); } } }
-.c-list .c-about { margin: 0.6rem 0 0.2rem; max-width: 46rem; color: var(--gray); font-size: 0.95rem; line-height: 1.45; }
+:is(.c-steps, article ul.a-rows .c-steps) { display: flex; gap: 4px; max-width: 26rem; margin: 0.3rem 0 0.4rem; i { flex: 1; height: 8px; border-radius: 4px; background: var(--lightgray); &.on { background: var(--a-missions); } } }
+.c-nums.tiles { grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 1.2rem 0 0.4rem; .tile-num { background: var(--tile); .num { font-size: 2.3rem; line-height: 1.1; margin-bottom: 0.3rem; } .was { color: var(--dark); font-size: 0.98rem; font-weight: 600; } .was + .was { margin-top: 0.15rem; color: var(--gray); font-size: 0.9rem; font-weight: 450; } } }
+.c-list h2 { margin-top: 2.6rem; }
+.c-list .c-about { margin: 0.7rem 0 0.4rem; max-width: 46rem; color: var(--gray); font-size: 0.95rem; line-height: 1.45; }
+// one shared pair of columns, so every row of dots starts at the same place
 article ul.a-rows.c-rows {
-  li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); align-items: start; gap: 0.3rem 1.6rem; padding: 0.8rem 0; }
-  li > div > span { margin-top: 0.2rem; line-height: 1.4; font-size: 0.9rem; b { color: var(--dark); font-weight: 650; } }
-  li.c-card { display: block; margin: 1rem 0 0; padding: 1.1rem 1.25rem 0.3rem; border: 1px solid var(--lightgray); border-top: 4px solid var(--fill); border-radius: 0 0 8px 8px; }
-  .c-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.6fr); gap: 0.5rem 1.6rem; margin-bottom: 0.9rem;
-    h3 { margin: 0; font-size: 1.35rem; a, a.internal { font-weight: inherit; background: none; padding: 0; } }
-    b { display: block; margin-bottom: 0.35rem; color: var(--dark); font-size: 1.02rem; font-weight: 680; }
-    span { font-size: 0.92rem; }
+  li { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center; gap: 0.3rem 2rem; padding: 0.85rem 0; }
+  li > div > span { margin-top: 0.25rem; line-height: 1.4; font-size: 0.9rem; b { color: var(--dark); font-weight: 650; } }
+  li.c-card { display: block; margin: 1rem 0 0; padding: 1.2rem 1.4rem 0.4rem; border: 1px solid var(--lightgray); border-top: 4px solid var(--fill); border-radius: 0 0 8px 8px; &.one { padding-bottom: 1.1rem; } }
+  .c-head { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: start; gap: 0.5rem 2rem; margin-bottom: 1rem;
+    h3 { margin: 0 0 0.2rem; font-size: 1.4rem; line-height: 1.2; a, a.internal { font-weight: inherit; background: none; padding: 0; } }
+    b { display: block; margin-bottom: 0.45rem; color: var(--dark); font-size: 1.05rem; font-weight: 680; }
+    div > span { display: block; font-size: 0.92rem; line-height: 1.5; a, a.internal { color: var(--dark); font-weight: 630; font-size: 1rem; } }
+    .c-why { margin-top: 0.4rem; font-size: 0.86rem; }
   }
+  li.c-card.one .c-head { margin-bottom: 0; }
 }
-.c-deal { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr); gap: 0.3rem 1.6rem; padding: 0.7rem 0; border-top: 1px solid var(--lightgray); line-height: 1.35;
+.c-deal { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: center; gap: 0.3rem 2rem; padding: 0.7rem 0; border-top: 1px solid var(--lightgray); line-height: 1.35;
   a, a.internal { color: var(--dark); font-weight: 630; text-decoration: none; background: none; padding: 0; &:hover { text-decoration: underline; } }
   div > span { display: block; margin-top: 0.2rem; color: var(--gray); font-size: 0.9rem; }
+  div > .c-dots + span { margin-top: 0.3rem; }
 }
 .c-deals { margin-top: 0.6rem; .c-deal:first-child { border-top: 0; } }
 .contract .c-tiles .tile-num.lead { grid-column: auto; background: var(--o-lead); .num { font-size: 1.65rem; } .was { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; } }
@@ -895,6 +900,6 @@ article ul.o-patches.c-boxes { margin-top: 0.8rem; li.c-slot { color: var(--gray
 .contract .c-note { max-width: 46rem; margin: 1rem 0 0; color: var(--gray); font-size: 0.95rem; }
 @media (max-width: 700px) {
   .c-nums.tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  article ul.a-rows.c-rows { li, .c-head { grid-template-columns: minmax(0, 1fr); } li.c-card { padding: 0.9rem 0.9rem 0.2rem; } }
+  article ul.a-rows.c-rows { li, .c-head { grid-template-columns: minmax(0, 1fr); } li.c-card { padding: 1rem 1rem 0.3rem; &.one { padding-bottom: 0.9rem; } } }
   .c-deal { grid-template-columns: minmax(0, 1fr); }
 }
