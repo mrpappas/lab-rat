@@ -1,4 +1,4 @@
-# Keeps the share pictures of the filing pages ready, so the website's build doesn't have to draw them.
+# Keeps the share pictures of the filing and launch pages ready, so the website's build doesn't have to draw them.
 #
 # After every change to main, this draws the pictures that are new or changed (usually none or one or two),
 # and saves the whole set as one file, share-pictures.tar, on the GitHub release "share-pictures".

@@ -5,6 +5,8 @@
 import path from "node:path"
 import { flightName, type Flight } from "./emblem"
 import { listTitle } from "./sections"
+import type { Card, CardTile } from "./share-card"
+import { assignShortCodes } from "./short-links"
 
 type Page = { src: string; data: Record<string, any>; body: string }
 type Site = {
@@ -13,6 +15,8 @@ type Site = {
   flights: Map<any, Flight>
   /** The town and time zone of a launch site, from its page in Locations. */
   place?: (name: string) => { place: string; zone: string } | undefined
+  /** The short link codes the filings already use (scripts/short-links.ts), so a launch never gets one of them. */
+  taken?: Map<string, string>
 }
 
 const esc = (s: unknown) =>
@@ -51,6 +55,8 @@ export function createLaunches(pages: Page[], site: Site) {
       } // prettier-ignore
     })
   type Launch = (typeof all)[0]
+  // short links for sharing, such as rklb.wiki/s/k7m2xq9. A launch's code comes from its number, so renaming the page keeps it.
+  const shorts = assignShortCodes(all, (l) => `launch ${l.no}`, (l) => l.p.src, site.taken ?? new Map())
   const link = (l: Launch | undefined, text: string) => (l ? `[[${fileName(l.p)}|${text}]]` : "")
   const flight = (l: Launch) => site.flights.get(l.p)!
   /** The patch, or the badge that prepare.ts puts in its place. */
@@ -144,6 +150,56 @@ export function createLaunches(pages: Page[], site: Site) {
     return tile("Rocket", `<div class="names">\n\n${l.p.data.vehicle}\n\n</div><div class="was">${own.rocket && own.n !== overall ? `${ordinal(own.n)} ${own.rocket} flight and ` : ""}${ordinal(overall)} Rocket Lab launch overall</div><div class="dots">${dots}</div><div class="was">${ordinal(i)} of ${year.length} launches in ${l.year}${l.year === all.findLast((x) => x.flown)!.year ? " so far" : ""}</div>`, wide)
   }
 
+  // ---------- the share picture (scripts/share-card.ts): the same facts as the tiles above, as plain words ----------
+  const cards: Card[] = []
+  function cardOf(l: Launch): Card {
+    const known = l.customers.filter((c) => c.includes("[[")).map(plain)
+    const kind = String(l.p.data.orbit_type).match(/LEO|SSO|TLI/)?.[0] ?? ""
+    const a = aimed(l)
+    const rawOrbit = String(l.p.data.target_orbit ?? "")
+    const orbitTile: CardTile = l.haste
+      ? { label: "Path", value: "Suborbital", under: "A hypersonic test, not meant to reach orbit", words: true }
+      : kind === "TLI"
+        ? { label: "Target orbit", value: "The Moon", under: "By way of a translunar injection", words: true }
+        : a
+          ? { label: "Target orbit", value: `${a.lo.toLocaleString("en-US")}${a.hi > a.lo ? `–${a.hi}` : ""} km`, under: [ORBITS[kind], a.tilt ? `tilted ${a.tilt}°` : ""].filter(Boolean).join(", ") }
+          : { label: "Target orbit", value: /classified/i.test(rawOrbit) ? "Classified" : unknown(rawOrbit) ? "Not disclosed" : rawOrbit.replace(/ \| /g, ", "), under: ORBITS[kind], words: true }
+    const mass = String(l.p.data.payload_mass ?? "").trim()
+    const m = mass.match(/^([~<]?) ?(\d[\d.]*) ?kg$/)
+    const massTile: CardTile = m
+      ? { label: "Payload mass", value: m[2] === "0" ? "None" : `${m[1] === "~" ? "About " : m[1] === "<" ? "Under " : ""}${m[2]} kg` }
+      : { label: "Payload mass", value: /classified/i.test(mass) ? "Classified" : unknown(mass) ? "Not disclosed" : mass, words: true }
+    const loc = String(l.p.data.location)
+    const complex = loc.match(/Launch Complex \d+/)?.[0]
+    const padName = loc.match(/Launch Pad (\w+)/)?.[1]
+    const town = complex ? site.place?.(complex)?.place.replace(/, USA$/, "").replace(/ Peninsula/, "") || (complex.endsWith(" 1") ? "Māhia, New Zealand" : "Wallops Island, Virginia") : ""
+    const siteTile: CardTile = complex ? { label: "Launch site", value: complex, under: `${padName ? `Pad ${padName}, ` : ""}${town}`, words: true } : { label: "Launch site", value: "Not known", words: true }
+    const t = at(l.date)
+    return {
+      file: `launch-${String(l.no).padStart(3, "0")}`,
+      kind: flightName(flight(l)),
+      title: l.name,
+      lede: "",
+      filed: isNaN(+t) ? "date not known" : `${l.flown ? "launched" : "planned for"} ${day(t, "short")}`,
+      // prepare.ts swaps this for the picture itself: the patch, or the badge drawn in its place
+      emblem: String(l.no).padStart(3, "0"),
+      accent: "launch",
+      lead: {
+        label: "Outcome",
+        value: l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet",
+        tone: l.ok ? "won" : l.flown ? "lost" : undefined,
+        note: p0(l.p.data.headline),
+      },
+      who: {
+        name: known.length ? known.join(", ") : l.no === 1 ? "None, a test flight" : "Not disclosed",
+        label: known.length > 1 ? "Customers" : "Customer",
+        role: plain(String(l.p.data.vehicle ?? "")) ? `On ${plain(String(l.p.data.vehicle))}` : "",
+      },
+      tiles: [orbitTile, massTile, siteTile],
+    }
+  }
+  const p0 = (v: unknown) => (v ? String(v).replace(/'/g, "’") : undefined)
+
   // ---------- orbit ----------
   function accuracy(l: Launch) {
     const a = aimed(l)
@@ -183,6 +239,12 @@ export function createLaunches(pages: Page[], site: Site) {
     const i = all.indexOf(l)
     data.title = `${l.no}. ${l.name}`
     data.cssclasses = [...list(data.cssclasses), "launch", ...(l.ok || !l.flown ? [] : ["lost"])]
+    // a picture of the key facts, for link previews and the Share button (as on the Form 4 pages)
+    const card = cardOf(l)
+    cards.push(card)
+    data.socialImage = `assets/share/${card.file}.png`
+    if (p.data.headline) data.socialDescription = String(p.data.headline)
+    const share = `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(l) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(`${l.no}. ${l.name}${p.data.headline ? `. ${String(p.data.headline).replace(/\.$/, "")}` : ""}`)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
 
     const album = body.match(/https:\/\/www\.flickr\.com\/[^)\s]+/)?.[0]
     body = body
@@ -237,7 +299,7 @@ export function createLaunches(pages: Page[], site: Site) {
         `<div class="quarter-nav">\n\n${link(all[i - 1], `← ${all[i - 1]?.no}. ${all[i - 1]?.name}`) || "<span>First launch</span>"}\n\n${link(next, `${next?.no}. ${next?.name} →`) || "<span>Latest launch</span>"}\n\n</div>`,
         p.data.headline ? `<p class="lede">${esc(String(p.data.headline).replace(/'/g, "’"))}</p>` : "",
         go ? `<div class="doc-links">${go}</div>` : "",
-        `## Key facts\n\n<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,
+        `## Key facts\n\n${share}<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,
         accuracy(l),
         part("What went wrong", wrong ? `<div class="l-cause">\n\n${wrong}\n\n</div>` : ""),
         steps.length ? `## Return to flight\n\n${days ? `<p class="l-gap"><b>${days} days</b> between this launch and the next</p>\n\n` : ""}<ol class="l-steps">${steps.join("")}</ol>\n` : "",
@@ -254,5 +316,11 @@ export function createLaunches(pages: Page[], site: Site) {
         .join("\n\n") + "\n"
     )
   }
-  return { build }
+  return {
+    build,
+    /** The share pictures to draw, once every page is built (scripts/share-card.ts). */
+    cards: () => cards,
+    /** The short links: [code, address of the page]. */
+    shortLinks: () => [...shorts].map(([l, code]) => [code, site.url(l.p.src)] as [string, string]),
+  }
 }

@@ -1,8 +1,9 @@
 /**
- * Draws the share pictures of the filing pages: the "Key facts" block, with the title and the one-sentence summary above it.
- * One picture per Form 4 and Form 144 page, 1200 × 630 (the size X, Bluesky and others show in a link preview).
+ * Draws the share pictures: the "Key facts" block, with the title and the one-sentence summary above it.
+ * One picture per Form 4 and Form 144 page, and one per launch page, 1200 × 630 (the size X and others show in a link preview).
+ * A launch's picture has its mission patch (or badge) beside its name in the title band, in the launch color.
  *
- * The numbers come from scripts/filings.ts (`cards()`), worked out by the same code as the page, so the two always agree.
+ * The numbers come from scripts/filings.ts and scripts/launches.ts (`cards()`), worked out by the same code as the page, so the two always agree.
  * The colors are the dark theme's, read from quartz/styles/palette.scss and quartz.config.yaml, so no color is written here.
  * The fonts are plain copies of Archivo made by scripts/share/make-fonts.py, because Satori can't read the website's WOFF2.
  */
@@ -21,12 +22,18 @@ export type Card = {
   title: string
   lede: string
   filed: string
+  /** the mission patch or badge, as a data: address, drawn beside the title (launches) */
+  emblem?: string
+  /** the section color for the stripe and the line above the title: filings are green, launches red */
+  accent?: "launch"
   lead: {
     label: string
     value: string
     unit?: string
     change?: { text: string; good: boolean }
     note?: string
+    /** colors the tile and its number as a success or a failure, as on a launch page */
+    tone?: "won" | "lost"
     bar?: { kept: number; part: number; keptLabel: string; partLabel: string; down: boolean }
   }
   who?: { name: string; label: string; role: string; photo?: string }
@@ -57,6 +64,9 @@ function colors() {
     soft: dark.darkgray as string,
     gray: c("gray"),
     fill: c("c-money"),
+    launch: c("c-launch"),
+    wonTint: c("won-tint"),
+    lostTint: c("lost-tint"),
     tile: c("tile"),
     lead: c("f-lead"),
     kept: c("f-kept"),
@@ -75,7 +85,12 @@ const arrow = (up: boolean, color: string): Node => ({
   type: "img",
   props: { width: 14, height: 14, src: `data:image/svg+xml;utf8,${encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 11 11"><path d="${up ? "M5.5 1 10 9H1z" : "M5.5 10 1 2h9z"}" fill="${color}"/></svg>`)}` },
 })
-const text = (style: Record<string, unknown>, s: string) => ({ type: "div", props: { style: { display: "block", ...style }, children: s } })
+/**
+ * Archivo has no ā or other letters beyond Western European ones, and Satori leaves out a letter the font lacks,
+ * so "Māhia" would come out "Mhia". Such a letter is written without its accent instead.
+ */
+const drawable = (s: string) => s.replace(/[\u0100-\u024f]/g, (ch) => ch.normalize("NFD").replace(/[\u0300-\u036f]/g, ""))
+const text = (style: Record<string, unknown>, s: string) => ({ type: "div", props: { style: { display: "block", ...style }, children: drawable(s) } })
 
 /**
  * The finished pictures are kept between builds as one download on GitHub: the release "share-pictures", made by
@@ -147,7 +162,8 @@ export async function renderCards(cards: Card[], cacheDir: string, outDir: strin
 }
 
 function draw(c: Card, K: ReturnType<typeof colors>): Node {
-  const long = c.title.length > 34
+  const long = c.title.length > (c.emblem ? 28 : 34)
+  const accent = c.accent === "launch" ? K.launch : K.fill
   const label = { fontFamily: "Archivo", fontWeight: 600, fontSize: 21, color: K.text }
   const under = { fontFamily: "Archivo", fontWeight: 400, fontSize: 18, color: K.gray, lineHeight: 1.35 }
   const tile = (t: CardTile) =>
@@ -175,10 +191,10 @@ function draw(c: Card, K: ReturnType<typeof colors>): Node {
     : null
   const lead = h(
     "div",
-    { flex: 2, flexDirection: "column", background: K.lead, borderRadius: 8, padding: "16px 24px", minWidth: 0 },
+    { flex: 2, flexDirection: "column", background: L.tone === "won" ? K.wonTint : L.tone === "lost" ? K.lostTint : K.lead, borderRadius: 8, padding: "16px 24px", minWidth: 0 },
     text(label, L.label),
     h("div", { alignItems: "baseline", gap: 14, marginTop: 2 },
-      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 68, color: K.text, letterSpacing: -2, lineHeight: 1.05 }, L.value),
+      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 68, color: L.tone === "won" ? K.won : L.tone === "lost" ? K.lost : K.text, letterSpacing: -2, lineHeight: 1.05 }, L.value),
       L.unit ? text({ fontFamily: "Archivo Wide", fontWeight: 700, fontSize: 32, color: K.text }, L.unit) : null,
     ),
     L.change
@@ -203,16 +219,21 @@ function draw(c: Card, K: ReturnType<typeof colors>): Node {
   return h(
     "div",
     { width: W, height: H, flexDirection: "column", background: K.page, fontFamily: "Archivo" },
-    // the title band, as on the page
+    // the title band, as on the page, with the mission patch beside the title on a launch's picture
     h(
       "div",
-      { flexDirection: "column", background: K.band, padding: "22px 44px 20px", borderBottom: `7px solid ${K.fill}` },
-      h("div", { justifyContent: "space-between", alignItems: "center" },
-        text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 22, color: K.text }, "RKLB Wiki"),
-        text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 19, color: K.fill }, `${c.kind}, ${c.filed}`),
+      { alignItems: "center", gap: 28, background: K.band, padding: c.emblem ? "18px 44px 18px 36px" : "22px 44px 20px", borderBottom: `7px solid ${accent}` },
+      c.emblem ? { type: "img", props: { src: c.emblem, width: 132, height: 132, style: { flexShrink: 0 } } } : null,
+      h(
+        "div",
+        { flex: 1, flexDirection: "column", minWidth: 0 },
+        h("div", { justifyContent: "space-between", alignItems: "center" },
+          text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 22, color: K.text }, "RKLB Wiki"),
+          text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 19, color: accent }, c.filed ? `${c.kind}, ${c.filed}` : c.kind),
+        ),
+        text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: long ? 42 : 50, color: K.text, letterSpacing: -1, lineHeight: 1.1, marginTop: 10, lineClamp: 2 }, c.title),
+        c.lede ? text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 21, color: K.soft, lineHeight: 1.35, marginTop: 8, lineClamp: 2 }, c.lede) : null,
       ),
-      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: long ? 42 : 50, color: K.text, letterSpacing: -1, lineHeight: 1.1, marginTop: 10, lineClamp: 2 }, c.title),
-      c.lede ? text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 21, color: K.soft, lineHeight: 1.35, marginTop: 8, lineClamp: 2 }, c.lede) : null,
     ),
     // the key facts
     h(

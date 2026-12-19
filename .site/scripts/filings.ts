@@ -5,9 +5,9 @@
  * The plain-English line for each type is the "In short" line in Filings/Filing Definitions.md.
  * The optional properties are listed in CLAUDE.md. A fact that is missing is left out or shown as "Not confirmed".
  */
-import { createHash } from "node:crypto"
 import path from "node:path"
 import type { Card, CardTile } from "./share-card"
+import { assignShortCodes } from "./short-links"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Site = {
@@ -510,40 +510,16 @@ export function createFilings(pages: Page[], site: Site) {
   }
   const cards: Card[] = []
 
-  /**
-   * Short links for sharing, such as rklb.wiki/s/k7m2xq9, on the site's own domain (no outside shortener).
-   * The code is worked out from the filing's SEC number, so it never changes, even if the page is renamed or moved,
-   * and nothing needs to be stored. Only letters and digits that can't be mistaken for each other are used.
-   * The redirect helper forwards each one to the page (scripts/prepare.ts adds them to its list).
-   */
-  const SHORT_ABC = "23456789abcdefghjkmnpqrstuvwxyz"
-  const shortCode = (key: string, length: number) => {
-    let n = BigInt("0x" + createHash("sha256").update(key).digest("hex"))
-    let code = ""
-    for (let i = 0; i < length; i++) {
-      code += SHORT_ABC[Number(n % 31n)]
-      n /= 31n
-    }
-    return code
-  }
+  /** Short links for sharing (scripts/short-links.ts). A filing's code comes from its SEC number, or its file path if it has no PDF. */
   const shortKey = (f: Filing) => f.pdfs.map((x) => path.posix.basename(x).match(/^\d{10}-\d\d-\d{6}/)?.[0]).find(Boolean) ?? f.p.src
-  const shorts = new Map<Filing, string>()
-  {
-    const shareable = all.filter((f) => f.kind === KINDS.f4 || f.kind === KINDS.f144).sort((x, y) => x.date.localeCompare(y.date) || x.p.src.localeCompare(y.p.src))
-    const taken = new Map<string, Filing>()
-    for (const f of shareable) {
-      // 7 characters make a clash very unlikely (about 1 in 10,000 with 2,000 filings). If two ever clash,
-      // the later one gets a longer code and the build log says so.
-      let length = 7
-      let code = shortCode(shortKey(f), length)
-      while (taken.has(code)) {
-        console.warn(`short link ${code} is used by ${taken.get(code)!.p.src}, so ${f.p.src} gets a longer one`)
-        code = shortCode(shortKey(f), ++length)
-      }
-      taken.set(code, f)
-      shorts.set(f, code)
-    }
-  }
+  /** Every code given out so far, with the page it belongs to. The launches add theirs after the filings (scripts/launches.ts). */
+  const takenCodes = new Map<string, string>()
+  const shorts = assignShortCodes(
+    all.filter((f) => f.kind === KINDS.f4 || f.kind === KINDS.f144).sort((x, y) => x.date.localeCompare(y.date) || x.p.src.localeCompare(y.p.src)),
+    shortKey,
+    (f) => f.p.src,
+    takenCodes,
+  )
 
   function form144Tiles(f: Filing) {
     return grid([
@@ -924,6 +900,8 @@ export function createFilings(pages: Page[], site: Site) {
     applies: (p: Page) => of.has(p) || p.src in LISTS || Boolean(yearList(p.src)),
     /** The short links: [code, address of the page]. */
     shortLinks: () => [...shorts].map(([f, code]) => [code, url(f)] as [string, string]),
+    /** The codes in use, so the launches never get one of them. */
+    takenCodes,
     /** The share pictures to draw, once every page is built (scripts/share-card.ts). */
     cards: () => cards,
     build(p: Page, data: Record<string, any>) {
@@ -949,7 +927,7 @@ export const filterScript = `document.addEventListener("nav", () => {
     to.searchParams.set("year", a.dataset.listYear)
     a.href = to.href
   }
-  // the Share button above a filing's key facts. On a phone it opens the phone's own share menu with the picture;
+  // the Share button above the key facts of a filing or a launch. On a phone it opens the phone's own share menu with the picture;
   // elsewhere a small menu: post on X, copy the link, or save the picture.
   // X's post link can't carry a picture, so "Post on X" copies the picture first and the reader pastes it into the post.
   // The post holds only the link, whose preview is the same picture, so it shows even if nothing is pasted.
