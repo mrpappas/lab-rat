@@ -15,6 +15,7 @@ customer:
   - "[[Care Weather]]"
   - "[[U.S. Army Space and Missile Defense Command]]"
   - "[[Trisept]]"
+contract: "[[BlackSky Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -39,6 +40,7 @@ The seventh was Rocket Lab's own. [[Photon]] Pathstone stayed in orbit to try ou
 | **Launch Date**  | 2021-03-22 22:30                                                                                                                                                                      |
 | **Outcome**      | ✅ Success                                                                                                                                                                             |
 | **Customer**     | [[BlackSky]], [[Tyvak Nano-Satellite Systems]], [[Fleet Space]], [[Myriota]], [[UNSW Canberra Space]], [[Care Weather]], [[U.S. Army Space and Missile Defense Command]], [[Trisept]] |
+| **Contract**     | [[BlackSky Five Launch Contract 2021]]                                                                                                                                                |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                                                                                                     |
 | **Vehicle**      | [[Electron]]                                                                                                                                                                          |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                                                                                                        |

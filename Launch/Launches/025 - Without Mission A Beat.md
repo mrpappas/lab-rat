@@ -7,6 +7,7 @@ mission_name: Without Mission A Beat
 launch_date: 2022-04-02 12:41
 outcome: ✅
 customer: "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ Rocket Lab had now put 112 satellites in orbit, and most of BlackSky's.
 | **Launch Date**     | 2022-04-02 12:41                                                                                           |
 | **Outcome**         | ✅ Success                                                                                                  |
 | **Customer**        | [[BlackSky]]                                                                                               |
+| **Contract**        | [[BlackSky Five Launch Contract 2021]]                                                                     |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                          |
 | **Vehicle**         | [[Electron]]                                                                                               |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                             |

@@ -8,6 +8,7 @@ mission_name: We Will Never Desert You
 launch_date: 2023-09-19 06:55
 outcome: ❌
 customer: "[[Capella Space]]"
+contract: "[[Capella Space Four Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -48,6 +49,7 @@ Rocket Lab found that three rare conditions had to happen at once:
 | **Launch Date**  | 2023-09-19 06:55                                                                                               |
 | **Outcome**      | ❌ Failure                                                                                                      |
 | **Customer**     | [[Capella Space]]                                                                                              |
+| **Contract**     | [[Capella Space Four Launch Contract 2023]]                                                                    |
 | **Location**     | [[Launch Complex 1#Launch Pad B]]                                                                              |
 | **Vehicle**      | [[Electron]]                                                                                                   |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                                 |

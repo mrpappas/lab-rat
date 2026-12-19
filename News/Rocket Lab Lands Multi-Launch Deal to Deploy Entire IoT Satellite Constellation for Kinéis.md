@@ -8,6 +8,7 @@ published: 2021-09-08
 description: "The multi-launch contract will see Rocket Lab deploy 25 Internet-of-Things (IoT) satellites across five dedicated missions on the Electron launch vehicle"
 customer:
  - "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 tags:
  - electron
  - contract

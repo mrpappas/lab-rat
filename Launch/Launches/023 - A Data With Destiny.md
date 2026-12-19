@@ -7,6 +7,7 @@ mission_name: A Data With Destiny
 launch_date: 2021-12-09 00:02
 outcome: ✅
 customer: "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ It came three weeks after [[022 - Love At First Insight]], which had carried ano
 | **Launch Date**     | 2021-12-09 00:02                                                                                    |
 | **Outcome**         | ✅ Success                                                                                           |
 | **Customer**        | [[BlackSky]]                                                                                        |
+| **Contract**        | [[BlackSky Five Launch Contract 2021]]                                                              |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                   |
 | **Vehicle**         | [[Electron]]                                                                                        |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                      |

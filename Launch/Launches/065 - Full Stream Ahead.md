@@ -6,6 +6,7 @@ mission_name: Full Stream Ahead
 launch_date: 2025-06-02 23:57
 outcome: ✅
 customer: "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2023]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -30,6 +31,7 @@ The satellite separated from the rocket using Rocket Lab's own [[Motorized Light
 | **Launch Date**    | 2025-06-02 23:57 UTC                                                                                                |
 | **Outcome**        | ✅ Success                                                                                                           |
 | **Customer**       | [[BlackSky]]                                                                                                        |
+| **Contract**       | [[BlackSky Five Launch Contract 2023]]                                                                              |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                                   |
 | **Vehicle**        | [[Electron]]                                                                                                        |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                                      |

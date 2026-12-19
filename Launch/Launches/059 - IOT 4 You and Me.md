@@ -7,6 +7,7 @@ mission_name: IOT 4 You and Me
 launch_date: 2025-02-08 20:43
 outcome: ✅
 customer: "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -29,6 +30,7 @@ It was the fourth of five launches for a network of 25 satellites, and Rocket La
 | **Launch Date**     | 2025-02-08 20:43 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
+| **Contract**        | [[Kinéis Five Launch Contract 2021]]                                                                                                                                                                      |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                                                                                                                         |
 | **Vehicle**         | [[Electron]]                                                                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#SSO]]                                                                                                                                                                                            |

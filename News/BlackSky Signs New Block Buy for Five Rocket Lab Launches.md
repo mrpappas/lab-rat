@@ -8,6 +8,7 @@ published: 2023-08-08
 description: "*BlackSky purchases another five Electron launches, bringing the total number of Rocket Lab missions contracted by the commercial satellite constellation operator to eleven *"
 customer:
   - "[[BlackSky]]"
+contract: "[[BlackSky Five Launch Contract 2023]]"
 tags:
   - electron
   - contract

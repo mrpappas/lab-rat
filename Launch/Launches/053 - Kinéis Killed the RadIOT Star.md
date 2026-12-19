@@ -7,6 +7,7 @@ mission_name: Kinéis Killed the RadIOT Star
 launch_date: 2024-09-20 23:01
 outcome: ✅
 customer: "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ Rocket Lab had now put 192 satellites in orbit.
 | **Launch Date**     | 2024-09-20 23:01                                                                                                                                                                                          |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
+| **Contract**        | [[Kinéis Five Launch Contract 2021]]                                                                                                                                                                      |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                                                                                                                         |
 | **Vehicle**         | [[Electron]]                                                                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                                                                                                            |

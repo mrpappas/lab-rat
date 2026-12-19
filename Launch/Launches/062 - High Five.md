@@ -6,6 +6,7 @@ mission_name: High Five
 launch_date: 2025-03-18 01:31
 outcome: ✅
 customer: "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -30,6 +31,7 @@ The first of the five flew in June 2024. Having each rocket to itself let Kinéi
 | **Launch Date**     | 2025-03-18 01:31 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
+| **Contract**        | [[Kinéis Five Launch Contract 2021]]                                                                                                                                                                      |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                                                                                                                         |
 | **Vehicle**         | [[Electron]]                                                                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#SSO]]                                                                                                                                                                                            |

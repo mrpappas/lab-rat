@@ -6,6 +6,7 @@ mission_name: Raise and Shine
 launch_date: 2025-12-14 03:09
 outcome: ✅
 customer: "[[JAXA]]"
+contract: "[[JAXA Two Launch Contract 2025]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -32,6 +33,7 @@ JAXA's second Electron launch was [[087 - Kakushin Rising]].
 | **Launch Date**    | NET 2025-12-14 03:09 UTC                                                                 |
 | **Outcome**        | ✅ Success                                                                                |
 | **Customer**       | [[JAXA]]                                                                                 |
+| **Contract**       | [[JAXA Two Launch Contract 2025]]                                                        |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                        |
 | **Vehicle**        | [[Electron]]                                                                             |
 | **Orbit Type**     | [[Orbits#SSO]]                                                                           |

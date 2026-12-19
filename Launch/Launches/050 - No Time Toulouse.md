@@ -7,6 +7,7 @@ mission_name: No Time Toulouse
 launch_date: 2024-06-20 18:13
 outcome: ✅
 customer: "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#SSO]]"
@@ -31,6 +32,7 @@ It carried the first five satellites for [[Kinéis]], a French company that conn
 | **Launch Date**     | 2024-06-20 18:13 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
+| **Contract**        | [[Kinéis Five Launch Contract 2021]]                                                                                                                                                                      |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                                                                                                                         |
 | **Vehicle**         | [[Electron]]                                                                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#SSO]]                                                                                                                                                                                            |

@@ -6,6 +6,7 @@ mission_name: We're Not Hawking Around
 launch_date: 2026-10-23 07:11
 outcome: "✅"
 customer: "[[HawkEye 360]]"
+contract: "[[HawkEye 360 Three Launch Contract 2022]]"
 location: "[[Launch Complex 1#Launch Pad A|LC-1A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -32,6 +33,7 @@ It was the third Electron launch for HawkEye 360, after [[033 - Virginia is for 
 | **Launch Date**  | 2026-10-23 07:11 UTC                                     |
 | **Outcome**      | ✅ Success                                                |
 | **Customer**     | [[HawkEye 360]]                                          |
+| **Contract**     | [[HawkEye 360 Three Launch Contract 2022]]               |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                        |
 | **Vehicle**      | [[Electron]]                                             |
 | **Orbit Type**   | [[Orbits#LEO]]                                           |

@@ -9,6 +9,7 @@ outcome: ✅
 customer:
   - "[[BlackSky]]"
   - "[[Spaceflight]]"
+contract: "[[BlackSky Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -33,6 +34,7 @@ The first stage came down by parachute, landed in the ocean and was recovered. F
 | **Launch Date**     | 2021-11-18 01:38                                                                                             |
 | **Outcome**         | ✅ Success                                                                                                    |
 | **Customer**        | [[BlackSky]], [[Spaceflight]]                                                                                |
+| **Contract**        | [[BlackSky Five Launch Contract 2021]]                                                                       |
 | **Location**        | [[Launch Complex 1#Launch Pad A]]                                                                            |
 | **Vehicle**         | [[Electron]]                                                                                                 |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                               |

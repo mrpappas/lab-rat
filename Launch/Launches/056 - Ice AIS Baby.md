@@ -7,6 +7,7 @@ mission_name: Ice AIS Baby
 launch_date: 2024-11-25 03:55
 outcome: ✅
 customer: "[[Kinéis]]"
+contract: "[[Kinéis Five Launch Contract 2021]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ It lifted off 21 hours and 55 minutes after [[055 - HASTE A La Vista]] flew from
 | **Launch Date**     | 2024-11-25 03:55 UTC                                                                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                                                                 |
 | **Customer**        | [[Kinéis]]                                                                                                                                                                                                |
+| **Contract**        | [[Kinéis Five Launch Contract 2021]]                                                                                                                                                                      |
 | **Location**        | [[Launch Complex 1#Launch Pad B]]                                                                                                                                                                         |
 | **Vehicle**         | [[Electron]]                                                                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                                                                                                            |
