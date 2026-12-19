@@ -138,9 +138,9 @@ Every checklist starts with the same two lines, so they are written once here:
 
 `Hardware/Launch Vehicles/Neutron.md` is typed by hand, so it goes stale unless each event updates it:
 
-- "Where it stands": the checklist, the "Part by part" table and the date in "Checked on".
-- "How the launch date has moved": a new row whenever Rocket Lab changes or restates the date, and `first_launch` in the properties.
-- "Customers and contracts": a new row for a launch deal, and "Launches sold" in the specifications. Create the customer's partner page if it is missing.
+- "Development status": the checklist, the "Hardware status" table and the date in "Checked on".
+- "First launch schedule": a new row whenever Rocket Lab changes or restates the date, and `first_launch` in the properties.
+- "Launch contracts": a new row for a launch deal, and "Launches sold" in the specifications. Create the customer's partner page if it is missing.
 - `## Timeline`: one dated line, linking the news page or filing.
 - `last_checked`.
 - `Locations/Launch Complex 3.md` (History), if hardware arrives or is tested there.

@@ -136,7 +136,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - `![[Rutherford]]` shows a small card that leads to that page, not the whole page.
 - A rocket that has not flown yet (Neutron) has `status` (such as `In development`), `first_launch` (Rocket Lab's own wording, such as `"No earlier than 2027"`) and `last_checked`. They are shown as the first two large numbers until its first launch page exists, and the launch numbers then take their place.
 - `## Timeline` is a list with one dated step per line, as on mission pages, and is drawn as dated rows. A checklist (`- [x] Done`, `- [ ] Still to do`) is shown with tick boxes.
-- `Neutron.md` changes with the news. When Rocket Lab says something new about it (a test, a date, a contract), update "Where it stands", the table of launch dates, the customers table, `## Timeline`, `first_launch` and `last_checked` in the same pull request as the news page.
+- `Neutron.md` changes with the news. When Rocket Lab says something new about it (a test, a date, a contract), update "Development status", the "First launch schedule" table, the "Launch contracts" table, `## Timeline`, `first_launch` and `last_checked` in the same pull request as the news page.
 - A table of two columns anywhere on a hardware page is drawn as a grid of numbers. Give a table three columns or more to keep it a table.
 - A rocket's launch numbers come from the launch pages (`vehicle`). Every page ends with "More ..." (the rest of its group) and "In the archive".
 
