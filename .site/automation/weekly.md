@@ -39,4 +39,4 @@ Read https://rocketlabcorp.com/missions/launches/ and compare its "Upcoming Miss
   3. anything you could not do, and why
 - End the session with the same summary for the owner, shortest first: what needs them, then what was done.
 
-Never close the `Weekly report` issue, and never give it the `inbox` label.
+Never close the `Weekly report` issue, and never give it the `inbox` label. Leave the issue `Automation status` alone too: a workflow rewrites it.

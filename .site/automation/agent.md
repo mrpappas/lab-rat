@@ -55,3 +55,5 @@ The open issues of `mrpappas/lab-rat` with the label `inbox`. They come from:
 | `sec-filing`, `launch`, `news`, `tip` | Where the item came from. |
 
 To send something back to the agent, put the label `inbox` on it again.
+
+Two issues are not work: `Automation status` (label `status`) and `Weekly report` (label `weekly-report`). Never close them, change their labels or work on them.

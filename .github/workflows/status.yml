@@ -1,0 +1,50 @@
+# The status page: keeps the issue "Automation status" up to date, every three hours.
+#
+# It runs .site/automation/status.mjs, which runs the health report and writes it into that one issue.
+# No AI is involved, and it changes no pages. It adds a comment only when something new needs attention.
+# To run it now: Actions > Automation status > Run workflow.
+name: Automation status
+
+on:
+  schedule:
+    - cron: "23 */3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - .site/automation/health.mjs
+      - .site/automation/status.mjs
+      - .github/workflows/status.yml
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+  pull-requests: read
+
+concurrency:
+  group: status
+  cancel-in-progress: true
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # the pages are downloaded, but not the pictures and PDFs
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /*
+            !/Vault-Assets/
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Write the health report into the status page
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node .site/automation/status.mjs .
