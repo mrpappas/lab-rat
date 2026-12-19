@@ -39,6 +39,7 @@ The release does not say how many satellites, what the sensors are, or when they
 
 ## Timeline
 
+- 2026-04: The Space Force put nine companies on a wider SB-AMTI contract, according to Breaking Defense (unofficial). Whether Rocket Lab was one of the nine then is not confirmed.
 - 2026-08-04: Rocket Lab announced the contract.
 
 ## News

@@ -25,6 +25,8 @@ It is a program, not a single deal. NASA chose 13 launch companies in 2022, Rock
 
 The contract started with a five-year ordering period, which NASA gave as running to February 3, 2027. In June 2026 NASA described the ordering period as 10 years. It has not published the new end date.
 
+On November 7, 2026 NASA gave six VADR orders worth about \$1.3 billion together, for Moon cargo, to other companies (none to Rocket Lab). That is more than \$300 million, so the ceiling has been raised. Trade press gives the new ceiling as \$5 billion (unofficial). NASA's own VADR page still said \$300 million on December 18, 2026.
+
 ## Rocket Lab's part
 
 - [[Electron]] was one of the rockets chosen when the contract began in January 2022.
