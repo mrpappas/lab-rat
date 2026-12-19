@@ -14,6 +14,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/search.ts` writes the search files and runs the search in the reader's browser.
 - `scripts/redirects.ts` is the last step of the build. It sorts the forwarding rules from old addresses: the few that must come before a page go in `_redirects`, and the rest in `redirects.json`.
 - `worker/index.ts` is the redirect helper. It also serves the short links for sharing (`/s/...`, made in `scripts/filings.ts`). Cloudflare runs it only when no page matches an address, and it forwards old addresses using `redirects.json`.
+- `worker/mail.ts` receives the email sent to `alerts@rklb.wiki`. It forwards every email to the owner, and opens a GitHub issue when Rocket Lab sends a news alert. `automation/news-by-email.md` says how it is set up, and `worker/mail.check.ts` tests it.
 - `scripts/external-links.ts` runs just before `scripts/redirects.ts`. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group).
 - `scripts/locations.ts` builds the Locations list (a map of every site, with a list under it) and the location pages (a small map, key facts, facilities, history and the launches from each launch site). `scripts/map/land.svg` holds the coastlines for the maps. `scripts/map/make-map.mjs` drew it, and is not part of the build.
