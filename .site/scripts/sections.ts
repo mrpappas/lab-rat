@@ -77,7 +77,7 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
       ["hardware/", "All hardware", "Everything Rocket Lab builds"],
       ["hardware/launch-vehicles/electron", "Electron", "The rocket flying today"],
       ["hardware/launch-vehicles/haste", "HASTE", "Electron for hypersonic tests"],
-      ["hardware/launch-vehicles/neutron", "Neutron", "The larger rocket in development"],
+      ["hardware/launch-vehicles/neutron", "Neutron", "Medium-lift vehicle in development"],
       ["hardware/#spacecraft", "Spacecraft", "Photon, Pioneer, Explorer and more"],
       ["hardware/#propulsion", "Engines", "Rutherford, Curie and Archimedes"],
       ["hardware/#payloads", "Payloads", "Sensors for spotting and tracking"],

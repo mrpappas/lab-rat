@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab’s partially reusable medium-lift rocket: 13,000 kg to low Earth orbit, with a first stage that lands and flies again. It has not flown. The first launch is planned for 2027."
+headline: "Rocket Lab’s medium-lift launch vehicle: two stages, LOX/methane, 13,000 kg to LEO with a reusable first stage. Not yet flown. First launch is no earlier than 2027."
 status: In development
 first_launch: "No earlier than 2027"
 key_specs: ["Payload to LEO", "Height"]
@@ -9,13 +9,13 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Neutron
 ## Summary
 
-Neutron is a two-stage, partially reusable medium-lift launch vehicle in development at Rocket Lab. It is designed to deliver 13,000 kg to low Earth orbit with the first stage recovered, against about 300 kg for [[Electron]]. Its intended payloads are constellation batches, national security satellites, and lunar and interplanetary spacecraft.
+Neutron is Rocket Lab’s medium-lift launch vehicle: a two-stage, partially reusable, LOX/methane vehicle in development. Design payload is 13,000 kg to LEO with first stage recovery, against about 300 kg for [[Electron]]. Target markets are constellation deployment, national security launch, and lunar and interplanetary missions.
 
-The vehicle is 43 m tall and 7 m in diameter, with a carbon composite structure and [[Archimedes]] engines burning liquid oxygen and methane: nine on the first stage and one vacuum engine on the second. The first stage returns for a propulsive landing at the launch site or on a barge downrange. The fairing is part of the first stage. Its two halves open to release the second stage and payload, then close for the return. Rocket Lab calls this the “Hungry Hippo”.
+The vehicle is 43 m tall with a 7 m maximum diameter and a 5 m fairing, and has an all-composite primary structure. Stage 1 has nine [[Archimedes]] engines and Stage 2 a single vacuum Archimedes, all oxidizer-rich staged combustion. Stage 1 is recovered by propulsive landing, either return to launch site (RTLS) or downrange on a barge. The fairing is captive: it is integral to Stage 1, opens to release Stage 2 and the payload, and closes for re-entry. Rocket Lab calls it the “Hungry Hippo”.
 
-Neutron will launch from [[Launch Complex 3]] on Wallops Island, Virginia. It was announced in March 2021 with a first launch planned for 2024. As of December 2026 it has not flown. The first launch is planned for 2027, and Rocket Lab has said it will set a date after the rebuilt first stage tank completes its tests. Sixteen Neutron launches are under contract.
+The launch site is [[Launch Complex 3]] at the Mid-Atlantic Regional Spaceport, Wallops Island, Virginia. Neutron was announced in March 2021 with first launch planned for 2024. As of December 2026 it has not flown. First launch is now no earlier than 2027, with a date to follow requalification of the Stage 1 tank. The manifest stands at 16 contracted launches.
 
-Rocket Lab also intends to use Neutron for its own satellites. [[Peter Beck]] has said that about half of Neutron’s capacity is meant for that in the long term.
+Rocket Lab also plans captive use: [[Peter Beck]] has said about half of Neutron’s capacity is intended for the company’s own spacecraft in the long term.
 
 https://rocketlabcorp.com/launch/neutron/
 [Payload User’s Guide](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-Neutron-PUG-reduced-final.pdf)
@@ -25,38 +25,38 @@ https://en.wikipedia.org/wiki/Rocket_Lab_Neutron
 
 *Checked on December 18, 2026.*
 
-Most of the first vehicle’s hardware is built, and several major structures are qualified. The pacing item is the first stage tank. The first tank ruptured in a hydrostatic test in January 2026, and a manufacturing defect was found in the forward dome of its replacement in October 2026 (see [[#Setbacks]]).
+Flight hardware for the first vehicle is largely built, and several primary structures are qualified. The critical-path item is the Stage 1 tank. The first article ruptured in hydrostatic qualification in January 2026, and the forward dome of the replacement was rejected for voids in October 2026 (see [[#Setbacks]]).
 
 ### Remaining steps before a launch date
 
-On October 14, 2026 [[Peter Beck]] listed three steps to complete before Rocket Lab gives a new launch date. He expected the first two before the end of 2026 and the third within the first quarter of 2027.
+On October 14, 2026 [[Peter Beck]] set three gates ahead of a new launch date, with the first two expected before the end of 2026 and the third within Q1 2027.
 
-- [x] **Build a new forward dome** for the first stage tank on the automated fiber placement machine. Built and cured, per Rocket Lab in early November 2026.
-- [x] **Inspect the cured dome** by ultrasonic testing and other methods to confirm it has no voids. Passed, per Rocket Lab on December 3, 2026.
-- [ ] **Assemble the first stage tank and test it**: a hydrostatic test campaign (the test the first tank failed), then a cryogenic test campaign. On December 3 the dome was being joined to the forward assembly, and the mid and aft assemblies were being completed.
+- [x] **Lay up and cure a new Stage 1 forward dome** on the AFP machine. Complete, per Rocket Lab in early November 2026.
+- [x] **Post-cure inspection** of the dome by ultrasonic testing and other NDI, to confirm it is free of voids. Passed, per Rocket Lab on December 3, 2026.
+- [ ] **Integrate the Stage 1 tank and requalify it**: a hydrostatic campaign, then a cryogenic campaign. On December 3 the dome was being joined to the forward assembly, with the mid and aft assemblies in completion ahead of lift-and-stack.
 
-After the tank tests, the first stage still has to be integrated with its engines, shipped to Virginia, mated with the rest of the vehicle and tested on the pad, including a wet dress rehearsal and a first stage static fire. Neutron also needs an FAA launch licence. In April 2026 [[Shaun D'Mello]], who leads the Neutron program, said the licence was on track.
+Downstream of tank qualification: engine integration, transport to Wallops, vehicle integration, and the pad campaign, including a wet dress rehearsal and a Stage 1 static fire. An FAA launch licence is also required. In April 2026 [[Shaun D'Mello]], Vice President for Neutron, said licensing was on track.
 
 ### Hardware status
 
 | Part | Status | Latest |
 | --- | --- | --- |
 | First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. Tank tests are expected in Q1 2027 |
-| Thrust structure (holds the nine engines) | Qualified. At [[Launch Complex 3]] | Shipped to Virginia in October 2026 for tests on the launch mount |
+| Thrust structure | Qualified. At [[Launch Complex 3]] | Shipped to Virginia in October 2026 for tests on the launch mount |
 | Second stage | At [[Launch Complex 3]] | Shipped with the thrust structure in October 2026, for tests on a stand beside the pad |
 | “Hungry Hippo” fairing | Qualified. In Virginia | Qualified 2025-12-08. Arrived in January 2026. Pre-flight tests finished in September 2026 |
 | Interstage | Went into qualification in early 2026 | Result not confirmed |
-| [[Archimedes]] engines | In testing at the [[Archimedes Test Complex]] | Rocket Lab plans the formal qualification close to the launch, to keep adding test time until then |
+| [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | Formal qualification is planned late in the program, to accumulate test time first |
 | Launch pad | Open | [[Launch Complex 3]] opened on 2025-08-28 |
-| Landing barge | Being fitted out in Louisiana | Not used on the first flight. Expected to be ready around Q2 2027 |
+| Landing barge | In modification in Louisiana | Not used on the first flight. Expected to be ready around Q2 2027 |
 
-Rocket Lab says the second and third vehicles are in production.
+Rocket Lab says vehicles two and three are in production.
 
 ### First flight plan
 
-The first flight will not attempt a landing on the barge or the pad. The first stage is planned to fly the full return profile and make a soft splashdown at a target point in the ocean. Barge landings are planned from the second flight. The payload has not been announced: in November 2026 Peter Beck said it had not been decided.
+Flight one will not attempt a recovery. Stage 1 is planned to fly the full entry and descent profile to a soft splashdown at a targeted point in the ocean. Barge landings are planned from flight two. No payload has been announced: in November 2026 Peter Beck said it was undecided.
 
-The same month, Beck said the expectation is that the first launch works, and that reuse is the area that can only be settled by flying.
+The same month, Beck said the expectation for flight one is mission success, with reuse the area that can only be closed out in flight.
 
 ## Specifications
 
@@ -89,37 +89,37 @@ Notes on these numbers:
 ## Design
 
 ### Integrated first stage and fairing
-On a conventional rocket the fairing halves are jettisoned and the first stage separates as a bare booster. On Neutron the first stage and fairing are a single reusable vehicle, and the second stage is the only expended hardware. The design goal is to return the first stage to the pad and refly it without disassembly. Shaun D’Mello has said the aim is to build no more than two to four first stages a year.
+On a conventional vehicle the fairing is jettisoned and the booster separates bare. On Neutron, Stage 1 and the fairing form one reusable vehicle, and Stage 2 is the only expended element. The design intent is to return Stage 1 to the pad and refly it without disassembly. Shaun D’Mello has put the production target at no more than two to four Stage 1s a year.
 
 ### Captive fairing (“Hungry Hippo”)
-The fairing halves stay attached to the first stage. After the first stage burn they open, the second stage and payload are released, and the halves close before the stage reorients for descent. Rocket Lab describes this as a first for a commercial reusable rocket. In qualification the fairing opened and closed in 1.5 seconds and took 275,000 lbf distributed across the structure to simulate max Q. Canards at the front of the vehicle provide aerodynamic control on descent.
+The fairing halves remain attached to Stage 1. After Stage 1 shutdown they open, Stage 2 and the payload are released, and they close before the stage reorients for descent. Rocket Lab describes this as a first for a commercial reusable launch vehicle. In qualification the fairing cycled open and closed in 1.5 seconds under flight-like conditions and carried 275,000 lbf distributed across the structure, simulating max Q. Forward canards provide aerodynamic control during descent.
 
 ![[Pasted image 20250103020123.jpg]]
 
 ### Suspended second stage
-The second stage sits inside the first stage, under the closed fairing, and is suspended from its forward end. At the design reveal in December 2021 Rocket Lab said this lets the stage be built lighter, because the first stage structure around it carries the launch loads. It has one vacuum [[Archimedes]] engine. The U.S. Space Force funded \$24.35 million of its development in 2021 ([[SSC Neutron Upper Stage Development]]).
+Stage 2 is enclosed by Stage 1 and the closed fairing during ascent, and is suspended from its forward end. At the design reveal in December 2021 Rocket Lab said this lets the stage be built lighter, because the Stage 1 structure around it carries the ascent loads. It has one vacuum [[Archimedes]] engine. The U.S. Space Force funded \$24.35 million of its development in 2021 ([[SSC Neutron Upper Stage Development]]).
 
 ### Carbon composite structure
-All of Neutron’s major structures are carbon composite, as on Electron. Rocket Lab describes it as the largest carbon composite rocket built, and the first stage tank as the largest pressurized composite structure. The mass saved relative to metal goes to payload. Large parts are laid up by an automated fiber placement (AFP) machine at Middle River, Maryland. A tank is made of about six parts, each taking a little over a week on the machine; Rocket Lab estimates up to a year for the set by hand lay-up. The parts are too large for an autoclave, so Rocket Lab developed out-of-autoclave cure cycles for them. Both tank problems of 2026 were composite manufacturing problems.
+All primary structures are carbon composite, as on Electron. Rocket Lab describes Neutron as the largest carbon composite launch vehicle built, and the Stage 1 tank as the largest pressurized composite structure. Structural mass saved relative to metallic tanks goes directly to payload. Large sections are laid up by automated fiber placement (AFP) at Middle River, Maryland. A tank comprises about six sections at a little over a week each on the machine, against up to a year for the set by hand lay-up. The sections exceed autoclave size, so Rocket Lab developed out-of-autoclave cure cycles for them. Both 2026 tank problems were composite process problems.
 
 ![[Pasted image 20241228034358.jpg]]
 
 ### Recovery and landing
-Neutron has two recovery modes. In return to launch site (RTLS), the first stage flies back and lands on its legs at [[Launch Complex 3]]. In down range landing (DRL), used when a mission needs more performance, it lands at sea on *Return On Investment*, a 400 ft (122 m) barge with station-keeping thrusters and autonomous equipment to secure the stage. Bollinger Shipyards is modifying the barge in Louisiana. Rocket Lab expects to need at least two barges eventually, because of the transit time.
+There are two recovery modes. In return to launch site (RTLS), Stage 1 flies back and lands on its legs at [[Launch Complex 3]]. In down range landing (DRL), used for higher-performance missions, it lands on *Return On Investment*, a 400 ft (122 m) barge with station-keeping thrusters, blast shielding and autonomous equipment to secure the stage. Bollinger Shipyards is carrying out the modification in Louisiana. Rocket Lab expects to need at least two barges eventually, given the transit time.
 
 ![[Pasted image 20250301151621.jpg]]
 
 ### Human spaceflight
-Human spaceflight was a design requirement. Beck has said it set the tank and acceleration (g) limits and constrained the trajectories. In December 2026 he said Rocket Lab is not designing a crew capsule.
+Crew capability was a design requirement. Beck has said it set the tank ratings and g limits and constrained the trajectory design. In December 2026 he said no crew capsule is in work.
 
 ## Propulsion
 
 **First stage**: 9 [[Archimedes]]
 **Second stage**: 1 [[Archimedes]] (vacuum version)
 
-Archimedes is a reusable liquid oxygen and methane engine developed for Neutron. It uses an oxidizer-rich staged combustion cycle, and many of its components are 3D printed. Rocket Lab says it operates at lower stress than comparable engines to support reuse, with a target of up to 20 flights per engine.
+Archimedes is a reusable LOX/methane (LNG) engine developed for Neutron. It runs an oxidizer-rich staged combustion (ORSC) cycle, and many components are additively manufactured. Rocket Lab says it is operated at lower stress levels than comparable engines for reuse, with a target of up to 20 flights per engine.
 
-Engines are built at the [[Engine Development Center]] in Long Beach, California, and tested at the [[Archimedes Test Complex]] at NASA’s Stennis Space Center in Mississippi before delivery to Virginia. The first engine was assembled in May 2024 and first hot-fired in August 2024, reaching 102% power. Two test cells have run since 2025, at up to 20 hours a day. In April 2026 the build time was 8 to 11 days per engine.
+Engines are produced at the [[Engine Development Center]] in Long Beach, California, and hot-fire tested at the [[Archimedes Test Complex]] at NASA’s Stennis Space Center, Mississippi, before delivery to Wallops. The first engine was assembled in May 2024 and first hot-fired in August 2024, reaching 102% power. Two test cells have run since 2025, at up to 20 hours a day. Build time in April 2026 was 8 to 11 days per engine. Rocket Lab plans to freeze the design and run formal qualification late in the program, to accumulate test time first.
 
 | Specification | Value |
 | --- | --- |
@@ -134,7 +134,7 @@ Engines are built at the [[Engine Development Center]] in Long Beach, California
 
 ## First launch schedule
 
-Rocket Lab’s dates are what Peter Beck calls a “green light schedule”: the earliest date achievable if nothing goes wrong. The first launch has moved from 2024 to 2027.
+Rocket Lab’s dates are what Peter Beck calls a “green light schedule”: success-oriented, with no margin for development problems. The first launch has moved from 2024 to 2027.
 
 | Said on | First launch planned for | Why it moved |
 | --- | --- | --- |
@@ -150,16 +150,16 @@ Rocket Lab’s dates are what Peter Beck calls a “green light schedule”: the
 ## Setbacks
 
 ### January 2026: Stage 1 tank rupture
-On January 21, 2026 the first stage tank ruptured during a hydrostatic pressure test for qualification. Rocket Lab reported no injuries and no significant damage to the test stand or facilities. The tank was lost.
+On January 21, 2026 the Stage 1 tank ruptured during a hydrostatic pressure test in its qualification campaign. Rocket Lab reported no injuries and no significant damage to the test stand or facilities. The article was lost.
 
-Rocket Lab later attributed the failure to a manual hand lay-up process used by a third party. For the replacement it moved to its own AFP machine, which was already the planned production process. It also changed the design: an insert and joints were removed, and sections of the forward and aft domes were made thicker. On February 26 the first launch moved to the fourth quarter of 2026.
+Rocket Lab later attributed the failure to a third-party manual hand lay-up process. The replacement moved to in-house AFP, already the planned production process. The design was also revised: an insert and joints were deleted, and sections of the forward and aft domes were thickened. On February 26 first launch moved to Q4 2026.
 
 Filing: [[01-22-26 8-K - Neutron Tank Test Failure|8-K of January 22, 2026]]
 
 ### October 2026: forward dome voids
-Replacement parts were produced on the AFP machine through 2026. A post-cure inspection of the forward dome, the end cap of the tank, then found voids: air pockets between the composite layers, which reduce strength. They were in the sections thickened after January. Peter Beck said the voids did not necessarily mean the dome would fail in flight, but that it did not have the margin Rocket Lab requires.
+Replacement sections were produced by AFP through 2026. Post-cure inspection of the forward dome then found voids between plies, in the sections thickened after January. Peter Beck said the voids did not necessarily mean the dome would fail in flight, but that it did not have the margin Rocket Lab requires.
 
-Rocket Lab reproduced the defect in testing and changed the cure process. The aft dome was then made with the revised process, and Beck called it the highest-quality dome to date. A new forward dome was started. The investigation and rebuild moved the first launch to 2027. Rocket Lab said it is using the time to bring forward upgrades planned for later vehicles.
+Rocket Lab reproduced the defect in test and revised the cure process. The aft dome was then produced with the revised process, which Beck called the highest-quality dome to date, and a new forward dome was started. The investigation and rebuild moved first launch to 2027. Rocket Lab said it is using the time to pull forward upgrades planned for later vehicles.
 
 Source: [[Rocket Lab - Neutron Update]]. Filing: [[10-14-26 8-K - Neutron First Launch Moves to 2027|8-K of October 14, 2026]]
 
