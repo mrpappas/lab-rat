@@ -178,6 +178,31 @@ for (const p of pages.filter((x) => /^Filings\/\d{4}\/[^/]+\/[^/]+\.md$/.test(x.
   }
 }
 
+// ---------- capital raises and acquisitions ----------
+// The lists and charts are drawn from these properties (scripts/capital.ts). Keep the two sets of names the same as there.
+const RAISE_KINDS = ["Share sale", "Convertible notes", "Loan", "Public listing", "Warrants"]
+const RAISE_STATUS = ["Complete", "Converted", "Repaid", "Cancelled", "Conditional", "Active"]
+const isNumber = (v: unknown) => typeof v === "number" && isFinite(v)
+for (const p of pages.filter((q) => q.src.startsWith("Financial/Capital Raises/") && q.data.kind !== undefined)) {
+  if (!RAISE_KINDS.includes(p.data.kind)) problem(p.src, `\`kind\` is "${p.data.kind ?? ""}". It must be one of: ${RAISE_KINDS.join(", ")}. Without it the page is left off the charts on Capital raises.`)
+  if (!RAISE_STATUS.includes(p.data.status)) problem(p.src, `\`status\` is "${p.data.status ?? ""}". It must be one of: ${RAISE_STATUS.join(", ")}.`)
+  if (!/^\d{4}-\d\d-\d\d/.test(String(p.data.date instanceof Date ? p.data.date.toISOString() : (p.data.date ?? "")))) problem(p.src, "`date` is missing or is not written like 2026-03-17, so the page can't be placed on the charts.")
+  for (const key of ["limit", "raised", "costs", "net", "shares", "outstanding", "taken_on"]) if (p.data[key] != null && !isNumber(p.data[key])) problem(p.src, `\`${key}\` must be a plain number (money in $ millions, such as 396.647), without "$" or words.`)
+  if (isNumber(p.data.raised) && isNumber(p.data.limit) && !p.data.raised_by_year && p.data.raised > p.data.limit + 0.5) problem(p.src, `\`raised\` (${p.data.raised}) is more than \`limit\` (${p.data.limit}).`)
+  if (p.data.raised_by_year && isNumber(p.data.raised) && Math.abs(Object.values(p.data.raised_by_year as Record<string, number>).reduce((a, b) => a + +b, 0) - p.data.raised) > 0.01) problem(p.src, "The years in `raised_by_year` do not add up to `raised`.")
+  for (const key of ["acquisitions", "replaces", "replaced_by"]) for (const t of targets(p.data[key])) if (!pageOf(t)) problem(p.src, `\`${key}\` links to "${t}", and there is no page with that name.`)
+  for (const t of targets(p.data.acquisitions)) if (pageOf(t) && !pageOf(t)!.src.startsWith("Organization/Subsidiaries/")) problem(p.src, `\`acquisitions\` links to "${t}", which is not a company in Organization/Subsidiaries.`)
+}
+// every company Rocket Lab bought is a row of the table in Acquisitions.md, and its payment adds up
+const acquisitionsNote = pages.find((p) => p.src === "Acquisitions.md")
+for (const p of pages.filter((q) => q.src.startsWith("Organization/Subsidiaries/") && q.data.acquired)) {
+  if (acquisitionsNote && !targets(acquisitionsNote.body.replace(/\\\|/g, "|")).some((t) => t.toLowerCase() === nameOf(p.src).toLowerCase())) problem(p.src, "This company has `acquired`, but the table in Acquisitions.md has no row that links to it.")
+  for (const key of ["paid_cash", "paid_shares", "paid_later", "paid_debt", "shares_issued"]) if (p.data[key] != null && !isNumber(p.data[key])) problem(p.src, `\`${key}\` must be a plain number (money in $ millions), without "$" or words.`)
+  const announced = String(p.data.announced instanceof Date ? p.data.announced.toISOString() : (p.data.announced ?? "")).slice(0, 10)
+  const acquired = String(p.data.acquired instanceof Date ? p.data.acquired.toISOString() : p.data.acquired).slice(0, 10)
+  if (announced && announced > acquired && announced.slice(0, 7) !== acquired.slice(0, 7)) look(p.src, `\`announced\` (${announced}) is after \`acquired\` (${acquired}).`)
+}
+
 // ---------- contracts ----------
 const CONTRACTS = "Contracts"
 const KINDS = ["Program", "Award", "Deal", "Funding"]

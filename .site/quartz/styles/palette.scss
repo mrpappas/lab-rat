@@ -35,6 +35,13 @@
   /* the progress dots on Contracts: flown, and the ring of one still to fly */
   --dot-flown: #a52a0c;
   --dot-ring: #8f8a80;
+  /* the four colors of the charts on Capital raises and Acquisitions (scripts/capital.ts). Each one is also named in words.
+     On Capital raises: share sales, convertible notes, loans, the public listing. On Acquisitions: cash, new shares, later payments, loans kept.
+     Checked for color-blind readers on both backgrounds. */
+  --k-1: #1b7424;
+  --k-2: #1d60a0;
+  --k-3: #b0730c;
+  --k-4: #6236b0;
   --won: #23702a;
   --won-tint: #e3f5e1;
   --lost: #b3261e;
@@ -58,6 +65,10 @@
   --loc-office: #dbb662;
   --dot-flown: #ff7a57;
   --dot-ring: #8b8b93;
+  --k-1: #49a845;
+  --k-2: #5b9bd6;
+  --k-3: #c2953a;
+  --k-4: #a27fe4;
   --won: #a4e2a0;
   --won-tint: #2c3d2d;
   --lost: #ff9d8f;

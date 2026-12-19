@@ -904,3 +904,83 @@ article ul.o-patches.c-boxes { margin-top: 0.8rem; li.c-slot { color: var(--gray
   article ul.a-rows.c-rows { li, .c-head { grid-template-columns: minmax(0, 1fr); } li.c-card { padding: 1rem 1rem 0.3rem; &.one { padding-bottom: 0.9rem; } } }
   .c-deal { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Capital raises and the charts on Acquisitions (scripts/capital.ts) ----------
+   Four chart colors (--k-1 to --k-4 in palette.scss). Every mark is also named in words beside it, so nobody has to tell the colors apart. */
+.k-share { background: var(--k-1); } .k-notes { background: var(--k-2); } .k-loan { background: var(--k-3); } .k-listing { background: var(--k-4); }
+.k-nums.tiles { .tile-num.lead { grid-column: auto; background: color-mix(in srgb, var(--fill) 24%, var(--light)); } &.n3 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .tile-num .num { font-size: 2rem; white-space: nowrap; } .was a, .was a.internal { font-weight: 600; } }
+.k-chart { margin: 1.6rem 0 0; padding: 1.1rem 1.2rem 1.2rem; border-radius: 6px; background: var(--tile);
+  figcaption { b { display: block; color: var(--dark); font-size: 1.1rem; font-weight: 650; } span { display: block; max-width: 46rem; margin-top: 0.15rem; color: var(--gray); font-size: 0.92rem; line-height: 1.45; } }
+  .k-under { max-width: none; margin: 0.9rem 0 0; color: var(--gray); font-size: 0.9rem; line-height: 1.5; a, a.internal { font-weight: 600; } }
+}
+.k-legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1.3rem; max-width: none; margin: 0.8rem 0 0; color: var(--darkgray); font-size: 0.88rem;
+  span { display: inline-flex; align-items: center; gap: 0.4rem; }
+  i { flex: none; width: 12px; height: 12px; border-radius: 3px; }
+  i.k-none { background: none; border: 1.5px dashed var(--gray); }
+  i.k-buydot { width: 2px; border-radius: 0; background: var(--gray); margin: 0 5px; }
+  i.k-wait { height: 4px; border-radius: 2px; background: color-mix(in srgb, var(--a-org) 45%, var(--tile)); }
+  i.k-done { border-radius: 50%; background: var(--a-org); }
+}
+/* money raised each year: one column a year, stacked by kind */
+.k-cols { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: 10px; height: 230px; margin-top: 1rem; align-items: end;
+  .k-col { display: flex; flex-direction: column; justify-content: flex-end; align-items: center; height: 100%; min-width: 0; text-align: center; }
+  .k-sum { margin-bottom: 4px; color: var(--dark); font-size: 0.86rem; font-weight: 650; white-space: nowrap; }
+  .k-stack { display: flex; flex-direction: column; gap: 2px; width: min(100%, 56px); min-height: 0; border-radius: 4px 4px 0 0; overflow: hidden; i { min-height: 2px; } }
+  .k-col > b { width: 100%; margin-top: 5px; padding-top: 4px; border-top: 1px solid var(--lightgray); color: var(--gray); font-size: 0.86rem; font-weight: 500; }
+  .k-sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+}
+/* one line of time: a row for each raise or company */
+.k-lanes { margin-top: 0.9rem; }
+.k-lane { display: grid; grid-template-columns: 15rem minmax(0, 1fr); align-items: center; gap: 0 1rem; min-height: 2rem; border-top: 1px solid var(--lightgray);
+  &.k-head { min-height: 1.4rem; border-top: 0; }
+  .k-name { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; min-width: 0; padding: 0.3rem 0; font-size: 0.9rem; line-height: 1.25;
+    a, a.internal { color: var(--dark); font-weight: 620; text-decoration: none; background: none; padding: 0; &:hover { text-decoration: underline; } }
+    span { flex: none; color: var(--gray); font-size: 0.82rem; white-space: nowrap; }
+  }
+  .k-track { position: relative; align-self: stretch; min-height: 2rem; }
+  .k-line { position: absolute; top: 0; bottom: 0; width: 1px; background: var(--lightgray); }
+  .k-buy { position: absolute; top: 0; bottom: 0; width: 1px; margin-left: -0.5px; background: color-mix(in srgb, var(--gray) 55%, transparent); }
+  .k-bar { position: absolute; top: 50%; height: 12px; min-width: 5px; margin-top: -6px; border-radius: 3px;
+    &.none { background: none; border: 1.5px dashed var(--k-3); box-sizing: border-box; }
+    &.open { border-radius: 3px 0 0 3px; }
+    &.point { width: 12px; min-width: 12px; margin-left: -6px; border-radius: 50%; box-shadow: 0 0 0 2px var(--tile); }
+    &.k-wait { height: 4px; margin-top: -2px; min-width: 0; border-radius: 2px; background: color-mix(in srgb, var(--a-org) 45%, var(--tile)); }
+    &.k-done { background: var(--a-org); }
+  }
+  .k-dot { position: absolute; top: 50%; width: 12px; height: 12px; margin: -6px 0 0 -6px; border-radius: 50%; background: var(--darkgray); box-shadow: 0 0 0 2px var(--tile); padding: 0; &:hover { background: var(--accent); } }
+}
+.k-years { position: relative; height: 1.4rem; span { position: absolute; bottom: 2px; padding-left: 4px; color: var(--gray); font-size: 0.8rem; b { font-weight: 500; } .narrow { display: none; } } }
+/* the list: a bar as long as the limit, filled as far as what was sold */
+article ul.a-rows.k-rows li { align-items: start; }
+.k-meter { display: block; box-sizing: border-box; height: 10px; min-width: 14px; margin: 0.3rem 0 0.1rem; border-radius: 3px; background: color-mix(in srgb, var(--gray) 24%, transparent); overflow: hidden;
+  &.full { width: 100%; max-width: 26rem; }
+  i { display: block; height: 100%; border-radius: 3px 0 0 3px; }
+}
+article ul.a-rows .k-meter { display: block; margin-top: 0.3rem; }
+.k-list h2 { margin-top: 2.6rem; }
+article ul.a-rows.k-plain { margin-top: 0.4rem; li { grid-template-columns: 7.5rem minmax(0, 1fr) auto; } }
+.raise .k-tiles .tile-num .was { display: block; .k-meter { margin: 0.2rem 0 0.4rem; } span { display: block; } }
+/* Acquisitions: what each cost */
+.k-costs ul { list-style: none; max-width: none; margin: 0.9rem 0 0; padding: 0; .list-bullet { display: none; }
+  li { display: grid; grid-template-columns: 15rem minmax(0, 1fr); gap: 0 1rem; align-items: start; margin: 0; padding: 0.6rem 0; border-top: 1px solid var(--lightgray); }
+  .k-name { display: flex; justify-content: space-between; align-items: baseline; gap: 0.6rem; font-size: 0.9rem; line-height: 1.3; a, a.internal { color: var(--dark); font-weight: 620; text-decoration: none; background: none; padding: 0; &:hover { text-decoration: underline; } } span { color: var(--gray); font-size: 0.82rem; } }
+  .k-cost { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 0.15rem 0.7rem; min-width: 0;
+    > b { color: var(--dark); font-size: 0.9rem; font-weight: 650; white-space: nowrap; }
+    > span:last-child { grid-column: 1 / -1; color: var(--gray); font-size: 0.86rem; line-height: 1.4; a, a.internal { font-weight: 600; } }
+  }
+  .k-stackbar { display: flex; gap: 2px; height: 14px; min-width: 6px; border-radius: 0 4px 4px 0; overflow: hidden; i { min-width: 2px; }
+    &.giant { width: 100%; }
+    .k-rest { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--gray) 40%, transparent) 0 5px, color-mix(in srgb, var(--gray) 16%, transparent) 5px 10px); }
+  }
+  li.giant { padding-bottom: 0.9rem; border-bottom: 2px solid var(--lightgray); + li { border-top: 0; } }
+}
+@media (max-width: 700px) {
+  .k-nums.tiles.n3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .k-nums.tiles .tile-num .num { font-size: 1.5rem; }
+  .k-chart { padding: 0.9rem 0.8rem 1rem; }
+  .k-cols { gap: 4px; height: 190px; .k-sum { font-size: 0.72rem; font-stretch: 85%; } }
+  .k-lane { grid-template-columns: minmax(0, 1fr); padding: 0.25rem 0 0.1rem; .k-name { padding: 0.2rem 0 0; } .k-track { min-height: 1.3rem; } &.k-head .k-name { display: none; } }
+  .k-years span { .wide-only { display: none; } .narrow { display: inline; } }
+  .k-costs ul li { grid-template-columns: minmax(0, 1fr); }
+  article ul.a-rows.k-plain li { grid-template-columns: minmax(0, 1fr); }
+}

@@ -97,10 +97,17 @@ Every checklist starts with the same two lines, so they are written once here:
 ### A company is bought (`acquisition`)
 
 - Announced: the news page and the 8-K; a partner page if missing.
-- Closed: the page moves to `Organization/Subsidiaries` (`acquired`, `price`, `price_note`), with `MOVED_HERE` in `.site/scripts/prepare.ts`. Add the row to `Acquisitions.md`.
+- Closed: the page moves to `Organization/Subsidiaries` (`acquired`, `price`, `price_note`), with `MOVED_HERE` in `.site/scripts/prepare.ts`. Add the row to `Acquisitions.md`. Add how it was paid (`paid_cash`, `paid_shares`, `paid_later`, `paid_debt`, `shares_issued`) from the quarterly or annual report once it is filed: the charts on Acquisitions are drawn from them. If a raise helped pay for it, add the company to `acquisitions` on that raise page.
 - Its products: hardware pages with `subsidiary`, linked from `Hardware.md`.
 - Its sites: location pages, once Rocket Lab lists them.
 - Its people who join Rocket Lab's leadership: people pages.
+
+### Rocket Lab raises money (a share sale program, notes, a loan)
+
+- A new program, loan or note sale: a page in `Financial/Capital Raises` (see "Capital raise pages" in `CLAUDE.md`), linked from the filing pages that announce it.
+- A program that replaces another: `ended`, `replaced_by` and the final `raised` and `shares` on the old page, and `replaces` on the new one.
+- Each quarterly or annual report: update `raised`, `costs` and `shares` of a running program, `outstanding` and `outstanding_on` of the convertible notes, and the status of any loan that was repaid.
+- Money meant for a purchase: `acquisitions` on the raise page, and the "Paid with" column of `Acquisitions.md`.
 
 ### Quarterly results (`results`)
 

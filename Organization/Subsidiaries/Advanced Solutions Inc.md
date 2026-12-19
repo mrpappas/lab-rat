@@ -6,6 +6,8 @@ cost: $40 million (with an additional performance-based earnout of up to $5.5 mi
 price: "$40 million"
 price_note: "And up to $5.5 million more"
 headline: "Colorado maker of spacecraft flight software and mission simulators. Rocket Lab bought it in October 2021."
+paid_cash: 29.935
+paid_later: 5.5
 ---
 
 **Name:** Advanced Solutions Inc

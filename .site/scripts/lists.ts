@@ -1,6 +1,6 @@
 /**
  * Builds the lists and landing pages that have no table of their own in the vault, or only a plain one:
- * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Funding, Explainers and "What is Rocket Lab?".
+ * Interviews, News, the Mynaric archive, Quarterly reports, Investors, Explainers and "What is Rocket Lab?".
  * It also adds "In the archive" to pages such as Neutron or Launch Complex 3: everything that links to them, sorted by kind.
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
@@ -218,21 +218,6 @@ export function createLists(site: Site) {
   }
   const dateText = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).slice(0, 10)
   const dateOf = (p: Page) => dateText(p.data.date)
-  const funding = () =>
-    [
-      lede("How Rocket Lab was paid for: the funding rounds, the first investors, and funds that have reported a stake."),
-      "## Funding rounds and share sales",
-      rowsOf(
-        inDir("Financial/Capital Raises")
-          .sort((x, y) => fileName(y).localeCompare(fileName(x)))
-          .map((p) => [day(dateOf(p)) || fileName(p).slice(0, 4), a(p, fileName(p).replace(/^\d{4} /, "")), esc(plain(p.data.net_proceeds ?? p.data.amount ?? ""))]),
-      ),
-      "## Investors before it went public",
-      cards(inDir("Financial/Pre-IPO Investors").map((p) => card(url(p.dest), fileName(p)))),
-      "## Funds that have reported a stake",
-      cards(inDir("Financial/Institutional Investors").map((p) => card(url(p.dest), fileName(p).replace(/^Blackrock/, "BlackRock")))),
-    ].join("\n\n")
-
   /** The tables of links in the note, with readable dates and a heading for each year. */
   const presentations = (p: Page) =>
     [
@@ -379,7 +364,6 @@ export function createLists(site: Site) {
     /** Landing pages that have no note in the vault: [file, title, text]. */
     extra: (): [string, string, string][] => [
       ["Financial/index.md", "Investors", investors()],
-      ["Financial/Capital Raises/index.md", "Funding and early investors", funding()],
     ],
     /** Adds what the archive already holds about this page, under what its note says. */
     grow(p: Page, body: string, drawn = false, skip: string[] = []) {
