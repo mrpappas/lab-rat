@@ -218,6 +218,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 - Text for the pages that have none, listed in the pull request from `nav-6-polish`.
 - Old links that have no match, listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`.
 - Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-21), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. No page yet for the Space Based Interceptor work with Raytheon (one line in the Q1 2026 results is the only source). The 2026 releases about Heimdall GEO, SB-AMTI, Globalstar and Maxwell have no News page.
+- Contracts: no page yet for the U.S. Space Force's $266 million Rocket Systems Launch Program contract (July 2026; 12 suborbital launches and up to six more), and no News page for its award. Launch 103 was its first flight. Once the page exists, add it as `contract` on 103 and on the December 18, 2026 release.
 
 ### Done
 

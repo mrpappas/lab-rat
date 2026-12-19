@@ -18,7 +18,7 @@ It will be the first place to use GHOST (Global Hypersonic & Orbital Spaceport T
 
 Rocket Lab plans two pads here. With the two at [[Launch Complex 1]] and the pads at [[Launch Complex 2]] and [[Launch Complex 3]], that would give it six pads in two hemispheres. The first flight from Alaska, a suborbital one, is planned for 2027.
 
-Most of the launches under Rocket Lab’s contract with the [[U.S. Space Force]]’s Rocket Systems Launch Program, for up to 18 suborbital flights, are to lift off from here. The first of them will fly from another Rocket Lab site while this one is made ready.
+Most of the launches under Rocket Lab’s contract with the [[U.S. Space Force]]’s Rocket Systems Launch Program, for up to 18 suborbital flights, are to lift off from here. The first of them flew from [[Launch Complex 2]] on December 16, 2026, while this site is made ready: [[103 - Blizzard|Blizzard]].
 
 Space Force launches: https://rocketlabcorp.com/missions/launches/rslp/
 Wikipedia: https://en.wikipedia.org/wiki/Pacific_Spaceport_Complex_%E2%80%93_Alaska
@@ -38,9 +38,11 @@ Wikipedia: https://en.wikipedia.org/wiki/Pacific_Spaceport_Complex_%E2%80%93_Ala
 
 - 2026-07: Rocket Lab was chosen for up to 18 suborbital launches for the U.S. Space Force, most of them from a new site in Kodiak.
 - 2026-08-10: Rocket Lab announced GHOST and named the Kodiak site Launch Complex 4.
+- 2026-12-16: The first launch under the Space Force contract flew from [[Launch Complex 2]] instead: [[103 - Blizzard|Blizzard]].
 
 ## Sources
 
 - [Rocket Lab Unveils GHOST Deployable Launch System](https://investors.rocketlabcorp.com/node/13021/pdf), August 10, 2026
 - [[Rocket Lab Announces Second Quarter 2026 Financial Results]]
 - [[Upcoming Launches]]
+- [[Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force]]
