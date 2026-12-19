@@ -1,6 +1,6 @@
 ---
 headline: "Rocket Lab's largest launch contract: $266 million from the U.S. Space Force for 12 suborbital launches that support missile defense, with up to six more. Most will fly from a new site in Kodiak, Alaska."
-kind: Award
+kind: Deal
 status: Active
 customer: "[[U.S. Space Force]]"
 value: "$266 million"

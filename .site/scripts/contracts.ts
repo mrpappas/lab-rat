@@ -23,7 +23,7 @@ const DIR = "Contracts/"
 const KINDS: [string, string, string, string][] = [
   ["Deal", "deal", "Launch deals", "One card for each customer, the largest first. Each dot is one launch the customer has paid for."],
   ["Program", "program", "Programs", "Contracts that several companies are on. Being on one earns nothing by itself: the customer orders launch by launch. The dots are the launches ordered so far, the most first."],
-  ["Award", "award", "Awards", "Government contracts given to Rocket Lab alone, for a set of launches or a piece of work. The largest first."],
+  ["Award", "award", "Awards", "Government contracts given to Rocket Lab alone for a piece of work that is not a launch, such as developing an engine. The largest first."],
   ["Spacecraft", "spacecraft", "Spacecraft", "Contracts to build satellites or their parts, the largest first. Each has a mission page, and the bar shows where the spacecraft are."],
   ["Funding", "funding", "Funding", "Grants. They pay Rocket Lab to build something for itself, and are not contracts for work."],
 ]

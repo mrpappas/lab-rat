@@ -159,7 +159,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 The owner agreed these rules on 2026-12-18. The audit sheet with every contract and decision: https://claude.ai/artifact/QE5MYkTQoANwxynrt5WCZh
 
-- What gets a page in `Contracts` (the folder was `Contracts & Vehicles` until 2026-12-19; every old address forwards): a program Rocket Lab can bid on (VADR, NSSL), a government award that is not one mission, and a customer deal for more than one launch. One page per deal, not per customer.
+- What gets a page in `Contracts` (the folder was `Contracts & Vehicles` until 2026-12-19; every old address forwards): a program Rocket Lab can bid on (VADR, NSSL), a government award that is not one mission, and a customer deal for more than one launch. One page per deal, not per customer. A contract for a set number of launches is a `Deal` whoever the customer is, a government included (the $266 million Space Force contract moved from `Award` to `Deal` on 2026-12-19); `Award` is for government work that is not launches.
 - No contract page for: a single launch bought on its own (it stays on its launch and news pages), and a spacecraft award that already has a mission page (the mission page is its home, with `contract_value`). Work that is not a launch deal gets a mission page.
 - An order inside a program (TROPICS under VADR, the Leidos launches under MACH-TB) is a `### Name` section under `## Orders` on the program page, with the lines `- **Ordered**:`, `- **Value**:`, `- **Launches**:` and `- **Status**:`. Its launches keep linking `contract` to the program.
 - Grants are not contracts. A large one (the CHIPS Act money) gets a page with `kind: Funding` that says so in words. Small ones stay as news.
