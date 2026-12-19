@@ -26,6 +26,10 @@
 
 
 
+## 📑 Contracts
+
+- [ ] Full review of [[Contracts & Vehicles]] (the details are in `CLAUDE.md`, under the plan)
+
 ## 📡 Space Systems
 
 - [ ] Add Mission metadata to Partners
