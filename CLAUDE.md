@@ -9,7 +9,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Repo: https://github.com/mrpappas/lab-rat (public). It is an Obsidian vault, edited in Obsidian with the Obsidian Git plugin.
 - The website is in the `.site` folder (Quartz 5, customised). Cloudflare Workers rebuilds it whenever `main` changes.
 - Test site: https://rklb-wiki.mrbenpappas.workers.dev/
-- Live site: https://rklb.wiki, moved here from Obsidian Publish on 2026-12-16. Anything merged into `main` goes live after a few minutes. The domain is registered and managed at Cloudflare (it renews each December 20).
+- Live site: https://rklb.wiki, moved here from Obsidian Publish on 2026-12-16. Anything merged into `main` goes live after a few minutes. The domain is registered and managed at Cloudflare (Cloudflare showed the next renewal as 2026-12-20).
 - Keep the `www` record in Cloudflare. It sends www.rklb.wiki to rklb.wiki, even though it still names Obsidian.
 - This file is left out of the website by `SKIP_FILES` in `.site/scripts/prepare.ts`.
 
