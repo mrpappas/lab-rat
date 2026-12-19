@@ -40,8 +40,8 @@ type Row = { date: string; html: string; words: string; kind?: string; who?: str
 const SHOWN = 60
 /** What a page with no text of its own says at the top. The Hardware list uses it too. */
 export const INTRO: Record<string, string> = {
-  "Hardware/Launch Vehicles/Neutron.md": "Rocket Lab’s larger rocket, built to be flown again. It is still in development.",
-  "Hardware/Propulsion/Archimedes.md": "The engine Rocket Lab is developing for its larger rocket, Neutron.",
+  "Hardware/Launch Vehicles/Neutron.md": "Rocket Lab’s reusable medium-lift launch vehicle, in development.",
+  "Hardware/Propulsion/Archimedes.md": "The LOX/methane engine Rocket Lab is developing for Neutron, its medium-lift launch vehicle.",
 }
 
 export function createLists(site: Site) {
@@ -294,7 +294,7 @@ export function createLists(site: Site) {
       cards([
         `<a data-no-popover="true" href="/launches"><b>Launches so far</b><span class="big">${flown.length}</span><span>since the first test in ${flown[0].date.slice(0, 4)}</span></a>`,
         `<a data-no-popover="true" href="${url(q.dest)}"><b>Revenue, ${quarter(q)}</b><span class="big">${M(revenue(q)!)}</span>${share ? `<span>${share}% from spacecraft and parts, ${100 - share}% from launches</span>` : ""}</a>`,
-        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The larger rocket. ${many(neutron, "launch", "launches")} so far` : "The larger rocket, still in development. What it is, how it works and where it stands"),
+        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The medium-lift launch vehicle. ${many(neutron, "launch", "launches")} so far` : "The medium-lift launch vehicle, in development. What it is, how it works and where it stands"),
       ]),
       "## What it does",
       cards([
