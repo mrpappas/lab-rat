@@ -1,0 +1,50 @@
+# The SEC watcher: looks for new Rocket Lab filings every 15 minutes.
+#
+# It runs .site/automation/watch-sec.mjs, which downloads the SEC's list of filings and opens one
+# issue (labels "inbox" and "sec-filing") for each recent filing the archive has no page for.
+# No AI is involved, and it changes no pages. Most runs find nothing and take a few seconds.
+#
+# To stop it for a while: Actions > Watch the SEC > the "..." menu > Disable workflow.
+# To run it now: Actions > Watch the SEC > Run workflow.
+# On a pull request that changes the watcher, it only prints what it would open.
+name: Watch the SEC
+
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .site/automation/watch-sec.mjs
+      - .github/workflows/watch-sec.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch-sec
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # only the filing pages and the watcher are downloaded, not the pictures and PDFs
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            Filings
+            .site/automation
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Compare the SEC's list with the archive
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ github.event_name == 'pull_request' && '1' || '' }}
+        run: node .site/automation/watch-sec.mjs .
