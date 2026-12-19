@@ -45,17 +45,19 @@ A collection of multi-award contracts and frameworks that Rocket Lab is on (or c
 ## SDA Proliferated Warfighter Space Architecture (PWSA)
 
 > [!summary] [[SDA Proliferated Warfighter Space Architecture (PWSA)]] – SDA
-**Ceiling**: No fixed ceiling (multi-tranche, multi-billion total to date)
-**Period**: Ongoing through 2030s (structured in 2-year “tranches”)
-Spiral-development LEO constellation of hundreds of optically cross-linked satellites.
-Rocket Lab selected for 18 Beta SVs under Tranche 2 Transport; Tranche 3 Tracking RFP released April 2025, with awards expected October 2025.
+> **Ceiling:** No fixed ceiling  
+> **Period:** Ongoing, bought in tranches  
+> The Space Development Agency's network of military satellites in low orbit.  
+> Rocket Lab holds two satellite contracts: \$515 million (Tranche 2 Transport, January 2024) and \$816 million (Tranche 3 Tracking, December 2025).
+
 
 ## MACH-TB
 
 > [!summary] [[MACH-TB]] – DoD / Test Resource Management Center  
-> **Ceiling:** up to $1.45 B (MACH-TB 2.0 OTA)  
-> **Period:** Oct 2022 – 2030 (five-year base for each OTA; 2.0 runs 2025-2030)  
-> Multi-Service Advanced Capability Hypersonic Test Bed uses commercial boosters for rapid, low-cost hypersonic flight tests. Rocket Lab’s **HASTE** Electron flew the first MACH-TB mission in Jun 2023, holds a four-launch [[Leidos]] deal, and was selected by [[Kratos]] in Apr 2025 for a full-scale MACH-TB 2.0 flight NET 2026.
+> **Ceiling:** up to \$1.45 B (Kratos's MACH-TB 2.0 contract)  
+> **Period:** MACH-TB 2.0 runs for five years from January 2025  
+> Hypersonic tests on commercial rockets. **HASTE** has flown for it since June 2023, and won a \$190 million order for 20 flights in March 2026.
+
 
 ## NSSL Phase 3
 
@@ -76,9 +78,10 @@ Rocket Lab selected for 18 Beta SVs under Tranche 2 Transport; Tranche 3 Trackin
 ## REGAL 
 
 > [!summary] [[REGAL]] - U.S. Air Force + USTRANSCOM
-> **Ceiling:** No fixed program cap  
-> **Period:** thru 1 Jul 2027  
-> Rapid-response “Rocket Cargo” Vanguard demos for < 1-hr, point-to-point logistics; CRADA (Electron / Neutron / Photon, 2022) plus Neutron return-to-Earth flight test (contract May 2025, launch NET 2026).
+> **Ceiling:** Not published  
+> **Period:** Not confirmed  
+> Air Force experiments in delivering cargo by rocket. Research agreement in 2022, and a Neutron return-to-Earth test ordered in May 2025. Not flown yet.
+
 
 ## AFRL Archimedes DE Award
 

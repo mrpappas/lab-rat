@@ -1,42 +1,41 @@
 ---
+headline: "An Air Force Research Laboratory contract worth up to $8 million to use digital engineering on Archimedes, the engine of Neutron."
+kind: Award
+status: Unknown
 customer: "[[U.S. Air Force]]"
-tags:
-  - Neutron
-  - Archimedes
+value: "$8 million"
+awarded: 2024-11-12
+vehicle:
+  - "[[Neutron]]"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts & Vehicles]]</span>  <span style="color: LightSlateGray">></span>  AFRL Archimedes DE Award
 
->[!summary] AFRL Archimedes Digital Engineering Award
-**Date**: November 2024  
-**Contract Value**: **$8 million** (up to)  
-**Type**: Single‑award AFRL R&D contract under the **Rocket Propulsion Division (AFRL/RQR)**  
-**Purpose**: Demonstrate **digital engineering (DE)** methods in the design of the Archimedes engine for the Neutron reusable rocket.
-**Vehicle**: [[Neutron]]
->
-> AFRL will collaborate with Rocket Lab to apply DE principles to the **oxidizer-rich staged combustion Archimedes engine**, reduce cost and schedule, and build a DE framework for future **NSSL Phase 3 Lane 1 providers**
->
->🔗 [Award Summary](https://www.satcom.digital/news/rocket-lab-granted-air-force-research-lab-award-to-showcase-digital-engineering-with-new-archimedes-rocket-engine)
+## Summary
 
+In November 2024 the Air Force Research Laboratory, part of the [[U.S. Air Force]], gave Rocket Lab a contract worth up to $8 million. It pays Rocket Lab to show its engineering methods on [[Archimedes]], the engine being developed for [[Neutron]].
 
->[!quote] Peter Beck (CEO) on the award
->“This contract is a win-win when it comes to defense and industry partnerships. It not only allows the U.S. Air Force to collaborate with industry leaders like the Archimedes team to help modernize the U.S. Air Force’s engineering processes and capabilities, but it will also support smoother integration of Neutron to the NSSL program to more efficiently and quickly provide for some of the nation’s most critical missions. We’re looking forward to showcasing our novel technology solutions for the AFRL to help drive their digital engineering strategies to reality.”
+"Digital engineering" means designing and testing a machine in computer models before and while building it. The laboratory wants to learn from how Rocket Lab does this, as part of a wider effort to cut the cost, time and risk of Space Force programs.
 
-## Objectives
+## Rocket Lab's part
 
-✅ Implementation of DE tools to simulate and validate engine subsystems
-✅ Development of a reusable propulsion design cycle powered by iterative modeling
-✅ Establishment of engineering infrastructure for Neutron certification under NSSL  
+- Rocket Lab is the only contractor. This is a single award, not a program others bid on.
+- The contract has options to extend the same methods to the rest of Neutron's propulsion system, and to build a framework for the launch companies on [[NSSL Phase 3]] Lane 1.
+- Rocket Lab has not said whether the work is finished or whether the options were taken up.
 
-## Context
+## Timeline
 
-- Positions Rocket Lab as an AFRL partner in digital-first engine development
-- Enables faster, lower-risk design for Neutron’s propulsion systems
-- Supports national security launch readiness via standardized architecture  
+- 2024-11-12: Award announced.
 
 ## News
+
 ```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
 ```
+
+## Links
+
+- [[Rocket Lab Granted Air Force Research Lab Award to Showcase Digital Engineering with New Archimedes Rocket Engine]]

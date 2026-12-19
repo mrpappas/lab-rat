@@ -1,67 +1,77 @@
 ---
+headline: "The Space Development Agency's network of hundreds of military satellites in low orbit. Rocket Lab is building 36 of them under two contracts worth more than $1.3 billion together."
+kind: Program
+status: Open
 customer: "[[Space Development Agency (SDA)]]"
-tags: [PWSA, Transport Layer, Tracking Layer, Custody Layer, Tranches]
+awarded: 2022-11-09
+period: "Ongoing, bought in batches called tranches"
+last_checked: 2026-12-18
 ---
-[[Home|🏠]] > [[Contracts & Vehicles]] > SDA Proliferated Warfighter Space Architecture (PWSA)
+[[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts & Vehicles]]</span>  <span style="color: LightSlateGray">></span>  SDA Proliferated Warfighter Space Architecture (PWSA)
 
-> [!summary] SDA Proliferated Warfighter Space Architecture (PWSA)
-> **Scope**: hundreds of optical-cross-linked satellites that deliver secure data transport and missile warning/tracking, with future layers for persistent ISR (“Custody”), navigation and battle-management.  
-> 
-> **Goal**: resilient, low-latency connectivity and global missile-threat custody for joint-force shooters.  Tranches progress as follows: T0 (demo), T1 (initial ops), T2 (scaled warfighting by 2028), and T3 (global persistence) whose Tracking RFP was released April 2025 while the Transport RFP is on budget-driven hold.  
-> 
-> 🔗 [[SDA Tranche 2 - Transport Layer]] (Rocket Lab 18 SV Beta contract)
+## Summary
 
-## Overview
+The Proliferated Warfighter Space Architecture (PWSA) is the [[Space Development Agency (SDA)]]'s plan to replace a few large military satellites with hundreds of smaller ones in low Earth orbit. It has two main parts:
 
-| Tranche                   | Launch window | Transport Layer awards                                                                                                                                                                               | Tracking Layer awards                                                                                                                                                                                                                    | Notes                                                        |
-| ------------------------- | ------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------ |
-| T0 “Warfighter Immersion” | '23-'24       | 20 SV - York 10, Lockheed 10                                                                                                                                                                         | 8 SV - L3Harris 4, SpaceX 4                                                                                                                                                                                                              | Initial ops checkout                                         |
-| T1 “Initial Warfighting”  | '25-'26       | 126 SV - York 42, Northrop 42, Lockheed 42                                                                                                                                                           | 28 SV - L3Harris 14, Northrop 14                                                                                                                                                                                                         | First 24/7 global mesh                                       |
-| T2 “Scaled Warfighting”   | '26-'28       | Alpha 62 SV - York ($615 M), Beta 90 SV - Lockheed 36 ($816 M), Northrop 36 ($733 M), [[SDA Tranche 2 - Transport Layer\|Rocket Lab 18 ($515 M)]], Gamma 20 SV - York 10 ($170 M), Tyvak 10 ($254 M) | 54 SV - L3Harris 18 ($919 M), Lockheed 18 ($890 M), Sierra 18 ($740 M)                                                                                                                                                                   | Adds UHF/TACSATCOM, advanced waveforms, fire-control IR      |
-| T3 “Global Persistence”   | '28-'30       | Transport Layer RFP paused until SDA receives FY 26 budget guidance; draft “T3TL-Upsilon” issued Jan 2025, final solicitation delayed Apr 2025                                                       | [Tracking Layer RFP](https://sam.gov/opp/d37947f84fdf447cb64228dcc26d4952/view) “T3TRK” released 7 Apr 2025, seeks three awards of 18 SV (54 total); proposals due 22 May 2025; awards projected 1Q FY 26; first launch planned 4Q FY 29 | Will add Custody pathfinders and next-gen Transport payloads |
+- The **Transport Layer** passes encrypted data around the world for the military.
+- The **Tracking Layer** watches for missile launches and follows the missiles, including hypersonic ones.
 
-SV = space vehicle. Contract values are firm-fixed-price OTA ceilings; launch services are contracted separately.
+The agency buys the satellites in batches called tranches, and splits each tranche between several companies. There is no single ceiling: each award is its own fixed-price contract.
 
-### Transport Layer
+SDA's pages: [Transport Layer](https://www.sda.mil/transport/) and [Tracking Layer](https://www.sda.mil/tracking/)
 
-* Orbit 750 – 1200 km LEO  
-* Three or more optical inter-satellite links per SV (100 Gbps class)  
-* Constellation provides at least two SV in view 95 % of Earth, at least one SV 99 %  
-* Variants: Alpha (baseline), Beta (+ UHF/TACSATCOM), Gamma (advanced waveforms)  
-* T3 Transport solicitation delayed pending budget guidance; draft “Upsilon” variant called for roughly 140 SV across multiple configurations
+## Rocket Lab's part
 
-### Tracking Layer
+- Rocket Lab started as a parts supplier, with separation systems for Tranche 1.
+- In January 2024 it became a main contractor for the first time, with 18 Transport Layer satellites for Tranche 2.
+- In December 2025 it won 18 Tracking Layer satellites for Tranche 3, its largest contract so far. Rocket Lab says its two SDA contracts together are worth more than $1.3 billion.
+- Rocket Lab also sells sensors, solar power and other parts to the other companies building Tranche 3 satellites. It has said this could add up to about $1 billion in all with its own contract. That is Rocket Lab's estimate, not a signed amount.
 
-* Wide-field MW sensors plus narrow-field MT (fire-control) sensors  
-* Continuous custody of ballistic and hypersonic threats  
-* Data forwarded across the Transport mesh to shooters  
-* T3 Tracking seeks at least 54 SV in six planes, with option for additional buys
+Each award has its own mission page, which is where the detail is.
 
-### Custody Layer (planned)
+## Orders
 
-SDA intends a Custody Layer for persistent ISR / moving-target indication. No production contracts as of mid-2025; requirements expected with the T3 program.
+### Tranche 1 Transport Layer: separation systems
 
-## Contract Totals to Date
+- **Ordered**: Announced 2022-11-09
+- **Value**: $14 million
+- **Status**: Not confirmed
 
-| Award set | SV | Obligated value |
-|-----------|----|-----------------|
-| T1 Transport | 126 | ~ $1.8 B |
-| T1 Tracking | 28 | ~ $1.3 B |
-| T2 Transport Alpha | 62 | $615 M |
-| T2 Transport Beta | 90 | $2.06 B |
-| T2 Transport Gamma | 20 | $424 M |
-| T2 Tracking | 54 | $2.55 B |
-## Official references
+Parts, not satellites: the rings that release the satellites from their rockets. See [[SDA Tranche 1 - Transport Layer]].
 
-* [SDA Transport overview](https://www.sda.mil/transport/)
-* [SDA Tracking overview](https://www.sda.mil/tracking/)
-* [T3 Tracking Layer RFP](https://www.sda.mil/sda-seeks-proposals-for-tranche-3-tracking-layer-t3trk-of-the-proliferated-warfighter-space-architecture-pwsa/)
-* [Draft T3 Transport Layer “Upsilon”](https://www.sda.mil/sda-requests-industry-feedback-on-tranche-3-transport-layer-upsilon-variant-draft-solicitation/)
+### Tranche 2 Transport Layer Beta
 
-## Related pages
+- **Ordered**: Announced 2024-01-08
+- **Value**: $515 million
+- **Status**: In development
 
-* [[SDA Tranche 2 - Transport Layer]] – Rocket Lab’s 18 Beta satellites  
-* [[Space Development Agency (SDA)]]
+18 communications satellites. Its design reviews were passed in late 2024 and July 2025. See [[SDA Tranche 2 - Transport Layer]].
+
+### Tranche 3 Tracking Layer
+
+- **Ordered**: Announced 2025-12-19
+- **Value**: $816 million ($806 million, plus up to $10.45 million in options)
+- **Status**: In development
+
+18 missile-tracking satellites on Rocket Lab's Lightning platform, each with its Phoenix infrared sensor and StarLite protection sensors. The System Requirements Review was passed in May 2026. See [[SDA Tranche 3 - Tracking Layer]].
+
+## Timeline
+
+- 2022-11-09: Contracts for Tranche 1 separation systems announced.
+- 2024-01-08: The $515 million Tranche 2 contract announced.
+- 2025-01-09: Tranche 2 Preliminary Design Review announced as passed.
+- 2025-07-01: Tranche 2 Critical Design Review passed.
+- 2025-12-19: The $816 million Tranche 3 contract announced.
+- 2026-05-27: Tranche 3 System Requirements Review passed.
+
+## Missions
+
+```dataview
+table status as "Status", announced as "Announced"
+from "Missions"
+where contains(contract, [[]])
+sort announced desc
+```
 
 ## News
 
@@ -71,3 +81,9 @@ from "News"
 where contains(contract, [[]])
 sort published desc
 ```
+
+## Links
+
+- [Rocket Lab: the $816 million Tranche 3 contract](https://investors.rocketlabcorp.com/node/11801/pdf)
+- [Rocket Lab: Tranche 3 System Requirements Review](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-achieves-milestone-missile-defense-constellation)
+- [[Rocket Lab Makes its Defense Prime Debut with $0.5 Billion Contract to Design and Build Satellite Constellation for Space Development Agency]]

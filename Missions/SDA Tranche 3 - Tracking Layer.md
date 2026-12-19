@@ -41,6 +41,7 @@ Not flown yet. Rocket Lab's list of spacecraft missions says "From 2029". The ro
 
 - 2025-12-17: Date of the contract, as given in the SEC filing.
 - 2025-12-19: Rocket Lab filed the contract and its press release with the SEC.
+- 2026-05-27: Rocket Lab announced it had passed the System Requirements Review.
 
 ## Filings
 
