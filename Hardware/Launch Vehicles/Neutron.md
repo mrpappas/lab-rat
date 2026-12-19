@@ -39,7 +39,7 @@ After that, the first stage still has to be fitted out with its engines, shipped
 
 ### Hardware status
 
-| Part | Where it stands | Latest |
+| Part | Status | Latest |
 | --- | --- | --- |
 | First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. Tank tests are expected in Q1 2027 |
 | Thrust structure (holds the nine engines) | Qualified. At [[Launch Complex 3]] | Shipped to Virginia in October 2026 for tests on the launch mount |
