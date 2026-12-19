@@ -5,15 +5,16 @@ tags:
 mission_name: Blizzard
 launch_date: 2026-12-16 20:39
 outcome: "✅"
-customer: "Confidential Customer"
+customer: "[[U.S. Space Force]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC-2]]"
 vehicle: "[[HASTE]]"
 orbit_type: "n/a"
 target_orbit: Suborbital
 payload_mass: Unknown
 recovery: n/a
-headline: "HASTE's tenth flight, with no announcement from Rocket Lab yet."
-mission_link:
+headline: "HASTE's tenth flight, and the first under Rocket Lab's $266 million launch contract with the U.S. Space Force."
+mission_link: https://rocketlabcorp.com/missions/launches/haste-6/
+unconfirmed: ["mission_name", "launch_date"]
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 103 - Blizzard
 
@@ -21,21 +22,23 @@ mission_link:
 
 This was the tenth flight of [[HASTE]], Rocket Lab's suborbital test rocket for hypersonic technology. It was the company's 103rd launch overall and 24th of 2026. It flew from [[Launch Complex 2]] on Wallops Island, Virginia.
 
->[!info] These details are not from Rocket Lab
-Rocket Lab had not posted about this launch on its website when this page was written. The name, liftoff time and successful result come from [Space Launch Now](https://spacelaunchnow.app/launch/haste-blizzard/).
+It was the first launch under a \$266 million contract with the Rocket Systems Launch Program of the [[U.S. Space Force]], awarded in July 2026, for 12 suborbital launches with up to six more. Rocket Lab calls it its largest launch contract so far, and says the flight met all its objectives: [[Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force]].
+
+>[!info] Name and time are not from Rocket Lab
+Rocket Lab gives the day, the launch site, the customer and the result, but no mission name and no liftoff time. The name "Blizzard" and the time come from [Space Launch Now](https://spacelaunchnow.app/launch/haste-blizzard/).
 
 | **Mission Name** | Blizzard                                             |
 | ---------------- | ---------------------------------------------------- |
 | **Launch Date**  | 2026-12-16 20:39 UTC (unofficial)                    |
-| **Outcome**      | ✅ Success (unofficial)                               |
-| **Customer**     | Unknown                                              |
+| **Outcome**      | ✅ Success                                            |
+| **Customer**     | [[U.S. Space Force]]                                 |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                   |
 | **Vehicle**      | [[HASTE]]                                            |
 | **Orbit Type**   | n/a                                                  |
 | **Target Orbit** | Suborbital                                           |
 | **Payload Mass** | Unknown                                              |
 | **Recovery**     | n/a                                                  |
-| **Mission Link** | None yet                                             |
+| **Mission Link** | https://rocketlabcorp.com/missions/launches/haste-6/ |
 | **Press Kit**    | No Press Kit                                         |
 
 <!-- Mission Patch Here -->
@@ -44,7 +47,7 @@ Rocket Lab had not posted about this launch on its website when this page was wr
 
 Unknown
 
-Rocket Lab has not said what was on board.
+Rocket Lab has not said what was on board. It says the contract is for getting hardware into real flight conditions again and again, in support of U.S. missile defense.
 
 ## Launch Video
 
