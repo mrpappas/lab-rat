@@ -19,7 +19,7 @@ sort awarded desc
 
 ## Awards
 
-Government contracts given to Rocket Lab for work that is not a single mission.
+Government contracts given to Rocket Lab alone for a piece of work that is not a launch.
 
 ```dataview
 table customer as "Customer", status as "Status", value as "Value"
