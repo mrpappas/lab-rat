@@ -1,0 +1,53 @@
+# The launch watcher: once an hour, asks a launch tracker whether a Rocket Lab launch has flown or is close.
+#
+# It runs .site/automation/watch-launches.mjs, which reads Launch Library (the free schedule behind
+# Space Launch Now) and opens an issue (labels "inbox", "launch" and "tip") when a launch has flown
+# without a launch page in the archive, or gets a day within the next two weeks.
+# The tracker is not official, so each issue is a tip: Rocket Lab's own word comes first.
+# No AI is involved, and it changes no pages.
+#
+# To stop it for a while: Actions > Watch the launches > the "..." menu > Disable workflow.
+# To run it now: Actions > Watch the launches > Run workflow.
+# On a pull request that changes the watcher, it only prints what it would open.
+name: Watch the launches
+
+on:
+  schedule:
+    - cron: "12 * * * *"
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .site/automation/watch-launches.mjs
+      - .site/automation/lib.mjs
+      - .github/workflows/watch-launches.yml
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: watch-launches
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # only the launch pages and the watcher are downloaded, not the pictures and PDFs
+      - uses: actions/checkout@v4
+        with:
+          filter: blob:none
+          sparse-checkout: |
+            Launch
+            .site/automation
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Compare the tracker with the archive
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ github.event_name == 'pull_request' && '1' || '' }}
+        run: node .site/automation/watch-launches.mjs .
