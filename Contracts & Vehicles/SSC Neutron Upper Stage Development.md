@@ -1,53 +1,43 @@
 ---
+headline: "A $24.35 million Space Force contract from 2021 that helped pay for the development of Neutron's upper stage."
+kind: Award
+status: Unknown
 customer: "[[U.S. Space Force]]"
-tags:
-  - Neutron
-  - Archimedes
+value: "$24.35 million"
+awarded: 2021-09-27
+vehicle:
+  - "[[Neutron]]"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts & Vehicles]]</span>  <span style="color: LightSlateGray">></span>  SSC Neutron Upper Stage Development
 
->[!summary] Neutron Upper Stage Development Contract
-**Date**: September 27, 2021  
-**Contract Value**: **$24.35 million**  
-**Agency**: [Space Systems Command (SSC)](https://www.ssc.spaceforce.mil/about-us/about-us)  
-**Vehicle**: [[Neutron]]
-**Mechanism**: Prototype award via [Space Enterprise Consortium (SpEC)](https://space-enterprise.org/)  
-**Purpose**: Fund development of **Neutron’s upper stage** to meet NSSL Phase 3 mission needs
->
-> This award is part of a broader **$75 million R&D program** authorized by Congress to advance upper stage propulsion and architecture for U.S. national security launch systems.
+## Summary
 
-## Objectives
+In September 2021 Space Systems Command, the buying arm of the [[U.S. Space Force]], awarded Rocket Lab $24.35 million toward developing the upper stage of [[Neutron]]. Rocket Lab had announced Neutron earlier that year.
 
-✅ Develop a **high-performance upper stage** for Neutron with improved:
-  - Mass-to-orbit performance
-  - Orbital insertion precision
-  - Responsiveness for time-sensitive national defense payloads
-✅ Prepare Rocket Lab for potential selection as an **NSSL Phase 3 Lane 1 provider** by 2025
+The award came from a $75 million research program that Congress approved to improve the upper stages of American rockets. It was made as a prototype project through the Space Enterprise Consortium, a route the Space Force uses to fund new technology quickly.
 
-## Contract Context
+## Rocket Lab's part
 
-| Element | Details |
-|--------|---------|
-| **Program** | National Security Space Launch (NSSL) |
-| **Managing Org** | SSC Launch Enterprise |
-| **Award Vehicle** | Prototype Other Transaction via [[SpEC]] |
-| **Competitors** | ULA, SpaceX, Blue Origin, Firefly, Relativity |
-| **Future Path** | Award supports Rocket Lab’s onboarding into **NSSL Phase 3** |
-| **Rocket** | [[Neutron]] (8-ton class reusable launcher) |
-| **Engine** | [[Archimedes]] (ORSC cycle)
->[!quote] Peter Beck (CEO) on the award
-> “This award is a vote of confidence in Neutron and our ability to deliver low-cost, responsive, dedicated launch for the U.S. Government.”  
+- Rocket Lab is the only contractor on this award.
+- Rocket Lab said the award showed its intention to become a launch provider for National Security Space Launch. Neutron was added to that program in March 2025: see [[NSSL Phase 3]].
+- Rocket Lab has not said whether the work under this award is finished.
 
-## Sources
+## Timeline
 
-- [Rocket Lab Press Release](https://rocketlabcorp.com/updates/rocket-lab-wins-24m-us-space-force-contract-to-develop-neutron-upper-stage/)
-- [SpEC Program Overview](https://space-enterprise.org)
-- [SpaceNews Article](https://spacenews.com/rocket-lab-wins-24m-us-space-force-contract-to-develop-neutron-upper-stage/)
+- 2021-09-27: Award announced.
+- 2025-03-27: Neutron added to NSSL Phase 3 Lane 1.
 
 ## News
+
 ```dataview
 table published as "Published"
 from "News"
 where contains(contract, [[]])
 sort published desc
 ```
+
+## Links
+
+- [The Space Enterprise Consortium](https://space-enterprise.org/)
+- [[Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage]]
