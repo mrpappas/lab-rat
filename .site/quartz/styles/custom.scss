@@ -861,6 +861,7 @@ article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; }
    One dot is one launch. Every row of dots also says its count in words, so nobody has to tell the colors apart. */
 .c-dots { display: inline-flex; flex-wrap: wrap; gap: 5px; max-width: 470px; vertical-align: middle; } // 25 dots to a row
 .c-gap { display: inline-block; width: 12px; }
+.c-dots a { flex: none; display: inline-flex; border-radius: 50%; background: none; text-decoration: none; &:hover, &:focus-visible { outline: 2px solid var(--dot-ring); outline-offset: 1px; } }
 :is(.c-dots, .c-legend, .c-slot) i { flex: none; display: inline-block; box-sizing: border-box; width: 14px; height: 14px; border-radius: 50%; border: 1.5px solid var(--dot-ring);
   &.d-f { border: 0; background: var(--dot-flown); }
   &.d-x { border: 2px solid var(--dot-flown); background: linear-gradient(45deg, transparent 42%, var(--dot-flown) 42%, var(--dot-flown) 58%, transparent 58%), linear-gradient(-45deg, transparent 42%, var(--dot-flown) 42%, var(--dot-flown) 58%, transparent 58%); }

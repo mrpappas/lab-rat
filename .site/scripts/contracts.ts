@@ -69,9 +69,23 @@ export function createContracts(pages: Page[], site: Site) {
   // ---------- dots ----------
   /** f flown, x flown and failed, g flown but the deal is not stated, o still to fly, u not known */
   const WORD: Record<string, string> = { f: "flown", x: "failed", o: "still to fly", u: "not known" }
-  /** How many launches the website counts against a deal without Rocket Lab naming it (oldest unfinished deal first). */
-  const assumed = new Map<Page, number>()
-  const dots = (seq: string, label: string) => (seq ? `<span class="c-dots" role="img" aria-label="${esc(label)}">${[...seq].map((c) => `<i class="d-${c}" title="${WORD[c]}"></i>`).join("")}</span>` : "")
+  /** The launches counted against a deal without Rocket Lab naming it (finished deals first, then the oldest unfinished one). */
+  const given = new Map<Page, Launch[]>()
+  type Slot = { c: string; l?: Launch; star?: boolean }
+  const byDate = (x: Launch, y: Launch) => x.date.localeCompare(y.date)
+  const slot = (l: Launch, star = false): Slot => ({ c: l.ok ? "f" : "x", l, star })
+  const blank = (c: string, n: number): Slot[] => Array.from({ length: Math.max(0, n) }, () => ({ c }))
+  /** One dot per launch. A dot that stands for a launch in the archive is a link to it. */
+  const dots = (slots: Slot[], label: string) =>
+    slots.length
+      ? `<span class="c-dots" role="group" aria-label="${esc(label)}">${slots
+          .map((s) => {
+            if (!s.l) return `<i class="d-${s.c}" title="${WORD[s.c]}"></i>`
+            const tip = esc(`${s.l.no} - ${s.l.name}, ${s.l.ok ? "flown" : "failed"} ${day(s.l.date.slice(0, 10))}${s.star ? " (deal not stated)" : ""}`)
+            return `<a href="${esc(site.url(s.l.p.dest))}" title="${tip}" aria-label="${tip}"><i class="d-${s.c}"></i></a>`
+          })
+          .join("")}</span>`
+      : ""
   /** One contract with a set number of launches: the dots, and the same thing in words. */
   function progress(p: Page) {
     const total = +(p.data.launches ?? p.data.ordered ?? 0) || 0
@@ -80,15 +94,17 @@ export function createContracts(pages: Page[], site: Site) {
     const rest = Math.max(0, total - mine.length)
     const doubt = Math.min(rest, +(p.data.ordered_unconfirmed ?? 0) || 0)
     // what is not tied to a launch page: flown but not named (a finished deal), not known, or still to fly
-    const guess = status === "Active" ? Math.min(rest, assumed.get(p) ?? 0) : 0
+    const lent = (given.get(p) ?? []).slice(0, rest)
+    const guess = status === "Active" ? lent.length : 0
     const unsure = Math.min(doubt, rest - guess)
-    const tail = status === "Complete" ? "f".repeat(rest) : status === "Unknown" ? "u".repeat(rest) : "f".repeat(guess) + "o".repeat(rest - guess - unsure) + "u".repeat(unsure)
-    const seq = mine.map((l) => (l.ok ? "f" : "x")).join("") + tail
+    const named = [...mine.map((l) => slot(l)), ...lent.map((l) => slot(l, true))].sort((x, y) => byDate(x.l!, y.l!))
+    const tail = status === "Complete" ? blank("f", rest - lent.length) : status === "Unknown" ? blank("u", rest) : [...blank("o", rest - guess - unsure), ...blank("u", unsure)]
+    const slots = [...named, ...tail]
     const failed = mine.filter((l) => !l.ok).length
     const done = mine.length + (status === "Complete" ? rest : guess)
     const words = total ? `${done} of ${total} flown${guess ? "*" : ""}${failed ? `, ${failed} failed` : ""}${status !== "Complete" && (doubt || (status === "Unknown" && rest)) ? `, ${status === "Unknown" ? rest : doubt} not confirmed` : ""}` : ""
     const extra = +(p.data.options ?? 0) || 0
-    return { total, mine, rest, seq, words, done, guess, html: dots(seq, words) + (extra ? `<span class="c-gap"></span>${dots("u".repeat(extra), `${extra} more can be ordered`)}` : ""), extra }
+    return { total, mine, rest, slots, lent, words, done, guess, html: dots(slots, words) + (extra ? `<span class="c-gap"></span>${dots(blank("u", extra), `${extra} more can be ordered`)}` : ""), extra }
   }
 
   // ---------- customers of launch deals ----------
@@ -104,20 +120,20 @@ export function createContracts(pages: Page[], site: Site) {
     const since = open.map((p) => iso(p.data.awarded)).sort()[0]
     const loose = named && since ? flown.filter((l) => !everLinked.has(l) && l.date.slice(0, 10) >= since && targets(l.p.data.customer).some((t) => t.toLowerCase() === name.toLowerCase())) : []
     const room = parts.filter((d) => statusOf(d.p) !== "Unknown").reduce((n, d) => n + d.rest, 0)
-    const grey = loose.slice(0, room)
+    const grey = loose.sort(byDate).slice(0, room)
     const doubt = parts.filter((d) => statusOf(d.p) === "Unknown").reduce((n, d) => n + d.rest, 0)
     // launches of finished deals that no page names have flown too
     const unnamed = parts.filter((d) => statusOf(d.p) === "Complete").reduce((n, d) => n + d.rest, 0)
     // the unnamed launches fill the finished deals first; a finished deal has flown even where the archive has no launch for it
     const extra = Math.max(0, unnamed - grey.length)
-    const seq = [...tied, ...grey].sort((x, y) => x.date.localeCompare(y.date)).map((l) => (l.ok ? "f" : "x")).join("") + "f".repeat(extra) + "o".repeat(room - grey.length - extra) + "u".repeat(doubt)
+    const seq = [...[...tied.map((l) => slot(l)), ...grey.map((l) => slot(l, true))].sort((x, y) => byDate(x.l!, y.l!)), ...blank("f", extra), ...blank("o", room - grey.length - extra), ...blank("u", doubt)]
     const done = tied.length + grey.length + extra
-    // what is left is counted against the oldest running deal first
-    let left = Math.max(0, grey.length - unnamed)
-    for (const d of parts.filter((x) => statusOf(x.p) === "Active" && x.rest > 0).sort((x, y) => iso(x.p.data.awarded).localeCompare(iso(y.p.data.awarded)))) {
-      const take = Math.min(left, d.rest)
-      if (take) assumed.set(d.p, take)
-      left -= take
+    // each unnamed launch stands for one launch of a deal: the finished deals first, then the oldest running deal
+    const oldest = (x: { p: Page }, y: { p: Page }) => iso(x.p.data.awarded).localeCompare(iso(y.p.data.awarded))
+    const queue = [...grey]
+    for (const d of [...parts.filter((x) => statusOf(x.p) === "Complete" && x.rest > 0).sort(oldest), ...parts.filter((x) => statusOf(x.p) === "Active" && x.rest > 0).sort(oldest)]) {
+      const take = queue.splice(0, d.rest)
+      if (take.length) given.set(d.p, take)
     }
     const failed = tied.filter((l) => !l.ok).length
     const words = `${done} of ${total} flown${failed ? `, ${failed} failed` : ""}${doubt ? `, ${doubt} not confirmed` : ""}`
@@ -144,7 +160,7 @@ export function createContracts(pages: Page[], site: Site) {
   // ---------- one page ----------
   const tile = (name: string, value: string, under = "", cls = "") =>
     `<div class="tile-num spec${value.length > 14 ? " long" : ""}${cls}"><div class="top"><span>${esc(name)}</span></div><div class="num">${esc(value)}</div>${under ? `<div class="was">${under}</div>` : ""}</div>`
-  const box = (l: Launch) => `<li>${a(l.p, `<img loading="lazy" alt="" src="/assets/patches/${l.no}.webp"><b>${esc(l.name)}</b>`)}<span>${day(l.date.slice(0, 10))}</span>${l.ok ? "" : "<em>Failed</em>"}</li>`
+  const box = (s: Slot) => `<li>${a(s.l!.p, `<img loading="lazy" alt="" src="/assets/patches/${s.l!.no}.webp"><b>${esc(s.l!.name)}</b>`)}<span>${day(s.l!.date.slice(0, 10))}${s.star ? " *" : ""}</span>${s.l!.ok ? "" : "<em>Failed</em>"}</li>`
   const empty = (c: string) => `<li class="c-slot"><i class="none d-${c}"></i><b>${c === "f" ? "Flown" : c === "u" ? "Not known" : "Still to fly"}</b><span>${c === "f" ? "Rocket Lab has not named the launch" : c === "u" ? "Not confirmed" : "No launch page yet"}</span></li>`
   function item(p: Page, body: string, data: Record<string, any>) {
     const kind = KINDS.find(([k]) => k === p.data.kind)
@@ -164,7 +180,7 @@ export function createContracts(pages: Page[], site: Site) {
     const tiles = [count, tile("Status", STATUS[status][0], checked), money, since].filter(Boolean)
     // the table of launches becomes one box per launch, with its patch
     if (d.total || d.mine.length) {
-      const boxes = `<ul class="o-patches c-boxes">${d.mine.map(box).join("")}${[...d.seq.slice(d.mine.length)].map(empty).join("")}</ul>`
+      const boxes = `<ul class="o-patches c-boxes">${d.slots.map((s) => (s.l ? box(s) : empty(s.c))).join("")}</ul>`
       const section = `## Launches\n\n${boxes}\n`
       body = /^## Launches\n/m.test(body) ? body.replace(/^## Launches\n[\s\S]*?(?=\n## |$(?![\s\S]))/m, section) : body.replace(/^## (News|Links)\n/m, `${section}\n## $1\n`)
     }
@@ -172,7 +188,7 @@ export function createContracts(pages: Page[], site: Site) {
     const c = customerOf(p)
     if (c?.grey.length) {
       const names = c.grey.map((l) => a(l.p, esc(`${l.no} - ${l.name}`))).join(", ")
-      body = body.replace(/^## (News|Links)\n/m, `<p class="c-note">* Rocket Lab has not said which ${esc(c.name)} deal ${c.grey.length === 1 ? "this launch belongs" : "these launches belong"} to: ${names}. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first${d.guess ? `, so ${d.guess} ${d.guess === 1 ? "is" : "are"} counted here` : ", so none is counted here"}.</p>\n\n## $1\n`)
+      body = body.replace(/^## (News|Links)\n/m, `<p class="c-note">* Rocket Lab has not said which ${esc(c.name)} deal ${c.grey.length === 1 ? "this launch belongs" : "these launches belong"} to: ${names}. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first${d.lent.length ? `, so ${d.lent.length} ${d.lent.length === 1 ? "is" : "are"} shown here with a star` : ", so none is shown here"}.</p>\n\n## $1\n`)
     }
     if (c && c.own.length > 1) body = body.replace(/^## (News|Links)\n/m, `## Other deals with ${c.name}\n\n<div class="c-deals">${c.own.filter((o) => o !== p).map((o) => dealRow(o, 0)).join("")}</div>\n\n## $1\n`)
     body = body.replace(/^## Timeline\n([\s\S]*?)(?=\n## |$(?![\s\S]))/m, (whole, text: string) => {
@@ -196,7 +212,7 @@ export function createContracts(pages: Page[], site: Site) {
         const title = c.named ? anchor(c.name) : "Customer not named"
         const one = c.own.length === 1 ? c.own[0] : null
         const under = one ? `${a(one, esc(short(one)))}${chip(one)}</span><span>Signed ${day(one.data.awarded)}${one.data.value ? ` · ${esc(String(one.data.value))}` : ""}` : `${many(c.own.length, "deal")} since ${iso(c.own.at(-1)!.data.awarded).slice(0, 4)}`
-        const foot = c.own.some((p) => assumed.get(p)) ? `<p class="c-foot">* Rocket Lab does not say which deal ${c.grey.length === 1 ? "1 of these launches" : `${c.grey.length} of these launches`} flew under. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first.</p>` : ""
+        const foot = c.own.some((p) => statusOf(p) === "Active" && given.get(p)?.length) ? `<p class="c-foot">* Rocket Lab does not say which deal ${c.grey.length === 1 ? "1 of these launches" : `${c.grey.length} of these launches`} flew under. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first.</p>` : ""
         const head = `<div class="c-head"><div><h3>${title}</h3><span>${under}</span></div><div><b>${esc(c.words)}</b>${dots(c.seq, c.words)}</div></div>`
         return li("deal", c.running, `${c.name} ${c.own.map(nameOf).join(" ")}`, head + (one ? "" : c.own.map((p) => dealRow(p, c.grey.length)).join("") + foot), `c-card${one ? " one" : ""}`)
       })
