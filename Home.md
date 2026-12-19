@@ -14,7 +14,7 @@ This provides a great high level analysis of Rocket Lab's current business and p
 > - [[Interviews|🎙️ Interviews]]
 > - [[People|🙋 People]]
 > - [[Partners|🤝 Partners]]
-> - [[Contracts & Vehicles|📜 Contracts]]
+> - [[Contracts|📜 Contracts]]
 > - [[Hardware|🛠️ Hardware]]
 > - [[News|📰 News]]
 > - [[Board of Directors|🏛️ Board]]

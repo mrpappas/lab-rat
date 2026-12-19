@@ -34,8 +34,8 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^organization\/partners(\/|$)/, "company", "partners", "Partner"],
   [/^organization\/subsidiaries(\/|$)/, "company", "acquisitions", "Subsidiary"],
   [/^organization(\/|$)/, "company", "partners", "Other company"],
-  [/^contracts--and--vehicles\/(?!index$)./, "company", "contracts--and--vehicles/", "Contract"],
-  [/^contracts--and--vehicles(\/|$)/, "company", undefined, "List"],
+  [/^contracts\/(?!index$)./, "company", "contracts/", "Contract"],
+  [/^contracts(\/|$)/, "company", undefined, "List"],
   [/^locations\/(?!index$)./, "company", "locations/", "Location"],
   [/^locations(\/|$)/, "company", undefined, "List"],
   [/^board-of-directors$/, "company", "people", "List"],
@@ -92,7 +92,7 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
       ["rocket-lab", "What is Rocket Lab?", "Start here if you are new"],
       ["people", "People", "Executives, board and founders"],
       ["partners", "Partners", "Customers, agencies and suppliers"],
-      ["contracts--and--vehicles/", "Contracts", "Government programs it can bid on"],
+      ["contracts/", "Contracts", "Launch deals, programs and awards"],
       ["acquisitions", "Acquisitions", "Companies Rocket Lab has bought"],
       ["locations/", "Locations", "Launch sites and factories"],
       ["resources", "Explainers", "Orbits, risk classes and reading"],
@@ -128,7 +128,7 @@ export const TITLES: Record<string, string> = {
   "sec-filings-(all)": "SEC filings",
   "insider-sales": "Insider sales",
   "board-of-directors": "Board of directors",
-  "contracts--and--vehicles/": "Contracts",
+  "contracts/": "Contracts",
   "financial/quarterly-reports/investor-presentations": "Investor presentations",
   "financial/": "Investors",
   "financial/capital-raises/": "Funding and early investors",
@@ -179,7 +179,7 @@ export function forwardOf(folder: string): string {
 export const TAGS: Record<string, string> = {
   electron: "hardware/launch-vehicles/electron", haste: "hardware/launch-vehicles/haste", neutron: "hardware/launch-vehicles/neutron", photon: "hardware/spacecraft/photon",
   rutherford: "hardware/propulsion/rutherford", curie: "hardware/propulsion/curie", archimedes: "hardware/propulsion/archimedes", geost: "organization/subsidiaries/geost",
-  launch: "launches", acquisition: "acquisitions", earnings: "earnings-calls", "board-member": "people", contract: "news/?kind=contract", contracts: "contracts--and--vehicles/", solar: "hardware/#solar-solutions", "space-software": "hardware/#software",
+  launch: "launches", acquisition: "acquisitions", earnings: "earnings-calls", "board-member": "people", contract: "news/?kind=contract", contracts: "contracts/", solar: "hardware/#solar-solutions", "space-software": "hardware/#software",
   "capital-raise": "financial/capital-raises/", insidersales: "insider-sales", form3: "sec-filings-(all)", form4: "insider-sales", form144: "insider-sales", secfiling: "sec-filings-(all)", annualreport: "sec-filings-(all)",
 } // prettier-ignore
 /** Notes that are lists in the vault but not pages on the website: the page that does the same job. */

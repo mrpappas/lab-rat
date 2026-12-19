@@ -8,6 +8,7 @@ outcome: ✅
 customer:
   - "[[U.S. Space Force]]"
   - "[[The Aerospace Corporation]]"
+contract: "[[Orbital Services Program 4]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -34,6 +35,7 @@ Rocket Lab launched the mission five months ahead of schedule.
 | **Launch Date**     | 2025-12-18 05:03 UTC                                                                                                                                             |
 | **Outcome**         | ✅ Success                                                                                                                                                        |
 | **Customer**        | [[U.S. Space Force]], [[The Aerospace Corporation]]                                                                                                              |
+| **Contract**        | [[Orbital Services Program 4]]                                                                                                                                   |
 | **Location**        | [[Launch Complex 2#Launch Pad 0C]]                                                                                                                               |
 | **Vehicle**         | [[Electron]]                                                                                                                                                     |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                                                                   |

@@ -55,7 +55,7 @@ Every checklist starts with the same two lines, so they are written once here:
 - `Launch/Upcoming Launches.md`: add the row, or correct its date, site or customer. Set `Checked`.
 - The mission page, if there is one: `launch_window`, `launch_vehicle`, `launch_site`, a `## Timeline` line, `last_checked`.
 - The customer's partner page: create it if missing.
-- A contract page, if the launch belongs to one: its table of flights.
+- A contract page, if the launch belongs to one: nothing to type. Its dots show the launch as still to fly until its launch page says it flew.
 - Close to launch (the rocket is on the pad): make the launch page with `outcome: ⌛` and delete the row from Upcoming Launches.
 
 ### A launch has flown (`launch-result`)
@@ -64,7 +64,9 @@ Every checklist starts with the same two lines, so they are written once here:
 - `Launch/Upcoming Launches.md`: delete the row. If the row stands for a whole program with more flights to come (as `RSLP` does), keep it while Rocket Lab still lists it. Compare every row with Rocket Lab's list and set `Checked`.
 - Pages with `unconfirmed`: if this launch has a page already, made from unofficial sources, correct it now.
 - The mission page, if there is one: `status`, `launched`, `launch`, a `## Timeline` line, `last_checked`.
-- The contract page, if there is one: its table of flights and its count ("1/4").
+- The contract: put `contract` on the launch page (and the Contract row in its table) when Rocket Lab's own words tie this launch to a deal or a program. That alone fills its dot on the Contracts list, on the contract's page and on the customer's card. Never tie it by counting: if the customer has several deals and the release does not say which, leave `contract` empty and the website shows a grey dot.
+- The contract page itself: a dated line under `## Timeline` for a first or a last launch, and `status: Complete` when its last launch has flown (the checker fails until this is done). Never type a count of flights.
+- A launch ordered under a program (VADR, MACH-TB): once it flies it needs `contract` too. `ordered` on the program page only changes when a new order is announced.
 - The customer's partner page: create it if missing. Its lists fill themselves.
 - A launch site's page: only for a first (first launch from a pad or site), under `## History`.
 - Other pages that said this launch was still to come: found by the search in step 4.
@@ -80,9 +82,10 @@ Every checklist starts with the same two lines, so they are written once here:
 
 ### A contract is won or grows (`contract`)
 
-- First decide where it lives (see "Contract pages" in `CLAUDE.md`): a program, a government award that is not one mission, or a customer deal for more than one launch gets a page in `Contracts & Vehicles`. A single launch bought on its own gets none. A spacecraft award lives on its mission page.
+- First decide where it lives (see "Contract pages" in `CLAUDE.md`): a program, a government award that is not one mission, or a customer deal for more than one launch gets a page in `Contracts`. A single launch bought on its own gets none. A spacecraft award lives on its mission page.
 - A new order inside a program (a NASA launch under VADR): no new page. Add a `### Name` section under `## Orders` on the program page, and a dated line under `## Timeline`.
-- A new contract page: `kind`, `status`, `customer`, `value` or `ceiling`, `awarded`, `launches` and `last_checked`. `Contracts & Vehicles.md` lists it by itself from those properties.
+- A new contract page: `kind`, `status`, `customer`, `value` or `ceiling`, `awarded`, `launches` and `last_checked`. The Contracts list shows it by itself from those properties, with one dot per launch.
+- A new order inside a program also raises `ordered` on the program page by the launches it adds.
 - The news page: `contract` links the contract page, so the release shows in its News table.
 - A launch page gets `contract` (and its Contract row) only when Rocket Lab's own words tie that launch to that deal. Never by counting.
 - The mission page, if Rocket Lab builds or operates something: create or update it (`contract_value`, `customer`, `announced`). `contract` there is the name of the outside program the work falls under, or a link to a program page; leave it empty if there is none.
