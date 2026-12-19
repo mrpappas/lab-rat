@@ -294,7 +294,7 @@ export function createLists(site: Site) {
       cards([
         `<a data-no-popover="true" href="/launches"><b>Launches so far</b><span class="big">${flown.length}</span><span>since the first test in ${flown[0].date.slice(0, 4)}</span></a>`,
         `<a data-no-popover="true" href="${url(q.dest)}"><b>Revenue, ${quarter(q)}</b><span class="big">${M(revenue(q)!)}</span>${share ? `<span>${share}% from spacecraft and parts, ${100 - share}% from launches</span>` : ""}</a>`,
-        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The larger rocket. ${many(neutron, "launch", "launches")} so far` : "The larger rocket, still in development. News, filings and interviews about it"),
+        card("/hardware/launch-vehicles/neutron", "Neutron", neutron ? `The larger rocket. ${many(neutron, "launch", "launches")} so far` : "The larger rocket, still in development. What it is, how it works and where it stands"),
       ]),
       "## What it does",
       cards([

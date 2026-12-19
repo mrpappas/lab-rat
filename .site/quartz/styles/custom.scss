@@ -829,6 +829,9 @@ article .m-timeline ul { list-style: none; max-width: none; margin: 0; padding: 
   li { position: relative; margin: 0; padding: 0.65rem 0 0.65rem 8.1rem; border-bottom: 1px solid var(--lightgray); line-height: 1.4; &::before { content: none; } }
   .when { position: absolute; left: 0; top: 0.65rem; width: 7.4rem; color: var(--gray); font-size: 0.95rem; }
 }
+// a checklist on a hardware page ("- [x] Done"): a finished step stays easy to read, so it is not struck through
+body[data-section="hardware"] .center article li:has(> input[type="checkbox"]) { margin: 0.5rem 0; }
+body[data-section="hardware"] .center article li:has(> input[type="checkbox"]:checked) { text-decoration: none; color: inherit; }
 // the list: the name, what it is and who it is for on the left, the date on the right
 article ul.a-rows.m-rows li { grid-template-columns: minmax(0, 1fr) auto; align-items: start; gap: 0 1.4rem; }
 article ul.a-rows.m-rows { div > span { margin-top: 0.15rem; line-height: 1.4; } .m-meta { font-size: 0.85rem; } .note { white-space: nowrap; font-size: 0.88rem; padding-top: 0.15rem; } }
