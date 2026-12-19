@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-celebrates-chips-act-fundi
 author:
   - "[[Rocket Lab]]"
 published: 2024-07-16
+contract: "[[CHIPS Act Award]]"
 description: "Long Beach, Calif. July 16, 2024– Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, welcomed government and community leaders at its space-grade solar cells manufacturing facility in Albuquerque, New Mexico, on Monday, July 15, 2024, to celebrate Rocket Lab’s signed preliminary agreement under the U.S. CHIPS and Science Act."
 tags:
   - "solar"

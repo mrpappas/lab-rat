@@ -9,7 +9,6 @@ customer:
 hardware:
   - "[[Substrates & Panels]]"
 subsidiary: "[[SolAero Technologies]]"
-contract: OneWeb Constellation
 announced: 2025-03-12
 last_checked: 2026-12-18
 ---

@@ -17,7 +17,7 @@ Rocket Lab’s solar business is in Albuquerque, in a complex of about 160,000 s
 
 The cells are compound semiconductors, made to keep working in the radiation of space. Rocket Lab says it is one of only two companies in the United States that make them. By 2024 the factory had delivered more than four megawatts of solar power to more than 1,100 satellites, among them the James Webb Space Telescope, the Ingenuity helicopter on Mars and NASA’s Artemis missions.
 
-In 2024 the U.S. Department of Commerce awarded Rocket Lab \$23.9 million under the CHIPS and Science Act to make more of these semiconductors here. Rocket Lab plans to raise output from 20,000 wafers a month to nearly 35,000.
+In 2024 the U.S. Department of Commerce awarded Rocket Lab up to \$23.9 million under the CHIPS and Science Act ([[CHIPS Act Award]]) to make more of these semiconductors here. Rocket Lab plans to raise output from 20,000 wafers a month to nearly 35,000.
 
 Official page: https://rocketlabcorp.com/space-systems/solar/
 

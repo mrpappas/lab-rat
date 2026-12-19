@@ -5,6 +5,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-signs-23-9m-chips-incentiv
 author:
   - "[[Rocket Lab]]"
 published: 2024-11-25
+contract: "[[CHIPS Act Award]]"
 description: "*Long Beach, Calif. November 25, 2024* – Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, has finalized a $23.9 million award from the U.S. Department of Commerce to increase its compound semiconductor manufacturing capability and capacity at the Company’s Albuquerque, New Mexico facility. The semiconductors produced by Rocket Lab are used in space-grade solar cells and other optoelectronic products that are important components for national security and commercial applications."
 tags:
   - "solar"

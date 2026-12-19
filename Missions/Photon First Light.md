@@ -9,7 +9,6 @@ customer:
   - Rocket Lab
 hardware:
   - "[[Photon]]"
-contract: Internal Project
 announced: 2020-09-03
 launched: 2020-08-31
 launch: "[[014 - I Can't Believe It's Not Optical]]"

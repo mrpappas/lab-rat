@@ -178,6 +178,27 @@ for (const p of pages.filter((x) => /^Filings\/\d{4}\/[^/]+\/[^/]+\.md$/.test(x.
   }
 }
 
+// ---------- contracts ----------
+const CONTRACTS = "Contracts & Vehicles"
+const KINDS = ["Program", "Award", "Deal", "Funding"]
+const CONTRACT_STATUSES = ["Open", "Active", "Complete", "Ended", "Unknown"]
+for (const p of inFolder(CONTRACTS)) {
+  const { kind, status, launches: covers } = p.data
+  if (!KINDS.includes(kind)) problem(p.src, `\`kind\` is "${kind ?? ""}". It must be one of: ${KINDS.join(", ")}. Without it the page is left off the Contracts list.`)
+  if (!CONTRACT_STATUSES.includes(status)) problem(p.src, `\`status\` is "${status ?? ""}". It must be one of: ${CONTRACT_STATUSES.join(", ")}.`)
+  if (!p.data.headline) look(p.src, "`headline` is empty.")
+  if (!isDay(day(p.data.last_checked))) look(p.src, "`last_checked` is empty. Write the day the facts were last compared with their sources.")
+  const linked = launches.filter((l) => targets(l.p.data.contract).some((t) => t.toLowerCase() === nameOf(p.src).toLowerCase()))
+  if (kind === "Deal" && covers && linked.length > +covers) problem(p.src, `\`launches\` says the deal covers ${covers}, but ${linked.length} launch pages link to it.`)
+  if (status === "Complete" && linked.some((l) => l.outcome === "⌛")) problem(p.src, "`status` is Complete, but one of its launches has not flown.")
+}
+// `contract` on a launch page must lead to a contract page; on a mission page it may be plain words
+for (const l of launches) for (const t of targets(l.p.data.contract)) if (!pageOf(t)?.src.startsWith(CONTRACTS + "/")) problem(l.p.src, `\`contract\` links to "${t}", and there is no contract page with that name.`)
+for (const p of inFolder("Missions")) {
+  for (const t of targets(p.data.contract)) if (!pageOf(t)?.src.startsWith(CONTRACTS + "/")) problem(p.src, `\`contract\` links to "${t}", and there is no contract page with that name.`)
+  if (String(p.data.contract ?? "").trim().toLowerCase() === nameOf(p.src).toLowerCase()) problem(p.src, "`contract` repeats the page's own name. Leave it empty: the mission page is the contract's home.")
+}
+
 // ---------- quarterly reports ----------
 // `launches` on a quarterly report against the launch pages dated in that quarter (UTC).
 // Rocket Lab counts by local time, so a launch at the very end of a quarter can sit in the next one in UTC

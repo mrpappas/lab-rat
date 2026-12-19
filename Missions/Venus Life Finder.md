@@ -9,7 +9,6 @@ customer:
   - Massachusetts Institute of Technology (MIT)
 hardware:
   - "[[Explorer]]"
-contract: Internal Project
 launch_window: "To be confirmed"
 last_checked: 2026-12-18
 ---

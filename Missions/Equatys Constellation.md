@@ -10,7 +10,6 @@ customer:
 hardware:
   - "[[Flatellite]]"
   - "[[Intermission]]"
-contract: Equatys Constellation
 contract_value: "$591 million"
 announced: 2026-12-14
 last_checked: 2026-12-18
