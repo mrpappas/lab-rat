@@ -172,7 +172,7 @@ export function createContracts(pages: Page[], site: Site) {
     const c = customerOf(p)
     if (c?.grey.length) {
       const names = c.grey.map((l) => a(l.p, esc(`${l.no} - ${l.name}`))).join(", ")
-      body = body.replace(/^## (News|Links)\n/m, `<p class="c-note">* Rocket Lab has not said which ${esc(c.name)} deal ${c.grey.length === 1 ? "this launch belongs" : "these launches belong"} to: ${names}. The website counts ${c.grey.length === 1 ? "it" : "them"} against the oldest unfinished deal first${d.guess ? `, so ${d.guess} ${d.guess === 1 ? "is" : "are"} counted here` : ", so none is counted here"}.</p>\n\n## $1\n`)
+      body = body.replace(/^## (News|Links)\n/m, `<p class="c-note">* Rocket Lab has not said which ${esc(c.name)} deal ${c.grey.length === 1 ? "this launch belongs" : "these launches belong"} to: ${names}. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first${d.guess ? `, so ${d.guess} ${d.guess === 1 ? "is" : "are"} counted here` : ", so none is counted here"}.</p>\n\n## $1\n`)
     }
     if (c && c.own.length > 1) body = body.replace(/^## (News|Links)\n/m, `## Other deals with ${c.name}\n\n<div class="c-deals">${c.own.filter((o) => o !== p).map((o) => dealRow(o, 0)).join("")}</div>\n\n## $1\n`)
     body = body.replace(/^## Timeline\n([\s\S]*?)(?=\n## |$(?![\s\S]))/m, (whole, text: string) => {
@@ -196,7 +196,7 @@ export function createContracts(pages: Page[], site: Site) {
         const title = c.named ? anchor(c.name) : "Customer not named"
         const one = c.own.length === 1 ? c.own[0] : null
         const under = one ? `${a(one, esc(short(one)))}${chip(one)}</span><span>Signed ${day(one.data.awarded)}${one.data.value ? ` · ${esc(String(one.data.value))}` : ""}` : `${many(c.own.length, "deal")} since ${iso(c.own.at(-1)!.data.awarded).slice(0, 4)}`
-        const foot = c.own.some((p) => assumed.get(p)) ? `<p class="c-foot">* Rocket Lab does not say which deal ${c.grey.length === 1 ? "1 of these launches" : `${c.grey.length} of these launches`} flew under. The website counts them against the oldest unfinished deal first.</p>` : ""
+        const foot = c.own.some((p) => assumed.get(p)) ? `<p class="c-foot">* Rocket Lab does not say which deal ${c.grey.length === 1 ? "1 of these launches" : `${c.grey.length} of these launches`} flew under. ${c.grey.length === 1 ? "It is" : "They are"} counted against the oldest unfinished deal first.</p>` : ""
         const head = `<div class="c-head"><div><h3>${title}</h3><span>${under}</span></div><div><b>${esc(c.words)}</b>${dots(c.seq, c.words)}</div></div>`
         return li("deal", c.running, `${c.name} ${c.own.map(nameOf).join(" ")}`, head + (one ? "" : c.own.map((p) => dealRow(p, c.grey.length)).join("") + foot), `c-card${one ? " one" : ""}`)
       })
