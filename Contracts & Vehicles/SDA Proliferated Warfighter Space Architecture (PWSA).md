@@ -86,4 +86,5 @@ sort published desc
 
 - [Rocket Lab: the \$816 million Tranche 3 contract](https://investors.rocketlabcorp.com/node/11801/pdf)
 - [Rocket Lab: Tranche 3 System Requirements Review](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-achieves-milestone-missile-defense-constellation)
+- [[Rocket Lab Awarded $816M Prime Contract to Build Missile-Defense Satellite Constellation for U.S. Space Force]]
 - [[Rocket Lab Makes its Defense Prime Debut with $0.5 Billion Contract to Design and Build Satellite Constellation for Space Development Agency]]

@@ -115,5 +115,6 @@ sort published desc
 - [SpaceNews on the PREFIRE order, with the TROPICS value](https://spacenews.com/rocket-lab-to-launch-pair-of-nasa-earth-science-cubesats)
 - [NASA: the Aspera order](https://www.nasa.gov/news-release/nasa-awards-launch-service-task-order-for-asperas-galaxy-mission/)
 - [NASA: the PolSIR and TSIS-2 orders](https://www.nasa.gov/missions/tsis-2/nasa-selects-rocket-lab-to-launch-sun-earth-science-missions)
+- [[NASA Selects Rocket Lab to Launch Sun, Earth Sciences Missions]]
 - [[Rocket Lab Selected to Provide Venture Class Launch Services for NASA]]
 - [[Rocket Lab Selected by NASA to Provide Neutron Launch Services Under VADR Launch Contract]]
