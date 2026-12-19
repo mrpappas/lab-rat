@@ -7,6 +7,7 @@ published: 2025-02-27
 description: Rocket Lab Signs Second Multi-Launch Deal, Secures Eight Electron Missions with iQPS
 mission: "[[061 - The Lightning God Reigns]]"
 customer: "[[iQPS]]"
+contract: "[[iQPS Four Launch Contract 2025]]"
 tags:
   - launch
   - contract

@@ -6,6 +6,7 @@ mission_name: The Wisdom God Guides
 launch_date: 2025-12-21 06:36
 outcome: "✅"
 customer: "[[iQPS]]"
+contract: "[[iQPS Four Launch Contract 2025]]"
 location: "[[Launch Complex 1#Launch Pad B|LC1-B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -30,6 +31,7 @@ It was Rocket Lab's sixth launch for iQPS in 2025 and seventh overall. It was al
 | **Launch Date**    | 2025-12-21 06:36 UTC                                                                                 |
 | **Outcome**        | ✅ Success                                                                                            |
 | **Customer**       | [[iQPS]]                                                                                             |
+| **Contract**       | [[iQPS Four Launch Contract 2025]]                                                                   |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                    |
 | **Vehicle**        | [[Electron]]                                                                                         |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                       |
