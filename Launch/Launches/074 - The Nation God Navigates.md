@@ -6,6 +6,7 @@ mission_name: The Nation God Navigates
 launch_date: 2025-11-05 19:51
 outcome: "✅"
 customer: "[[iQPS]]"
+contract: "[[iQPS Four Launch Contract 2025]]"
 location: "[[Launch Complex 1#Launch Pad B|LC-1B]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -28,6 +29,7 @@ iQPS plans a group of 36 radar satellites that can take a new picture of a place
 | **Launch Date**    | 2025-11-05 19:51 UTC                                                                                       |
 | **Outcome**        | ✅ Success                                                                                                  |
 | **Customer**       | [[iQPS]]                                                                                                   |
+| **Contract**       | [[iQPS Four Launch Contract 2025]]                                                                         |
 | **Location**       | [[Launch Complex 1#Launch Pad B]]                                                                          |
 | **Vehicle**        | [[Electron]]                                                                                               |
 | **Orbit Type**     | [[Orbits#LEO]]                                                                                             |

@@ -21,7 +21,7 @@ The contract was signed in July 2024 and announced on February 3, 2025. Its valu
 
 - Rocket Lab launched all four from [[Launch Complex 1]] in New Zealand. The table below lists them.
 - Each satellite was released by a Rocket Lab [[Motorized Lightband]] separation system.
-- It followed a single launch for iQPS in December 2023, and iQPS has signed more deals since.
+- It followed a single launch for iQPS in December 2023, and iQPS has signed four more deals since, starting with the [[iQPS Four Launch Contract 2025]].
 
 ## Timeline
 

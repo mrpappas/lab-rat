@@ -4,6 +4,7 @@ source: "https://rocketlabcorp.com/updates/rocket-lab-secures-latest-multi-launc
 author: "[[Rocket Lab]]"
 published: 2025-10-07
 customer: "[[iQPS]]"
+contract: "[[iQPS Three Launch Contract 2025]]"
 tags:
  - launch
  - contract
