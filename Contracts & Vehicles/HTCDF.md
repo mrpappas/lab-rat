@@ -1,46 +1,36 @@
 ---
+headline: "The UK Ministry of Defence's framework for developing a British hypersonic missile. Rocket Lab was accepted as a supplier in April 2025 and can bid for test launches with HASTE."
+kind: Program
+status: Open
 customer: "[[UK Ministry of Defence]]"
-tags:
-  - HASTE
+ceiling: "£1 billion"
+awarded: 2025-04-14
+period: "Seven years, to March 2031"
+vehicle:
+  - "[[HASTE]]"
+last_checked: 2026-12-18
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts & Vehicles]]</span>  <span style="color: LightSlateGray">></span>  HTCDF
 
->[!summary] Hypersonic Technologies & Capability Development Framework (HTCDF)
->**Customer**: [[UK Ministry of Defence]]
->**Contract Value**: **£1 Billion** (≈ $1.3 B)  
->**Type**: Multi-supplier Framework (IDIQ-like)  
->**Period**: Awards through **31 March 2031**  
->**Vehicle**: [[HASTE]]
->
->The **Hypersonic Technologies & Capability Development Framework (HTCDF)** is the MoD’s eight-lot contract vehicle for rapidly delivering a UK-sovereign hypersonic strike capability. Ninety organisations from industry and academia compete for R&D, prototyping, ground and flight-test work across propulsion, airframes, guidance, lethality packages and more.
->
-[🔗 Program Summary](https://des.mod.uk/des-to-award-contracts-on-1-billion-framework-to-develop-uks-first-hypersonic-missile/)
+The Ministry of Defence's announcement: https://des.mod.uk/des-to-award-contracts-on-1-billion-framework-to-develop-uks-first-hypersonic-missile/
 
-## Activity
+## Summary
 
-### On-Ramp - 14 Apr 2025  
+The Hypersonic Technologies & Capability Development Framework (HTCDF) is how the [[UK Ministry of Defence]] buys the research, development and testing for the UK's first hypersonic missile. Ninety companies and universities were accepted when it opened in May 2024, and it takes on new suppliers from time to time.
 
-  Rocket Lab (via its **[[HASTE]]** suborbital platform) was accepted as an HTCDF supplier, allowing it to bid launch-service and engineering task orders under any of the framework’s lots. 
+It is a program, not a single deal. Suppliers bid for contracts in eight areas, called lots, which include design and integration, modelling and testing, propulsion and on-board computing. All the contracts together can be worth at most £1 billion (about $1.3 billion) over seven years.
 
->[!quote] Sir Peter Beck (CEO) on joining HTCDF  
->“The ability to contribute toward the collective security of the United States and the United Kingdom across both of these important programs is a proud moment… Keeping pace with global developments means more affordable tests at a higher rate that expands the boundaries of hypersonic technology.”
+## Rocket Lab's part
 
-## Framework Structure (8 Lots)
+- Rocket Lab was accepted as a supplier on April 14, 2025, in the same announcement as the U.S. Air Force's [[EWAAC]].
+- It can bid to provide test launches with [[HASTE]] and related engineering work.
+- Rocket Lab has not announced a contract under the framework.
 
-| Lot | Scope                              |
-| --- | ---------------------------------- |
-| 1   | Design & Integration               |
-| 2   | Modelling & Testing                |
-| 3   | Airframe & Power Generation        |
-| 4   | Low-TRL Concepts                   |
-| 5   | Lethality Package (warhead & fuse) |
-| 6   | Propulsion                         |
-| 7   | On-board Computing                 |
-| 8   | Seekers                            |
+## Timeline
 
-## Competition
+- 2024-05-13: The framework opens with 90 suppliers.
+- 2025-04-14: Rocket Lab accepted as a supplier.
 
-HTCDF’s vendor pool consists of **90 suppliers**, ranging from primes such as BAE Systems, MBDA and QinetiQ to SMEs and universities; each may bid for any lot-specific task order.
 
 ## News
 
@@ -50,3 +40,8 @@ from "News"
 where contains(contract, [[]])
 sort published desc
 ```
+
+## Links
+
+- [Breaking Defense: UK picks 90 suppliers](https://breakingdefense.com/2024/05/uk-picks-90-suppliers-to-support-hypersonic-strike-program/)
+- [[Rocket Lab Onramped To Multi-Billion Dollar U.S. and U.K. Defense Contracts To Expand Hypersonic Technology Development with HASTE]]

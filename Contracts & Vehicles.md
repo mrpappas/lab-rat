@@ -22,9 +22,9 @@ A collection of multi-award contracts and frameworks that Rocket Lab is on (or c
 
 > [!summary] [[VADR]] - NASA
 > **Ceiling:** $300 M
-> **Period:** thru 2028  
-> Small-sat rideshare (< 200 kg) IDIQ, Neutron enables larger payloads.  
-> Both Electron (January 2022) and Neutron (January 2025) On-Ramped.
+> **Period:** 10-year ordering period (end date not confirmed)  
+> NASA's contract for launches of small science satellites.  
+> Electron (January 2022) and Neutron (January 2025) are on it. Eight Electron launches ordered so far.
 
 ## EWAAC
 
@@ -39,8 +39,8 @@ A collection of multi-award contracts and frameworks that Rocket Lab is on (or c
 > [!summary] [[Orbital Services Program 4]] - U.S. Space Force
 > **Ceiling:** $986 M
 > **Period:** orders until Oct 2028  
-> Small-launch IDIQ under the Rocket Systems Launch Program.  
-> **Electron** on ramped and completing missions; **Neutron** aims to join in the next on-ramp.
+> Small-launch contract run by the Rocket Systems Launch Program.  
+> **Electron** and **Neutron** are on it. One order flown: STP-S30.
 
 ## SDA Proliferated Warfighter Space Architecture (PWSA)
 
@@ -61,9 +61,9 @@ Rocket Lab selected for 18 Beta SVs under Tranche 2 Transport; Tranche 3 Trackin
 
 > [!summary] [[NSSL Phase 3]] - U.S. Space Force
 > **Ceiling:** $5.6 B
-> **Period:** thru 2029  
-> Medium-class launch services for national-security payloads (Lane 1).  
-> **Neutron** on-ramped Mar 2025.
+> **Period:** orders through June 2029  
+> National security launches that can accept more risk (Lane 1).  
+> **Neutron** added March 2025. No launch orders yet.
 
 ## HTCDF
 
