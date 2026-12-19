@@ -11,7 +11,6 @@ hardware:
   - "[[Lightning]]"
   - "[[Heimdall]]"
 subsidiary: "[[Geost]]"
-contract: Space Systems Command
 contract_value: "$90 million"
 announced: 2026-05-21
 last_checked: 2026-12-18
