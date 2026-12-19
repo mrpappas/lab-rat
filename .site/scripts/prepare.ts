@@ -346,16 +346,16 @@ ${fleets}
 <div class="panel s-money">${head("Earnings Calls.md", "Quarterly reports", "Results, charts and the call for every quarter")}<div class="quarters">${qYears
     .map((y) => `<b>${y}</b>${[1, 2, 3, 4].map((q) => (quarters.has(`${y} Q${q}`) ? `<a href="${to(`Financial/Quarterly Reports/${y} Q${q}.md`)}" aria-label="${y} Q${q}">Q${q}</a>` : "<span></span>")).join("")}`)
     .join("")}</div></div>
-${missionPanel()}
-<div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
-    .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
-    .join("")}</ul></div>
-<div class="panel s-hardware">${head("Hardware.md", "Hardware", "What Rocket Lab builds")}<div class="kit">${hw("Rockets", ["Electron", "HASTE", "Neutron"])}${hw("Engines", ["Rutherford", "Curie", "Archimedes"])}${hw("Spacecraft", ["Photon", "Pioneer", "Explorer", "Lightning", "Flatellite"])}${hw("Satellite parts", ["Frontier Radio", "STARRAY", "Motorized Lightband", "12 Nms Reaction Wheel", "ST-16RT2 Star Tracker"])}</div></div>
 <div class="panel s-interviews wide">${head("Interviews.md", "Interviews", `${interviews.length} conversations, ${n(Math.round(words / 1000) * 1000)} words of transcript`)}
 <div class="split"><ul class="guests">${guests
     .map(([g, k]) => `<li><a href="${people.has(g) ? href(people.get(g)!.dest) : to("Interviews.md")}">${portrait(g) ? `<img src="${portrait(g)}" alt="">` : ""}<b>${esc(g)}</b><span>${k} ${k === 1 ? "interview" : "interviews"}</span></a></li>`)
     .join("")}</ul><ul class="items">${interviews.slice(0, 4).map((p) => item(p, fileName(p), p.data.date)).join("")}</ul></div></div>
 <div class="panel s-news">${head("News.md", "News", `${newsItems.length} releases, linked to their missions`)}<ul class="items">${news.slice(0, 4).map((p) => item(p, newsTitle(p), p.data.published)).join("")}</ul></div>
+<div class="panel s-org wide">${head("Partners.md", "Partners", `${inDir("Organization/Partners").length} customers and suppliers. Most flown:`)}<ul class="bars">${customers
+    .map(([c, k]) => bar(c, k, customers[0][1], find(`Organization/Partners/${c}.md`) ? to(`Organization/Partners/${c}.md`) : undefined))
+    .join("")}</ul></div>
+<div class="panel s-hardware">${head("Hardware.md", "Hardware", "What Rocket Lab builds")}<div class="kit">${hw("Rockets", ["Electron", "HASTE", "Neutron"])}${hw("Engines", ["Rutherford", "Curie", "Archimedes"])}${hw("Spacecraft", ["Photon", "Pioneer", "Explorer", "Lightning", "Flatellite"])}${hw("Satellite parts", ["Frontier Radio", "STARRAY", "Motorized Lightband", "12 Nms Reaction Wheel", "ST-16RT2 Star Tracker"])}</div></div>
+${missionPanel()}
 </section>
 `
 }
