@@ -198,14 +198,19 @@ export function createHardware(pages: Page[], site: Site) {
   const grid = (p: Page, table: string[]) => `<div class="sat hw-specs"><div class="sat-specs">\n\n${site.clean(p, table.join("\n"))}\n\n</div></div>`
   /** One "###" block, laid out like a satellite on a partner page if it has a picture or numbers. */
   function block(p: Page, text: string): string {
-    // a chart or diagram written "![[file.png|wide]]" is shown across the whole page, under the rest of the block
-    const wide: string[] = []
-    const narrow = text
-      .split("\n")
-      .filter((l) => !(WIDE.test(l.trim()) && l.trim().replace(WIDE, "") === "" && wide.push(l.trim().match(WIDE)![1])))
-      .join("\n")
-      .trim()
-    if (wide.length) return [narrow && block(p, narrow), ...wide.map((i) => `<div class="hw-wide">\n\n![[${i}]]\n\n</div>`)].filter(Boolean).join("\n\n")
+    // a chart or diagram written "![[file.png|wide]]" on a line of its own is shown across the whole page, where it is written
+    const isWide = (l: string) => WIDE.test(l.trim()) && l.trim().replace(WIDE, "") === ""
+    const lines = text.split("\n")
+    if (lines.some(isWide)) {
+      const out: string[] = []
+      let run: string[] = []
+      const flush = () => (run.join("\n").trim() && out.push(block(p, run.join("\n").trim())), (run = []))
+      for (const l of lines)
+        if (isWide(l)) flush(), out.push(`<div class="hw-wide">\n\n![[${l.trim().match(WIDE)![1]}]]\n\n</div>`)
+        else run.push(l)
+      flush()
+      return out.join("\n\n")
+    }
     const { before, table, after } = cutTable(text)
     const pictures: string[] = []
     let rest = before

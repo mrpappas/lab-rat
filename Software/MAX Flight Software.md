@@ -22,7 +22,7 @@ MAX (Modular Autonomous eXtendible) is a comprehensive Flight Software framework
 
 
 
-![[Pasted image 20250312184721.png]]
+![[Pasted image 20250312184721.png|wide]]
 
 ## Max Constellation
 
@@ -35,7 +35,7 @@ MAX Constellation is an evolution of Rocket Lab’s MAX Flight Software, the ind
 
 When MAX Flight Software is running in [[SOLIS]] or on a flight processor in the lab, it (typically) does not interact with real actuators, sensors, or the space environment. To replace those interactions, while allowing the flight software to behave just like it will in space, ASI has developed ODySSy as simulation software that closes the loop for MAX. What makes ODySSy unique from simulation software used on other spacecraft is that it is running "onboard". In a world where processors are more and more capable the downside of having extra computational overhead is outweighed by the massive benefit of avoiding having to integrate external simulation software. ODySSy was built to integrate seamlessly with MAX. And when a spacecraft is ready to fly (and simulation is no longer required), users simply don't include the ODySSy components in the config files and ODySSy will no be instantiated.
 
-![[Pasted image 20250312215731.png]]
+![[Pasted image 20250312215731.png|wide]]
 
 
 ## SEQUENCER
