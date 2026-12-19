@@ -28,6 +28,7 @@ Read https://rocketlabcorp.com/missions/launches/ and compare its "Upcoming Miss
 ## 4. Facts to look at again
 
 - **`unconfirmed`.** The health report lists the pages with this property. For each, look for an official source now (Rocket Lab's page for it, a release, a filing). If there is one, correct the page, take the property's name off the list, and remove "(unofficial)" where it no longer applies. If not, leave the page alone.
+- **Contracts.** The progress dots on the Contracts list come from the launch and mission pages, so they are only as right as those pages. Look at every launch of the last 30 days whose customer has a deal in `Contracts` and whose page has no `contract`: read Rocket Lab's release again, and add `contract` only if its own words name the deal. If they do not, leave it and say so in the report. Then take the running contract (`status` Open or Active) with the oldest `last_checked`: compare it with its sources, correct what changed and set `last_checked` to today.
 - **Missions.** Take the three missions the health report lists first (still under way, longest since `last_checked`). Compare each with its sources and with Rocket Lab's news of the last weeks. Correct what changed, add a `## Timeline` line for a real event, and set `last_checked` to today, also when nothing changed.
 
 ## 5. The pull request and the report

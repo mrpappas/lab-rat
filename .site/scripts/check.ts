@@ -179,7 +179,7 @@ for (const p of pages.filter((x) => /^Filings\/\d{4}\/[^/]+\/[^/]+\.md$/.test(x.
 }
 
 // ---------- contracts ----------
-const CONTRACTS = "Contracts & Vehicles"
+const CONTRACTS = "Contracts"
 const KINDS = ["Program", "Award", "Deal", "Funding"]
 const CONTRACT_STATUSES = ["Open", "Active", "Complete", "Ended", "Unknown"]
 for (const p of inFolder(CONTRACTS)) {
@@ -191,6 +191,10 @@ for (const p of inFolder(CONTRACTS)) {
   const linked = launches.filter((l) => targets(l.p.data.contract).some((t) => t.toLowerCase() === nameOf(p.src).toLowerCase()))
   if (kind === "Deal" && covers && linked.length > +covers) problem(p.src, `\`launches\` says the deal covers ${covers}, but ${linked.length} launch pages link to it.`)
   if (status === "Complete" && linked.some((l) => l.outcome === "⌛")) problem(p.src, "`status` is Complete, but one of its launches has not flown.")
+  // the dots on the Contracts list: every launch of a running deal has flown, so the deal is finished
+  const flownHere = linked.filter((l) => /✅|❌/.test(l.outcome)).length
+  if ((kind === "Deal" || kind === "Award") && status === "Active" && covers && flownHere >= +covers) problem(p.src, `All ${covers} of its launches have flown. Set \`status\` to Complete.`)
+  if (kind === "Program" && linked.length > +(p.data.ordered ?? 0)) problem(p.src, `${linked.length} launch pages link to it, but \`ordered\` (the launches ordered so far) is ${p.data.ordered ?? "empty"}. Count the launches under "Orders" and correct it.`)
 }
 // `contract` on a launch page must lead to a contract page; on a mission page it may be plain words
 for (const l of launches) for (const t of targets(l.p.data.contract)) if (!pageOf(t)?.src.startsWith(CONTRACTS + "/")) problem(l.p.src, `\`contract\` links to "${t}", and there is no contract page with that name.`)

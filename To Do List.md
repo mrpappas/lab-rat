@@ -28,7 +28,7 @@
 
 ## 📑 Contracts
 
-- [ ] Full review of [[Contracts & Vehicles]] (the details are in `CLAUDE.md`, under the plan)
+- [ ] Full review of [[Contracts]] (the details are in `CLAUDE.md`, under the plan)
 
 ## 📡 Space Systems
 

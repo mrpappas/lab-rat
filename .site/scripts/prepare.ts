@@ -20,6 +20,7 @@ import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
 import { createLocations } from "./locations"
 import { createMissions } from "./missions"
+import { createContracts } from "./contracts"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
@@ -397,6 +398,13 @@ const MOVED_HERE: Record<string, string> = {
   "Organization/Partners/Mynaric.md": "Organization/Subsidiaries/Mynaric.md",
   "Organization/Partners/Iridium.md": "Organization/Subsidiaries/Iridium.md",
 }
+// the folder "Contracts & Vehicles" became "Contracts" on 2026-12-19: every old address forwards
+for (const p of pages) {
+  if (p.src !== "Contracts.md" && !p.src.startsWith("Contracts/")) continue
+  const old = p.src.replace(/^Contracts/, "Contracts & Vehicles")
+  MOVED[old] = p.src
+  MOVED_HERE[old] = p.src
+}
 /** The address Obsidian Publish used: spaces become +, and "&" and "," become %26 and %2C. */
 const oldUrl = (src: string) =>
   "/" + src.replace(/\.md$/, "").split("/").map((s) => encodeURIComponent(s).replace(/%20/g, "+")).join("/")
@@ -446,6 +454,7 @@ const lists = createLists({
 })
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
 const missions = createMissions(pages, { url: newUrl })
+const contracts = createContracts(pages, { url: newUrl, launches })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
 const hardware = createHardware(pages, {
   url: newUrl,
@@ -546,6 +555,8 @@ for (const p of pages) {
   }
   // a mission page ends with "In the archive" too; the list does not
   else if (missions.applies(p)) body = p.src === "Missions.md" ? missions.build(p, body, data) : lists.grow(p, missions.build(p, body, data))
+  // a contract page ends with "In the archive" too; its launches are already there as boxes
+  else if (contracts.applies(p)) body = contracts.isList(p) ? contracts.build(p, body, data) : lists.grow(p, contracts.build(p, body, data), false, ["Launches"])
   else body = lists.grow(p, body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
