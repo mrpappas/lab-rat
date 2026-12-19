@@ -152,7 +152,39 @@ export function createLaunches(pages: Page[], site: Site) {
 
   // ---------- the share picture (scripts/share-card.ts): the same facts as the tiles above, as plain words ----------
   const cards: Card[] = []
-  function cardOf(l: Launch): Card {
+  /**
+   * The payload in a few words, from the page's "## Payload" section: "3 × Hawk Satellite",
+   * "Celeste IOD-1 & Celeste IOD-2 Satellites". Pictures and embedded blocks are left out, and links keep only their words.
+   */
+  function payloadWords(text: string) {
+    const words = (t: string) =>
+      t
+        .replace(/\[\[[^\]|]*\|([^\]]+)\]\]/g, "$1") // [[page|words]]
+        .replace(/\[\[[^\]#]*#([^\]]+)\]\]/g, "$1") // [[page#heading]]
+        .replace(/\[\[([^\]]+)\]\]/g, "$1") // [[page]]
+        .replace(/\[([^\]]+)\]\([^)]*\)/g, "$1") // [words](https://...)
+        .replace(/ *\([^)]*\)/g, "") // the detail in brackets
+        .replace(/[*_`]/g, "")
+        .replace(/\s+/g, " ")
+        .trim()
+    // "- x1 Dove", "x 1 QPS-SAR" and "x3 Hawk" all count something: "Dove", "QPS-SAR", "3 × Hawk"
+    const counted = (t: string) => t.replace(/^(?:- *)?x *(\d+) *(?=\S)/i, "$1 × ").replace(/^(?:- *)?1 × /, "").replace(/^- */, "")
+    const lines = text.split("\n").map((t) => t.trim()).filter((t) => t && !/^(!|\||#|>|<)/.test(t))
+    if (!lines.length || /^Unknown\b|not (said|disclosed|been disclosed)/i.test(lines[0])) return "Not disclosed"
+    if (/^None\b/i.test(lines[0])) return "None"
+    const tidy = (t: string) =>
+      words(counted(t))
+        // StriX - "StriX-Alpha", Acadia "Acadia-3": the satellite's own name, after its kind unless it already says it
+        .replace(/^(.+?)(?: -)? ["“'‘]([^"”'’]+)["”'’]$/, (_, kind: string, name: string) => (name.startsWith(kind) ? name : `${kind} “${name}”`))
+        // only the first sentence, without "including:" at its end
+        .split(/(?<![A-Z])\. /)[0]
+        .replace(/[,.]? *(?:They include|including|listed under Notes)?:?$/i, "")
+    // lines that count something are the payload; otherwise the first line
+    const items = lines.filter((t) => /^(?:- *)?x *\d+ *\S|^\d+ ×/i.test(t))
+    const said = (items.length ? items : lines.slice(0, 1)).map(tidy).filter(Boolean).map((t) => t[0].toUpperCase() + t.slice(1)).join(" + ")
+    return said.length > 80 ? said.slice(0, 78).replace(/[\s,]+\S*$/, "") + "…" : said || "Not disclosed"
+  }
+  function cardOf(l: Launch, payloadText: string): Card {
     const known = l.customers.filter((c) => c.includes("[[")).map(plain)
     const kind = String(l.p.data.orbit_type).match(/LEO|SSO|TLI/)?.[0] ?? ""
     const a = aimed(l)
@@ -175,6 +207,17 @@ export function createLaunches(pages: Page[], site: Site) {
     const town = complex ? site.place?.(complex)?.place.replace(/, USA$/, "").replace(/ Peninsula/, "") || (complex.endsWith(" 1") ? "Māhia, New Zealand" : "Wallops Island, Virginia") : ""
     const siteTile: CardTile = complex ? { label: "Launch site", value: complex, under: `${padName ? `Pad ${padName}, ` : ""}${town}`, words: true } : { label: "Launch site", value: "Not known", words: true }
     const t = at(l.date)
+    // the fourth tile: the booster recovery when one was tried, as on the page, and otherwise the time of liftoff
+    const rec = String(l.p.data.recovery ?? "").trim()
+    const [, result, method] = rec.match(/^([^(]+?) *(?:\(([^)]+)\))?$/) ?? [, rec, ""]
+    const sentence = (s: string) => s[0].toUpperCase() + s.slice(1).toLowerCase()
+    const zone = site.place?.(complex ?? "")?.zone || (complex?.endsWith(" 1") ? "Pacific/Auckland" : "America/New_York")
+    const fourth: CardTile | undefined =
+      !unknown(rec) && !/attempt/i.test(rec)
+        ? { label: "Booster recovery", value: sentence(method || result!), under: method ? sentence(result!) : undefined, words: true }
+        : !isNaN(+t)
+          ? { label: "Liftoff", value: l.date.slice(11, 16), under: `UTC, ${t.toLocaleTimeString("en-US", { hour: "numeric", minute: "2-digit", timeZone: zone }).replace("AM", "am").replace("PM", "pm")} local time` }
+          : undefined
     return {
       file: `launch-${String(l.no).padStart(3, "0")}`,
       kind: flightName(flight(l)),
@@ -193,9 +236,10 @@ export function createLaunches(pages: Page[], site: Site) {
       who: {
         name: known.length ? known.join(", ") : l.no === 1 ? "None, a test flight" : "Not disclosed",
         label: known.length > 1 ? "Customers" : "Customer",
-        role: plain(String(l.p.data.vehicle ?? "")) ? `On ${plain(String(l.p.data.vehicle))}` : "",
+        role: "",
+        more: [{ label: "Payload", name: payloadWords(payloadText) }],
       },
-      tiles: [orbitTile, massTile, siteTile],
+      tiles: [orbitTile, massTile, siteTile, ...(fourth ? [fourth] : [])],
     }
   }
   const p0 = (v: unknown) => (v ? String(v).replace(/'/g, "’") : undefined)
@@ -240,11 +284,10 @@ export function createLaunches(pages: Page[], site: Site) {
     data.title = `${l.no}. ${l.name}`
     data.cssclasses = [...list(data.cssclasses), "launch", ...(l.ok || !l.flown ? [] : ["lost"])]
     // a picture of the key facts, for link previews and the Share button (as on the Form 4 pages)
-    const card = cardOf(l)
-    cards.push(card)
-    data.socialImage = `assets/share/${card.file}.png`
+    const file = `launch-${String(l.no).padStart(3, "0")}`
+    data.socialImage = `assets/share/${file}.png`
     if (p.data.headline) data.socialDescription = String(p.data.headline)
-    const share = `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(l) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(`${l.no}. ${l.name}${p.data.headline ? `. ${String(p.data.headline).replace(/\.$/, "")}` : ""}`)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
+    const share = `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(l) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${file}.png" data-share-text="${esc(`${l.no}. ${l.name}${p.data.headline ? `. ${String(p.data.headline).replace(/\.$/, "")}` : ""}`)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
 
     const album = body.match(/https:\/\/www\.flickr\.com\/[^)\s]+/)?.[0]
     body = body
@@ -265,6 +308,7 @@ export function createLaunches(pages: Page[], site: Site) {
       // "x5 [[Kinéis#Kinéis IoT]]" reads as "5 × Kinéis IoT"
       .replace(/^x(\d+) *(?=\S)/gim, "$1 × ")
       .replace(/(?<!!)\[\[([^\]|#]+)#([^\]|]+)\]\]/g, "[[$1#$2|$2]]")
+    cards.push(cardOf(l, payloadText))
     const wrong = take(/^What went wrong/i)
     const back = take(/^Return to flight/i)
     const contract = take(/^Contract/i)
