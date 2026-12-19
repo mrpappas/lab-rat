@@ -984,3 +984,32 @@ article ul.a-rows.k-plain { margin-top: 0.4rem; li { grid-template-columns: 7.5r
   .k-costs ul li { grid-template-columns: minmax(0, 1fr); }
   article ul.a-rows.k-plain li { grid-template-columns: minmax(0, 1fr); }
 }
+
+/* ---------- Investor presentations (presentations in scripts/lists.ts) ---------- */
+.p-latest { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 1rem 2rem; margin: 1.3rem 0 0; padding: 1.2rem 1.4rem; border-radius: 6px; background: var(--q-lead);
+  small { display: block; color: var(--darkgray); font-size: 0.86rem; font-weight: 600; }
+  b { display: block; color: var(--dark); font-size: 2rem; line-height: 1.15; font-weight: 700; }
+  span { display: block; margin-top: 0.2rem; color: var(--darkgray); font-size: 0.95rem; }
+  p { max-width: 44rem; margin: 0.5rem 0 0; color: var(--dark); line-height: 1.45; }
+  .doc-links { margin: 0; flex-direction: column; a + a, a.internal:last-child { background: none; box-shadow: inset 0 0 0 1.5px var(--accent); color: var(--accent); } }
+}
+.p-grid { margin-top: 1rem; }
+.p-year { display: grid; grid-template-columns: 4.2rem minmax(0, 1fr); align-items: start; gap: 0 0.8rem; padding: 0.55rem 0; border-top: 1px solid var(--lightgray);
+  h3 { margin: 0.55rem 0 0; font-size: 1.15rem; }
+}
+.p-quarters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.p-q { display: flex; flex-direction: column; min-width: 0; padding: 0.7rem 0.85rem 0.75rem; border-radius: 6px; background: var(--q-tile); line-height: 1.3;
+  > b { color: var(--gray); font-size: 0.82rem; font-weight: 650; letter-spacing: 0.02em; }
+  .p-rev { color: var(--dark); font-size: 1.25rem; font-weight: 680; }
+  .p-date { color: var(--gray); font-size: 0.84rem; }
+  .p-links { display: flex; flex-wrap: wrap; gap: 0.1rem 0.9rem; margin-top: 0.5rem; font-size: 0.92rem; a, a.internal, a.external { font-weight: 640; background: none; padding: 0; } }
+  &.none { background: none; box-shadow: inset 0 0 0 1px var(--lightgray); > b { opacity: 0.6; } }
+}
+article ul.a-rows.p-other { margin-top: 0.6rem; li { grid-template-columns: 7.5rem minmax(0, 1fr); } }
+@media (max-width: 700px) {
+  .p-latest { grid-template-columns: minmax(0, 1fr); padding: 1rem; b { font-size: 1.6rem; } .doc-links { flex-direction: row; } }
+  .p-year { grid-template-columns: minmax(0, 1fr); h3 { margin: 0.2rem 0 0.5rem; } }
+  .p-quarters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .p-q.none { display: none; }
+  article ul.a-rows.p-other li { grid-template-columns: minmax(0, 1fr); }
+}

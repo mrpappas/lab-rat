@@ -219,21 +219,77 @@ export function createLists(site: Site) {
   const dateText = (v: unknown) => (v instanceof Date ? v.toISOString() : String(v ?? "")).slice(0, 10)
   const dateOf = (p: Page) => dateText(p.data.date)
   /** The tables of links in the note, with readable dates and a heading for each year. */
-  const presentations = (p: Page) =>
-    [
-      lede("The slides Rocket Lab shows with its results, at investor conferences and when it buys a company."),
-      ...p.body
-        .split(/^## +/m)
-        .slice(1)
-        .map((s) => {
-          const rows = [...s.matchAll(/^\|\s*\[(.+?)\]\((\S+?)\)\s*\|\s*([^|]*?)\s*\|/gm)].map(([, name, to, date]): [string, string, string] => {
-            const [, d, m, y] = date.match(/^(\d+)-(\w{3})-(\d\d)$/) ?? []
-            return [day(d ? new Date(`${d} ${m} 20${y} UTC`).toISOString() : date) || esc(date), `<a href="${esc(to)}">${esc(name.replace(/ Financial Results Presentation$/, " results"))}</a>`, ""]
-          })
-          return rows.length ? `## ${tidy(s.slice(0, s.indexOf("\n")).trim())}\n\n${some(rows, 12)}` : ""
+  /**
+   * Presentations: the results slides as a grid of quarters, and the other decks as a dated list.
+   * A results deck comes from its quarterly report page (the "Earnings Presentation" link under Links), so a new quarter appears by itself.
+   * The note's first table only fills in a quarter whose page has no such link. Its second table is the list of other decks.
+   */
+  const presentations = (p: Page) => {
+    const isoOf = (date: string) => {
+      const [, d, m, y] = date.trim().match(/^(\d+)-(\w{3})-(\d\d)$/) ?? []
+      const t = d ? new Date(`${d} ${m} 20${y} UTC`) : new Date(NaN)
+      return isNaN(+t) ? "" : t.toISOString().slice(0, 10)
+    }
+    type Row = { name: string; to: string; inside?: Page; date: string; about: string }
+    const tables = p.body.split(/^## +/m).slice(1).map((sec) =>
+      sec.split("\n").filter((l) => /^\|\s*\[/.test(l)).map((l): Row | null => {
+        const cells = l.replace(/\\\|/g, "\u0000").split("|").slice(1, -1).map((c) => c.replace(/\u0000/g, "|").trim())
+        const out = cells[0].match(/^\[(.+?)\]\((\S+?)\)$/)
+        const within = cells[0].match(/^\[\[([^\]|]+)\|(.+?)\]\]$/)
+        if (!out && !within) return null
+        const inside = within ? byName.get(within[1].trim()) : undefined
+        return { name: out ? out[1] : within![2], to: out ? out[2] : inside ? url(inside.dest) : "", inside, date: isoOf(cells[1] ?? ""), about: cells[2] ?? "" }
+      }).filter((r): r is Row => Boolean(r && r.to)),
+    ) // prettier-ignore
+    const [typed = [], others = []] = tables
+    const NTH: Record<string, number> = { First: 1, Second: 2, Third: 3, Fourth: 4 }
+    const quarterOf = (name: string) => {
+      const m = name.match(/^(First|Second|Third|Fourth) Quarter (\d{4})/)
+      return m ? `${m[2]} Q${NTH[m[1]]}` : /^First Half (\d{4})/.test(name) ? `${name.match(/(\d{4})/)![1]} Q2` : ""
+    }
+    const fallback = new Map(typed.map((r) => [quarterOf(r.name), r]))
+    const decks = quarters
+      .map((q) => {
+        const own = q.body.match(/\[[^\]]*Presentation[^\]]*\]\((https?:[^)\s]+)\)/)?.[1]
+        const to = own ?? fallback.get(fileName(q))?.to ?? ""
+        return { q, to, date: dateOf(q) || fallback.get(fileName(q))?.date || "" }
+      })
+      .filter((d) => d.to)
+    const out = (to: string, text: string) => `<a data-no-popover="true" href="${esc(to)}">${esc(text)}</a>`
+    const [latest] = decks
+    const hero = latest
+      ? `<div class="p-latest"><div><small>Latest results slides</small><b>${quarter(latest.q)}</b><span>${[revenue(latest.q) !== null ? `${M(revenue(latest.q)!)} revenue` : "", change(latest.q) ? `${change(latest.q)} in a year` : "", `shown ${day(latest.date)}`].filter(Boolean).join(" · ")}</span>${latest.q.data.headline ? `<p>${esc(latest.q.data.headline)}</p>` : ""}</div><div class="doc-links">${out(latest.to, "Open the slides")}${a(latest.q, "Quarterly report")}</div></div>`
+      : ""
+    const years = [...new Set(decks.map((d) => fileName(d.q).slice(0, 4)))]
+    const grid = years
+      .map((y) => {
+        const cells = [1, 2, 3, 4].map((k) => {
+          const d = decks.find((x) => fileName(x.q) === `${y} Q${k}`)
+          if (!d) return `<div class="p-q none" aria-hidden="true"><b>Q${k}</b></div>`
+          const half = /^First Half/.test(fallback.get(fileName(d.q))?.name ?? "")
+          return `<div class="p-q"><b>Q${k}</b><span class="p-rev">${revenue(d.q) !== null ? M(revenue(d.q)!) : "–"}</span><span class="p-date">${half ? "First half · " : ""}${day(d.date)}</span><span class="p-links">${out(d.to, "Slides").replace("<a ", `<a aria-label="${esc(`Slides for ${quarter(d.q)}`)}" `)}<a href="${esc(url(d.q.dest))}" aria-label="${esc(`Quarterly report for ${quarter(d.q)}`)}">Report</a></span></div>`
         })
-        .filter(Boolean),
-    ].join("\n\n")
+        return `<div class="p-year"><h3>${y}</h3><div class="p-quarters">${cells.join("")}</div></div>`
+      })
+      .join("")
+    const kindOfDeck = (name: string) => (/acquisition/i.test(name) ? "Acquisition" : /investor day|^investor presentation/i.test(name) ? "Investor day" : "Conference")
+    const other = others
+      .sort((x, y) => y.date.localeCompare(x.date))
+      .map((r) => {
+        const about = [...r.about.matchAll(/\[\[([^\]|]+)(?:\|([^\]]+))?\]\]/g)].map((m) => (byName.get(m[1].trim()) ? a(byName.get(m[1].trim())!, m[2] ?? m[1]) : esc(m[2] ?? m[1])))
+        return `<li><span class="when">${day(r.date)}</span><div>${r.inside ? a(r.inside, r.name) : out(r.to, r.name)}<span>${[esc(kindOfDeck(r.name)), r.inside ? "inside the SEC filing" : "", about.length ? `about ${about.join(", ")}` : ""].filter(Boolean).join(" · ")}</span></div></li>`
+      })
+    return [
+      lede("The slides Rocket Lab shows with its results, at investor conferences and when it buys a company."),
+      hero,
+      `## Results slides, quarter by quarter`,
+      `<p class="aside">${many(decks.length, "deck")} since Rocket Lab went public. The amount is that quarter’s revenue. “Slides” opens Rocket Lab’s own file, and “Report” opens the quarter’s page here, with the numbers and the call.</p>`,
+      `<div class="p-grid">${grid}</div>`,
+      other.length ? `## Other presentations\n\n<p class="aside">Investor days, conferences and the decks that explained a purchase.</p>\n\n<ul class="a-rows p-other">${other.join("")}</ul>` : "",
+    ]
+      .filter(Boolean)
+      .join("\n\n")
+  }
 
   // ---------- company ----------
   const explainers = () => {
