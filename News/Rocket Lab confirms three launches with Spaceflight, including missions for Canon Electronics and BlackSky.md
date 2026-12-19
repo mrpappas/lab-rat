@@ -10,6 +10,7 @@ customer:
  - "[[Spaceflight]]"
  - "[[Canon Electronics]]"
  - "[[BlackSky]]"
+contract: "[[Spaceflight Three Launch Contract 2018]]"
 tags:
  - electron
  - contract

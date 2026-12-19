@@ -4,6 +4,7 @@ source: "https://investors.rocketlabcorp.com/news-releases/news-release-details/
 author: "[[Rocket Lab Corporation]]"
 published: 2025-11-18
 customer: "[[Missile Defense Agency]]"
+contract: "[[HyCAT]]"
 mission: "[[075 - Prometheus Run]]"
 tags:
  - launch

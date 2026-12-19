@@ -6,6 +6,7 @@ mission_name: Prometheus Run
 launch_date: 2025-11-18 13:00
 outcome: ✅
 customer: "[[Missile Defense Agency]]"
+contract: "[[HyCAT]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
 vehicle: "[[HASTE]]"
 orbit_type: n/a
@@ -32,6 +33,7 @@ It was the sixth HASTE flight since [[038 - Scout's Arrow]] in 2023.
 | **Launch Date**  | 2025-11-18 13:00 UTC                                                                   |
 | **Outcome**      | ✅ Success                                                                              |
 | **Customer**     | [[Missile Defense Agency]]                                                             |
+| **Contract**     | [[HyCAT]]                                                                              |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                                                     |
 | **Vehicle**      | [[HASTE]]                                                                              |
 | **Orbit Type**   | n/a                                                                                    |

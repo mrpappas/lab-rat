@@ -6,6 +6,7 @@ mission_name: That's Not a Knife
 launch_date: 2026-02-28 00:00
 outcome: "✅"
 customer: "[[Hypersonix]]"
+contract: "[[HyCAT]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC-2]]"
 vehicle: "[[HASTE]]"
 orbit_type: "n/a"
@@ -30,6 +31,7 @@ The test was for the Defense Innovation Unit, the part of the U.S. military that
 | **Launch Date**  | 2026-02-28 00:00 UTC                                           |
 | **Outcome**      | ✅                                                              |
 | **Customer**     | [[Hypersonix]]                                                 |
+| **Contract**     | [[HyCAT]]                                                      |
 | **Location**     | [[Launch Complex 2#Launch Pad 0C]]                             |
 | **Vehicle**      | [[HASTE]]                                                      |
 | **Orbit Type**   | n/a                                                            |

@@ -6,6 +6,7 @@ author:
 published: 2024-03-21
 description: "*The mission was Rocket Lab’s first launch for the National Reconnaissance Office from U.S. soil following four previous successful launches for the agency from New Zealand*"
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission: "[[046 - Live And Let Fly]]"
 tags:
   - launch

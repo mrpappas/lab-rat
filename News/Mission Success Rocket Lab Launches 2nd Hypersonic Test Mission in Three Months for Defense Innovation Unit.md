@@ -4,6 +4,7 @@ source: "https://rocketlabcorp.com/updates/mission-success-rocket-lab-launches-2
 author: "[[Rocket Lab]]"
 published: 2026-02-27
 customer: "[[Hypersonix]]"
+contract: "[[HyCAT]]"
 mission: "[[082 - That's Not A Knife]]"
 tags: 
 - launch

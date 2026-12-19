@@ -7,6 +7,7 @@ mission_name: Live And Let Fly
 launch_date: 2024-03-21 07:25
 outcome: ✅
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 location: "[[Launch Complex 2#Launch Pad 0C|LC2-0]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ The payloads were classified. They were later identified as [USA 352](https://sp
 | **Launch Date**     | 2024-03-21 07:25 UTC                                                                                                                                      |
 | **Outcome**         | ✅ Success                                                                                                                                                 |
 | **Customer**        | [[National Reconnaissance Office (NRO)]]                                                                                                                  |
+| **Contract**        | [[NRO RASR]]                                                                                                                                              |
 | **Location**        | [[Launch Complex 2#Launch Pad 0C]]                                                                                                                        |
 | **Vehicle**         | [[Electron]]                                                                                                                                              |
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                                                            |

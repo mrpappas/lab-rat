@@ -11,6 +11,7 @@ customer:
   - "[[NASA]]"
   - "[[National Reconnaissance Office (NRO)]]"
   - "[[UNSW Canberra Space]]"
+contract: "[[NRO RASR]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -37,6 +38,7 @@ Rocket Lab had launched for the first two before, on [[011 - Birds of a Feather]
 | **Launch Date**  | 2020-06-13 05:12                                                                                   |
 | **Outcome**      | ✅ Success                                                                                          |
 | **Customer**     | [[Boston University]], [[NASA]], [[National Reconnaissance Office (NRO)]], [[UNSW Canberra Space]] |
+| **Contract**     | [[NRO RASR]]                                                                                       |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                  |
 | **Vehicle**      | [[Electron]]                                                                                       |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                  |

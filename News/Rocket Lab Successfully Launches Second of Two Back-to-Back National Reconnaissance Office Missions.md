@@ -6,6 +6,7 @@ author:
 published: 2022-08-04
 description: "*Long Beach, California. August 4, 2022* – Rocket Lab USA, Inc (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a leading launch and space systems company, has successfully launched its second of two back-to-back national security missions for the National Reconnaissance Office (NRO)."
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission: "[[029 - Antipodean Adventure]]"
 tags:
   - launch

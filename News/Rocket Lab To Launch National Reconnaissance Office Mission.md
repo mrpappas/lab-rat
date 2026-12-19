@@ -7,6 +7,7 @@ published: 2020-01-20
 description: "*Rocket Lab To Launch National Reconnaissance Office Mission *"
 customer:
   - "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 mission:
   - "[[011 - Birds of a Feather]]"
 tags:

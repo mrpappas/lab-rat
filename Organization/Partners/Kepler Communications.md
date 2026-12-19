@@ -9,7 +9,7 @@ Website: https://kepler.space/
 
 Kepler Communications is a Canadian company that provides communications by satellite.
 
-In the third quarter of 2026 it signed for one dedicated launch on [[Neutron]]. Rocket Lab has not given the year. Nothing has flown yet, and Neutron itself has not flown.
+Rocket Lab announced on August 10, 2026 that Kepler had booked one dedicated launch on [[Neutron]] from [[Launch Complex 3]] in Virginia, no earlier than 2028. It will carry several Kepler satellites. Nothing has flown yet, and Neutron itself has not flown.
 
 ## Launches
 

@@ -38,6 +38,13 @@ A collection of multi-award contracts and frameworks that Rocket Lab is on (or c
 29. [[HawkEye 360 Three Launch Contract 2022]] - HawkEye 360
 30. [[Kinéis Five Launch Contract 2021]] - Kinéis
 31. [[JAXA Two Launch Contract 2025]] - JAXA
+32. [[NRO RASR]] - National Reconnaissance Office
+33. [[HyCAT]] - Defense Innovation Unit
+34. [[Spaceflight Three Launch Contract 2018]] - Spaceflight
+35. [[Confidential Neutron Two Launch Contract 2024]] - Confidential customer
+36. [[Confidential Neutron and Electron Launch Contract 2026]] - Confidential customer
+37. [[ICEYE Three Neutron Launch Contract 2026]] - ICEYE
+38. [[Muon Space Two Neutron Launch Contract 2026]] - Muon Space
 
 ## VADR
 

@@ -7,6 +7,7 @@ mission_name: Wise One Looks Ahead
 launch_date: 2022-07-13 06:30
 outcome: ✅
 customer: "[[National Reconnaissance Office (NRO)]]"
+contract: "[[NRO RASR]]"
 location: "[[Launch Complex 1#Launch Pad A|LC1-A]]"
 vehicle: "[[Electron]]"
 orbit_type: "[[Orbits#LEO]]"
@@ -31,6 +32,7 @@ This was mission NROL-162 for the [[National Reconnaissance Office (NRO)]], the 
 | **Launch Date**  | 2022-07-13 06:30                                                                                      |
 | **Outcome**      | ✅ Success                                                                                             |
 | **Customer**     | [[National Reconnaissance Office (NRO)]]                                                              |
+| **Contract**     | [[NRO RASR]]                                                                                          |
 | **Location**     | [[Launch Complex 1#Launch Pad A]]                                                                     |
 | **Vehicle**      | [[Electron]]                                                                                          |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                        |
