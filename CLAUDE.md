@@ -9,7 +9,7 @@ Before doing anything, read `.site/README.md` and `.site/scripts/prepare.ts`.
 - Repo: https://github.com/mrpappas/lab-rat (public). It is an Obsidian vault, edited in Obsidian with the Obsidian Git plugin.
 - The website is in the `.site` folder (Quartz 5, customised). Cloudflare Workers rebuilds it whenever `main` changes.
 - Test site: https://rklb-wiki.mrbenpappas.workers.dev/
-- Live site: https://rklb.wiki, moved here from Obsidian Publish on 2026-12-16. Anything merged into `main` goes live after a few minutes. The domain is registered at Namecheap and managed in Cloudflare.
+- Live site: https://rklb.wiki, moved here from Obsidian Publish on 2026-12-16. Anything merged into `main` goes live after a few minutes. The domain is registered and managed at Cloudflare (it renews each December 20).
 - Keep the `www` record in Cloudflare. It sends www.rklb.wiki to rklb.wiki, even though it still names Obsidian.
 - This file is left out of the website by `SKIP_FILES` in `.site/scripts/prepare.ts`.
 
@@ -199,7 +199,7 @@ The owner approved these rules, the mockup and the "Flight deck" colors on 2026-
 
 ## Automation
 
-The owner agreed this plan on 2026-12-18. The ripple map and the checker are built.
+The owner agreed this plan on 2026-12-18. The ripple map, the checker and the SEC watcher are built.
 
 - One event, one pull request. An event is a news release, an SEC filing, or a change on Rocket Lab's website. Its pull request holds every page the event changes, in any section. `.site/automation/ripple-map.md` has the checklist for each kind of event and the layout of the pull request's report. Follow it for every event, by hand or automated.
 - Most of the ripple is automatic, because lists and related pages build themselves from properties. The checklists cover what is typed by hand in more than one place.
@@ -208,10 +208,12 @@ The owner agreed this plan on 2026-12-18. The ripple map and the checker are bui
 - `npm run site` runs the checker first and only prints what it finds, so the website's build never fails because of it. `npm run check` fails on a `PROBLEM`. The Action `.github/workflows/check.yml` runs it on every pull request and after every change to `main`, and shows a red cross if it fails. Fix every `PROBLEM` before opening a pull request, and name each `LOOK` you leave in it.
 - A new rule about how pages must agree gets a check in `check.ts` in the same pull request.
 - Four `LOOK` lines were there from the start: two filings whose file names don't begin with the usual date (renaming them changes their addresses, so ask the owner), and two that link `Insider` to "Vector Acquisition Partners, L.P.", which has no page.
-- Planned, in this order: (1) watchers: scheduled GitHub Actions, without AI, that compare the SEC's filing list, Rocket Lab's news page and its launch list with the vault every 10 to 15 minutes and open a GitHub issue for each new item; (2) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (3) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
+- The SEC watcher (`.site/automation/watch-sec.mjs`, run every 15 minutes by `.github/workflows/watch-sec.yml`) downloads the SEC's list and opens one issue, with the labels `inbox` and `sec-filing`, for each filing of the last 60 days that the archive lacks. It uses no AI and changes no pages. The archive "has" a filing when its SEC number is the name of a PDF in `Vault-Assets/PDFs` or is written on a page in `Filings`. So a page that stands for several filings (the same document filed once per registration, or a Form 425 that copies an 8-K) must name every SEC number in its notes. Closing an issue without a page means "not wanted": the watcher never opens the same filing twice. It skips UPLOAD, CORRESP and DRS.
+- The watchers tell the SEC and other sites who they are with the address `alerts@rklb.wiki`. Cloudflare Email Routing forwards it to the owner's own inbox. There is no separate mailbox to check.
+- Planned, in this order: (1) two more watchers of the same kind, for Rocket Lab's news page and its launch list; (2) a scheduled task on the owner's Claude subscription that works through the open issues and opens the pull requests; (3) a weekly sweep of Rocket Lab's hardware, team and contact pages, and of the pages with the oldest `last_checked`.
 - The repo is public, so the agent only works on issues opened by the owner or by the watchers.
 - Tips (a launch tracker such as Space Launch Now, or X if a way to read it is found) open an issue as a clue. They are never a source on their own: see "A tip" in the ripple map.
-- Not tested yet: whether GitHub's servers can download Rocket Lab's pages, and an email address on rklb.wiki (Cloudflare Email Routing) that starts the watchers the moment Rocket Lab's email alert arrives.
+- Not tested yet: whether GitHub's servers can download Rocket Lab's pages, and having an email alert from Rocket Lab to `alerts@rklb.wiki` start the watchers the moment it arrives. How the filing PDFs are made is not automated either: the SEC publishes web pages, not PDFs.
 
 ## Plan (one section per chat)
 
@@ -219,7 +221,7 @@ The owner agreed this plan on 2026-12-18. The ripple map and the checker are bui
 
 1. **Upcoming launches.** First version made on 2026-12-18 (the pull request from `upcoming-launches`): one list, not a page per launch, as the owner decided. See "Upcoming launches" under "Launch pages". A launch page for a planned launch comes later, once a launch is close (for example when the rocket is on the pad), and is part of the automation.
 2. **Mission pages and list: the design.** The owner approved the mockup on 2026-12-18. It is built in the pull request from `missions-5-design` (`.site/scripts/missions.ts`). See "Mission pages".
-3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Next: the SEC watcher.
+3. **Last: automation.** See "Automation". The ripple map was written on 2026-12-18 (the pull request from `automation-1-ripple-map`) and tried by hand on the December 18 release (the pull request from `news-2026-12-18-space-force-launch`). The checker followed (the pull request from `automation-2-checker`). Then the SEC watcher (the pull request from `automation-3-sec-watcher`). Next: the watchers for Rocket Lab's news page and launch list, then the scheduled task that works through the issues.
 4. **Contracts: a full review.** The owner asked for this on 2026-12-18 and wants to go through the data thoroughly, so agree the scope with them before changing pages. What a first look found:
    - The 11 pages in `Contracts & Vehicles` were mostly written in mid-2025 and have not been checked against their sources since. Some still give plans as the future: MACH-TB has flights due in "Q4 2025" and "Q1 2026", and the PWSA entry has awards "expected October 2025".
    - Missing pages. Known: the U.S. Space Force's $266 million Rocket Systems Launch Program contract (July 2026; 12 suborbital launches and up to six more), which also has no News page for its award. Launch 103 was its first flight: once the page exists, add it as `contract` on 103 and on the December 18, 2026 release. To find the others, go through the 62 news pages tagged `contract` or `award`, and the 8-Ks.

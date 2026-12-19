@@ -26,6 +26,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `quartz.config.yaml` holds the site settings.
 - `old-pages.txt` lists the pages that were on Obsidian Publish, so their old addresses still work. New pages don’t belong in it.
 - `scripts/check.ts` is the checker. It looks for pages that contradict each other (a flown launch still listed as upcoming, a filing whose date and file name differ) and prints them in plain words. `npm run site` runs it first and only prints. `npm run check` fails if there is a problem, and `.github/workflows/check.yml` runs that on every pull request.
+- `automation/watch-sec.mjs` is the SEC watcher. Every 15 minutes `.github/workflows/watch-sec.yml` runs it, and it opens a GitHub issue for each new SEC filing the archive has no page for. It is not part of the build.
 - `automation/ripple-map.md` is the checklist of which pages change for each kind of event (a launch, a release, a filing). It is not part of the build.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
