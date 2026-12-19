@@ -30,6 +30,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `automation/watch-sec.mjs` is the SEC watcher. Every 15 minutes `.github/workflows/watch-sec.yml` runs it, and it opens a GitHub issue for each new SEC filing the archive has no page for. It is not part of the build.
 - `automation/watch-launches.mjs` is the launch watcher. Once an hour `.github/workflows/watch-launches.yml` runs it. It asks a launch tracker, and opens an issue when a Rocket Lab launch has flown or is close and the archive doesn't show it. `automation/lib.mjs` holds what the watchers share.
 - `automation/agent.md` is what the inbox agent is told to do: the scheduled Claude session that turns inbox issues into pull requests.
+- `automation/weekly.md` is what the weekly check is told to do: catch quiet changes and report on the automation's health. `automation/health.mjs` prints that health report, and `automation/status.mjs` writes it into the issue "Automation status" every three hours (`.github/workflows/status.yml`).
 - `automation/ripple-map.md` is the checklist of which pages change for each kind of event (a launch, a release, a filing). It is not part of the build.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
