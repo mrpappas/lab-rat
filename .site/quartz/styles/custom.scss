@@ -47,6 +47,8 @@ article table {
   th { text-align: left; font-weight: 650; border-bottom: 2px solid var(--fill); color: var(--dark); }
   th, td { padding: 0.5rem 0.9rem 0.5rem 0; vertical-align: middle; min-width: 0; }
   td { border-bottom: 1px solid var(--lightgray); }
+  /* long patent numbers (Patents page) may wrap on a phone rather than widen the table */
+  td a[href^="https://patents.google.com/patent/"] { overflow-wrap: anywhere; }
   tbody tr:hover td { background: var(--highlight); }
   ul { margin: 0; padding: 0; list-style: none; }
   a.internal { text-decoration: none; }
