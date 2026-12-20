@@ -297,42 +297,43 @@ export const buildStatusScript = `document.addEventListener("nav", () => {
     root.dataset.ready = "1"
     root.classList.add("js")
     const views = JSON.parse(svg.dataset.views)
-    let apart = false, open = true, box = null, raf = 0, timer = 0, front = false
-    // Stage 2: its parts, and the part drawn after them, which they go back in front of when the fairing closes
+    let apart = false, open = true, box = null, raf = 0, wasOut = false
+    // Stage 2 stays behind the fairing. A copy of it, in front of the open halves and cut off at the seam, fades in once it has risen,
+    // so it ends up in front without a jump. The copy has no labels and moves with the original.
     const stage2 = [...svg.querySelectorAll(".p")].filter((g) => g.querySelector("[data-slide]"))
-    const anchor = stage2.length ? stage2[stage2.length - 1].nextElementSibling : null
-    const OPEN_MS = 500, SLIDE_MS = 800 // the halves open in 0.5 s (custom.scss), then Stage 2 slides up
+    const fronts = stage2.map((g) => {
+      const c = g.cloneNode(true)
+      c.removeAttribute("id"); c.removeAttribute("tabindex"); c.removeAttribute("role"); c.removeAttribute("aria-label"); c.setAttribute("aria-hidden", "true")
+      for (const l of c.querySelectorAll(".lab")) l.remove()
+      c.classList.add("front"); c.setAttribute("clip-path", "url(#ns-above)"); c.style.opacity = "0"; c.style.pointerEvents = "none"
+      svg.appendChild(c)
+      return c
+    })
+    const OPEN_MS = 500, SLIDE_MS = 800, FADE_MS = 250 // the halves open, then Stage 2 slides up, then it comes to the front
+    const HINGE = "transform 500ms cubic-bezier(0.3, 0.7, 0.2, 1) ", SLIDE = "transform " + SLIDE_MS + "ms cubic-bezier(0.45, 0, 0.25, 1) ", FADE = "opacity " + FADE_MS + "ms ease "
     const narrow = () => stage.clientWidth < 560
     const setBox = (b) => { box = b; svg.setAttribute("viewBox", b.map((n) => n.toFixed(1)).join(" ")) }
-    const shift = (g, slid) => {
-      let [dx, dy] = apart ? g.dataset.mv.split(",").map(Number) : [0, 0]
-      if (slid && g.dataset.slide) { const [sx, sy] = g.dataset.slide.split(",").map(Number); dx += sx; dy += sy }
-      g.style.transform = dx || dy ? "translate(" + dx + "px," + dy + "px)" : "none"
-    }
-    const slides = () => svg.querySelectorAll(".mv[data-slide]")
-    // While Stage 2 is out it is drawn in front of the open halves, cut off at the seam, so it seems to come out of the interstage
-    const toFront = () => { for (const g of stage2) { g.setAttribute("clip-path", "url(#ns-above)"); svg.appendChild(g) } front = true }
-    const toBack = () => { for (const g of stage2) { g.removeAttribute("clip-path"); anchor ? svg.insertBefore(g, anchor) : svg.appendChild(g) } front = false }
     const apply = (now) => {
       stage.classList.toggle("narrow", narrow())
       stage.classList.toggle("apart", apart)
       const instant = now || matchMedia("(prefers-reduced-motion: reduce)").matches
-      // Opening: the halves open first, then Stage 2 slides up out of Stage 1. Closing: Stage 2 goes back in, then the halves close.
+      // Opening: halves open, Stage 2 slides up, then fades to the front. Closing: back behind, slides down, then the halves close.
       const out = open && !apart
-      const wasOut = front
-      clearTimeout(timer)
-      for (const g of svg.querySelectorAll(".mv[data-mv]:not([data-slide])")) shift(g, false)
-      for (const g of slides()) { g.style.transitionDuration = SLIDE_MS + "ms"; g.style.transitionTimingFunction = "cubic-bezier(0.45, 0, 0.25, 1)" } // a smooth start and stop
-      if (out) {
-        const rise = () => { if (!front) { toFront(); svg.getBoundingClientRect() } for (const g of slides()) shift(g, true) }
-        if (instant || front) rise(); else timer = setTimeout(rise, OPEN_MS)
-      } else {
-        for (const g of slides()) shift(g, false)
-        if (front) { if (instant) toBack(); else timer = setTimeout(toBack, SLIDE_MS) }
+      const rising = out && !wasOut, sinking = !out && wasOut
+      wasOut = out
+      const t = (what, delay) => (instant ? "none" : what + delay + "ms")
+      for (const g of svg.querySelectorAll(".mv[data-mv]")) {
+        let [dx, dy] = apart ? g.dataset.mv.split(",").map(Number) : [0, 0]
+        if (g.dataset.slide) {
+          if (out) { const [sx, sy] = g.dataset.slide.split(",").map(Number); dx += sx; dy += sy }
+          g.style.transition = t(SLIDE, rising ? OPEN_MS : sinking ? FADE_MS : 0)
+        }
+        g.style.transform = dx || dy ? "translate(" + dx + "px," + dy + "px)" : "none"
       }
+      for (const c of fronts) { c.style.transition = t(FADE, rising ? OPEN_MS + SLIDE_MS : 0); c.style.opacity = out ? "1" : "0"; c.style.pointerEvents = out ? "" : "none" }
       const angle = open ? 26 : apart ? 13 : 0
-      const wait = !out && wasOut && !instant ? SLIDE_MS : 0 // the halves wait for Stage 2 to be back inside
-      for (const g of svg.querySelectorAll(".hinge")) { g.style.transitionDelay = wait + "ms"; g.style.transform = "rotate(" + g.dataset.side * angle + "deg)" }
+      const wait = !open && sinking ? FADE_MS + SLIDE_MS : 0 // the halves wait for Stage 2 to be back inside
+      for (const g of svg.querySelectorAll(".hinge")) { g.style.transition = t(HINGE, wait); g.style.transform = "rotate(" + g.dataset.side * angle + "deg)" }
       const to = views[(narrow() ? "narrow" : "wide") + (apart ? "Apart" : "")]
       cancelAnimationFrame(raf)
       if (now || !box || matchMedia("(prefers-reduced-motion: reduce)").matches) return setBox(to)
