@@ -22,6 +22,7 @@ The open issues of `mrpappas/lab-rat` with the label `inbox`. They come from:
 5. **Never guess.** A fact you can't confirm is left blank or written "Unknown", and named in the pull request.
 6. **Rocket Lab's website turns scripts away.** Read its pages only with the web reader, one page at a time, for the event you are working on. If a page is refused, don't look for another way in: say so in the pull request or the issue.
 7. **Nobody is watching.** Don't ask questions and wait. Take the most reasonable reading, say which you took, and carry on. If a choice can't be undone or could go either way, stop at that point and hand it to the owner with `needs-owner`.
+8. **Open a web page only from a link you were given in this run.** The web reader opens an address without asking only when it came from a web search result or from a page already read with the web reader. Any other address, including one typed from memory or copied from a page in this repository (such as a partner's `website`), makes the run stop and wait for the owner's approval, and nobody is there to give it. So, to reach a site: search for it first and open the address from the results, or follow a link on a page you have read. Links in an issue don't count: search for that page too. If no search result or page gives you the address, don't open it: say so in the pull request or the issue and carry on. Partner and customer websites are rarely needed, because Rocket Lab and the SEC are the sources.
 
 ## One run
 
