@@ -22,7 +22,8 @@ Rocket Lab has not put out a release of its own about it. The facts here come fr
 | Lender | Office of Strategic Capital, U.S. Department of War |
 | Amount | \$150 million |
 | Status | Conditional promise, announced November 9, 2026 |
-| Interest and length | Not confirmed |
+| Interest | SOFR plus 1 percentage point, as [[Adam Spice]] gave it. SOFR is the overnight rate that U.S. banks use as a base for loans |
+| Length | Not confirmed |
 | Borrowed | Nothing, as far as any source shows |
 
 ## What the money would be for
@@ -34,9 +35,12 @@ Rocket Lab has not put out a release of its own about it. The facts here come fr
 
 ## Timeline
 
-- 2026-11-09: The Office of Strategic Capital announced the conditional loan.
+- 2026-11-09: The Office of Strategic Capital announced the conditional loan. On that day’s earnings call, Adam Spice gave the rate as SOFR plus 100 basis points.
+- 2026-11-21: Spice said that much of the money could be drawn on the first day, against spending already made.
 
 ## Sources
 
 - [Air & Space Forces Magazine: Pentagon Gives $150M Loan to Rocket Lab](https://www.airandspaceforces.com/pentagon-150m-loan-rocket-lab-new-launch-vehicle-cadence/) (the press, reporting the Pentagon's announcement)
+- [Department of War: the announcement](https://www.war.gov/News/Releases/Release/Article/4644766/the-department-of-wars-office-of-strategic-capital-signs-150-million-conditiona/), November 9, 2026
+- [Q3 2026 earnings call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/): the rate.
 - [[Scott O Q3 2026 Interview]]: Adam Spice on the loan.
