@@ -41,7 +41,7 @@ Not flown yet. Rocket Lab's spacecraft missions list says "From 2029". No launch
 
 - 2025-12-17: Date of the contract, as given in the SEC filing.
 - 2025-12-19: Rocket Lab filed the contract and its press release with the SEC.
-- 2026-05-27: Rocket Lab announced it had passed the System Requirements Review (SRR).
+- 2026-05-27: Rocket Lab announced it had passed the System Requirements Review (SRR): [[Rocket Lab Achieves Milestone for Missile Defense Constellation, Passes System Requirements Review for SDA Tracking Layer Tranche 3|release]].
 
 ## Filings
 

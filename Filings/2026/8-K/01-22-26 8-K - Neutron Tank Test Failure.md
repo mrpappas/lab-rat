@@ -22,6 +22,7 @@ Attached:
 - The first-stage tank for [[Neutron]] burst during a hydrostatic pressure test, in which a tank is filled with water and pressurized.
 - Rocket Lab said the test stand was not badly damaged and that the next tank was already being built.
 - The effect on the launch date was not yet known. The company said it would give an update with its Q4 results in February.
+- The press release is in [[Rocket Lab Neutron Test Update]].
 
 ---
 ## Filing

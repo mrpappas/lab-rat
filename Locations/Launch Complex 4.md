@@ -42,7 +42,7 @@ Wikipedia: https://en.wikipedia.org/wiki/Pacific_Spaceport_Complex_%E2%80%93_Ala
 
 ## Sources
 
-- [Rocket Lab Unveils GHOST Deployable Launch System](https://investors.rocketlabcorp.com/node/13021/pdf), August 10, 2026
+- [[Rocket Lab Unveils GHOST Deployable Launch System to Enable Responsive Space Missions Worldwide|Rocket Lab Unveils GHOST Deployable Launch System]], August 10, 2026
 - [[Rocket Lab Announces Second Quarter 2026 Financial Results]]
 - [[Upcoming Launches]]
 - [[Rocket Lab Launches First Mission Under Record $266M Contract with U.S. Space Force]]

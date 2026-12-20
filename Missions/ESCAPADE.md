@@ -66,8 +66,9 @@ Because it launched outside a standard Earth–Mars transfer window, ESCAPADE fl
 - 2024-07: Both spacecraft completed environmental testing.
 - 2024-08: The spacecraft were shipped to Florida. The October 2024 launch was later scrubbed.
 - 2025-11-13: Launched on New Glenn at 20:55 UTC.
+- 2026-02-26: Rocket Lab finished commissioning both spacecraft near the Sun-Earth L2 point and prepared to hand control to UC Berkeley: [[Rocket Lab Completes Spacecraft Commissioning for NASA's ESCAPADE Mars Mission|release]].
 - 2026-11-07: Blue performed its powered Earth flyby, departing for Mars.
-- 2026-11-09: Gold performed its powered Earth flyby two days later.
+- 2026-11-09: Gold performed its powered Earth flyby two days later. Each made one burn of about 10 minutes: [[Twin Satellites Built by Rocket Lab for NASA's ESCAPADE Mission Complete Successful Trans-Mars Injection Burns, Setting Course for the Red Planet|release]].
 - 2027-09: Planned Mars orbit insertion. An 11-month science phase begins once both spacecraft reach their science orbits.
 
 ## News

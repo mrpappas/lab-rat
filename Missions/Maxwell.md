@@ -61,7 +61,7 @@ Rocket Lab did not launch it. At the time of the announcement, launch was planne
 - 2022-04: NASA made its CSP awards, including to Viasat and to Inmarsat Government.
 - 2022-11-03: Inmarsat Government selected Rocket Lab to develop an L-band radio for its CSP work.
 - 2024-03-07: Viasat selected Rocket Lab to build the spacecraft bus.
-- 2026-10-20: Maxwell launched on a Falcon 9. Viasat's demonstrations run for about five months, through March 2027.
+- 2026-10-20: Maxwell launched on a Falcon 9. Viasat's demonstrations run for about five months, through March 2027. [[Rocket Lab-built spacecraft successfully launched for Viasat mission to advance NASA Communications Services Project demonstration|Viasat release]]
 
 ## News
 

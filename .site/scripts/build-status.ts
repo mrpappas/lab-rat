@@ -104,8 +104,17 @@ const M = 12
 const CX = 350
 const X = (x: number) => +(CX + x * M).toFixed(1)
 const Y = (y: number) => +(-y * M).toFixed(1)
+/**
+ * The fairing, in metres from the base. Rocket Lab gives the height (43 m) and the diameters, not the fairing's length:
+ * about 9 m is measured from its renderings (the landing render and the separation render), with the canards just below the seam.
+ */
+const SEAM = 34 // where the fairing meets Stage 1, and where its halves are hinged
+const NOSE = 35 // where the straight part ends and the round nose begins
+const TIP = 43
+/** How far Stage 2 slides up out of Stage 1 when the fairing is open, so its vacuum engine shows above the seam. */
+const SLIDE = 8.5
 /** Half the width of the vehicle at a height: 7 m at the base, a gentle taper, then a round-nosed fairing. */
-const hw = (y: number) => (y <= 28 ? 3.5 - (0.8 * y) / 28 : y <= 34 ? 2.7 : 2.7 * Math.sqrt(Math.max(0, 1 - ((y - 34) / 9) ** 2)))
+const hw = (y: number) => (y <= 28 ? 3.5 - (0.8 * y) / 28 : y <= NOSE ? 2.7 : 2.7 * Math.sqrt(Math.max(0, 1 - ((y - NOSE) / (TIP - NOSE)) ** 2)))
 const poly = (pts: [number, number][]) => "M" + pts.map((p) => `${X(p[0])} ${Y(p[1])}`).join("L") + "Z"
 /** One section of the body between two heights, with a tank dome on top or underneath if it has one (its height in metres). */
 function barrel(y0: number, y1: number, domeTop = 0, domeBottom = 0) {
@@ -119,36 +128,37 @@ function barrel(y0: number, y1: number, domeTop = 0, domeBottom = 0) {
     "Z"
   )
 }
-const half = (s: number) => `M${X(0)} ${Y(28)}L${X(s * 2.7)} ${Y(28)}L${X(s * 2.7)} ${Y(34)}A${2.7 * M} ${9 * M} 0 0 ${s > 0 ? 0 : 1} ${X(0)} ${Y(43)}Z`
+const half = (s: number) => `M${X(0)} ${Y(SEAM)}L${X(s * 2.7)} ${Y(SEAM)}L${X(s * 2.7)} ${Y(NOSE)}A${2.7 * M} ${(TIP - NOSE) * M} 0 0 ${s > 0 ? 0 : 1} ${X(0)} ${Y(TIP)}Z`
 const nozzle = (x: number, top: number, bottom: number, wt: number, wb: number) => poly([[x - wt, top], [x + wt, top], [x + wb, bottom], [x - wb, bottom]])
 const leg = (s: number) => poly([[s * (hw(13) - 0.3), 13], [s * hw(13), 13], [s * (hw(2.6) + 0.7), 2.6], [s * (hw(0.3) + 0.7), 0.3], [s * (hw(0.3) - 0.3), 0.3]])
-const canard = (s: number) => poly([[s * 2.6, 26.3], [s * 4.1, 26.0], [s * 4.1, 27.5], [s * 2.6, 28.1]])
+const canard = (s: number) => poly([[s * 2.6, SEAM - 1.8], [s * 4.1, SEAM - 2.1], [s * 4.1, SEAM - 0.6], [s * 2.6, SEAM]])
 
 /**
  * The pieces of each part, in the order they are drawn (a later one covers an earlier one, which hides the tank domes until the vehicle is pulled apart).
  * `mv` is how far a piece moves when the vehicle is pulled apart, and `lab` is [x, y of the point the label's line starts from, height of the label] in metres.
+ * `slide` marks the parts of Stage 2, which rise out of Stage 1 by SLIDE when the fairing is open, as the suspended stage is released.
  */
 type Piece = { mv: [number, number]; d: string[] }
-type Shape = { id: string; pieces?: Piece[]; halves?: [number, number]; barge?: boolean; lab?: [number, number, number]; labMv?: [number, number]; left?: boolean }
+type Shape = { id: string; pieces?: Piece[]; halves?: [number, number]; barge?: boolean; lab?: [number, number, number]; labMv?: [number, number]; left?: boolean; slide?: boolean }
 const SHAPES: Shape[] = [
   { id: "pad", pieces: [{ mv: [0, 58], d: [poly([[-9.5, -4.9], [9.5, -4.9], [9.5, -4.2], [-9.5, -4.2]]), poly([[-4.4, -4.2], [-3.4, -4.2], [-3.4, -0.05], [-4.4, -0.05]]), poly([[3.4, -4.2], [4.4, -4.2], [4.4, -0.05], [3.4, -0.05]])] }], lab: [9.5, -4.55, -5.3] },
   { id: "engines", pieces: [{ mv: [0, 30], d: [-2.5, -1.25, 0, 1.25, 2.5].map((x) => nozzle(x, 0.1, -1.9, 0.3, 0.6)) }], lab: [3.1, -1.5, -2.1] },
   { id: "aft", pieces: [{ mv: [0, -35], d: [barrel(3, 10, 0, 1.4)] }], lab: [hw(8), 8, 8] },
   { id: "mid", pieces: [{ mv: [0, -70], d: [barrel(10, 18, 1.2)] }], lab: [hw(14), 14, 14] },
   { id: "fwd", pieces: [{ mv: [0, -110], d: [barrel(18, 24, 1.6)] }], lab: [hw(21), 21, 21] },
-  { id: "avac", pieces: [{ mv: [-92, -150], d: [nozzle(0, 30.7, 30.0, 0.4, 0.4), `M${X(-0.38)} ${Y(30)}Q${X(-1.1)} ${Y(28.6)} ${X(-1.45)} ${Y(26.8)}L${X(1.45)} ${Y(26.8)}Q${X(1.1)} ${Y(28.6)} ${X(0.38)} ${Y(30)}Z`] }], lab: [-1.2, 28, 27.6], left: true },
-  { id: "stage2", pieces: [{ mv: [-92, -172], d: [`M${X(-1.95)} ${Y(31.8)}L${X(-1.95)} ${Y(35.6)}A${1.95 * M} ${1.2 * M} 0 0 1 ${X(1.95)} ${Y(35.6)}L${X(1.95)} ${Y(31.8)}A${1.95 * M} ${1.2 * M} 0 0 1 ${X(-1.95)} ${Y(31.8)}Z`, poly([[-1.3, 36.6], [1.3, 36.6], [0.9, 37.6], [-0.9, 37.6]])] }], lab: [-1.95, 32.6, 32.4], left: true },
-  { id: "interstage", pieces: [{ mv: [0, -150], d: [barrel(24, 28)] }], lab: [hw(25.2), 25.2, 24.6] },
+  { id: "avac", pieces: [{ mv: [-92, -150], d: [nozzle(0, 30.7, 30.0, 0.4, 0.4), `M${X(-0.38)} ${Y(30)}Q${X(-1.1)} ${Y(28.6)} ${X(-1.45)} ${Y(26.8)}L${X(1.45)} ${Y(26.8)}Q${X(1.1)} ${Y(28.6)} ${X(0.38)} ${Y(30)}Z`] }], lab: [-1.2, 28, 27.6], left: true, slide: true },
+  { id: "stage2", pieces: [{ mv: [-92, -172], d: [`M${X(-1.95)} ${Y(31.8)}L${X(-1.95)} ${Y(35.6)}A${1.95 * M} ${1.2 * M} 0 0 1 ${X(1.95)} ${Y(35.6)}L${X(1.95)} ${Y(31.8)}A${1.95 * M} ${1.2 * M} 0 0 1 ${X(-1.95)} ${Y(31.8)}Z`, poly([[-1.3, 36.6], [1.3, 36.6], [0.9, 37.6], [-0.9, 37.6]])] }], lab: [-1.95, 32.6, 32.4], left: true, slide: true },
+  { id: "interstage", pieces: [{ mv: [0, -150], d: [barrel(24, SEAM)] }], lab: [hw(27), 27, 25.4] },
   { id: "thrust", pieces: [{ mv: [0, 0], d: [barrel(0, 3)] }], lab: [hw(1.6), 1.6, 1.4] },
-  { id: "fairing", halves: [0, -190], lab: [2.7, 35, 36], labMv: [0, -190] },
-  { id: "canards", pieces: [{ mv: [-22, -150], d: [canard(-1)] }, { mv: [22, -150], d: [canard(1)] }], lab: [4.1, 27, 28.6], labMv: [22, -150] },
+  { id: "fairing", halves: [0, -190], lab: [hw(38.5), 38.5, 36.4], labMv: [0, -190] },
+  { id: "canards", pieces: [{ mv: [-22, -150], d: [canard(-1)] }, { mv: [22, -150], d: [canard(1)] }], lab: [4.1, SEAM - 1.2, 31], labMv: [22, -150] },
   { id: "legs", pieces: [{ mv: [-26, 0], d: [leg(-1)] }, { mv: [26, 0], d: [leg(1)] }], lab: [hw(4.8) + 0.6, 4.8, 4.8], labMv: [26, 0] },
   { id: "barge", barge: true },
 ]
 const LX = CX + 108 // where the labels on the right start
 const LXL = CX - 62 // and the ones on the left, for the parts inside the vehicle
 /** The part of the drawing that is shown: [x, y, width, height]. The browser moves between these when the vehicle is pulled apart. */
-const VIEW = { wide: [8, -548, 664, 628], wideApart: [8, -748, 664, 884], narrow: [150, -548, 400, 628], narrowApart: [150, -748, 400, 884], mini: [296, -524, 108, 556] }
+const VIEW = { wide: [8, -572, 664, 652], wideApart: [8, -748, 664, 884], narrow: [150, -572, 400, 652], narrowApart: [150, -748, 400, 884], mini: [296, -524, 108, 556] }
 
 export function createBuildStatus(pages: Page[], site: Site) {
   const note = pages.find((p) => p.src === BUILD_STATUS)
@@ -184,18 +194,20 @@ export function createBuildStatus(pages: Page[], site: Site) {
   }
   /** The whole vehicle. `mini` is the small copy on the banner: closed, without labels, pad or barge. */
   function drawing(mini = false) {
-    const mv = (v: [number, number]) => (mini ? "" : ` data-mv="${v.join(",")}"`)
-    let out = `<defs><linearGradient id="ns-sheen" class="ns-sheen" gradientUnits="userSpaceOnUse" x1="${CX - 44}" y1="0" x2="${CX + 44}" y2="0"><stop offset="0"/><stop offset=".3"/><stop offset=".55"/><stop offset="1"/></linearGradient></defs>`
+    let slide = false // set for the parts of Stage 2
+    const mv = (v: [number, number]) => (mini ? "" : ` data-mv="${v.join(",")}"${slide ? ` data-slide="0,${-SLIDE * M}"` : ""}`)
+    let out = `<defs><linearGradient id="ns-sheen" class="ns-sheen" gradientUnits="userSpaceOnUse" x1="${CX - 44}" y1="0" x2="${CX + 44}" y2="0"><stop offset="0"/><stop offset=".3"/><stop offset=".55"/><stop offset="1"/></linearGradient><clipPath id="ns-above"><rect x="-2000" y="-3000" width="5000" height="${3000 + Y(SEAM)}"/></clipPath></defs>`
     if (!mini) out += `<line class="ground" x1="0" x2="${CX + 90}" y1="${Y(-4.9)}" y2="${Y(-4.9)}"/>`
     for (const s of SHAPES) {
       const p = byId.get(s.id)
       if (!p || (mini && (s.id === "pad" || s.barge))) continue
+      slide = !!s.slide
       let inner = ""
       if (s.barge) {
         const [bx, by] = [34, 30]
         inner = `<g class="mv"><path class="sh" d="M${bx} ${by}h186l-8 17h-170z"/><path class="sh" d="M${bx + 10} ${by}v-11h30v11z"/><path class="sh" d="M${bx + 150} ${by}v-7h22v7z"/><g class="lab"><circle class="ldot" cx="${bx + 4}" cy="${by - 36}" r="4.5"/><text x="${bx + 14}" y="${by - 37}">${esc(p.name)}</text><text class="st" x="${bx + 14}" y="${by - 23}">${esc(labelOf(p))}</text></g></g>`
       } else if (s.halves) {
-        inner = `<g class="mv"${mv(s.halves)}>${[-1, 1].map((side) => `<g class="hinge" data-side="${side}" style="transform-origin:${X(side * 2.7)}px ${Y(28)}px">${sh(half(side))}</g>`).join("")}</g>`
+        inner = `<g class="mv"${mv(s.halves)}>${[-1, 1].map((side) => `<g class="hinge" data-side="${side}" style="transform-origin:${X(side * 2.7)}px ${Y(SEAM)}px">${sh(half(side))}</g>`).join("")}</g>`
       } else inner = s.pieces!.map((pc) => `<g class="mv"${mv(pc.mv)}>${pc.d.map(sh).join("")}</g>`).join("")
       if (!mini && !s.barge) inner += `<g class="mv lab"${mv(s.labMv ?? s.pieces?.[0].mv ?? [0, 0])}>${label(p, s)}</g>`
       out += mini
@@ -285,15 +297,31 @@ export const buildStatusScript = `document.addEventListener("nav", () => {
     root.dataset.ready = "1"
     root.classList.add("js")
     const views = JSON.parse(svg.dataset.views)
-    let apart = false, open = true, box = null, raf = 0
+    let apart = false, open = true, box = null, raf = 0, back = 0
+    // the parts of Stage 2, and the part drawn after them, which they go back in front of when the fairing closes
+    const stage2 = [...svg.querySelectorAll(".p")].filter((g) => g.querySelector("[data-slide]"))
+    const anchor = stage2.length ? stage2[stage2.length - 1].nextElementSibling : null
     const narrow = () => stage.clientWidth < 560
     const setBox = (b) => { box = b; svg.setAttribute("viewBox", b.map((n) => n.toFixed(1)).join(" ")) }
     const apply = (now) => {
       stage.classList.toggle("narrow", narrow())
       stage.classList.toggle("apart", apart)
-      for (const g of svg.querySelectorAll(".mv[data-mv]")) { const [dx, dy] = g.dataset.mv.split(",").map(Number); g.style.transform = apart ? "translate(" + dx + "px," + dy + "px)" : "none" }
-      const angle = open ? 20 : apart ? 13 : 0
-      for (const g of svg.querySelectorAll(".hinge")) g.style.transform = "rotate(" + g.dataset.side * angle + "deg)"
+      // Stage 2 rises out of Stage 1 once the fairing has opened, and goes back in before it closes.
+      // While it is out it is drawn in front of the open halves, cut off at the seam, so it seems to come out of the interstage.
+      const out = open && !apart
+      clearTimeout(back)
+      if (out) { for (const g of stage2) { g.setAttribute("clip-path", "url(#ns-above)"); svg.appendChild(g) } }
+      else if (stage2[0]?.getAttribute("clip-path")) {
+        const home = () => { for (const g of stage2) { g.removeAttribute("clip-path"); anchor ? svg.insertBefore(g, anchor) : svg.appendChild(g) } }
+        if (now || matchMedia("(prefers-reduced-motion: reduce)").matches) home(); else back = setTimeout(home, 500)
+      }
+      for (const g of svg.querySelectorAll(".mv[data-mv]")) {
+        let [dx, dy] = apart ? g.dataset.mv.split(",").map(Number) : [0, 0]
+        if (g.dataset.slide) { const [sx, sy] = g.dataset.slide.split(",").map(Number); if (out) { dx += sx; dy += sy } g.style.transitionDelay = out && !apart ? "0.3s" : "0s" }
+        g.style.transform = dx || dy ? "translate(" + dx + "px," + dy + "px)" : "none"
+      }
+      const angle = open ? 26 : apart ? 13 : 0
+      for (const g of svg.querySelectorAll(".hinge")) { g.style.transform = "rotate(" + g.dataset.side * angle + "deg)"; g.style.transitionDelay = open || apart ? "0s" : "0.4s" }
       const to = views[(narrow() ? "narrow" : "wide") + (apart ? "Apart" : "")]
       cancelAnimationFrame(raf)
       if (now || !box || matchMedia("(prefers-reduced-motion: reduce)").matches) return setBox(to)
