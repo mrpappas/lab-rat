@@ -54,7 +54,11 @@ Rocket Lab has not said what was on board.
 
 No official launch video.
 
-<!-- Paste a third-party video here: ![](LINK) -->
+This video is from Dmitry Shulgin's YouTube channel, not from Rocket Lab.
+
+![](https://www.youtube.com/watch?v=3-ebzkZ8lzU)
+
+🔗Backup Link: https://www.youtube.com/watch?v=3-ebzkZ8lzU
 
 ## News
 
