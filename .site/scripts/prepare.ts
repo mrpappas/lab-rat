@@ -14,7 +14,7 @@ import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
-import { renderCards } from "./share-card"
+import { renderCards, renderSiteCard } from "./share-card"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
@@ -687,6 +687,31 @@ for (const [name, file] of portraits) {
   if (twice.length) console.warn("two share pictures would have the same name:", twice.join(", "))
   const { made, fetched } = await renderCards(cards, cache, path.join(out, "assets/share"), (s) => createHash("md5").update(s).digest("hex"))
   console.log(`${cards.length} share pictures: ${made} drawn, ${fetched} downloaded, the rest already here, in ${((Date.now() - started) / 1000).toFixed(1)} s`)
+}
+// the site's own preview picture, for every page without one of its own (Head.tsx):
+// the archive's counts and the newest mission patches, drawn fresh on every build
+{
+  const latest = flown.filter((l) => l.patch).slice(-9)
+  const patches: string[] = []
+  for (const l of latest) {
+    const cached = path.join(cache, `patch-${l.no}.webp`)
+    if (fs.existsSync(cached)) patches.push(`data:image/png;base64,${(await sharp(cached).resize(160, 160, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer()).toString("base64")}`)
+  }
+  const n = (x: number) => x.toLocaleString("en-US")
+  await renderSiteCard(
+    {
+      title: "RKLB Wiki",
+      lede: "An open archive of Rocket Lab's launches, SEC filings, interviews and news releases.",
+      patches,
+      tiles: [
+        { label: "Launches", value: n(flown.length) },
+        { label: "SEC filings", value: n(inDir("Filings").filter((p) => p.src.split("/").length > 3).length) },
+        { label: "Interviews", value: n(interviews.length) },
+        { label: "News releases", value: n(newsItems.length) },
+      ],
+    },
+    path.join(out, "assets/share/site.png"),
+  )
 }
 fs.mkdirSync(path.join(out, "assets/hardware"), { recursive: true })
 for (const [file, img] of thumbs) {
