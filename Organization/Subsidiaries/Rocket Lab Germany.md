@@ -11,6 +11,6 @@ Rocket Lab Germany GmbH is based in Munich. Rocket Lab announced it on August 10
 
 Rocket Lab already had a base in Munich through [[Mynaric]], which it bought in April 2026.
 
-Source: [Rocket Lab's announcement](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-establishes-rocket-lab-germany-deliver-sovereign)
+Source: [[Rocket Lab Establishes Rocket Lab Germany to Deliver Sovereign Space Capabilities to Europe|Rocket Lab's announcement]]
 
 The announcement does not give the day the company was legally formed, so the date here is the day it was announced.

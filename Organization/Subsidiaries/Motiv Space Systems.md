@@ -26,6 +26,6 @@ Rocket Lab said it wanted Motiv for two reasons: to make parts it had been buyin
 ### Timeline
 
 - **May 7, 2026**: Rocket Lab announced it had signed an agreement to buy Motiv, expected to close in the second quarter of 2026. [[Rocket Lab To Acquire Robotics Leader Motiv Space Systems|Rocket Lab's announcement]]
-- **May 26, 2026**: Rocket Lab announced the purchase was complete. [Rocket Lab's announcement](https://rocketlabcorp.com/updates/rocket-lab-adds-mars-proven-robotics-capabilities/)
+- **May 26, 2026**: Rocket Lab announced the purchase was complete. [[Rocket Lab Adds Mars-Proven Robotics Capabilities with Completion of Motiv Space Systems Acquisition|Rocket Lab's announcement]]
 
 The price, $44.5 million, is from Rocket Lab's quarterly report: [SEC filing](https://www.sec.gov/Archives/edgar/data/0001819994/000181999426000074/rklb-20260930.htm). The announcements did not give one.

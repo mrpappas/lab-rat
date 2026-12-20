@@ -28,6 +28,7 @@ Attached:
 - The stock part is worth $27.00 while Rocket Lab trades between $67.50 and $112.50. Below that, they get a fixed 0.4000 of a share. Above it, they get 0.2400.
 - Two banks agreed to lend up to **$3.6 billion** for one year to pay for the deal.
 - Iridium would owe Rocket Lab **$223.62 million** if it left for a better offer, or in some other cases.
+- The press release is in [[Rocket Lab to Acquire Iridium in Historic Deal, Creating A Fully Vertically Integrated Space Powerhouse Primed for Growth]].
 
 ---
 ## Filing
