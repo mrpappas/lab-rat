@@ -217,7 +217,7 @@ On November 9, 2026 the Department of War’s Office of Strategic Capital announ
 - 2026-08-10: [[Kepler Communications]] books one launch, no earlier than 2028: [[Rocket Lab Inks Neutron Launch Deal with Kepler Communications|release]].
 - 2026-08-10: Rocket Lab reports more than 400 Archimedes hot fires and the flight interstage in assembly: [[2026 Q2|results]].
 - 2026-09-17: The fairing has finished its pre-flight tests in Virginia, and a test stand for the second stage is set up at Launch Complex 3.
-- 2026-10-14: First launch moves to 2027 after voids are found in the forward dome: [[Rocket Lab - Neutron Update|Peter Beck’s video]].
+- 2026-10-14: First launch moves to 2027 after voids are found in the forward dome: [[Rocket Lab - Neutron Update|Peter Beck’s video]], [[Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing|release]].
 - 2026-10-26: The second stage and the thrust structure leave Maryland by barge for Launch Complex 3.
 - 2026-11-06: The new forward dome is built and cured.
 - 2026-11-09: Eight launches worth more than \$515 million are announced, for 16 on the books: [[Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3|release]].
