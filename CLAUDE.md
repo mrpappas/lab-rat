@@ -270,7 +270,8 @@ The owner asked for this on 2026-12-20: every patent and published application o
 - Copy titles exactly. Google's results page cuts long titles short with "…": read the full title on the patent's own page, never complete it yourself (four were wrong in batch 1).
 - Don't state whether a patent is still in force. Families first filed more than 20 years ago say so in words.
 - A patent whose front page names someone else, but which Google matches to the company, is listed with a sentence saying so.
-- Done: Rocket Lab and Planetary Systems (#161), Iridium (#162). Next: SolAero (368 granted publications on 2026-12-20, plus applications), in batches. Precision Components is not searched yet.
+- SolAero is too large for one `###` per invention. Its granted patents are grouped by topic, sorted by first filing date, with that date in the status (`Granted 2019-04-16, first filed 2016-05-25`), built by a script from the results pages. Its applications (about 467 on 2026-12-20) are counted and linked, not listed. Patents whose front page names Emcore or an earlier company are marked `\*`, with the companies named above the table. Patents outside the US and Europe say the country (`Granted in Germany`, `Utility model granted in China`, `European patent in Spain`).
+- Done: Rocket Lab and Planetary Systems (#161), Iridium (#162), SolAero's granted patents (the pull request from `patents-3-solaero`). Not done: SolAero's applications one by one, if the owner wants them, and Precision Components, which is not searched yet.
 
 ## Interview pages
 
