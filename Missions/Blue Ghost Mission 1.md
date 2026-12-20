@@ -1,5 +1,5 @@
 ---
-headline: "Firefly's lander that touched down safely on the Moon in March 2025. It flew on Rocket Lab's flight software, with Rocket Lab solar panels and operations support."
+headline: "Firefly Aerospace's CLPS lunar lander, which landed successfully on March 2, 2025. Rocket Lab supplied its flight and ground software, its solar arrays and backup mission operations."
 status: Completed
 role:
   - Software
@@ -20,15 +20,15 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Blue Ghost Mission 1
 ## Summary
 
-Blue Ghost Mission 1, also called "Ghost Riders in the Sky", was a Moon lander built and flown by [[Firefly Aerospace]]. It carried science instruments and technology tests for [[NASA]] under the Commercial Lunar Payload Services (CLPS) program, in which NASA pays companies to deliver its cargo to the Moon. It launched on January 15, 2025, spent 45 days on the way, and landed on March 2, 2025.
+Blue Ghost Mission 1 ("Ghost Riders in the Sky") was a lunar lander built and operated by [[Firefly Aerospace]]. It delivered [[NASA]] science instruments and technology demonstrations under Commercial Lunar Payload Services (CLPS), NASA's program for buying payload delivery to the lunar surface as a commercial service. It launched on January 15, 2025, spent 45 days in transit, and landed on March 2, 2025.
 
 ## Rocket Lab's role
 
-Rocket Lab was a supplier to Firefly. It did not build or launch the lander.
+Rocket Lab was a subcontractor to Firefly. It did not build or launch the lander.
 
-- **Software**: the lander ran on [[MAX Flight Software]], with the [[MAX Ground Data System]] on the ground. The software handled commands, pointing, guidance, navigation, control and fault protection through every phase, including the descent and landing.
-- **Operations**: Rocket Lab's operations center in Littleton, Colorado, was the remote and backup control center for Firefly's base in Texas. Its team worked alongside Firefly's to work out the lander's orbit, plan engine burns and watch the health of the guidance system.
-- **Solar power**: three solar panel assemblies on the lander's sides and top deck, which supplied 400 W over the mission's 1,470 working hours.
+- **Software**: the lander's flight software was [[MAX Flight Software]], with the [[MAX Ground Data System]] in the ground segment. It covered command and data handling, attitude control, guidance, navigation and control (GNC) and fault protection in every mission phase, including powered descent and landing.
+- **Operations**: Rocket Lab's mission operations center in Littleton, Colorado, served as the remote and backup control center to Firefly's primary center in Texas. Its team supported Firefly with orbit determination, maneuver planning and GNC health monitoring.
+- **Solar power**: three solar array assemblies on the lander's side panels and top deck, supplying 400 W over the mission's 1,470 operating hours.
 
 The value of the work was not disclosed.
 

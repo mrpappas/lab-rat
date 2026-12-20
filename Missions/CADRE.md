@@ -1,5 +1,5 @@
 ---
-headline: "Shoe-box-sized NASA robots built to explore the Moon as a team. Rocket Lab was chosen to make their solar panels."
+headline: "JPL technology demonstration of shoebox-sized rovers that explore the lunar surface as an autonomous team. Rocket Lab was selected to supply their solar arrays."
 status: Unknown
 role:
   - Solar power
@@ -12,21 +12,21 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> CADRE
 ## Summary
 
-CADRE (Cooperative Autonomous Distributed Robotic Explorers) is a [[NASA]] technology test of small rovers, each about the size of a shoe box, that work as a group without step-by-step commands from Earth. NASA's Jet Propulsion Laboratory (JPL) designs them. The idea is that a team of small robots can map and measure places that are hard to reach on the Moon, and later on Mars.
+CADRE (Cooperative Autonomous Distributed Robotic Explorers) is a [[NASA]] technology demonstration of shoebox-sized rovers that operate as a coordinated group without step-by-step commanding from Earth. NASA's Jet Propulsion Laboratory (JPL) designs them. The aim is to show that a distributed team of small robots can map and survey terrain that is difficult to reach on the Moon, and later on Mars.
 
 ## Rocket Lab's role
 
-On October 14, 2022 Rocket Lab announced that JPL had chosen it to supply the rovers' solar panels. They use inverted metamorphic (IMM) solar cells, developed by [[SolAero Technologies]], which are more efficient than ordinary space solar cells and about 40% lighter.
+On October 14, 2022 Rocket Lab announced that JPL had selected it to supply the rovers' solar arrays. They use inverted metamorphic multijunction (IMM) solar cells developed by [[SolAero Technologies]], which offer higher conversion efficiency than conventional space-grade cells at about 40% less mass.
 
-The value of the order was not disclosed. Rocket Lab does not build or launch the rovers.
+The order value was not disclosed. Rocket Lab does not build or launch the rovers.
 
 ## Launch
 
-When the panels were ordered, CADRE was due to fly within five years on a commercial Moon lander, through NASA's Commercial Lunar Payload Services program. Whether it has flown is not confirmed here.
+When the arrays were ordered, CADRE was manifested to fly within five years on a commercial lunar lander under NASA's Commercial Lunar Payload Services (CLPS) program. Whether it has flown is not confirmed here.
 
 ## Timeline
 
-- 2022-10-14: Rocket Lab announced it would supply the solar panels.
+- 2022-10-14: Rocket Lab announced it would supply the solar arrays.
 
 ## News
 
