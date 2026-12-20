@@ -23,7 +23,7 @@ The company now operates as "Iridium, a Rocket Lab Company". Its chief executive
 
 ### Timeline
 
-- **June 29, 2026**: The deal was announced. [[06-29-26 8-K - Agreement to Acquire Iridium|SEC filing]]
+- **June 29, 2026**: The deal was announced. [[Rocket Lab to Acquire Iridium in Historic Deal, Creating A Fully Vertically Integrated Space Powerhouse Primed for Growth|News release]], [[06-29-26 8-K - Agreement to Acquire Iridium|SEC filing]]
 - **August 12, 2026**: The U.S. antitrust waiting period ended. [[08-13-26 8-K - Replacement Share Sale Program and Iridium Progress|SEC filing]]
 - **September 15, 2026**: Rocket Lab had raised all the money it needed. [[09-15-26 8-K - Iridium Purchase Fully Funded|SEC filing]]
 - **September 24, 2026**: Iridium's shareholders voted for the deal, with about 99.6% of votes cast in favor.
