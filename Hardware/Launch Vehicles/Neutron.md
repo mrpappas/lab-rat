@@ -58,6 +58,25 @@ Flight one will not attempt a recovery. Stage 1 is planned to fly the full entry
 
 The same month, Beck said the expectation for flight one is mission success, with reuse the area that can only be closed out in flight.
 
+## Photos of the first vehicle
+
+Rocket Lab's own photos of flight hardware for the first Neutron, newest first.
+
+### Thrust module at Launch Complex 3
+Neutron's thrust module, wrapped for transport, being lifted at [[Launch Complex 3]] ahead of testing there. Posted by Rocket Lab on December 6, 2026 ([Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55693784191/)).
+
+![[Neutron thrust module lifted at Launch Complex 3.jpg]]
+
+### Stage 1 forward dome
+A Stage 1 forward dome in the factory. Posted by Rocket Lab on December 4, 2026 ([Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55687765897/)).
+
+![[Neutron Stage 1 forward dome.jpg]]
+
+### Thrust module and Stage 2 shipped to Virginia
+The thrust module and the second stage on a barge from the Neutron factory to Launch Complex 3. Posted by Rocket Lab on October 27, 2026 ([Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55614514926/)).
+
+![[Neutron thrust module and Stage 2 shipped 2026.jpg]]
+
 ## Specifications
 
 | Specification | Value |
