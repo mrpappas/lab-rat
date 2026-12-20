@@ -1,5 +1,5 @@
 ---
-headline: "A Rocket Lab-built satellite that Viasat is using to show NASA that commercial networks can keep spacecraft connected. It launched in October 2026."
+headline: "Rocket Lab-built demonstration spacecraft that Viasat is using to show NASA that commercial relay networks can support near-Earth missions. It launched in October 2026."
 status: In orbit
 role:
   - Spacecraft
@@ -20,18 +20,18 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Maxwell
 ## Summary
 
-Maxwell is a test satellite that [[Viasat]] is flying for [[NASA]]'s [Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). NASA plans to retire its own relay satellites and buy communications for its spacecraft near Earth from companies instead. CSP pays several companies to prove their networks can do the job.
+Maxwell is a demonstration spacecraft that [[Viasat]] is flying for [[NASA]]'s [Communications Services Project (CSP)](https://www.nasa.gov/communicating-with-missions/communications-services-project/). NASA plans to retire its government-owned relay satellites and procure near-Earth communications as a commercial service. CSP funds several companies to demonstrate that their networks can meet that need.
 
-Maxwell acts as the customer spacecraft in that test. From low Earth orbit it sends data up to Viasat's large satellites in high orbit and down to Viasat's ground stations, and the network picks the best route by itself.
+Maxwell serves as the user spacecraft in the demonstration. From low Earth orbit it relays data through Viasat's satellites in high orbit and directly to Viasat's ground stations, with the network selecting the best path autonomously.
 
 > [!note] About the name
 > NASA and Viasat call the spacecraft Maxwell. This page was first called "Viasat Echo", a name that could not be confirmed in any source. It was renamed on 2026-12-18.
 
 ## Rocket Lab's role
 
-Viasat announced on March 7, 2024 that it had chosen Rocket Lab to build the spacecraft bus and support its operation. Rocket Lab built Maxwell in Long Beach. The bus gives the mission power, communications, propulsion and pointing. Neither company has said which Rocket Lab platform it is based on.
+Viasat announced on March 7, 2024 that it had selected Rocket Lab to build the spacecraft bus and support operations. Rocket Lab built Maxwell in Long Beach. The bus provides power, communications, propulsion and attitude control. Neither company has said which Rocket Lab platform it is based on.
 
-Rocket Lab's own parts on board include star trackers, reaction wheels, solar panels, S-band radios, flight software and ground software. It also supplied a new L-band version of its [[Frontier Radio]], which links the spacecraft to Viasat's L-band network for commanding it at any point in its orbit. Rocket Lab began that radio in November 2022 for Inmarsat Government, which Viasat bought in 2023.
+Rocket Lab subsystems on board include star trackers, reaction wheels, solar panels, S-band radios, flight software and ground software. Rocket Lab also supplied a new L-band variant of its [[Frontier Radio]], which links the spacecraft to Viasat's L-band network for command and telemetry anywhere in its orbit. Rocket Lab began developing that radio in November 2022 for Inmarsat Government, which Viasat acquired in 2023.
 
 The value of Rocket Lab's work has not been published. Viasat's two CSP awards from NASA total \$81 million.
 
@@ -41,7 +41,7 @@ The value of Rocket Lab's work has not been published. Viasat's two CSP awards f
 - **Location**: Space Launch Complex 40, Cape Canaveral Space Force Station, Florida
 - **Date**: 2026-10-20 11:04 UTC (7:04 a.m. Eastern)
 
-Rocket Lab did not launch it. When the work was announced, the launch was planned for early 2026.
+Rocket Lab did not launch it. At the time of the announcement, launch was planned for early 2026.
 
 ## Spacecraft
 
@@ -51,17 +51,17 @@ Rocket Lab did not launch it. When the work was announced, the launch was planne
 
 ## Objectives
 
-- Relay data in real time from low Earth orbit through Viasat's Ka-band satellites in high orbit.
-- Command and track the spacecraft at any point in its orbit over Viasat's L-band network, using Rocket Lab's new radio.
-- Send data straight to Viasat's ground stations in S-, X- and Ka-band.
-- Show that the network can switch between all of these by itself.
+- Demonstrate real-time data relay from low Earth orbit through Viasat's Ka-band satellites in high orbit.
+- Demonstrate command and tracking anywhere in the orbit over Viasat's L-band network, using Rocket Lab's new radio.
+- Downlink directly to Viasat's ground stations in S-, X- and Ka-band.
+- Demonstrate autonomous switching between all of these links.
 
 ## Timeline
 
 - 2022-04: NASA made its CSP awards, including to Viasat and to Inmarsat Government.
-- 2022-11-03: Inmarsat Government chose Rocket Lab to develop an L-band radio for its CSP work.
-- 2024-03-07: Viasat chose Rocket Lab to build the spacecraft bus.
-- 2026-10-20: Maxwell launched on a Falcon 9. Viasat's tests run for about five months, through March 2027.
+- 2022-11-03: Inmarsat Government selected Rocket Lab to develop an L-band radio for its CSP work.
+- 2024-03-07: Viasat selected Rocket Lab to build the spacecraft bus.
+- 2026-10-20: Maxwell launched on a Falcon 9. Viasat's demonstrations run for about five months, through March 2027.
 
 ## News
 
