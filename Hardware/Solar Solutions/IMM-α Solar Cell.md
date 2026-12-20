@@ -23,4 +23,8 @@ IMM-α (also written IMM-a or IMM-Alpha) is an inverted metamorphic (IMM) solar 
 
 ## IMM-β
 
+![[IMM-beta solar cell flexed.jpg]]
+
+*The picture shows an IMM-β cell, thin enough to bend. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52631994020/)).*
+
 On March 8, 2022, Rocket Lab said the next IMM cell, IMM-β, was entering qualification, with an expected efficiency of about 33.3% at the beginning of life and 87% of its power left after radiation equal to about 15 years in GEO. It was expected to be ready later in 2022, and was developed with the Air Force Research Laboratory. Rocket Lab's solar cell page does not list IMM-β today. [[Rocket Lab Begins Qualification of Highest Performing Space Solar Cell Technology|Press release]]

@@ -21,6 +21,10 @@ It is on this list because so much of Rocket Lab is here, on land and pads that 
 
 Rocket Lab chose Wallops in October 2018 for its first U.S. pad, after looking at several U.S. spaceports. It said the range of orbits the site can reach and how quickly a pad could be built there decided it. In February 2022 it chose Wallops again for Neutron.
 
+![[Wallops Island aerial 2012.jpg]]
+
+*The picture shows the launch range on Wallops Island from the air in September 2012, with the pads of the Mid-Atlantic Regional Spaceport in front and NASA's range behind. It was taken before Rocket Lab built its pads here. Photo: NASA Wallops Flight Facility, public domain ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mid-Atlantic_Regional_Spaceport_-_aerial_photo.jpg)).*
+
 Wikipedia: https://en.wikipedia.org/wiki/Wallops_Flight_Facility
 NASA page: https://www.nasa.gov/wallops/
 

@@ -456,13 +456,33 @@ const lists = createLists({
   filings,
 })
 const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
+// The file name of a page's small picture. "+" and Greek letters are spelled out, so ZTJ, ZTJ+ and ZTJ-Ω get a picture each.
+const GREEK: Record<string, string> = { α: "alpha", β: "beta", γ: "gamma", δ: "delta", ω: "omega" }
+const thumbOwners = new Map<string, string>() // folder/file -> the page that has it
+function thumbName(folder: string, p: { src: string }): string {
+  const base = fileName(p as any)
+    .toLowerCase()
+    .replace(/\+/g, "-plus")
+    .replace(/[αβγδω]/g, (c) => `-${GREEK[c]}`)
+    .normalize("NFD")
+    .replace(/[^a-z0-9]+/g, "-")
+    .replace(/^-|-$/g, "")
+  for (let n = 1; ; n++) {
+    const file = `${base}${n > 1 ? `-${n}` : ""}.webp`
+    const owner = thumbOwners.get(`${folder}/${file}`)
+    if (!owner || owner === p.src) {
+      thumbOwners.set(`${folder}/${file}`, p.src)
+      return file
+    }
+  }
+}
 const missionPictures = new Map<string, string>() // file in assets/missions -> image in the vault
 const missions = createMissions(pages, {
   url: newUrl,
   thumb: (p, picture) => {
     const img = imagePath.get(path.basename(picture).toLowerCase())
     if (!img) return ""
-    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    const file = thumbName("missions", p)
     missionPictures.set(file, img)
     return `/assets/missions/${file}`
   },
@@ -477,7 +497,7 @@ const hardware = createHardware(pages, {
   thumb: (p) => {
     const img = imagePath.get(hardwarePictures.get(p.src)?.toLowerCase() ?? "")
     if (!img) return ""
-    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    const file = thumbName("hardware", p)
     thumbs.set(file, img)
     return `/assets/hardware/${file}`
   },
@@ -494,7 +514,7 @@ const locations = createLocations(pages, {
   thumb: (p, picture) => {
     const img = imagePath.get(picture.toLowerCase())
     if (!img) return ""
-    const file = fileName(p).toLowerCase().normalize("NFD").replace(/[^a-z0-9]+/g, "-") + ".webp"
+    const file = thumbName("locations", p)
     placePictures.set(file, img)
     return `/assets/locations/${file}`
   },

@@ -10,6 +10,10 @@ key_specs: ["Efficiency (BOL)", "Junctions"]
  - 30.2% Minimum Average BOL Efficiency
  - Optimized for Low Earth Orbit (LEO) Missions
 
+![[Solar cell strings 2025.jpg]]
+
+*The picture shows strings of Rocket Lab space solar cells, joined and ready to be laid on a panel. Rocket Lab's photo does not say which of its cells these are. Photo: Rocket Lab, 2025 ([Flickr](https://www.flickr.com/photos/rocketlab/54884275108/)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ## Specifications

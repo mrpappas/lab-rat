@@ -19,6 +19,10 @@ The cells are compound semiconductors, made to keep working in the radiation of 
 
 In 2024 the U.S. Department of Commerce awarded Rocket Lab up to \$23.9 million under the CHIPS and Science Act ([[CHIPS Act Award]]) to make more of these semiconductors here. Rocket Lab plans to raise output from 20,000 wafers a month to nearly 35,000.
 
+![[Albuquerque solar cells in tray.jpg]]
+
+*The picture shows space solar cells at the Albuquerque factory. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/53941722845/)).*
+
 Official page: https://rocketlabcorp.com/space-systems/solar/
 
 ## Key facts

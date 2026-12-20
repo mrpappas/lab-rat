@@ -10,6 +10,10 @@ key_specs: ["Efficiency (BOL)", "Junctions"]
  - 29.5% Minimum Average BOL Efficiency
  - Excellent Performance under LILT (Low-Intensity Low-Temperature) Conditions
 
+![[Solar cell held up.jpg]]
+
+*The picture shows a Rocket Lab space solar cell. Rocket Lab's photo does not say which of its cells this is. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52631824014/)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ## Specifications

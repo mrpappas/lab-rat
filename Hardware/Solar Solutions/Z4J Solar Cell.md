@@ -12,6 +12,10 @@ key_specs: ["Efficiency (BOL)", "Junctions"]
 - 30.0% Minimum Average Efficiency for a typical GEO Telecom Mission, Z4J produces ~7% greater EOL power than ZTJ
 - Fully qualified to the AIAA-S111-2014 Qualification and Characterization Standard.
 
+![[Solar cells final assembly.jpg]]
+
+*The picture shows Rocket Lab solar cells during final assembly on a panel. Rocket Lab's photo does not say which of its cells these are. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52631824619/)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ## Specifications

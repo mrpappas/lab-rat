@@ -16,6 +16,10 @@ Rocket Lab’s laser communications business is in Munich. It makes optical term
 
 The site was [[Mynaric]]. Rocket Lab completed the purchase on April 14, 2026, kept the headquarters in Munich, and called it its first base in Europe. On August 10, 2026, it announced [[Rocket Lab Germany]], a German company based in Munich, and said this could lead to satellites, payloads and parts being made in Germany as well.
 
+![[CONDOR Mk3.1 at Space Symposium 2025.jpg]]
+
+*The picture shows a [[CONDOR]] Mk3.1 terminal, made here, on Mynaric's stand at the 2025 Space Symposium. Photo: Blervis, [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Mynaric_Condor_Mk3.1_Satellite_optical_communication_terminal.jpg)).*
+
 Official page: https://rocketlabcorp.com/space-systems/optical-communication/
 
 ## Key facts

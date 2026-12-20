@@ -17,6 +17,10 @@ Launch Complex 3 (LC-3) is the site for [[Neutron]], Rocket Lab’s larger, reus
 
 Rocket Lab opened the site on August 28, 2025, less than two years after construction started. Neutron’s first launch has moved several times. In its results for the third quarter of 2026, Rocket Lab said it would be no earlier than 2027.
 
+![[Launch Complex 3 from above 2025.jpg]]
+
+*The picture shows Launch Complex 3 from above in 2025, while it was being built. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/54750920956/)).*
+
 Official page: https://rocketlabcorp.com/launch/neutron/
 Photos on Flickr: https://flic.kr/s/aHBqjBLDxX
 

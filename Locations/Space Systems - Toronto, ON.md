@@ -16,6 +16,10 @@ Rocket Lab’s Toronto site makes two of the parts that let a satellite know whi
 
 The site was [[Sinclair Interplanetary]], founded by Doug Sinclair in 2001. Rocket Lab bought it in April 2020, its first purchase of another company, and kept the team and the premises in Toronto.
 
+![[ST-16HV star trackers.jpg]]
+
+*The picture shows [[ST-16HV Star Tracker|ST-16HV]] star trackers, one of the products made here. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52631022387/)).*
+
 Official page: https://rocketlabcorp.com/space-systems/satellite-components/
 
 ## Key facts

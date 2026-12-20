@@ -10,6 +10,10 @@ key_specs: ["Efficiency (BOL)", "Junctions"]
  - Comparable BOL Efficiency to ZTJ
  - Optimized for High-Radiation Space Environments
 
+![[Solar cells in tray.jpg]]
+
+*The picture shows Rocket Lab space solar cells in a carrying tray. Rocket Lab's photo does not say which of its cells these are. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52632054603/)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/solar/space-solar-cellscics/
 
 ## Specifications
