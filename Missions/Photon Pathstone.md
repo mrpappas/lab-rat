@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab's second satellite of its own, flown in March 2021 to try out the systems it needed for the CAPSTONE Moon mission."
+headline: "Rocket Lab's second in-house Photon, flown in March 2021 to build flight heritage for the subsystems needed on the CAPSTONE lunar mission."
 status: Completed
 role:
   - Spacecraft
@@ -19,13 +19,13 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Photon Pathstone
 ## Summary
 
-Pathstone was the second [[Photon]], after [[Photon First Light|First Light]] in August 2020. Like First Light it was Rocket Lab's own test, with no customer. It flew on Electron's 19th launch, [[019 - They Go Up So Fast]], which also carried six customer satellites. After releasing them, the Kick Stage stayed in orbit as a satellite.
+Pathstone was the second [[Photon]], after [[Photon First Light|First Light]] in August 2020. Like First Light it was a company-funded demonstration with no customer. It flew on Electron's 19th launch, [[019 - They Go Up So Fast]], which also carried six customer satellites. After deploying them, the Kick Stage remained in orbit as a free-flying satellite.
 
-Its purpose was to gain flight experience with the systems Rocket Lab needed for [[CAPSTONE]], its mission to the Moon for NASA, and for the spacecraft it later built for [[Varda W Missions|Varda]].
+Its purpose was to build flight heritage for the subsystems Rocket Lab needed for [[CAPSTONE]], its NASA lunar mission, and for the spacecraft it later built for [[Varda W Missions|Varda]].
 
 ## Rocket Lab's role
 
-Everything: Rocket Lab designed and built the spacecraft, launched it and operated it.
+End to end: Rocket Lab designed, built, launched and operated the spacecraft.
 
 ## Launch
 
@@ -36,8 +36,8 @@ Everything: Rocket Lab designed and built the spacecraft, launched it and operat
 
 ## Objectives
 
-- Test power, temperature control and pointing again.
-- Try new equipment: a radio that can reach deep space, improved small thrusters for precise pointing, sun sensors and star trackers.
+- Further demonstrate the power, thermal control and attitude control subsystems.
+- Fly new hardware: a deep-space-capable radio, improved reaction control thrusters for precise pointing, sun sensors and star trackers.
 
 ## Timeline
 

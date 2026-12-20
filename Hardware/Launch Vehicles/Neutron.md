@@ -25,7 +25,7 @@ https://en.wikipedia.org/wiki/Rocket_Lab_Neutron
 
 *Checked on December 19, 2026.* The status of each part, with the source for every step, is on [[Neutron Build Status|Neutron build status]].
 
-Flight hardware for the first vehicle is largely built, and several primary structures are qualified. The critical-path item is the Stage 1 tank. The first article ruptured in hydrostatic qualification in January 2026, and the forward dome of the replacement was rejected for voids in October 2026 (see [[#Setbacks]]).
+Flight hardware for the first vehicle is largely built. The fairing, the second stage and the thrust structure are qualified, and the interstage has passed its qualification loads. The critical-path item is the Stage 1 tank. The first article ruptured in hydrostatic qualification in January 2026, and the forward dome of the replacement was rejected for voids in October 2026 (see [[#Setbacks]]).
 
 ### Remaining steps before a launch date
 
@@ -42,13 +42,13 @@ Downstream of tank qualification: engine integration, transport to Wallops, vehi
 | Part | Status | Latest |
 | --- | --- | --- |
 | First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. The mid assembly is stacked. Tank tests are expected in Q1 2027 |
-| Thrust structure | Qualified. At [[Launch Complex 3]] | Shipped to Virginia in October 2026 for tests on the launch mount |
-| Second stage | At [[Launch Complex 3]] | Shipped with the thrust structure in October 2026, for tests on a stand beside the pad |
+| Thrust structure | Qualified. At [[Launch Complex 3]] | Qualification reported on 2026-02-26. Shipped to Virginia in October 2026 and placed on the launch mount for interface tests without engines |
+| Second stage | Qualified. At [[Launch Complex 3]] | Qualification reported on 2025-05-08. Shipped with the thrust structure in October 2026. Cryogenic proof tests and wet dress rehearsals without an engine are next, on a stand beside the pad |
 | “Hungry Hippo” fairing | Qualified. In Virginia | Qualified 2025-12-08. Arrived in January 2026. Pre-flight tests finished in September 2026 |
-| Interstage | In qualification since February 2026 | Separation at full flight loads was cleared by May 2026. The result of the campaign is not confirmed |
-| [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | More than 400 hot fires by August 2026. The engine set for flight one is being built. Formal qualification is planned late in the program, to accumulate test time first |
+| Interstage | Qualification loads passed. Flight unit in assembly | The test article reached qualification load, about 125% of flight load, in May 2026 and was then tested to failure. Panels for the flight unit were in assembly by August 2026 |
+| [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | More than 400 hot fires by August 2026. In November 2026 Peter Beck said testing had covered what a qualification program requires. The formal qualification, run on a frozen design, is still to come, by choice, to accumulate test time first. The engine set for flight one is being built |
 | Launch pad | Open | [[Launch Complex 3]] opened on 2025-08-28 |
-| Landing barge ([[Return On Investment]]) | In modification in Louisiana | Not used on the first flight. Generators and thrusters were at the shipyard in May 2026. Adam Spice expects it to be ready around Q2 2027 |
+| Landing barge ([[Return On Investment]]) | In modification in Louisiana | Not used on the first flight. Generators and thrusters were at the shipyard in May 2026. In November 2026 Adam Spice said that, as far as he had last heard, it would be ready around Q2 2027 |
 
 Rocket Lab says vehicles two and three are in production.
 
@@ -69,7 +69,7 @@ The same month, Beck said the expectation for flight one is mission success, wit
 | Lift-off mass | 480,000 kg |
 | Payload to LEO | 13,000 kg |
 | Maximum payload to LEO | 15,000 kg / 33,000 lb |
-| Payload to Mars or Venus | 1,500 kg (as given in 2021) |
+| Payload to Mars or Venus | 1,500 kg |
 | Structure | Carbon composite |
 | Propellant | Liquid oxygen and methane (liquefied natural gas) |
 | First stage engines | 9 [[Archimedes]] |
@@ -82,7 +82,7 @@ The same month, Beck said the expectation for flight one is mission success, wit
 
 Notes on these numbers:
 
-- **Payload.** 13,000 kg is the figure Rocket Lab gives for Neutron, with the first stage recovered. The 15,000 kg maximum is from its release of February 2025. When Neutron was announced in 2021 the target was 8,000 kg, which is why early releases call it an “8-ton class” rocket.
+- **Payload.** 13,000 kg is the figure Rocket Lab gives for Neutron, with the first stage recovered. The 15,000 kg maximum has been in its releases since February 2025. When Neutron was announced in 2021 the target was 8,000 kg, which is why early releases call it an “8-ton class” rocket.
 - **Thrust.** Rocket Lab’s releases give 1,450,000 lbf for the nine engines together, and up to 165,000 lbf (733 kN) for each engine. Nine times 165,000 is 1,485,000 lbf, a figure Rocket Lab’s website has also shown.
 - **Price.** \$70 million is the base price of several launches sold in the third quarter of 2026. Rocket Lab said that was up from \$55 million. Deals are priced one by one, and most prices are not disclosed.
 
@@ -119,7 +119,7 @@ Crew capability was a design requirement. Beck has said it set the tank ratings 
 
 Archimedes is a reusable LOX/methane (LNG) engine developed for Neutron. It runs an oxidizer-rich staged combustion (ORSC) cycle, and many components are additively manufactured. Rocket Lab says it is operated at lower stress levels than comparable engines for reuse, with a target of up to 20 flights per engine.
 
-Engines are produced at the [[Engine Development Center]] in Long Beach, California, and hot-fire tested at the [[Archimedes Test Complex]] at NASA’s Stennis Space Center, Mississippi, before delivery to Wallops. The first engine was assembled in May 2024 and first hot-fired in August 2024, reaching 102% power. Two test cells have run since 2025, at up to 20 hours a day. Build time in April 2026 was 8 to 11 days per engine. Rocket Lab plans to freeze the design and run formal qualification late in the program, to accumulate test time first.
+Engines are produced at the [[Engine Development Center]] in Long Beach, California, and hot-fire tested at the [[Archimedes Test Complex]] at NASA’s Stennis Space Center, Mississippi, before delivery to Wallops. The first engine was assembled in May 2024 and first hot-fired in August 2024, reaching 102% power. Two test cells have run since 2025, at up to 20 hours a day. Build time in April 2026 was 8 to 11 days per engine. By August 2026 the two variants had logged more than 400 hot fires. Rocket Lab plans to freeze the design and run the formal qualification late in the program, to accumulate test time first. In November 2026 Beck said the engine had already done everything a qualification program asks of it, and that the formal run, one engine over about two weeks, had not yet been held.
 
 | Specification | Value |
 | --- | --- |
@@ -150,9 +150,9 @@ Rocket Lab’s dates are what Peter Beck calls a “green light schedule”: suc
 ## Setbacks
 
 ### January 2026: Stage 1 tank rupture
-On January 21, 2026 the Stage 1 tank ruptured during a hydrostatic pressure test in its qualification campaign. Rocket Lab reported no injuries and no significant damage to the test stand or facilities. The article was lost.
+On January 21, 2026 the Stage 1 tank ruptured during a hydrostatic pressure test in its qualification campaign. Rocket Lab reported no significant damage to the test structure or facilities. The article was lost.
 
-Rocket Lab later attributed the failure to a third-party manual hand lay-up process. The replacement moved to in-house AFP, already the planned production process. The design was also revised: an insert and joints were deleted, and sections of the forward and aft domes were thickened. On February 26 first launch moved to Q4 2026.
+Rocket Lab’s investigation found a manufacturing defect that reduced strength at a critical join. The tank had been made by a third-party contractor using manual hand lay-up. The replacement moved to in-house AFP, already the planned production process. The design was also revised: an insert and joints were deleted, and sections of the forward and aft domes were thickened. On February 26 first launch moved to Q4 2026.
 
 Filing: [[01-22-26 8-K - Neutron Tank Test Failure|8-K of January 22, 2026]]
 
@@ -200,7 +200,7 @@ Rocket Lab also plans to launch the satellites it builds on Neutron. The first a
 
 Rocket Lab first estimated that developing Neutron would cost \$250 million to \$300 million. In November 2025 [[Adam Spice]] said about \$360 million would have been spent by the end of 2025, counting research and equipment, and that each quarter of delay adds about \$15 million in staff costs. Rocket Lab has not given a total since.
 
-In November 2026 Spice discussed a \$150 million loan offered by the Pentagon’s Office of Strategic Capital, meant to speed up production and to add vessels that recover and carry Neutron. It was described as a conditional loan, and Spice said Rocket Lab could draw on it at once. Rocket Lab’s own announcement of the loan is not in the archive.
+On November 9, 2026 the Department of War’s Office of Strategic Capital announced a \$150 million conditional loan commitment to Rocket Lab ([[2026 Office of Strategic Capital Loan|loan]]). It is meant to raise Neutron’s flight rate after the first launch: recovery vessels, more engine and composite production, and faster turnaround. It is a commitment, not yet a loan. Rocket Lab still has to meet the office’s conditions before it closes, and no source shows that it has been signed or drawn. Spice gave the rate as SOFR plus 100 basis points, and said that much of it could be drawn on the first day against money already spent. Rocket Lab has put out no release of its own about it.
 
 ## Timeline
 
@@ -216,6 +216,7 @@ In November 2026 Spice discussed a \$150 million loan offered by the Pentagon’
 - 2024-11-12: The first Neutron launches are sold: [[Rocket Lab Signs Multi-Launch Contract for Neutron with Confidential Commercial Satellite Constellation Operator|release]].
 - 2025-02-27: The landing barge [[Return On Investment]] is revealed: [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea|release]].
 - 2025-03-27: Neutron is added to the Space Force’s NSSL program: [[Rocket Lab’s Neutron Rocket On-Ramped to U.S. Space Force’s $5.6b National Security Space Launch (NSSL) program|release]].
+- 2025-05-08: Rocket Lab reports the second stage qualified: [[2025 Q1|results]].
 - 2025-05-08: The Air Force Research Laboratory books a Neutron launch for a re-entry experiment: [[Rocket Lab Partners With U.S. Air Force for Neutron Launch for Re-Entry Mission|release]].
 - 2025-08-28: Launch Complex 3 opens: [[Rocket Lab Opens Launch Complex 3, A Critical Milestone On The Path To Neutron’s First Launch|release]].
 - 2025-11-10: Rocket Lab says Neutron will reach the pad in the first quarter of 2026: [[2025 Q3|results]].
@@ -223,13 +224,16 @@ In November 2026 Spice discussed a \$150 million loan offered by the Pentagon’
 - 2026-01-21: The first stage tank bursts in a pressure test: [[01-22-26 8-K - Neutron Tank Test Failure|filing]].
 - 2026-02-26: First launch moves to the fourth quarter of 2026. The thrust structure is qualified: [[2025 Q4|results]].
 - 2026-05-07: A confidential customer buys five Neutron launches, Rocket Lab’s largest launch deal: [[Rocket Lab's Biggest Launch Deal Yet Confidential Customer Books Multiple Neutron and Electron Launches|release]].
+- 2026-05-22: The interstage test article reaches qualification load and is then tested to failure. Rocket Lab expects no effect on the schedule.
 - 2026-08-04: Rocket Lab wins the \$397 million [[SB-AMTI]] contract, with its satellites to launch on Neutron.
-- 2026-09: The fairing finishes its pre-flight tests in Virginia, and a test stand for the second stage is set up at Launch Complex 3.
-- 2026-10-14: First launch moves to 2027 after voids are found in the forward dome: [[Rocket Lab - Neutron Update|Peter Beck’s video]].
-- 2026-10: The second stage and the thrust structure are shipped by barge from Maryland to Launch Complex 3.
 - 2026-08-10: [[Kepler Communications]] books one launch, no earlier than 2028: [[Rocket Lab Inks Neutron Launch Deal with Kepler Communications|release]].
+- 2026-08-10: Rocket Lab reports more than 400 Archimedes hot fires and the flight interstage in assembly: [[2026 Q2|results]].
+- 2026-09-17: The fairing has finished its pre-flight tests in Virginia, and a test stand for the second stage is set up at Launch Complex 3.
+- 2026-10-14: First launch moves to 2027 after voids are found in the forward dome: [[Rocket Lab - Neutron Update|Peter Beck’s video]].
+- 2026-10-26: The second stage and the thrust structure leave Maryland by barge for Launch Complex 3.
+- 2026-11-06: The new forward dome is built and cured.
 - 2026-11-09: Eight launches worth more than \$515 million are announced, for 16 on the books: [[Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3|release]].
-- 2026-11: The new forward dome is built and cured.
+- 2026-11-09: The thrust structure is on the launch mount, the first flight hardware there. The Office of Strategic Capital announces a conditional \$150 million loan commitment.
 - 2026-12-03: The new forward dome passes its inspection.
 
 ## Sources
@@ -240,10 +244,13 @@ Rocket Lab’s own pages, releases and filings come first. Where the archive has
 - [[Rocket Lab - Neutron Update]], October 14, 2026 (both tank problems, the fix and the three steps)
 - [Rocket Lab Lands Over \$515M in Neutron Launch Deals from Constellation Operators in Q3](https://investors.rocketlabcorp.com/node/13501/pdf), November 9, 2026 (customers, price, 16 launches, slots in the 2030s)
 - [Rocket Lab’s Biggest Launch Deal Yet](https://rocketlabcorp.com/updates/rocket-labs-biggest-launch-deal-yet-confidential-customer-books-multiple-neutron-and-electron-launches/), May 7, 2026 (five Neutron launches)
-- [[2025 Q3]] call (pad in Q1 2026, cost so far, two test cells, the first flight without the barge)
+- [[2025 Q1]] call (second stage qualification, second engine test cell) and [[2025 Q3]] call (pad in Q1 2026, cost so far, test rate, the first flight without the barge)
 - [[2025 Q4]], [[2026 Q1]], [[2026 Q2]] and [[2026 Q3]] results (launch dates, thrust structure, interstage, hardware at Launch Complex 3)
+- [[02-26-26 10-K - Fiscal Year 2025|Annual report for 2025]] (fairing, second stage and thrust structure qualified) and the [Q4 2025 investor update](https://investors.rocketlabcorp.com/static-files/be9441ad-c07f-49c2-ad50-531fd77180ee) (cause of the January tank failure)
+- Earnings call transcripts not yet in the archive: [Q2 2026](https://www.fool.com/earnings/call-transcripts/2026/08/17/rocket-lab-rklb-q2-2026-earnings-call-transcript/) (400 hot fires, interstage in flight assembly) and [Q3 2026](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/) (tank assemblies, test sequence, thrust structure on the mount, loan rate)
+- [Department of War: Office of Strategic Capital signs \$150 million conditional loan commitment with Rocket Lab](https://www.war.gov/News/Releases/Release/Article/4644766/the-department-of-wars-office-of-strategic-capital-signs-150-million-conditiona/), November 9, 2026
 - [[Business with Madison - Inside Rocket Lab's Neutron Test Program]], April 3, 2026, with Shaun D’Mello (tank parts, engine build time, splashdown, licence, later rockets)
-- [[Scott O Q3 2026 Interview]], November 21, 2026 (engine qualification, barge, loan, what the first flight carries)
+- [[Scott O Q3 2026 Interview]], November 21, 2026 (engine qualification, barge date, loan, what the first flight carries)
 - [[The Angry Astronaut - Face to Face With Peter Beck]] (what Beck expects of the first launch), [[Fun of Investing - Why Neutron Is Delayed]] (green light schedule, price) and [[TBPN - Becoming a Fully Integrated Space Company]] (people on Neutron)
-- Rocket Lab on X: [forward dome built and cured](https://x.com/RocketLab/status/2118804214831042777), [forward dome passes inspection](https://x.com/RocketLab/status/2128603397821706548), [fairing tests and second stage test stand](https://x.com/RocketLab/status/2100714367998378272)
+- Rocket Lab on X: [interstage reaches qualification load and is tested to failure](https://x.com/RocketLab/status/2057986956811010282), [forward dome built and cured](https://x.com/RocketLab/status/2118804214831042777), [forward dome passes inspection](https://x.com/RocketLab/status/2128603397821706548), [fairing tests and second stage test stand](https://x.com/RocketLab/status/2100714367998378272)
 - [NASASpaceflight: Neutron progresses toward debut mission](https://www.nasaspaceflight.com/2026/11/rocket-lab-update-1126/) (second stage and thrust structure arrive in Virginia; reports Rocket Lab’s own post)

@@ -1,5 +1,5 @@
 ---
-headline: "The first working batch of the U.S. military's new communications satellites. Rocket Lab supplies more than 80 of the release rings that let the satellites go from their rockets."
+headline: "The first operational tranche of the Space Development Agency's Transport Layer. Rocket Lab supplies more than 80 Lightband separation systems for its satellites."
 status: Unknown
 role:
   - Components
@@ -15,15 +15,15 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> SDA Tranche 1 - Transport Layer
 ## Summary
 
-The [[Space Development Agency (SDA)]] is building a large network of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]]. Tranche 1 of its Transport Layer (T1TL) is the first batch meant for real use: 126 communications satellites joined by laser links. Several companies build them, [[Lockheed Martin]] among them.
+The [[Space Development Agency (SDA)]] is fielding a proliferated constellation of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]]. Tranche 1 of its Transport Layer (T1TL) is the first operational increment: 126 communications satellites interconnected by optical intersatellite links. Several primes build them, [[Lockheed Martin]] among them.
 
-Rocket Lab does not build these satellites. It builds 18 for the next batch: see [[SDA Tranche 2 - Transport Layer]].
+Rocket Lab does not build T1TL satellites. It is building 18 for the next tranche: see [[SDA Tranche 2 - Transport Layer]].
 
 ## Rocket Lab's role
 
-On November 9, 2022 Rocket Lab announced two contracts worth \$14 million in total for more than 80 Lightband separation systems: one from Lockheed Martin and one from a second satellite builder that was not named.
+On November 9, 2022 Rocket Lab announced two contracts totaling \$14 million for more than 80 Lightband separation systems: one from Lockheed Martin and one from an unnamed second satellite prime.
 
-A Lightband is the ring that holds a satellite to its rocket and releases it once the rocket reaches orbit. It was designed by [[Planetary Systems Corporation (PSC)]], which Rocket Lab bought in 2021. At the time these were the largest orders Rocket Lab had received for separation systems. The release does not say which model was ordered.
+Lightband is a motorized ring separation system that mates a satellite to the launch vehicle and releases it on orbit. It was designed by [[Planetary Systems Corporation (PSC)]], which Rocket Lab acquired in 2021. At the time these were Rocket Lab's largest separation system orders. The release does not specify the model.
 
 ## Launch
 

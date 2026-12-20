@@ -11,7 +11,7 @@ last_checked: 2026-12-19
 
 *Return On Investment* is the ocean landing platform for [[Neutron]]’s first stage. It is a 400 ft (122 m) deck barge, the former *Oceanus*, which Rocket Lab bought from Canal Barge Company of New Orleans and revealed on February 27, 2025. Bollinger Shipyards is fitting it out to a Rocket Lab design in Amelia, Louisiana, with three diesel-electric generator sets, four station-keeping thrusters, autonomous equipment to capture and secure a landed stage, and shielding for the deck equipment. It will be based on the U.S. East Coast and carry each stage back to [[Launch Complex 3]] at Wallops Island, Virginia.
 
-The barge is what lets Neutron land downrange (DRL) rather than flying back to the pad, which raises the payload to low Earth orbit from about 8 t to about 13 t. It will not be used on Neutron’s first flight, which ends in a soft splashdown. Rocket Lab plans the first landing attempt on the barge from flight two. It is not in service yet: Adam Spice said in November 2026 that it should be ready around Q2 2027.
+The barge is what lets Neutron land downrange (DRL) rather than flying back to the pad, which raises the payload to low Earth orbit from about 8 t to about 13 t. It will not be used on Neutron’s first flight, which ends in a soft splashdown. Rocket Lab plans the first landing attempt on the barge from flight two. It is not in service yet: in November 2026 Adam Spice said that, as far as he had last heard, it would be ready around Q2 2027.
 
 https://rocketlabcorp.com/launch/neutron/
 Photo on Flickr: https://www.flickr.com/photos/rocketlab/55254915517/
@@ -23,7 +23,7 @@ Rocket Lab on X: https://x.com/RocketLab/status/1895222578337456242
 
 On the [[2026 Q1]] call (May 7, 2026), [[Peter Beck]] said the housings for the thrusters, the main cabin and the aft edge of the barge were installed, that the generators and thrusters had arrived at the shipyard to go in next, and that sea trials were on track to start later in 2026. Rocket Lab has not said since whether the equipment is installed or whether sea trials began. On the [[2026 Q3]] call it named the barge among the quarter’s capital spending, without detail.
 
-On November 21, 2026 [[Adam Spice]] said the barge should be ready in the Q2 2027 time frame, which he said was when it had always been needed, for the second Neutron. Peter Beck said in the same interview that work was making good progress ([[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 23:17 and 24:14]]).
+On November 21, 2026 [[Adam Spice]] said that the last he had heard, the barge would be ready in the Q2 2027 time frame, the date first planned for catching the second booster. It is the only date Rocket Lab has given since the 2026 target passed. Peter Beck said in the same interview that work was making good progress ([[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 23:17 and 24:14]]).
 
 ### Road to service
 
@@ -42,13 +42,14 @@ On November 21, 2026 [[Adam Spice]] said the barge should be ready in the Q2 202
 | Specification | Value |
 | --- | --- |
 | Length | 122 m / 400 ft |
-| Beam | 32 m / 105 ft (unofficial) |
-| Depth | 7.6 m / 25 ft (unofficial) |
+| Beam | 32 m / 105 ft |
+| Depth | 7.6 m / 25 ft |
+| Maximum draft | 6.4 m / 21 ft (as *Oceanus*) |
 | Mass when finished | More than 5,000 t / 11 million lb |
 | Generators | 3 diesel-electric sets, more than 3 MW each |
 | Station-keeping thrusters | 4, about 10 MW together |
 | Station keeping | Autonomous, to within about a metre |
-| Hull | Deck barge *Oceanus*, built in 2010 (unofficial) |
+| Hull | Deck barge *Oceanus*, built in 2010 |
 | Bought from | Canal Barge Company, New Orleans |
 | Fitted out by | Bollinger Shipyards, Amelia, Louisiana |
 | Home waters | U.S. East Coast, for [[Launch Complex 3]] |
@@ -60,7 +61,7 @@ Notes on these numbers:
 
 - **Power.** The generator figures are from the [[2025 Q3]] call: three diesel-electric sets of more than 3 MW each, which Rocket Lab said is more than 2.5 times the electrical capacity of all of Launch Complex 3. On the 2026 Q1 call Peter Beck gave 10 MW across the four thrusters. In interviews Beck has put it more loosely, as “over a megawatt” (May 2025) and “a megawatt worth” (November 2026) of generators.
 - **Mass.** Beck said the barge will weigh more than 11 million lb (5,000 t) when it is finished. He did not say whether that is its own weight or its displacement.
-- **Beam, depth and year built.** Rocket Lab has published only the length. The beam, depth and year are the barge’s figures as *Oceanus*, as reported by WorkBoat in July 2025.
+- **Beam, depth, draft and year built.** Rocket Lab has published only the length. The rest are the barge’s figures as *Oceanus*, from two marine trade papers that agree: WorkBoat (July 2025) and The Waterways Journal (March 2025). The Waterways Journal printed the length as 200 ft, a slip for the 400 ft that Rocket Lab and WorkBoat give. The draft will change once the equipment is on board.
 - **Station keeping.** “Within about a metre” is Beck’s description in November 2026 (“sub-meter”), not a published specification.
 - **Payload.** About 13 t with a barge landing, about 8 t when the stage flies back to the pad, and up to 15 t with no recovery, as Adam Spice gave them in February 2025 ([[Citi 2025 Global Industrial Tech and Mobility Conference]]).
 
@@ -150,6 +151,7 @@ Rocket Lab has not disclosed what the barge cost to buy or to fit out. Beck call
 - [Q1 2026 call transcript](https://www.fool.com/earnings/call-transcripts/2026/05/08/rocket-lab-rklb-q1-2026-earnings-transcript/), May 7, 2026 (fit-out progress, thrusters, mass, sea trials, flight two). The archive does not hold this transcript yet.
 - [Q3 2026 call transcript](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/), November 9, 2026 (capital spending)
 - [[Scott O Q3 2026 Interview]], [[Fun of Investing - Why Neutron Is Delayed]], [[Dave G Investing Q2 2026 Interview]], [[Business with Madison - Inside Rocket Lab's Neutron Test Program]], [[Markets with Madison - Rocket Lab's Sir Peter Beck Mars, NASA, Neutron & national security]], [[NSF - Why is Rocket Lab So Interested in Mars]], [[Citi 2025 Global Industrial Tech and Mobility Conference]], [[B of A 31st Annual Transportation, Airlines and Industrials Conference]] and [[Everyday Astronaut - Rocket Lab's Neutron with Peter Beck]]
-- [WorkBoat: Bollinger Shipyards chosen to convert barge for Rocket Lab landings](https://www.workboat.com/bollinger-shipyards-chosen-to-convert-barge-for-rocket-lab-landings), July 2025 (beam, depth and year built of *Oceanus*; unofficial)
+- [WorkBoat: Bollinger Shipyards chosen to convert barge for Rocket Lab landings](https://www.workboat.com/bollinger-shipyards-chosen-to-convert-barge-for-rocket-lab-landings), July 2025 (beam, depth and year built of *Oceanus*)
+- [The Waterways Journal: Rocket Lab to retrofit barge for sea landings](https://www.waterwaysjournal.net/2025/03/07/rocket-lab-to-retrofit-barge-for-sea-landings/), March 2025 (beam, depth, draft and year built of *Oceanus*)
 - [Air & Space Forces Magazine: Pentagon gives \$150M loan to Rocket Lab](https://www.airandspaceforces.com/pentagon-150m-loan-rocket-lab-new-launch-vehicle-cadence/), November 12, 2026 (the Pentagon’s words on recovery vessels)
 - [Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55254915517/) (photo of May 2026)

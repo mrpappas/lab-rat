@@ -177,7 +177,7 @@ def to_scale(path):
         line(c, [(xx, sb_y - 5), (xx, sb_y + 5)], INK, 1.5)
     text(c, W - 60 - 50 * s, sb_y - 12, "0", 13, DIM, align="center")
     text(c, W - 60, sb_y - 12, "50 m", 13, DIM, align="center")
-    text(c, 60, 1098, "Length from Rocket Lab. Beam (32 m) and depth (7.6 m) are the barge’s figures as Oceanus, from the trade press. Deckhouses are dashed: their", 13, DIM)
+    text(c, 60, 1098, "Length from Rocket Lab. Beam (32 m) and depth (7.6 m) are the barge’s figures as Oceanus, from WorkBoat and The Waterways Journal. Deckhouses are dashed: their", 13, DIM)
     text(c, 60, 1118, "size and place are approximate, from Rocket Lab’s rendering and its photo of May 2026. Neutron is simplified, without its landing legs. RKLB Wiki drawing.", 13, DIM)
     surf.write_to_png(path)
 

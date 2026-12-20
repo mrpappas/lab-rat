@@ -1,5 +1,5 @@
 ---
-headline: "A small NASA telescope that will map the hot gas between galaxies. Rocket Lab's part is the launch, on Electron from New Zealand."
+headline: "NASA Astrophysics Pioneers smallsat that will map ultraviolet emission from hot gas in the intergalactic medium. Rocket Lab's scope is the launch only, on Electron from Launch Complex 1."
 status: Awaiting launch
 role:
   - Launch
@@ -15,26 +15,26 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Aspera
 ## Summary
 
-Aspera is a small NASA space telescope that will look at ultraviolet light from the hot gas between galaxies, called the intergalactic medium. That gas is thought to feed the birth of stars and planets, and NASA says Aspera will be the first of its astrophysics missions to map it this way.
+Aspera is a NASA ultraviolet space telescope that will map emission from hot gas in the intergalactic medium, the diffuse material thought to supply star and planet formation. NASA describes it as the first of its astrophysics missions to map this gas in this way.
 
-The mission is led by Carlos Vargas of the University of Arizona and belongs to NASA's Astrophysics Pioneers program, which pays for small, low-cost astrophysics missions. The satellite is built on the DEFIANT platform of the [[UTIAS Space Flight Laboratory]], which gives its mass as 60 kg.
+The principal investigator is Carlos Vargas of the University of Arizona. Aspera is funded under NASA's Astrophysics Pioneers program, which supports low-cost small astrophysics missions. The spacecraft uses the DEFIANT bus from the [[UTIAS Space Flight Laboratory]], which gives its mass as 60 kg.
 
 ![[Pasted image 20250517153101.jpg]]
 
 ## Rocket Lab's role
 
-Rocket Lab only launches Aspera. It does not build the satellite or any announced part of it. NASA awarded the launch on May 14, 2025 as a task order under [[VADR]], its contract for launching small science missions on commercial rockets. The value of the task order is not confirmed.
+Rocket Lab's scope is launch only. It does not build the spacecraft or any announced subsystem. NASA awarded the launch on May 14, 2025 as a task order under [[VADR]], its indefinite-delivery contract for launching small science payloads on commercial vehicles. The task order value is not confirmed.
 
 ## Launch
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. The award said "no earlier than Q1 2026". On 2026-12-18 Rocket Lab's list of upcoming missions said "2026".
+- **Date**: Not flown yet. The award gave a target of "no earlier than Q1 2026". On 2026-12-18 Rocket Lab's upcoming missions list gave "2026".
 
 ## Timeline
 
-- 2025-05-14: NASA chose Rocket Lab to launch Aspera, no earlier than the first quarter of 2026.
-- 2026-12-18: Still on Rocket Lab's list of upcoming launches, with the date given as "2026".
+- 2025-05-14: NASA selected Rocket Lab to launch Aspera, NET Q1 2026.
+- 2026-12-18: Still on Rocket Lab's upcoming launches list, with the date given as "2026".
 
 ## News
 

@@ -1,6 +1,6 @@
 ---
 title: SOLAR-1 (SWFO-L1)
-headline: "NOAA's space weather satellite, which warns of solar storms from 1.5 million km away. It carries Rocket Lab solar hardware."
+headline: "NOAA's operational space weather satellite at the Sun-Earth L1 point, providing advance warning of solar storms. It carries Rocket Lab solar power hardware."
 status: In orbit
 role:
   - Solar power
@@ -17,15 +17,15 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> NOAA SWFO-L1
 ## Summary
 
-Space Weather Follow On-Lagrange 1 (SWFO-L1) is the first [[NOAA]] satellite made only to watch space weather. It measures the solar wind and photographs the Sun's outer atmosphere, so that forecasters get warning of solar storms that can disturb power grids, GPS and radio. NOAA renamed it SOLAR-1 (Space weather Observations at L1 to Advance Readiness-1) when it reached its final position on January 23, 2026.
+Space Weather Follow On-Lagrange 1 (SWFO-L1) is [[NOAA]]'s first satellite dedicated to operational space weather monitoring. It measures the solar wind in situ and images the solar corona, giving forecasters advance warning of solar storms that can disrupt power grids, GPS and radio communications. NOAA renamed it SOLAR-1 (Space weather Observations at L1 to Advance Readiness-1) when it reached its operational orbit on January 23, 2026.
 
-It sits at the Sun-Earth L1 point, about 1.5 million km from Earth toward the Sun. The spacecraft was built by [[Ball Aerospace]], now part of BAE Systems.
+It operates at the Sun-Earth L1 point, about 1.5 million km sunward of Earth. The spacecraft was built by [[Ball Aerospace]], now part of BAE Systems.
 
 ![[Pasted image 20250112142552.jpg]]
 
 ## Rocket Lab's role
 
-Rocket Lab describes SWFO-L1 as a "Rocket Lab-powered spacecraft", which means its solar power hardware comes from [[SolAero Technologies]]. Rocket Lab has not said which parts it supplied, or when it was chosen. It did not build or launch the spacecraft.
+Rocket Lab describes SWFO-L1 as a "Rocket Lab-powered spacecraft", indicating that its solar power hardware comes from [[SolAero Technologies]]. Rocket Lab has not said which components it supplied, or when it was selected. It did not build or launch the spacecraft.
 
 ## Launch
 
@@ -33,13 +33,13 @@ Rocket Lab describes SWFO-L1 as a "Rocket Lab-powered spacecraft", which means i
 - **Location**: Launch Complex 39A, Kennedy Space Center, Florida
 - **Date**: 2025-09-24 11:30 UTC
 
-It rode as a secondary payload with NASA's IMAP and the Carruthers Geocorona Observatory ([[GLIDE]]), which also has a Rocket Lab solar panel.
+It flew as a secondary payload with NASA's IMAP and the Carruthers Geocorona Observatory ([[GLIDE]]), which also carries a Rocket Lab solar array panel.
 
 ## Timeline
 
 - 2025-09-24: Launched on a Falcon 9 with IMAP and Carruthers.
-- 2026-01-23: Fired its engine for the last time to settle at L1, and was renamed SOLAR-1.
-- 2026: NOAA's timeline has the satellite finishing its checkout and starting regular service in the middle of the year.
+- 2026-01-23: Performed its final insertion burn at L1 and was renamed SOLAR-1.
+- 2026: NOAA's timeline calls for commissioning to finish and operational service to begin in mid-year.
 
 ## News
 

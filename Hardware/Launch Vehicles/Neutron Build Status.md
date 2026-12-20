@@ -73,12 +73,12 @@ The largely aluminum structure that carries the nine engines. With no strongback
 
 - **Status**: In test
 - **Where**: [[Archimedes Test Complex]], Mississippi (test) and [[Engine Development Center]], California (build)
-- **Next**: Formal qualification, which Rocket Lab plans to run late so the engine gathers test time first. Then acceptance tests of the flight set and shipment to Launch Complex 3.
+- **Next**: The formal qualification of a frozen design, which Rocket Lab plans to run late so the engine gathers test time first. Then acceptance tests of the flight set and shipment to Launch Complex 3.
 
 Nine sea-level [[Archimedes]] engines: LOX/methane, oxidizer-rich staged combustion.
 
-- 2026-11-21: Peter Beck: the design will be frozen and formally qualified over a couple of weeks, late in the program. [[Scott O Q3 2026 Interview#Qualifying the Archimedes Engine (4:34)|Scott O interview, 4:48]]
-- 2026-11-09: Qualification nearing completion. The engine set for flight one is being built, with sets for flights two and three behind it. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
+- 2026-11-21: Peter Beck: testing has already covered what a qualification program asks of the engine (durations, the qualification box, TVC slews, mixture ratios). The formal qualification is still to come: the design is frozen and one engine is put through all of it over a couple of weeks, late in the program. [[Scott O Q3 2026 Interview#Qualifying the Archimedes Engine (4:34)|Scott O interview, 6:40]]
+- 2026-11-09: Peter Beck: significant progress toward finalizing the engine. The engine set for flight one is being built, with sets for flights two and three behind it. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-08: More than 400 hot fires across both variants. The full engine set for the first launch is in production. [NASASpaceflight](https://www.nasaspaceflight.com/2026/08/rocket-lab-advances-announcements/) (report)
 - 2026-05-07: Hot fires running on both test stands, across the full range of gimbal angles. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
 - 2026-04-03: Build time of 8 to 11 days per engine. Most parts for the first flight were already made. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#Archimedes: Testing and Build Rate (19:05)|Shaun D’Mello interview, 19:21]]
@@ -99,12 +99,15 @@ Legs for propulsive landing. Flight one will not attempt a landing: Stage 1 is p
 
 ### Interstage
 
-- **Status**: In test
+- **Status**: Qualified
+- **Shown as**: Qualification loads passed
 - **Where**: [[Space Structures Complex - Middle River]], Maryland (last stated)
-- **Next**: Rocket Lab has not published the result of the qualification campaign.
+- **Next**: Assembly of the flight interstage, then integration with the tank and the fairing. Rocket Lab has given no date.
 
-The long section between the tank and the fairing, which holds the suspended second stage and its release systems.
+The long section between the tank and the fairing, which holds the suspended second stage and its release systems. The article that passed the qualification loads was then taken to failure, so the flight interstage is a second unit.
 
+- 2026-08-10: Peter Beck: new panels are in flight assembly, after the qualification load tests were completed. [Q2 2026 call](https://www.fool.com/earnings/call-transcripts/2026/08/17/rocket-lab-rklb-q2-2026-earnings-call-transcript/)
+- 2026-05-22: The test article reached qualification load, about 125 percent of flight load, and was then tested to failure. Rocket Lab said the next interstage was already in the factory and that it expected no effect on the schedule. [Rocket Lab on X](https://x.com/RocketLab/status/2057986956811010282)
 - 2026-05-07: Separation events cleared at full flight loads on the second stage article and the interstage development system. Off-nominal separations were next. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
 - 2026-04-03: Shaun D’Mello: fully built and going through its qualification program. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 9:56]]
 - 2026-02-13: On the test stand for qualification, with static load tests of about 1,000 tonnes. [Rocket Lab on X](https://x.com/RocketLab/status/2022449044925354272)
@@ -151,7 +154,8 @@ The expendable second stage, hung from its forward end inside Stage 1.
 - 2026-11-09: At Launch Complex 3 with some pre-test work done. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-10-26: Left the factory by barge for Wallops Island, with the thrust module. [Motley Fool](https://www.fool.com/investing/2026/10/27/why-rocket-lab-stock-took-flight-on-tuesday/) (report)
 - 2026-09-17: The 10 m test stand for Stage 2 was installed at Launch Complex 3. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
-- 2025-04-01: Qualification complete, including 1.3 million lbf of tension on the structure. [NASASpaceflight](https://www.nasaspaceflight.com/2025/05/neutron-update-051625/) (report)
+- 2026-02-26: The annual report names the second stage, with the fairing and the thrust structure, as having completed qualification. [[02-26-26 10-K - Fiscal Year 2025|10-K for 2025]]
+- 2025-05-08: Qualification campaign complete: proof-tested to more than 125 percent of its design point, including more than 1.3 million lbf in tension. [[2025 Q1#Transcript|Q1 2025 call, 9:39]]
 - 2024-11-14: Peter Beck: a Stage 2 tank in full flight configuration had completed a wet dress. [[CNBC Closing Bell Overtime - Peter Beck#Launch Business: Electron and Neutron|CNBC interview]]
 - 2021-09-27: The U.S. Space Force awarded \$24.35 million toward the upper stage. [[Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage|Rocket Lab release]]
 
@@ -188,11 +192,11 @@ Neutron’s launch, test and landing site at the Mid-Atlantic Regional Spaceport
 - **Status**: In build
 - **Shown as**: In modification
 - **Where**: Bollinger Shipyards, Louisiana
-- **Next**: Installing the generators and thrusters, sea trials, then delivery. Adam Spice expects it to be ready around Q2 2027.
+- **Next**: Installing the generators and thrusters, sea trials, then delivery. In November 2026 Adam Spice said that, as far as he had last heard, it would be ready around Q2 2027.
 
 [[Return On Investment]], a 122 m barge for downrange landings. It is not used on flight one.
 
-- 2026-11-21: Adam Spice: the barge should be ready in the Q2 2027 time frame, when it was always needed for the second Neutron. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 24:14]]
+- 2026-11-21: [[Adam Spice]]: the last he had heard, the barge would be ready in the Q2 2027 time frame, the date first planned for catching the second booster. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 24:14]]
 - 2026-11-21: Peter Beck: good progress on the first barge. At least two will be needed eventually. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 23:17]]
 - 2026-11-12: Peter Beck: a two to three year build, with about a megawatt of generators and thrusters to hold position autonomously. [[Fun of Investing - Why Neutron Is Delayed#Getting Ready to Fly Neutron Often (3:51)|Fun of Investing interview, 4:12]]
 - 2026-11-09: Spending in the quarter included the barge. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)

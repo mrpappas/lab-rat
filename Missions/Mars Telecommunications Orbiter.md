@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab's design for a relay satellite at Mars. NASA gave the $700 million contract to Blue Origin in September 2026, and Rocket Lab has protested the decision."
+headline: "Rocket Lab's proposed Mars communications relay orbiter. NASA awarded the $700 million contract to Blue Origin in September 2026, and Rocket Lab has protested the award."
 status: Proposed
 role:
   - Study
@@ -13,21 +13,21 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Mars Telecommunications Orbiter
 ## Summary
 
-Spacecraft on and around Mars send most of their data home through a few aging science orbiters. A Mars Telecommunications Orbiter (MTO) would be a satellite built only for that job: a fast, always-on relay between Mars and Earth for rovers, landers, orbiters and, later, astronauts.
+Assets on and around Mars relay most of their data to Earth through a small number of aging science orbiters. A Mars Telecommunications Orbiter (MTO) would be a dedicated relay spacecraft providing high-rate, continuous Mars–Earth links for rovers, landers, orbiters and, eventually, crewed missions.
 
-Rocket Lab proposed one as the first of three launches in its [[Mars Sample Return]] plan, and says it was the only company in NASA's study to propose a dedicated relay. In July 2025 Congress set aside \$700 million for a commercial Mars relay orbiter, which turned the idea into a competition of its own.
+Rocket Lab proposed one as the first of three launches in its [[Mars Sample Return]] architecture, and says it was the only company in NASA's study to propose a dedicated relay. In July 2025 Congress appropriated \$700 million for a commercial Mars relay orbiter, making it a standalone procurement.
 
-This is a proposal. Rocket Lab does not have a contract to build it.
+This is a proposal. Rocket Lab holds no contract to build it.
 
 ## Rocket Lab's role
 
-Rocket Lab's design is built on [[Explorer]], the platform of the two [[ESCAPADE]] Mars spacecraft, and uses its own parts and software. It says the orbiter could launch on [[Neutron]] or another medium or large rocket, would be offered at a fixed price, and would be "MTO-ready for 2028". It gives no price.
+Rocket Lab's design is based on [[Explorer]], the platform of the two [[ESCAPADE]] Mars spacecraft, with Rocket Lab subsystems and software. It says the orbiter is compatible with [[Neutron]] or another medium- or heavy-lift launch vehicle, would be offered at a fixed price, and would be "MTO-ready for 2028". It has not published a price.
 
 ## The competition
 
-- NASA asked for proposals in May 2026, for what it calls the Mars Telecommunications Network.
-- In September 2026 NASA awarded the \$700 million contract to [[Blue Origin]], to develop, launch and operate the orbiter, with delivery by the end of 2028.
-- On September 11, 2026 Rocket Lab said it had filed a protest with the Government Accountability Office (GAO), the body that reviews disputed federal contracts. It argued that the award did not match the eligibility rules set by Congress, and that NASA's review of its technical proposal was "punitive" and contained errors.
+- NASA issued its solicitation in May 2026 for what it calls the Mars Telecommunications Network.
+- In September 2026 NASA awarded the \$700 million contract to [[Blue Origin]] to develop, launch and operate the orbiter, with delivery by the end of 2028.
+- On September 11, 2026 Rocket Lab said it had filed a bid protest with the Government Accountability Office (GAO). It argued that the award did not meet the eligibility criteria set by Congress, and that NASA's evaluation of its technical proposal was "punitive" and contained errors.
 
 The result of the protest is not confirmed here.
 
@@ -35,9 +35,9 @@ The result of the protest is not confirmed here.
 
 - 2025-01: The orbiter appeared as part of Rocket Lab's Mars Sample Return plan.
 - 2025-07: Congress set aside \$700 million for a commercial Mars relay orbiter.
-- 2026-05: NASA asked for proposals.
-- 2026-09: NASA chose Blue Origin.
-- 2026-09-11: Rocket Lab announced its protest to the GAO.
+- 2026-05: NASA issued its solicitation.
+- 2026-09: NASA selected Blue Origin.
+- 2026-09-11: Rocket Lab announced its GAO protest.
 
 ## News
 

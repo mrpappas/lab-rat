@@ -269,7 +269,7 @@ export function createBuildStatus(pages: Page[], site: Site) {
   /** The banner on the Neutron page: a small drawing, the count of each status and the way to the page. It goes above the page's first section. */
   function banner(body: string) {
     if (!note || !parts.length) return body
-    const html = `<div class="ns-banner-box"><a class="ns-banner" data-no-popover="true" href="${esc(site.url(note.dest))}">${drawing(true)}<span class="ns-b-text"><small>Build status</small><b>Where every part of the first Neutron stands</b>${bar("span")}${keys("span", false)}<span class="ns-b-note">${parts.length} parts, ${sources.size} sources${checked ? `, checked ${day(checked)}` : ""}</span></span><span class="ns-b-go">Open the drawing<i aria-hidden="true">→</i></span></a></div>`
+    const html = `<div class="ns-banner-box"><a class="ns-banner" data-no-popover="true" href="${esc(site.url(note.dest))}">${drawing(true)}<span class="ns-b-text"><small>Build status</small><b>Where every part of the first Neutron stands</b>${bar("span")}${keys("span", false)}<span class="ns-b-note">${parts.length} parts, ${sources.size} sources${checked ? `, checked ${day(checked)}` : ""}</span></span><span class="ns-b-go">See the build status<i aria-hidden="true">→</i></span></a></div>`
     const at = body.search(/^## /m)
     return at < 0 ? `${body}\n\n${html}\n` : `${body.slice(0, at)}${html}\n\n${body.slice(at)}`
   }

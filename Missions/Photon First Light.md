@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab's first satellite of its own. After delivering a customer's satellite in August 2020, Electron's Kick Stage stayed in orbit and became a working spacecraft."
+headline: "Rocket Lab's first in-house spacecraft. After deploying a customer payload in August 2020, Electron's Kick Stage remained in orbit and operated as a free-flying satellite."
 status: Completed
 role:
   - Spacecraft
@@ -19,13 +19,13 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Photon First Light
 ## Summary
 
-First Light was the first [[Photon]], the satellite Rocket Lab makes out of the Kick Stage, the small top stage of [[Electron]]. It was a test paid for by Rocket Lab itself, with no customer. The aim was to show that the Kick Stage, given its own power, temperature control and pointing systems, could keep working in orbit for a long time as a satellite.
+First Light was the first [[Photon]], the spacecraft Rocket Lab derived from the Kick Stage, [[Electron]]'s third stage. It was a company-funded demonstration with no customer. The aim was to show that the Kick Stage, fitted with its own power, thermal control and attitude control subsystems, could operate as a long-duration satellite.
 
-It flew on Electron's 14th launch, [[014 - I Can't Believe It's Not Optical]]. About an hour after liftoff the Kick Stage released the customer's satellite, for [[Capella Space]], which would normally end the mission. Rocket Lab's engineers then sent a command that switched it into satellite mode. Rocket Lab announced the test three days later.
+It flew on Electron's 14th launch, [[014 - I Can't Believe It's Not Optical]]. About an hour after liftoff the Kick Stage deployed the [[Capella Space]] payload, which would normally end its mission. Rocket Lab then commanded it into satellite mode. Rocket Lab announced the demonstration three days later.
 
 ## Rocket Lab's role
 
-Everything: Rocket Lab designed and built the spacecraft, launched it and operated it. It called First Light its first complete "launch plus spacecraft" mission, and a step toward the more powerful Photon that took [[CAPSTONE]] to the Moon.
+End to end: Rocket Lab designed, built, launched and operated the spacecraft. It called First Light its first complete "launch plus spacecraft" mission, and a pathfinder for the higher-performance Photon that took [[CAPSTONE]] to the Moon.
 
 ## Launch
 
@@ -36,8 +36,8 @@ Everything: Rocket Lab designed and built the spacecraft, launched it and operat
 
 ## Objectives
 
-- Run the new power, temperature control and pointing systems for a long period in orbit.
-- Build up flight experience before Photon missions for customers and the Moon mission for NASA.
+- Demonstrate the new power, thermal control and attitude control subsystems over a long-duration mission.
+- Build flight heritage ahead of customer Photon missions and the NASA lunar mission.
 
 ## Timeline
 
