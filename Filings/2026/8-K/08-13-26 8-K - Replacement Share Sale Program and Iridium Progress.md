@@ -27,6 +27,7 @@ Attached:
 - Any money raised is meant to pay part of the cash for [[Iridium]].
 - The antitrust waiting period ran out on August 12, 2026. Rocket Lab also filed its merger registration and asked the FCC to approve moving Iridium’s licenses.
 - The terms for investors are in [[08-13-26 424B5 - Replacement Share Sale Program]].
+- The two press releases are in [[Rocket Lab Corporation Announces Dollar-for-Dollar Replacement At-The-Market Equity Program]] and [[Rocket Lab Corporation Announces Progress on Iridium Acquisition HSR Period Lapses, Form S-4 Filed, FCC Applications Filed, Capital Strategy Underway]].
 
 ---
 ## Filing

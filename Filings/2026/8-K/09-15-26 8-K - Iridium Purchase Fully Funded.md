@@ -23,6 +23,7 @@ Attached:
 - Rocket Lab sold **29.3 million shares** for about **$1.944 billion** before costs.
 - [[Iridium]]’s lenders agreed to keep its **$1.775 billion** loan in place after the takeover. Rocket Lab USA, Inc. will guarantee it.
 - With that, the $3.6 billion bridge loan was no longer needed.
+- The press release is in [[Rocket Lab Fully Funds Iridium Acquisition, Including Completion of $1.94 Billion ATM]].
 - The company expected the deal to close in mid-2027. It later moved up to December 2026: [[12-15-26 8-K - FCC Approves Iridium Purchase]].
 
 ---
