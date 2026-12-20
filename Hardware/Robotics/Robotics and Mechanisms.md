@@ -7,6 +7,10 @@ subsidiary: "[[Motiv Space Systems]]"
 
 Rocket Lab Robotics, the former [[Motiv Space Systems]] in Pasadena, California, builds robotic arms, actuators, motion control systems and precision mechanisms. Rocket Lab bought it in May 2026, partly to make parts it had been buying from others, such as solar array drive assemblies.
 
+![[Perseverance robotic arm turret JPL 2019.jpg]]
+
+*The picture shows engineers at NASA's Jet Propulsion Laboratory fitting the turret of instruments to the end of Perseverance's robotic arm, which [[Motiv Space Systems|Motiv]] built, in July 2019. Photo: NASA/JPL-Caltech, public domain ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:22700_PIA23311-web_Attaching_Mars_2020%27s_Turret.jpg)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/robotics/
 
 ## Products

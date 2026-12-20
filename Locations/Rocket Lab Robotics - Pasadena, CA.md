@@ -16,6 +16,10 @@ Rocket Lab Robotics is in Pasadena. It builds robotic arms, the motors and elect
 
 It was [[Motiv Space Systems]], which built the robotic arm of NASA’s Perseverance rover on Mars. Rocket Lab bought the company on May 26, 2026, renamed it, and took on its team of 50 and its factory. See [[Robotics and Mechanisms]] for what it makes.
 
+![[Perseverance robotic arm turret JPL 2019.jpg]]
+
+*The picture shows the robotic arm that Motiv built for NASA's Perseverance rover, in the foreground, as engineers at the Jet Propulsion Laboratory fit its turret of instruments in July 2019. Photo: NASA/JPL-Caltech, public domain ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:22700_PIA23311-web_Attaching_Mars_2020%27s_Turret.jpg)).*
+
 Official page: https://rocketlabcorp.com/space-systems/robotics/
 
 ## Key facts

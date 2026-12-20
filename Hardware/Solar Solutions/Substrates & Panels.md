@@ -5,6 +5,10 @@ headline: "The composite panels that solar cells are mounted on, for satellites 
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware#🌞 Solar Solutions|Hardware]] <span style="color: LightSlateGray">></span> Substrates & Panels
 
 https://rocketlabcorp.com/space-systems/solar/substrates-and-panels/
+![[Solar panel in production.jpg]]
+
+*The picture shows a finished solar panel: cells laid on a composite substrate. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52632053103/)).*
+
 ## Composite satellite bus and payload structures and PVA panel substrates
 
 - 45,000-ft2 (4,200-m2) of composite layup operations

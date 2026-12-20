@@ -18,6 +18,10 @@ It is also a factory. Rocket Lab designs and builds its spacecraft here, and mak
 
 Rocket Lab’s annual report counts three buildings in Long Beach. The largest newer one, the [[Engine Development Center]], has its own page.
 
+![[Long Beach headquarters.jpg]]
+
+*The picture shows the entrance of the headquarters. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/53940358797/)).*
+
 Official page: https://rocketlabcorp.com/contact/
 
 ## Key facts

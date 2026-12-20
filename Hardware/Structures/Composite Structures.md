@@ -6,6 +6,10 @@ headline: "Carbon composite panels, structures and tanks for satellites, made in
 
 Rocket Lab designs, tests and builds carbon composite parts for spacecraft, for itself and for other companies. The work grew out of Electron, which Rocket Lab calls the world's first carbon composite orbital launch vehicle, and out of New Zealand's marine and space industries.
 
+![[Warkworth Composites Complex.jpg]]
+
+*The picture shows Rocket Lab's composites factory in Warkworth, New Zealand. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/53872908930/)).*
+
 🔗 Official Page: https://rocketlabcorp.com/space-systems/composite-structures/
 
 ## Products

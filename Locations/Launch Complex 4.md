@@ -20,6 +20,10 @@ Rocket Lab plans two pads here. With the two at [[Launch Complex 1]] and the pad
 
 Most of the launches under Rocket Lab’s contract with the [[U.S. Space Force]]’s Rocket Systems Launch Program, for up to 18 suborbital flights, are to lift off from here. The first of them flew from [[Launch Complex 2]] on December 16, 2026, while this site is made ready: [[103 - Blizzard|Blizzard]].
 
+![[Pacific Spaceport Complex Alaska 2021.jpg]]
+
+*The picture shows the Pacific Spaceport Complex – Alaska in July 2021, with its main launch pad in the distance, years before Rocket Lab's plans for the site. Photo: James Brooks, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) ([Wikimedia Commons](https://commons.wikimedia.org/wiki/File:210713_Kodiak_spaceport.jpg)).*
+
 Space Force launches: https://rocketlabcorp.com/missions/launches/rslp/
 Wikipedia: https://en.wikipedia.org/wiki/Pacific_Spaceport_Complex_%E2%80%93_Alaska
 

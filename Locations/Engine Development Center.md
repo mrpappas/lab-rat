@@ -17,6 +17,10 @@ The building was the headquarters and factory of Virgin Orbit, which made the La
 
 Finished Archimedes engines go from here to the [[Archimedes Test Complex]] in Mississippi to be fired. Rutherford engines are tested in New Zealand, at the [[Propulsion Test Complex - Kopuku, NZ|Kopuku test site]].
 
+![[Engine Development Center exterior.jpg]]
+
+*The picture shows the outside of the Engine Development Center. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/53234851023/)).*
+
 ## Key facts
 
 | Fact | Detail |

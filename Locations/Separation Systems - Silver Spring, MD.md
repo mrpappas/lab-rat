@@ -16,6 +16,10 @@ Rocket Lab’s separation systems are made in Silver Spring, just outside Washin
 
 The site was [[Planetary Systems Corporation (PSC)]], which Rocket Lab bought in December 2021, when it had 25 people. Rocket Lab says the products made here have been used on satellite missions for more than 20 years.
 
+![[Advanced Lightband close up.jpg]]
+
+*The picture shows an [[Advanced Lightband]], one of the separation systems made here. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/52631547936/)).*
+
 Official page: https://rocketlabcorp.com/space-systems/separation-systems/
 
 ## Key facts

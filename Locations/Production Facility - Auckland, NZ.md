@@ -18,6 +18,10 @@ Almost everything in an Electron except the engines comes together here: the bat
 
 Rocket Lab’s mission control for launches is in the complex. In February 2026 Rocket Lab said it had added a second control center in Auckland for operating satellites.
 
+![[Auckland Production Complex Electron line.jpg]]
+
+*The picture shows Electron rockets being built inside the complex. Photo: Rocket Lab ([Flickr](https://www.flickr.com/photos/rocketlab/55681388990/)).*
+
 Official page: https://rocketlabcorp.com/contact/
 
 ## Key facts
