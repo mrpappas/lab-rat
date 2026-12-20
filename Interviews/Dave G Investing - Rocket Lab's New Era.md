@@ -20,7 +20,7 @@ headline: "Peter Beck and Adam Spice answer shareholders' questions about the Ir
 
 ## Transcript
 
-Related: [[Iridium]]. The same call was also posted by [Vince is Bullish](https://www.youtube.com/watch?v=R3ZGmRNHmQI).
+Related: [[Iridium]]. The same call was also posted by [Vince is Bullish](https://www.youtube.com/watch?v=R3ZGmRNHmQI) and [MattMoney](https://www.youtube.com/watch?v=UyVZOTNloSc).
 
 Several hosts ask the questions. The recording doesn't make clear who is who, so they are all marked "Host".
 
