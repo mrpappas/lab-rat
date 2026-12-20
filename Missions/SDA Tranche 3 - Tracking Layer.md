@@ -1,5 +1,5 @@
 ---
-headline: "18 missile-tracking satellites for the Space Development Agency, worth up to $816 million, carrying Rocket Lab's own sensors."
+headline: "18 missile warning and tracking satellites for the Space Development Agency, valued at up to $816 million, carrying Rocket Lab's Phoenix infrared payload."
 status: In development
 role:
   - Spacecraft
@@ -18,30 +18,30 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> SDA Tranche 3 - Tracking Layer
 ## Summary
 
-The [[Space Development Agency (SDA)]] is building a large network of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]]. The Tracking Layer is the part that watches for missiles. Its satellites carry infrared sensors that detect and follow missile launches anywhere in the world, including hypersonic weapons, which are hard to follow from the ground.
+The [[Space Development Agency (SDA)]] is fielding a proliferated constellation of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]]. The Tracking Layer provides missile warning and tracking: its satellites carry infrared sensors that detect and track missile launches globally, including hypersonic weapons, which are difficult to track from the ground.
 
-Rocket Lab is building 18 of the satellites for the third batch, the Tracking Layer Tranche 3 (TRKT3). Other companies are building the rest of the tranche.
+Rocket Lab is building 18 of the satellites for Tracking Layer Tranche 3 (TRKT3). Other primes are building the remainder of the tranche.
 
 ## Rocket Lab's role
 
-Rocket Lab is a prime contractor: it holds its contract directly with the agency. It designs and builds the 18 satellites and supports them afterward. It is its second SDA contract, after the [[SDA Tranche 2 - Transport Layer]].
+Rocket Lab is a prime contractor, contracting directly with the agency. It designs and builds the 18 satellites and provides sustainment support. It is Rocket Lab's second SDA prime contract, after [[SDA Tranche 2 - Transport Layer]].
 
-- **Value**: up to \$816 million: a base contract of \$806 million plus up to \$10.45 million of options.
-- **Sensor**: [[Phoenix]], Rocket Lab's own wide-field infrared payload.
-- **Protection**: [[Starlite]] sensors, which warn of attempts to dazzle or damage the satellites with lasers and similar weapons.
-- **Schedule**: The SEC filing expects the last satellites to be delivered for launch in 2029.
+- **Value**: up to \$816 million: a base contract of \$806 million plus up to \$10.45 million in options.
+- **Sensor**: [[Phoenix]], Rocket Lab's wide-field-of-view infrared payload.
+- **Protection**: [[Starlite]] sensors, which detect laser dazzling and similar directed-energy attacks on the spacecraft.
+- **Schedule**: The SEC filing expects final satellite delivery for launch in 2029.
 
-Rocket Lab also sells parts to the other companies building this tranche. It says they have adopted Starlite too, and that with payloads, solar panels, pointing hardware and software for others the work could come to about \$1 billion in total. The spacecraft platform has not been named on Rocket Lab's mission page.
+Rocket Lab also supplies components to the other primes on this tranche. It says they have adopted StarLite as well, and that with payloads, solar arrays, attitude control hardware and software for other primes, the total could reach about \$1 billion. Rocket Lab's mission page does not name the spacecraft bus.
 
 ## Launch
 
-Not flown yet. Rocket Lab's list of spacecraft missions says "From 2029". The rocket has not been named.
+Not flown yet. Rocket Lab's spacecraft missions list says "From 2029". No launch vehicle has been named.
 
 ## Timeline
 
 - 2025-12-17: Date of the contract, as given in the SEC filing.
 - 2025-12-19: Rocket Lab filed the contract and its press release with the SEC.
-- 2026-05-27: Rocket Lab announced it had passed the System Requirements Review.
+- 2026-05-27: Rocket Lab announced it had passed the System Requirements Review (SRR).
 
 ## Filings
 

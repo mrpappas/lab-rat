@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab's own plan to send the first private probe to Venus, to look for signs of organic chemistry in its clouds. It has slipped several times and has no launch date."
+headline: "Rocket Lab and MIT's planned first private mission to Venus: an atmospheric entry probe to search for organic chemistry in the cloud layer. It has slipped several times and has no launch date."
 status: In development
 role:
   - Spacecraft
@@ -15,9 +15,9 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Venus Life Finder
 ## Summary
 
-Venus Life Finder is a small, mostly privately paid mission to drop a probe into the clouds of Venus. About 50 km above the surface the temperature and pressure are close to Earth's, and some scientists think the cloud droplets could hold organic chemistry. The probe carries one instrument, which shines a laser on cloud particles as it falls and looks for the glow that organic molecules give off.
+Venus Life Finder is a small, largely privately funded mission to send an entry probe into the Venusian cloud deck. At about 50 km altitude, temperature and pressure are close to terrestrial surface conditions, and some researchers propose that the cloud droplets could host organic chemistry. The probe carries a single instrument that illuminates cloud particles with a laser during descent and looks for the fluorescence emitted by organic molecules.
 
-The science is led by Sara Seager at MIT. Rocket Lab calls it the first private mission to Venus. More than 30 missions have gone there, all of them run by governments.
+The principal investigator is Sara Seager of MIT. Rocket Lab calls it the first private mission to Venus; all of the more than 30 previous missions were government-run.
 
 [Venus Life Finder mission study](https://arxiv.org/pdf/2112.05153)
 
@@ -25,20 +25,20 @@ The science is led by Sara Seager at MIT. Rocket Lab calls it the first private 
 
 ## Rocket Lab's role
 
-This is Rocket Lab's own project with MIT, not a customer contract. Rocket Lab provides the launch, the spacecraft that carries the probe to Venus, and the probe's shell. The carrier is a version of its high-energy Photon, the design now called [[Explorer]] that took CAPSTONE toward the Moon.
+This is a Rocket Lab and MIT initiative, not a customer contract. Rocket Lab provides the launch, the cruise spacecraft that delivers the probe to Venus, and the probe's aeroshell. The carrier is a variant of its high-energy Photon, the design now called [[Explorer]] that took CAPSTONE toward the Moon.
 
 ## Launch
 
 Not flown yet, and the date is "to be confirmed" on Rocket Lab's website.
 
-- **Vehicle**: Not settled in public. Rocket Lab's mission page still names [[Electron]]. Sara Seager told [Space.com](https://space.com/astronomy/venus/rocket-issues-delay-1st-ever-private-mission-to-venus-we-are-awaiting-neutron-readiness) that Rocket Lab moved the mission to [[Neutron]] and that the team is waiting for Neutron to be ready.
+- **Vehicle**: Not publicly settled. Rocket Lab's mission page still names [[Electron]]. Sara Seager told [Space.com](https://space.com/astronomy/venus/rocket-issues-delay-1st-ever-private-mission-to-venus-we-are-awaiting-neutron-readiness) that Rocket Lab moved the mission to [[Neutron]] and that the team is waiting for Neutron to be ready.
 - **Location**: [[Launch Complex 3]] in Virginia, if it flies on Neutron.
 
-The mission was announced in August 2022 for a launch in May 2023 on Electron. Rocket Lab said in mid-2023 that the launch was "not imminent", and the next chance, in January 2025, also passed. Good launch dates for Venus come round about every 19 months.
+The mission was announced in August 2022 for a May 2023 launch on Electron. Rocket Lab said in mid-2023 that launch was "not imminent", and the next window, in January 2025, also passed. Venus launch windows recur about every 19 months.
 
 ## Probe
 
-A small cone-shaped capsule separates from the carrier spacecraft on arrival, enters the atmosphere and collects data for a few minutes as it falls through the cloud layer.
+A small conical entry capsule separates from the carrier spacecraft on arrival, enters the atmosphere and returns data for a few minutes as it descends through the cloud layer.
 
 ![[Pasted image 20250816154523.png]]
 
@@ -51,21 +51,21 @@ A small cone-shaped capsule separates from the carrier spacecraft on arrival, en
 
 ### Autofluorescence Nephelometer
 
-The AFN was developed with [Droplet Measurement Technologies](https://www.dropletmeasurement.com/). It shines a laser on single cloud particles and measures the light they scatter and any light they give off in return. From that the team can work out the size and shape of the particles and what they might be made of. Particles that are not round cannot be pure liquid sulfuric acid, and a glow would point to organic molecules.
+The AFN was developed with [Droplet Measurement Technologies](https://www.dropletmeasurement.com/). It illuminates individual cloud particles with a laser and measures both the scattered light and any fluorescence. From these the team can infer particle size, shape and possible composition. Non-spherical particles cannot be pure liquid sulfuric acid, and fluorescence would indicate organic molecules.
 
 ![[afn 1.avif]]
 
 ## Objectives
 
-- Look for organic material inside cloud particles, at different heights.
-- Look for particles that are not round, and measure how common they are, as a clue to what the droplets contain.
+- Search for organic material within cloud particles at multiple altitudes.
+- Detect non-spherical particles and measure their abundance, as an indicator of droplet composition.
 
 ## Timeline
 
 - 2022-08: Rocket Lab and MIT announced the mission, for launch in May 2023 on Electron.
 - 2023-06: Rocket Lab said the launch was "not imminent".
-- 2025-01: The backup launch date passed.
-- 2025-03: NASA handed over the heat shield, according to Space.com.
+- 2025-01: The backup launch window passed.
+- 2025-03: NASA delivered the heat shield, according to Space.com.
 - 2026-12-18: No launch date. Rocket Lab's list of spacecraft missions says "TBC".
 
 ## News

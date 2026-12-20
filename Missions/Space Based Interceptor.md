@@ -1,5 +1,5 @@
 ---
-headline: "A U.S. Space Force missile defense program for interceptors based in space. Rocket Lab and Raytheon were chosen together in May 2026 to demonstrate technology for it. Rocket Lab has said little more."
+headline: "U.S. Space Force program for space-based missile defense interceptors. Rocket Lab and Raytheon were jointly selected in May 2026 to demonstrate enabling technology. Rocket Lab has disclosed little more."
 status: In development
 role:
   - Components
@@ -13,13 +13,13 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Space Based Interceptor
 ## Summary
 
-Space Based Interceptor is a [[U.S. Space Force]] missile defense program for interceptors based in space. Rocket Lab's first-quarter 2026 results place it under Golden Dome for America. Rocket Lab's release says the work is about next-generation missile defense, including against hypersonic missiles, and describes the program no further.
+Space Based Interceptor is a [[U.S. Space Force]] missile defense program for space-based interceptors. Rocket Lab's Q1 2026 results place it under Golden Dome for America. Rocket Lab's release describes the work only as next-generation missile defense, including against hypersonic threats.
 
 ## Rocket Lab's role
 
-On May 7, 2026 Rocket Lab announced that it and [[Raytheon]] had been chosen to demonstrate technology for the program.
+On May 7, 2026 Rocket Lab announced that it and [[Raytheon]] had been selected to demonstrate technology for the program.
 
-What Rocket Lab itself does is not confirmed. The release does not say how the work is divided between the two companies, what will be demonstrated, when, or what the work is worth. This page lists Rocket Lab's part as components only because nothing says it builds a whole spacecraft.
+Rocket Lab's own scope is not confirmed. The release does not state the division of work between the two companies, what will be demonstrated, the schedule, or the value. This page lists Rocket Lab's role as components only because nothing indicates it is building a complete spacecraft.
 
 ## Timeline
 
