@@ -50,7 +50,7 @@ Protected rooms for the electrical and control equipment that runs the pad and t
 Rocket Lab will use the spaceport’s Payload Processing Facility to prepare customers’ satellites.
 
 ### Return On Investment
-Neutron can come back in two ways. On some missions it flies back to land at Launch Complex 3. On missions that need more of the rocket’s performance, it lands at sea on *Return On Investment*, a 400 ft (122 m) barge that Rocket Lab bought and is having fitted out by Bollinger Shipyards in Amelia, Louisiana. The barge will work from the U.S. East Coast and bring each rocket back to Wallops Island.
+Neutron can come back in two ways. On some missions it flies back to land at Launch Complex 3. On missions that need more of the rocket’s performance, it lands at sea on [[Return On Investment]], a 400 ft (122 m) barge that Rocket Lab bought and is having fitted out by Bollinger Shipyards in Amelia, Louisiana. The barge will work from the U.S. East Coast and bring each rocket back to Wallops Island.
 
 ![[Pasted image 20250301151621.jpg]]
 

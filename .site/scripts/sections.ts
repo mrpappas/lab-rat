@@ -179,7 +179,7 @@ export function forwardOf(folder: string): string {
 /** Tags worth a page of their own already have one. Every other tag is only used on press releases, so it leads to News. */
 export const TAGS: Record<string, string> = {
   electron: "hardware/launch-vehicles/electron", haste: "hardware/launch-vehicles/haste", neutron: "hardware/launch-vehicles/neutron", photon: "hardware/spacecraft/photon",
-  rutherford: "hardware/propulsion/rutherford", curie: "hardware/propulsion/curie", archimedes: "hardware/propulsion/archimedes", geost: "organization/subsidiaries/geost",
+  rutherford: "hardware/propulsion/rutherford", curie: "hardware/propulsion/curie", archimedes: "hardware/propulsion/archimedes", roi: "hardware/recovery/return-on-investment", geost: "organization/subsidiaries/geost",
   launch: "launches", acquisition: "acquisitions", earnings: "earnings-calls", "board-member": "people", contract: "news/?kind=contract", contracts: "contracts/", solar: "hardware/#solar-solutions", "space-software": "hardware/#software",
   "capital-raise": "financial/capital-raises/", insidersales: "insider-sales", form3: "sec-filings-(all)", form4: "insider-sales", form144: "insider-sales", secfiling: "sec-filings-(all)", annualreport: "sec-filings-(all)",
 } // prettier-ignore

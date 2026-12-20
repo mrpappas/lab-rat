@@ -48,7 +48,7 @@ Downstream of tank qualification: engine integration, transport to Wallops, vehi
 | Interstage | Qualification loads passed. Flight unit in assembly | The test article reached qualification load, about 125% of flight load, in May 2026 and was then tested to failure. Panels for the flight unit were in assembly by August 2026 |
 | [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | More than 400 hot fires by August 2026. In November 2026 Peter Beck said testing had covered what a qualification program requires. The formal qualification, run on a frozen design, is still to come, by choice, to accumulate test time first. The engine set for flight one is being built |
 | Launch pad | Open | [[Launch Complex 3]] opened on 2025-08-28 |
-| Landing barge | In modification in Louisiana | Not used on the first flight. In November 2026 Adam Spice said that, as far as he had last heard, it would be ready around Q2 2027 |
+| Landing barge ([[Return On Investment]]) | In modification in Louisiana | Not used on the first flight. Generators and thrusters were at the shipyard in May 2026. In November 2026 Adam Spice said that, as far as he had last heard, it would be ready around Q2 2027 |
 
 Rocket Lab says vehicles two and three are in production.
 
@@ -105,7 +105,7 @@ All primary structures are carbon composite, as on Electron. Rocket Lab describe
 ![[Pasted image 20241228034358.jpg]]
 
 ### Recovery and landing
-There are two recovery modes. In return to launch site (RTLS), Stage 1 flies back and lands on its legs at [[Launch Complex 3]]. In down range landing (DRL), used for higher-performance missions, it lands on *Return On Investment*, a 400 ft (122 m) barge with station-keeping thrusters, blast shielding and autonomous equipment to secure the stage. Bollinger Shipyards is carrying out the modification in Louisiana. Rocket Lab expects to need at least two barges eventually, given the transit time.
+There are two recovery modes. In return to launch site (RTLS), Stage 1 flies back and lands on its legs at [[Launch Complex 3]]. In down range landing (DRL), used for higher-performance missions, it lands on [[Return On Investment]], a 400 ft (122 m) barge with station-keeping thrusters, blast shielding and autonomous equipment to secure the stage. Bollinger Shipyards is carrying out the modification in Louisiana. Rocket Lab expects to need at least two barges eventually, given the transit time.
 
 ![[Pasted image 20250301151621.jpg]]
 
@@ -194,7 +194,7 @@ Rocket Lab also plans to launch the satellites it builds on Neutron. The first a
 - **Engines**: built at the [[Engine Development Center]] in Long Beach, California, and tested at the [[Archimedes Test Complex]] in Mississippi.
 - **Final assembly**: the [[Neutron Production Complex|Neutron Assembly and Integration Complex]] beside [[Wallops Flight Facility]], Virginia.
 - **Launch and landing**: [[Launch Complex 3]], Wallops Island, Virginia.
-- **Landing barge**: fitted out by Bollinger Shipyards in Amelia, Louisiana.
+- **Landing barge**: [[Return On Investment]], fitted out by Bollinger Shipyards in Amelia, Louisiana.
 
 ## Development cost
 
@@ -214,7 +214,7 @@ On November 9, 2026 the Department of War’s Office of Strategic Capital announ
 - 2024-05-06: The first Archimedes engine is finished. First launch moves to no earlier than mid-2025: [[Rocket Lab Completes Archimedes Engine Build, Begins Engine Test Campaign|release]].
 - 2024-08-08: Archimedes fires for the first time, and installation of the fiber placement machine begins: [[Rocket Lab Completes Successful First Hot Fire of Archimedes Engine for Neutron Rocket  Rocket Lab|release]].
 - 2024-11-12: The first Neutron launches are sold: [[Rocket Lab Signs Multi-Launch Contract for Neutron with Confidential Commercial Satellite Constellation Operator|release]].
-- 2025-02-27: The landing barge *Return On Investment* is revealed: [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea|release]].
+- 2025-02-27: The landing barge [[Return On Investment]] is revealed: [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea|release]].
 - 2025-03-27: Neutron is added to the Space Force’s NSSL program: [[Rocket Lab’s Neutron Rocket On-Ramped to U.S. Space Force’s $5.6b National Security Space Launch (NSSL) program|release]].
 - 2025-05-08: Rocket Lab reports the second stage qualified: [[2025 Q1|results]].
 - 2025-05-08: The Air Force Research Laboratory books a Neutron launch for a re-entry experiment: [[Rocket Lab Partners With U.S. Air Force for Neutron Launch for Re-Entry Mission|release]].

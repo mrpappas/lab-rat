@@ -18,7 +18,7 @@ tags:
 
 *The sea-based landing platform for Neutron rockets returning to Earth will support greater space access for national security missions, civil space exploration, and commercial satellite constellation deployments.*
 
-**Long Beach, Calif. February 27, 2025:** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today revealed details about ‘Return On Investment’, the ocean landing platform for Neutron missions returning to Earth.
+**Long Beach, Calif. February 27, 2025:** Rocket Lab USA, Inc. (Nasdaq: RKLB) (“Rocket Lab” or “the Company”), a global leader in launch services and space systems, today revealed details about ‘[[Return On Investment]]’, the ocean landing platform for Neutron missions returning to Earth.
 
 ‘Return On Investment’ is a 400 ft (122 m) modified barge that will be customized to enable landings at sea for its reusable Neutron rocket. Modifications will include autonomous ground support equipment to capture and secure the landed Neutron, blast shielding to protect equipment during Neutron landings, and station-keeping thrusters for precise positioning. The Company has acquired the barge and Construction of ‘Return On Investment’ will take place throughout 2025, with expectations of being ready to enter service in 2026.
 
