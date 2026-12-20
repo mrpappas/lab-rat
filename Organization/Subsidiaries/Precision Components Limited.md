@@ -15,6 +15,6 @@ Rocket Lab renamed the site the Auckland Machine Complex.
 
 ## Acquisition
 
-Rocket Lab announced the purchase on February 26, 2026, without giving a price or the day it closed: [Rocket Lab's announcement](https://rocketlabcorp.com/updates/rocket-lab-establishes-new-precision-machining-complex-expands-manufacturing-footprint-with-acquisition-of-precision-components-ltd/)
+Rocket Lab announced the purchase on February 26, 2026, without giving a price or the day it closed: [[Rocket Lab Establishes New Precision Machining Complex, Expands Manufacturing Footprint with Acquisition of Precision Components Ltd|Rocket Lab's announcement]]
 
 It is also named in the [[2025 Q4|2025 Q4 report]].
