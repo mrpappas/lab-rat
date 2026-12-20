@@ -72,7 +72,7 @@ A Stage 1 forward dome in the factory. Posted by Rocket Lab on December 4, 2026 
 
 ![[Neutron Stage 1 forward dome.jpg]]
 
-### Thrust module and Stage 2 shipped to Virginia
+### Thrust module and Stage 2 shipped to the pad
 The thrust module and the second stage on a barge from the Neutron factory to Launch Complex 3. Posted by Rocket Lab on October 27, 2026 ([Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55614514926/)).
 
 ![[Neutron thrust module and Stage 2 shipped 2026.jpg]]
