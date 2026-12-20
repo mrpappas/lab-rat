@@ -140,6 +140,10 @@ One on Stage 2. It shares all major components with the sea-level engine. The ex
 
 On the ground it is fired with a stub skirt in place of the full nozzle, because the flow in a full-length vacuum nozzle separates at sea level pressure. The stub skirt results anchor the analysis of the full nozzle. The first nozzle extension was built by February 2025, and the engine was on the test stand by November 2025.
 
+![[Archimedes Vacuum hot fire at Stennis.jpg]]
+
+The picture is Rocket Lab's, titled "Archimedes vacuum engine testing at NASA Stennis Space Center" and posted on May 7, 2026 ([Flickr](https://www.flickr.com/photos/rocketlab/55256022484/)). It shows a ground firing; as described above, ground firings use a stub skirt instead of the full nozzle.
+
 | Specification | Value |
 | --- | --- |
 | Thrust | 890 kN / 200,000 lbf |
