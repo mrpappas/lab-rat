@@ -22,6 +22,7 @@ Attached:
 - The company said development and changes to how it builds [[Neutron]] were still under way.
 - In February 2026 the target was still the fourth quarter of 2026.
 - A presentation with more detail was posted on Rocket Lab’s investor site. It is not part of this filing.
+- The press release is in [[Rocket Lab Provides Update on Neutron Development and Adjusts Target Launch Timing]].
 
 ---
 ## Filing
