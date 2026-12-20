@@ -119,17 +119,73 @@ async function fetchStash(dir: string): Promise<string[]> {
   }
 }
 
-export async function renderCards(cards: Card[], cacheDir: string, outDir: string, hash: (s: string) => string) {
-  const done = { made: 0, fetched: 0 }
-  if (!cards.length) return done
-  const K = colors()
+function loadFonts() {
   const font = (f: string) => fs.readFileSync(path.join(here, "share", f))
-  const fonts = [
+  return [
     { name: "Archivo", data: font("archivo-450.ttf"), weight: 400 as const, style: "normal" as const },
     { name: "Archivo", data: font("archivo-620.ttf"), weight: 600 as const, style: "normal" as const },
     { name: "Archivo Wide", data: font("archivo-wide-740.ttf"), weight: 700 as const, style: "normal" as const },
     { name: "Archivo Wide", data: font("archivo-wide-800.ttf"), weight: 800 as const, style: "normal" as const },
   ]
+}
+
+/** The site's own preview picture: what a link to any page without a picture of its own shows (Head.tsx). */
+export type SiteCard = {
+  title: string
+  lede: string
+  /** the newest mission patches (or badges), as data: addresses, oldest first */
+  patches: string[]
+  /** the archive's counts, such as { label: "Launches", value: "103" } */
+  tiles: CardTile[]
+}
+
+/** Draws the site's preview picture into `outFile`, 1200 × 630, in the same style and colors as the other share pictures. */
+export async function renderSiteCard(site: SiteCard, outFile: string) {
+  const svg = await satori(drawSite(site, colors()) as any, { width: W, height: H, fonts: loadFonts() })
+  fs.mkdirSync(path.dirname(outFile), { recursive: true })
+  await sharp(Buffer.from(svg)).png({ compressionLevel: 6 }).toFile(outFile)
+}
+
+function drawSite(s: SiteCard, K: ReturnType<typeof colors>): Node {
+  const under = { fontFamily: "Archivo", fontWeight: 400, fontSize: 16, color: K.gray }
+  const tile = (t: CardTile) =>
+    h(
+      "div",
+      { flex: 1, flexDirection: "column", background: K.tile, borderRadius: 8, padding: "16px 22px 18px", minWidth: 0 },
+      text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 21, color: K.text }, t.label),
+      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 50, color: K.text, letterSpacing: -1, marginTop: 2 }, t.value),
+    )
+  return h(
+    "div",
+    { width: W, height: H, flexDirection: "column", background: K.page, fontFamily: "Archivo" },
+    // the title band, as on the home page
+    h(
+      "div",
+      { flexDirection: "column", background: K.band, padding: "34px 48px 30px", borderBottom: `7px solid ${K.launch}` },
+      text({ fontFamily: "Archivo", fontWeight: 600, fontSize: 22, color: K.launch }, "rklb.wiki"),
+      text({ fontFamily: "Archivo Wide", fontWeight: 800, fontSize: 84, color: K.text, letterSpacing: -2, lineHeight: 1.05, marginTop: 8 }, s.title),
+      text({ fontFamily: "Archivo", fontWeight: 400, fontSize: 26, color: K.soft, lineHeight: 1.35, marginTop: 12, lineClamp: 2 }, s.lede),
+    ),
+    // the newest patches, in a row
+    h(
+      "div",
+      { flex: 1, justifyContent: "space-between", alignItems: "center", padding: "0 48px", minHeight: 0 },
+      ...s.patches.map((src) => ({ type: "img", props: { src, width: 112, height: 112 } })),
+    ),
+    // the counts
+    h("div", { gap: 12, padding: "0 48px" }, ...s.tiles.slice(0, 4).map(tile)),
+    h("div", { justifyContent: "space-between", padding: "14px 48px 16px" },
+      text(under, "An independent Rocket Lab archive"),
+      text(under, "Not investing advice"),
+    ),
+  )
+}
+
+export async function renderCards(cards: Card[], cacheDir: string, outDir: string, hash: (s: string) => string) {
+  const done = { made: 0, fetched: 0 }
+  if (!cards.length) return done
+  const K = colors()
+  const fonts = loadFonts()
   // the name of a picture covers its numbers, the colors, the drawing code and the fonts,
   // so a change to any of them draws that picture again
   const version = hash(fs.readFileSync(new URL(import.meta.url)).toString() + fonts.map((f) => f.data.length).join())
