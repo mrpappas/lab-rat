@@ -40,6 +40,9 @@ It was Rocket Lab's first launch of 2019.
 | **Mission Link** | [DARPA R3D2](https://rocketlabcorp.com/missions/launches/darpa-r3d2/)             |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Rocket-Lab-press-kit-DARPA-R3D4.pdf) |
 
+
+![[F5-DARPA-R3D2-Patch.png|300]]
+
 ## Payload
 
 x1 R3D2 (Radio Frequency Risk Reduction Deployment Demonstration), a 150 kg test satellite for [[DARPA]]

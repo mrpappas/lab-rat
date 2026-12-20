@@ -40,6 +40,9 @@ Electron's first stage was guided back through the atmosphere, as on [[010 - Run
 | **Mission Link** | [Birds of a Feather](https://rocketlabcorp.com/missions/launches/birds-of-a-feather/)   |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/FINAL-F11-Birds-of-a-Feather-Presskit.pdf) |
 
+
+![[F11-Birds-Of-A-Feather-Patch.png|300]]
+
 ## Payload
 
 A classified payload from the [[National Reconnaissance Office (NRO)]]
