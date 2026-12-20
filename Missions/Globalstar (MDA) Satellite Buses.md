@@ -51,7 +51,7 @@ Globalstar originally expected launch by the end of 2025. In November 2025 it sa
 
 - 2022-02-24: Rocket Lab announced the \$143 million subcontract from MDA for 17 buses.
 - 2022-11-09: Rocket Lab was also selected to build the Satellite Operations Control Center.
-- 2026-08-16: The first eight satellites launched on a Falcon 9. Rocket Lab established contact with all eight and reported them healthy and power-positive.
+- 2026-08-16: The first eight satellites launched on a Falcon 9. Rocket Lab established contact with all eight and reported them healthy and power-positive: [[Rocket Lab Satellite Platforms Built for MDA Space Successfully Reach Orbit, Supporting Globalstar Direct-to-Device Communications Services|release]].
 - 2026-11-11: MDA said the eight had completed initial in-orbit testing and two had begun orbit raising, with Rocket Lab's support.
 
 ## Filings
