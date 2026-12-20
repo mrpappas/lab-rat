@@ -261,6 +261,17 @@ The owner asked on 2026-12-19 to redo "What is Rocket Lab?" as a technical page 
 - "Rockets to scale" reads `Height` and `Diameter` from the `## Specifications` table of Electron and Neutron (HASTE uses Electron's), and the other rows by name: `Payload to LEO`, `Propellant`, `Wet Mass` or `Lift-off mass`, and so on. Renaming a row in those tables drops it from this page. The outlines are simplified drawings of our own, and a rocket that has not flown is dashed.
 - The charts use `--k-1` to `--k-4` from `palette.scss`, and every mark is named in words.
 
+## Patents page
+
+The owner asked for this on 2026-12-20: every patent and published application owned by Rocket Lab and the companies it bought. `Patents.md` is a plain note, the Patents tab of Company (`sections.ts`).
+
+- Source: Google Patents, searched by owner name with every publication shown separately (`dups=language`). Google refuses scripts, so it is read in the cloud browser, one results page at a time. Auto mode blocked its raw data address and BigQuery on 2026-12-20; don't use them without the owner's approval.
+- Grouping: one `##` per company, one `###` per invention (patents with the same first filing date and subject), then one plain sentence on what it does, written from the abstract, and a table: `Patent | Title | Status`. Status is `Granted YYYY-MM-DD` or `Application, published YYYY-MM-DD` (and `International`, `European`, `Canadian` or `Australian` application, `Granted in Europe` and so on).
+- Copy titles exactly. Google's results page cuts long titles short with "…": read the full title on the patent's own page, never complete it yourself (four were wrong in batch 1).
+- Don't state whether a patent is still in force. Families first filed more than 20 years ago say so in words.
+- A patent whose front page names someone else, but which Google matches to the company, is listed with a sentence saying so.
+- Done: Rocket Lab and Planetary Systems (#161), Iridium (#162). Next: SolAero (368 granted publications on 2026-12-20, plus applications), in batches. Precision Components is not searched yet.
+
 ## Interview pages
 
 - Copy the format of `Interviews/Miles O'Brien - Peter Beck Interview.md`: the four properties (`insider`, `source`, `link`, `date`), the lines that repeat them, the video, the backup link and `## Transcript`. `date` is the day it was published. For TV it is the day it aired, which can be a few days before the YouTube upload. For New Zealand programs it is the New Zealand date, which can be a day later than YouTube says.
