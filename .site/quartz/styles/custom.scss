@@ -1124,3 +1124,89 @@ article ol.v-time { list-style: none; max-width: 52rem; margin: 1rem 0 0; paddin
   .v-nums.tiles.n3 .tile-num:first-child { grid-column: auto; }
   article ol.v-time > li { grid-template-columns: minmax(0, 1fr); > b { padding: 0 0 0.2rem; } }
 }
+
+/* ---------- Neutron build status (scripts/build-status.ts) ----------
+   A side view of the vehicle that pulls apart, the history of the chosen part beside it, and a list of every part.
+   The colors of the steps are --ns-build to --ns-unknown in palette.scss. Every status is also written in words. */
+.s-build { --c: var(--ns-build); } .s-test { --c: var(--ns-test); } .s-qual { --c: var(--ns-qual); } .s-pad { --c: var(--ns-pad); } .s-flown { --c: var(--ns-flown); } .s-unknown { --c: var(--ns-unknown); }
+.ns-dot { display: inline-block; flex: none; width: 11px; height: 11px; box-sizing: border-box; border-radius: 50%; background: var(--c); }
+.s-unknown .ns-dot, .s-unknown > .ns-dot { background: none; border: 2px solid var(--c); }
+.ns-bar { display: flex; height: 14px; width: 100%; border-radius: 3px; overflow: hidden; background: var(--tile); i { display: block; background: var(--c); } i.s-unknown { background: repeating-linear-gradient(135deg, var(--c) 0 3px, transparent 3px 6px); } }
+article .ns-keys { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; max-width: none; margin: 0.6rem 0 0; font-size: 0.92rem; line-height: 1.4; span { display: inline-flex; align-items: center; gap: 0.4rem; } b { font-variant-numeric: tabular-nums; } }
+.ns-page { margin-top: 1.4rem; }
+.ns-gate { margin: 1.1rem 0 1.4rem; padding: 0.7rem 1rem; background: var(--tile); border-left: 4px solid var(--ns-build); p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; } }
+.ns-work { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(320px, 1fr); gap: 1.4rem; align-items: start; }
+.ns-stage { position: sticky; top: 5.5rem; padding: 3.4rem 0 3.2rem; border-radius: 6px; overflow: hidden; background: var(--ns-stage); scroll-margin-top: 5.5rem; &.apart { position: relative; top: 0; } }
+.ns-tools { position: absolute; top: 0.75rem; left: 0.75rem; display: flex; flex-wrap: wrap; gap: 0.5rem;
+  button { padding: 0.35rem 0.75rem; border: 1px solid var(--lightgray); border-radius: 4px; background: var(--light); color: var(--dark); font: inherit; font-size: 0.9rem; font-weight: 600; cursor: pointer; }
+  button:hover { border-color: var(--fill); }
+  button[aria-pressed="true"] { border-color: var(--band); background: var(--band); color: var(--ns-on-band); } }
+article .ns-hint { position: absolute; left: 0.75rem; right: 0.75rem; bottom: 0.5rem; max-width: none; margin: 0; color: var(--gray); font-size: 0.8rem; line-height: 1.35; }
+.ns-page:not(.js) .ns-tools { display: none; }
+.ns-sheen { stop:nth-child(1) { stop-color: var(--ns-body-1); } stop:nth-child(2) { stop-color: var(--ns-body-2); } stop:nth-child(3) { stop-color: var(--ns-body-3); } stop:nth-child(4) { stop-color: var(--ns-body-4); } }
+.ns-draw { display: block; width: 100%; height: auto; margin: 0;
+  .p { cursor: pointer; outline: none; }
+  .mv, .hinge { transition: transform 0.5s cubic-bezier(0.3, 0.7, 0.2, 1); }
+  .sh { stroke: var(--c); stroke-width: 2.2; stroke-linejoin: round; }
+  .ground-part .sh { fill: var(--ns-ground); }
+  .s-unknown .sh { fill: var(--ns-ghost); fill-opacity: 0.5; stroke-dasharray: 5 4; }
+  .p:hover .sh, .p:focus-visible .sh { stroke-width: 3.4; }
+  .p.sel .sh { stroke-width: 4.2; filter: drop-shadow(0 0 5px var(--c)); }
+  .lead { fill: none; stroke: var(--gray); stroke-width: 1; }
+  .lead.in { stroke-dasharray: 3 3; }
+  .ldot { fill: var(--c); }
+  .s-unknown .ldot { fill: none; stroke: var(--c); stroke-width: 2; }
+  text { fill: var(--dark); font-family: inherit; font-size: 13px; font-weight: 600; }
+  text.st { fill: var(--gray); font-size: 11.5px; font-weight: 400; }
+  .p.sel text { font-weight: 800; }
+  .ground { stroke: var(--gray); stroke-width: 1; stroke-dasharray: 2 5; transition: opacity 0.3s; } }
+.ns-stage.apart .ground { opacity: 0; }
+.ns-stage.narrow :is(.lab, #ns-barge) { display: none; }
+@media (prefers-reduced-motion: reduce) { .ns-draw :is(.mv, .hinge) { transition: none; } }
+.ns-cards { min-width: 0; }
+.ns-card { margin-bottom: 1rem; padding: 1rem 1.15rem 0.6rem; border: 1px solid var(--lightgray); border-top: 5px solid var(--c); border-radius: 6px; p { max-width: none; } > p { margin: 0.5rem 0; font-size: 1rem; line-height: 1.5; } }
+.ns-page.js .ns-card:not(.on) { display: none; }
+article .ns-card .ns-group, article .ns-h { margin: 0; font-size: 0.78rem; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--gray); }
+article .ns-card .ns-name { margin: 0.15rem 0 0.5rem; font-size: 1.45rem; font-weight: 700; font-stretch: 114%; line-height: 1.15; }
+article .ns-card .ns-status { margin: 0 0 0.7rem; }
+.ns-pill { display: inline-block; padding: 0.05rem 0.65rem; border-radius: 999px; background: var(--c); color: var(--ink); font-size: 0.88rem; font-weight: 700; }
+.s-unknown .ns-pill { border: 2px dashed var(--c); background: none; color: var(--dark); }
+.ns-ladder { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; margin-bottom: 0.8rem; color: var(--gray); font-size: 0.75rem; i { padding-top: 0.25rem; border-top: 5px solid var(--lightgray); font-style: normal; line-height: 1.25; } i.on { border-color: var(--c); color: var(--dark); font-weight: 600; } }
+article :is(.ns-facts, .ns-hist) ul { list-style: none; max-width: none; margin: 0; padding: 0; .list-bullet { display: none; } li::before { display: none; } }
+article .ns-facts ul { margin: 0.7rem 0 0.2rem; font-size: 0.98rem; line-height: 1.45; li { position: relative; margin: 0.3rem 0; padding-left: 4.2rem; } strong { position: absolute; left: 0; font-weight: 400; color: var(--gray); } }
+article .ns-h { margin: 1.1rem 0 0.3rem; }
+article .ns-hist ul { font-size: 0.98rem; line-height: 1.45;
+  li { position: relative; margin: 0; padding: 0.55rem 0 0.55rem 6.4rem; border-top: 1px solid var(--lightgray); }
+  li:first-child { border-top: 0; }
+  .when { position: absolute; left: 0; color: var(--gray); font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+  .by { display: block; margin-top: 0.1rem; font-size: 0.88rem; }
+  .by i { margin-left: 0.3rem; padding: 0 0.35rem; border-radius: 3px; font-size: 0.72rem; font-style: normal; font-weight: 700; white-space: nowrap; }
+  .by i.own { background: var(--fill); color: var(--ink); }
+  .by i.rep { border: 1px solid var(--lightgray); color: var(--gray); } }
+.ns-list { display: grid; gap: 0.25rem; margin-top: 0.8rem; .ns-h { margin-top: 0.9rem; } }
+.ns-rows { display: grid; gap: 4px; }
+.ns-row { display: grid; grid-template-columns: 14px minmax(170px, 1.1fr) 118px minmax(0, 1.3fr) 96px minmax(0, 2.6fr); align-items: baseline; gap: 0.75rem; box-sizing: border-box; width: 100%; padding: 0.5rem 0.75rem; border: 1px solid transparent; border-radius: 4px; background: var(--tile); color: inherit; font: inherit; font-size: 0.95rem; line-height: 1.4; text-align: left; cursor: pointer;
+  .ns-dot { align-self: start; margin-top: 0.38em; } b { font-weight: 600; } .st { font-size: 0.88rem; font-weight: 600; } .dim { color: var(--gray); font-size: 0.88rem; }
+  &:hover { border-color: var(--fill); }
+  &[aria-current="true"] { border-color: var(--dark); background: none; } }
+.ns-row.head { padding-block: 0; background: none; color: var(--gray); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; cursor: default; &:hover { border-color: transparent; } }
+.ns-how { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 0.4rem 1.6rem; p { max-width: none; margin: 0.4rem 0; font-size: 0.98rem; line-height: 1.5; } }
+/* the banner on the Neutron page that leads to the build status */
+.ns-banner-box { margin: 1.8rem 0 0.4rem; }
+article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 1.5rem; margin: 0; padding: 0.9rem 1.5rem 0.9rem 1.2rem; border-left: 6px solid var(--fill); border-radius: 8px; background: var(--band); color: var(--ns-on-band); text-decoration: none; font-weight: 400;
+  .ns-draw.mini { width: auto; height: 132px; .p { cursor: inherit; } .sh { stroke-width: 5; } }
+  .ns-b-text { display: grid; gap: 0.35rem; min-width: 0; }
+  small { color: var(--fill); font-size: 0.8rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+  b { font-size: 1.4rem; font-stretch: 114%; line-height: 1.15; text-wrap: balance; }
+  .ns-bar { height: 10px; margin-top: 0.3rem; background: none; }
+  .ns-keys { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.88rem; span { display: inline-flex; align-items: center; gap: 0.4rem; } b { font-size: inherit; font-stretch: inherit; } }
+  .ns-b-note { color: var(--ns-on-band-dim); font-size: 0.85rem; }
+  .ns-b-go { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px; background: var(--fill); color: var(--ink); font-size: 0.95rem; font-weight: 700; white-space: nowrap; i { font-style: normal; transition: transform 0.2s; } }
+  &:hover .ns-b-go i { transform: translateX(4px); }
+  &:hover { background: color-mix(in srgb, var(--band) 88%, var(--fill)); } }
+@media (width <= 900px) {
+  .ns-work { grid-template-columns: minmax(0, 1fr); }
+  .ns-stage { position: relative; top: 0; }
+  .ns-row { grid-template-columns: 14px minmax(0, 1fr) auto; .c-where, .c-date, .c-latest { display: none; } }
+  article a.ns-banner { grid-template-columns: auto minmax(0, 1fr); gap: 1rem; padding: 0.9rem 1rem; .ns-draw.mini { height: 108px; } b { font-size: 1.15rem; } .ns-b-go { grid-column: 1 / -1; justify-content: center; } }
+}

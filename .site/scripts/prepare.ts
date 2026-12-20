@@ -18,6 +18,7 @@ import { renderCards } from "./share-card"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
 import { createHardware } from "./hardware"
+import { createBuildStatus } from "./build-status"
 import { createLocations } from "./locations"
 import { createMissions } from "./missions"
 import { createContracts } from "./contracts"
@@ -484,6 +485,8 @@ const hardware = createHardware(pages, {
   intro: INTRO,
 })
 const hardwarePictures = new Map(hardware.pictures().map(([p, img]) => [p.src, img]))
+// the Neutron build status page, and the banner that leads to it from the Neutron page
+const buildStatus = createBuildStatus(pages, { url: newUrl, clean: (p, body) => clean({ ...p, body }) })
 const placePictures = new Map<string, string>() // file in assets/locations -> image in the vault
 const locations = createLocations(pages, {
   url: newUrl,
@@ -534,7 +537,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || buildStatus.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -561,8 +564,12 @@ for (const p of pages) {
   else if (p.src === "Acquisitions.md") body = lists.acquisitions(capital.acquisitions(body))
   // a raise page ends with "In the archive" too; the list does not
   else if (capital.applies(p)) body = capital.isList(p) ? capital.build(p, body, data) : lists.grow(p, capital.build(p, body, data))
+  // the Neutron build status page is drawn from its note: a part-by-part drawing, with the history of each part
+  else if (buildStatus.applies(p)) body = buildStatus.build(p, data)
   else if (hardware.applies(p)) {
     body = hardware.build(p, data)
+    // the Neutron page gets a banner that leads to its build status
+    if (buildStatus.isRocket(p)) body = buildStatus.banner(body)
     // every hardware page ends with "In the archive": the launches, news and filings that link to it
     // a rocket's page already shows its launches as patches
     if (p.src !== "Hardware.md") body = lists.grow(p, body, true, p.src.startsWith("Hardware/Launch Vehicles/") ? ["Launches"] : [])

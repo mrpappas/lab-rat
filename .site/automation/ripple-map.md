@@ -160,6 +160,7 @@ Every checklist starts with the same two lines, so they are written once here:
 - `## Timeline`: one dated line, linking the news page or filing.
 - `last_checked`.
 - `Locations/Launch Complex 3.md` (History), if hardware arrives or is tested there.
+- `Hardware/Launch Vehicles/Neutron Build Status.md`, if the news is about a part (a test, a move, a qualification): a dated line under that part with its source, `Status` if the source supports a step up, `Where`, `Next`, the paragraph under `## Summary` if the tank moves on, and `last_checked`. The rules are under "Neutron build status" in `CLAUDE.md`.
 
 ## The report in the pull request
 

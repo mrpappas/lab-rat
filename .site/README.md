@@ -17,6 +17,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `worker/mail.ts` receives the email sent to `alerts@rklb.wiki`. It forwards every email to the owner, and opens a GitHub issue when Rocket Lab sends a news alert. `automation/news-by-email.md` says how it is set up, and `worker/mail.check.ts` tests it.
 - `scripts/external-links.ts` runs just before `scripts/redirects.ts`. It makes every link to another website open in a new tab, with `rel="noopener noreferrer"`, on every finished page.
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group).
+- `scripts/build-status.ts` builds the Neutron build status page from its note (a side view of the rocket that pulls apart, each part outlined in the color of its status, with the dated history of each part), and the banner on the Neutron page that leads to it.
 - `scripts/locations.ts` builds the Locations list (a map of every site, with a list under it) and the location pages (a small map, key facts, facilities, history and the launches from each launch site). `scripts/map/land.svg` holds the coastlines for the maps. `scripts/map/make-map.mjs` drew it, and is not part of the build.
 - `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).

@@ -18,6 +18,7 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^launch\/./, "company", "resources", "Explainer"], // Orbits, NASA risk classes
   [/^missions\/(?!index$)./, "missions", "missions/", "Mission"],
   [/^missions(\/|$)/, "missions", undefined, "List"],
+  [/^hardware\/launch-vehicles\/neutron-build-status$/, "hardware", "hardware/launch-vehicles/neutron", "Build status"], // under Neutron, not beside it
   [/^hardware\/[^/]+\/./, "hardware", "hardware/", "Hardware"],
   [/^hardware\/(?!index$)[^/]+$/, "company", "resources", "Explainer"],
   [/^hardware(\/|$)/, "hardware", undefined, "List"],
