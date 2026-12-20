@@ -74,6 +74,7 @@ CONDOR Mk3 is an [Optical Communications](https://www.nasa.gov/technology/space-
 ## Notes
 
 - March 11 Rocket Lab announced its intentions to acquire Mynaric [[Rocket Lab Announces Intention to Acquire Mynaric, Leading Laser Communications Provider, in Latest Strategic Step Toward Becoming an End-to-End Space Company|Source]]
+- 2026-03-30: Germany's economy ministry approved the purchase [[Rocket Lab Receives Regulatory Approval to Acquire Mynaric|Source]]
 - Mynaric reported a **backlog of 787 laser terminals** in their latest guidance [Source](https://mynaric.com/news/mynaric-updates-guidance-on-2024-key-performance-indicators-lowering-revenue-and-optical-communications-terminal-backlog-guidance/)
 
 ## News
