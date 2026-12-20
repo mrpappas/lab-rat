@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab's first job as main contractor for the U.S. military: 18 communications satellites for the Space Development Agency, worth $515 million."
+headline: "Rocket Lab's first U.S. defense prime contract: 18 Transport Layer satellites for the Space Development Agency, valued at $515 million."
 status: In development
 role:
   - Spacecraft
@@ -17,27 +17,27 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> SDA Tranche 2 - Transport Layer
 ## Summary
 
-The [[Space Development Agency (SDA)]] is building a large network of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]]. It buys them in batches called tranches, about every two years. The Transport Layer is the part that carries data: it links sensors, ships, aircraft and troops around the world with fast, secure communications.
+The [[Space Development Agency (SDA)]] is fielding a proliferated constellation of military satellites in low Earth orbit, the [[SDA Proliferated Warfighter Space Architecture (PWSA)]], procured in tranches roughly every two years. The Transport Layer is the data-transport backbone: low-latency, secure links connecting sensors with ships, aircraft and ground forces worldwide.
 
-Rocket Lab is building 18 satellites for the Tranche 2 Transport Layer-Beta (T2TL-Beta). The Beta satellites add radios that talk directly to military users on the ground, on top of the laser links between satellites.
+Rocket Lab is building 18 satellites for Tranche 2 Transport Layer-Beta (T2TL-Beta). The Beta variant adds tactical radio links direct to military users in theater, alongside the optical intersatellite links.
 
 ![[Pasted image 20250705130557.png]]
 
 ## Rocket Lab's role
 
-Rocket Lab is the prime contractor, the company that holds the contract and answers for the whole job. It was its first prime contract for the U.S. military. The work is done by Rocket Lab National Security, a subsidiary set up for defense customers.
+Rocket Lab is prime contractor, holding the contract and responsible for the full scope. It was Rocket Lab's first U.S. defense prime contract. The work is performed by Rocket Lab National Security, a subsidiary established for defense customers.
 
-- **Value**: \$515 million at a fixed price: \$489 million plus \$26 million of incentives and options.
-- **Scope**: Design, build, test and operate 18 satellites, and buy and fit their payloads.
+- **Value**: \$515 million, fixed price: \$489 million base plus \$26 million in incentives and options.
+- **Scope**: Design, build, test and operate 18 satellites, and procure and integrate their payloads.
 - **Platform**: [[Lightning]]
 - **Where**: [[Long Beach Complex]]
 - **Schedule**: The SEC filing gives delivery in 2027, operation through 2030, and an option to extend to 2033.
 
-Rocket Lab makes the solar panels, structures, star trackers, reaction wheels, radio, flight software, avionics and launch dispensers itself.
+Rocket Lab supplies the solar arrays, structures, star trackers, reaction wheels, radio, flight software, avionics and launch dispensers in-house.
 
 ## Launch
 
-Not flown yet. Rocket Lab's award release said the satellites are scheduled to launch in 2027. On 2026-12-18 Rocket Lab's list of spacecraft missions said "From 2026". The rocket has not been named.
+Not flown yet. Rocket Lab's award release gave launch in 2027. On 2026-12-18 Rocket Lab's spacecraft missions list said "From 2026". No launch vehicle has been named.
 
 ## Spacecraft
 
@@ -52,7 +52,7 @@ Rocket Lab named the companies supplying the payloads and ground system on May 6
 | Company                                                | What it supplies                                                  |
 | ------------------------------------------------------ | ----------------------------------------------------------------- |
 | [[CesiumAstro]]                                        | Vireo Ka-band communications payload                              |
-| [[Mynaric]]                                            | CONDOR Mk3 laser terminals. Rocket Lab bought Mynaric in 2026.    |
+| [[Mynaric]]                                            | CONDOR Mk3 optical terminals. Rocket Lab acquired Mynaric in 2026. |
 | [SEAKR Engineering](https://www.seakr.com/)            | Tactical radio (software-defined) and network encryption system   |
 | [Collins Aerospace](https://www.collinsaerospace.com/) | The waveform (software and firmware) for the tactical radio       |
 | [[Redwire Space]]                                      | Antennas and radio hardware                                       |
@@ -60,11 +60,11 @@ Rocket Lab named the companies supplying the payloads and ground system on May 6
 
 ## Timeline
 
-- 2023-12-21: Rocket Lab told the SEC it had signed a \$515 million contract with a U.S. government customer for 18 spacecraft.
+- 2023-12-21: Rocket Lab disclosed to the SEC a \$515 million contract with an unnamed U.S. government customer for 18 spacecraft.
 - 2024-01-08: Rocket Lab announced the customer was the Space Development Agency.
 - 2024-05-06: Subcontractors named.
 - 2025-01-09: Rocket Lab announced it had passed the Preliminary Design Review, completed in late 2024.
-- 2025-07-01: Critical Design Review passed, which cleared the way for full production.
+- 2025-07-01: Passed Critical Design Review (CDR), clearing the program for full production.
 - 2025-12-19: Rocket Lab won a second SDA contract, for the [[SDA Proliferated Warfighter Space Architecture (PWSA)|Tranche 3 Tracking Layer]].
 
 ## Filings

@@ -1,5 +1,5 @@
 ---
-headline: "Three Rocket Lab spacecraft carried Varda's capsules, which make medicines in orbit and bring them back to Earth. All three missions returned safely, in 2024 and 2025."
+headline: "Three Rocket Lab-built spacecraft hosted Varda's in-space manufacturing capsules, which process pharmaceuticals in microgravity and return them to Earth. All three capsules were recovered, in 2024 and 2025."
 status: Completed
 role:
   - Spacecraft
@@ -16,15 +16,15 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Varda W Missions
 ## Summary
 
-[[Varda Space Industries]] makes things in orbit that are hard to make on Earth, starting with crystals of medicines, and brings them home in a capsule. Each of its W-series missions has two parts: Varda's 120 kg capsule, which holds the experiment and survives reentry, and a spacecraft that carries the capsule in orbit.
+[[Varda Space Industries]] manufactures in microgravity materials that are difficult to produce on Earth, starting with pharmaceutical crystals, and returns them in a reentry capsule. Each W-series mission pairs Varda's 120 kg capsule, which houses the experiment and survives reentry, with a host spacecraft that supports the capsule in orbit.
 
-For the first three missions that spacecraft was built by Rocket Lab. All three flew on SpaceX rideshare launches and all three capsules were recovered. From W-4 onward Varda uses a spacecraft of its own.
+For the first three missions the host spacecraft was built by Rocket Lab. All three flew on SpaceX rideshares and all three capsules were recovered. From W-4 onward Varda uses an in-house spacecraft.
 
 ## Rocket Lab's role
 
-Rocket Lab built a [[Pioneer]] spacecraft for each mission (the design was called Photon when the contract was signed). Pioneer gives the capsule power, communications, propulsion and pointing. At the end it steers onto the path home and releases the capsule. Rocket Lab also ran the spacecraft from launch to reentry.
+Rocket Lab built a [[Pioneer]] spacecraft for each mission (the design was designated Photon when the contract was signed). Pioneer provides the capsule with power, communications, propulsion and attitude control. At end of mission it performs the deorbit burn onto the reentry trajectory and releases the capsule. Rocket Lab also operated the spacecraft from launch to reentry.
 
-Varda ordered three spacecraft on August 11, 2021, with an option for a fourth, which it took up on May 24, 2022. In May 2025 Rocket Lab said the fourth was being put together and tested in Long Beach. Varda's W-4 and W-5 then flew on Varda's own spacecraft, and Rocket Lab's mission page counts three built for Varda. What became of the fourth is not confirmed. The value of the contract was not disclosed.
+Varda ordered three spacecraft on August 11, 2021, with an option for a fourth, exercised on May 24, 2022. In May 2025 Rocket Lab said the fourth was in integration and test in Long Beach. Varda's W-4 and W-5 then flew on Varda's own spacecraft, and Rocket Lab's mission page counts three built for Varda. The disposition of the fourth is not confirmed. The contract value was not disclosed.
 
 ## Spacecraft
 
@@ -37,7 +37,7 @@ Varda ordered three spacecraft on August 11, 2021, with an option for a fourth, 
 - **Launched**: 2023-06-12, Falcon 9 ([Transporter-8](https://www.nasaspaceflight.com/2023/06/spacex-transporter-8/))
 - **Returned**: 2024-02-21, Utah Test and Training Range
 
-The first mission grew crystals of ritonavir, a drug used to treat HIV. The capsule stayed up for eight months, much longer than planned, while Varda waited for permission to land it. Rocket Lab calls it the first space manufacturing mission flown outside the International Space Station.
+The first mission crystallized ritonavir, an HIV antiviral. The capsule remained in orbit for eight months, far longer than planned, while Varda awaited reentry approval. Rocket Lab calls it the first in-space manufacturing mission flown outside the International Space Station.
 
 [Varda: W-1](https://www.varda.com/mission/w-1)
 
@@ -48,7 +48,7 @@ The first mission grew crystals of ritonavir, a drug used to treat HIV. The caps
 - **Launched**: 2025-01-14, Falcon 9 ([Transporter-12](https://www.nasaspaceflight.com/2025/01/transporter-12/))
 - **Returned**: 2025-02-27, Koonibba Test Range, South Australia, run by [Southern Launch](https://www.southernlaunch.space/)
 
-Six weeks in orbit. The capsule carried a spectrometer for the Air Force Research Laboratory and a heat shield developed with [[NASA]]'s Ames Research Center, as well as Varda's larger medicine reactor. Rocket Lab announced the landing on February 28.
+Six weeks in orbit. The capsule carried a spectrometer for the Air Force Research Laboratory and a heat shield developed with [[NASA]]'s Ames Research Center, alongside Varda's larger pharmaceutical processing reactor. Rocket Lab announced the landing on February 28.
 
 [Varda: W-2](https://www.varda.com/mission/w-2)
 
@@ -59,7 +59,7 @@ Six weeks in orbit. The capsule carried a spectrometer for the Air Force Researc
 - **Launched**: 2025-03-14 (U.S. Pacific time), Falcon 9 ([Transporter-13](https://www.nasaspaceflight.com/2025/03/t13/)) from Vandenberg
 - **Returned**: 2025-05-14 02:07 UTC, Koonibba Test Range, South Australia
 
-W-3 launched 15 days after W-2 landed and spent 60 days in orbit. It carried a navigation unit for the U.S. Air Force, paid for through the Air Force Research Laboratory's Prometheus program. With W-2 it made two returns from orbit in two months.
+W-3 launched 15 days after W-2 landed and spent 60 days in orbit. It carried a navigation unit for the U.S. Air Force, funded through the Air Force Research Laboratory's Prometheus program. Together with W-2, it achieved two returns from orbit within two months.
 
 [Varda: W-3](https://www.varda.com/mission/w-3)
 
@@ -77,7 +77,7 @@ W-4 launched on June 23, 2025 and was the first to use a spacecraft that Varda d
 ## Timeline
 
 - 2021-08-11: Varda ordered three spacecraft from Rocket Lab, with an option for a fourth.
-- 2022-05-24: Varda ordered the fourth.
+- 2022-05-24: Varda exercised the option for a fourth.
 - 2023-06-12: W-1 launched.
 - 2024-02-21: W-1's capsule landed in Utah.
 - 2025-01-14: W-2 launched.
