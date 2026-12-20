@@ -117,20 +117,7 @@ Crew capability was a design requirement. Beck has said it set the tank ratings 
 **First stage**: 9 [[Archimedes]]
 **Second stage**: 1 [[Archimedes]] (vacuum version)
 
-Archimedes is a reusable LOX/methane (LNG) engine developed for Neutron. It runs an oxidizer-rich staged combustion (ORSC) cycle, and many components are additively manufactured. Rocket Lab says it is operated at lower stress levels than comparable engines for reuse, with a target of up to 20 flights per engine.
-
-Engines are produced at the [[Engine Development Center]] in Long Beach, California, and hot-fire tested at the [[Archimedes Test Complex]] at NASA’s Stennis Space Center, Mississippi, before delivery to Wallops. The first engine was assembled in May 2024 and first hot-fired in August 2024, reaching 102% power. Two test cells have run since 2025, at up to 20 hours a day. Build time in April 2026 was 8 to 11 days per engine. By August 2026 the two variants had logged more than 400 hot fires. Rocket Lab plans to freeze the design and run the formal qualification late in the program, to accumulate test time first. In November 2026 Beck said the engine had already done everything a qualification program asks of it, and that the formal run, one engine over about two weeks, had not yet been held.
-
-| Specification | Value |
-| --- | --- |
-| Thrust | Up to 733 kN / 165,000 lbf |
-| Thrust, vacuum version | 890 kN / 200,000 lbf |
-| Propellant | Liquid oxygen and methane |
-| Cycle | Oxidizer-rich staged combustion |
-| Reuse target | Up to 20 flights |
-| First hot fire | August 2024 |
-
-![[Pasted image 20241228034533.jpg]]
+![[Archimedes#Summary]]
 
 ## First launch schedule
 

@@ -41,7 +41,6 @@ const SHOWN = 60
 /** What a page with no text of its own says at the top. The Hardware list uses it too. */
 export const INTRO: Record<string, string> = {
   "Hardware/Launch Vehicles/Neutron.md": "Rocket Lab’s reusable medium-lift launch vehicle, in development.",
-  "Hardware/Propulsion/Archimedes.md": "The LOX/methane engine Rocket Lab is developing for Neutron, its medium-lift launch vehicle.",
 }
 
 export function createLists(site: Site) {
