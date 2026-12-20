@@ -12,7 +12,7 @@ hardware:
   - "[[Photon]]"
 contract: NASA's Tipping Point Program
 announced: 2020-10-14
-launch_window: "No earlier than December 21, 2026"
+launch_window: "No earlier than December 22, 2026"
 launch_vehicle: "[[Electron]]"
 launch_site: "[[Launch Complex 1]]"
 last_checked: 2026-12-19
@@ -34,8 +34,8 @@ Eta Space chose Rocket Lab in 2020 for both the spacecraft and the launch. Rocke
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. [Eta Space](https://etaspace.com/loxsat) gives the launch as no earlier than December 20, 2026 at 8:45 p.m. Eastern, which is 2026-12-21 01:45 UTC. [NASA](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/) said on 2026-12-18 only that it was planned for late December. On 2026-12-19 Rocket Lab's own mission page still said "2026", with the time "TBC".
-- **Orbit**: Low Earth orbit. Neither company has published the target orbit (see the unofficial figures under Spacecraft).
+- **Date**: Not flown yet. [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 22, 2026 at 2:45 p.m. New Zealand time, which is 2026-12-22 01:45 UTC. Rocket Lab calls the launch "LOX'd & Loaded". The date moved by a day: [Eta Space](https://etaspace.com/loxsat) had given no earlier than December 20 at 8:45 p.m. Eastern (2026-12-21 01:45 UTC), and its page still said so on 2026-12-19. [NASA](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/) said on 2026-12-18 only that it was planned for late December.
+- **Orbit**: Low Earth orbit at 450 km, inclined 40 degrees, according to Rocket Lab's mission page.
 
 ## Spacecraft
 
@@ -51,7 +51,7 @@ NASA's description of 2026-12-18 adds that the tank is wrapped in several layers
 | ---------------- | --------------------------- |
 | Bus              | [[Photon]]                  |
 | Payload Mass     | 140 kg (unofficial)         |
-| Orbit            | 425 to 450 km, 40° (unofficial) |
+| Orbit            | 450 km, 40°                 |
 | Power            | 300 W on average (unofficial) |
 | Mission Duration | 9 months                    |
 
@@ -76,6 +76,7 @@ The unofficial numbers come from an [Eta Space slide shared on X](https://x.com/
 - 2026-08-12: The payload was on show at Rocket Lab's Spacecraft Production Complex in Long Beach, in a Rocket Lab photo that NASA published later.
 - 2026-12: By now the spacecraft had been shipped to New Zealand and sealed inside Electron's nose cone, according to Eta Space.
 - 2026-12-18: NASA announced the mission would launch from Launch Complex 1 in late December. Eta Space gave the target as no earlier than 2026-12-21 01:45 UTC.
+- 2026-12-19: Rocket Lab's mission page named the launch "LOX'd & Loaded" and gave it as no earlier than 2026-12-22 01:45 UTC, a day later than Eta Space's date.
 
 ## Cryo-Dock
 
