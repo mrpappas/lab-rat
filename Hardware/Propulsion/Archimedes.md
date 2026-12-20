@@ -142,7 +142,7 @@ On the ground it is fired with a stub skirt in place of the full nozzle, because
 
 ![[Archimedes Vacuum hot fire at Stennis.jpg]]
 
-The picture is Rocket Lab's, titled "Archimedes vacuum engine testing at NASA Stennis Space Center" and posted on May 7, 2026 ([Flickr](https://www.flickr.com/photos/rocketlab/55256022484/)). It shows a ground firing, so the engine has the short test nozzle described above.
+The picture is Rocket Lab's, titled "Archimedes vacuum engine testing at NASA Stennis Space Center" and posted on May 7, 2026 ([Flickr](https://www.flickr.com/photos/rocketlab/55256022484/)). It shows a ground firing; as described above, ground firings use a stub skirt instead of the full nozzle.
 
 | Specification | Value |
 | --- | --- |
