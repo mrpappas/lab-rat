@@ -58,9 +58,9 @@ Flight one will not attempt a recovery. Stage 1 is planned to fly the full entry
 
 The same month, Beck said the expectation for flight one is mission success, with reuse the area that can only be closed out in flight.
 
-## Photos of the first vehicle
+## Photos of Neutron hardware
 
-Rocket Lab's own photos of flight hardware for the first Neutron, newest first.
+Rocket Lab's own photos of Neutron hardware from late 2026, newest first.
 
 ### Thrust module at Launch Complex 3
 Neutron's thrust module, wrapped for transport, being lifted at [[Launch Complex 3]] ahead of testing there. Posted by Rocket Lab on December 6, 2026 ([Rocket Lab on Flickr](https://www.flickr.com/photos/rocketlab/55693784191/)).
