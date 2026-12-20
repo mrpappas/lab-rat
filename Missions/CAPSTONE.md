@@ -1,5 +1,5 @@
 ---
-headline: "A small NASA satellite that tested a new kind of orbit around the Moon. Rocket Lab launched it on Electron and carried it most of the way with its own Lunar Photon spacecraft."
+headline: "NASA CubeSat that was the first spacecraft to fly a near rectilinear halo orbit (NRHO) around the Moon. Rocket Lab launched it on Electron and placed it on its lunar transfer trajectory with the Lunar Photon kick stage."
 status: In orbit
 role:
   - Launch
@@ -22,9 +22,9 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> CAPSTONE
 ## Summary
 
-CAPSTONE (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment) is a 25 kg satellite, about the size of a microwave oven, that [[NASA]] sent to the Moon in 2022. It is owned and run by [[Advanced Space]] and was built by [[Tyvak Nano-Satellite Systems]] (Terran Orbital).
+CAPSTONE (Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment) is a 25 kg CubeSat that [[NASA]] sent to the Moon in 2022. It is owned and operated by [[Advanced Space]] and was built by [[Tyvak Nano-Satellite Systems]] (Terran Orbital).
 
-Its job was to be the first spacecraft to fly a near rectilinear halo orbit (NRHO), the stretched-out orbit around the Moon that NASA chose for its [Gateway](https://www.nasa.gov/mission/gateway/) space station. The orbit passes within about 1,600 km of the Moon at its closest and 70,000 km at its farthest. CAPSTONE also tested a way for spacecraft near the Moon to work out where they are by talking to each other, instead of relying on ground stations.
+Its primary objective was to be the first spacecraft to fly a near rectilinear halo orbit (NRHO), the highly elongated lunar orbit NASA selected for its [Gateway](https://www.nasa.gov/mission/gateway/) station. The orbit has a perilune of about 1,600 km and an apolune of about 70,000 km. CAPSTONE also demonstrated spacecraft-to-spacecraft navigation in cislunar space, determining position from crosslink ranging rather than relying solely on ground tracking.
 
 [NASA: What is CAPSTONE?](https://www.nasa.gov/smallspacecraft/capstone/)
 [Where CAPSTONE is now](https://eyes.nasa.gov/apps/solar-system/#/sc_capstone)
@@ -33,9 +33,9 @@ Its job was to be the first spacecraft to fly a near rectilinear halo orbit (NRH
 
 ## Rocket Lab's role
 
-Rocket Lab launched CAPSTONE and built and flew the spacecraft that took it out of Earth orbit. [[Electron]] is too small to reach the Moon by itself, so Rocket Lab added [[Explorer#Lunar Photon|Lunar Photon]], a version of its own spacecraft with a HyperCurie engine. Over six days Lunar Photon fired its engine again and again, each time climbing higher, and then released CAPSTONE on a slow, fuel-saving path to the Moon. It was Rocket Lab's first mission beyond Earth orbit.
+Rocket Lab launched CAPSTONE and built and operated the kick stage that performed the Earth departure. [[Electron]] alone cannot deliver a payload to a lunar transfer trajectory, so Rocket Lab added [[Explorer#Lunar Photon|Lunar Photon]], a variant of its spacecraft bus with a HyperCurie engine. Over six days Lunar Photon performed a series of apogee-raising burns, then released CAPSTONE onto a ballistic lunar transfer, a low-energy trajectory that trades transit time for propellant. It was Rocket Lab's first mission beyond Earth orbit.
 
-NASA chose Rocket Lab for the launch in February 2020. The launch was first planned from [[Launch Complex 2]] in Virginia and moved to [[Launch Complex 1]] in New Zealand in August 2021.
+NASA selected Rocket Lab for the launch in February 2020. The launch was originally planned from [[Launch Complex 2]] in Virginia and moved to [[Launch Complex 1]] in New Zealand in August 2021.
 
 ## Launch
 
@@ -52,20 +52,20 @@ NASA chose Rocket Lab for the launch in February 2020. The launch was first plan
 
 ## Objectives
 
-- **Prove the orbit.** Fly the NRHO, keep station in it, and check that it behaves as the models predicted, so that later missions carry less risk.
-- **Build experience for later Moon missions.** Show that a small, commercially run mission can get to the Moon quickly and cheaply, and pass on what it learns about operating there.
-- **Test CAPS.** Try out the Cislunar Autonomous Positioning System, the navigation software from Advanced Space, by measuring range between CAPSTONE and NASA's Lunar Reconnaissance Orbiter.
+- **Verify the orbit.** Insert into the NRHO, demonstrate station-keeping, and confirm that its dynamics match the predictive models, reducing risk for later missions.
+- **Build operational experience for later lunar missions.** Demonstrate rapid, low-cost development and operation of a commercially run lunar mission, and transfer the lessons learned.
+- **Test CAPS.** Demonstrate the Cislunar Autonomous Positioning System, Advanced Space's navigation software, using crosslink ranging between CAPSTONE and NASA's Lunar Reconnaissance Orbiter.
 
 ## Timeline
 
 - 2020-02-14: NASA chose Rocket Lab to launch CAPSTONE on Electron, then planned from Virginia.
 - 2021-08-06: Rocket Lab moved the launch to Launch Complex 1 in New Zealand.
 - 2022-06-28: Launched on Electron at 09:55 UTC.
-- 2022-07-04: After six days of orbit-raising burns, Lunar Photon released CAPSTONE toward the Moon at 07:18 UTC. Rocket Lab's part of the mission was complete.
-- 2022-09-08: A thruster valve stuck partly open during a course correction and CAPSTONE began to tumble. [Advanced Space](https://advancedspace.com/capstone-mission-recovery-success-update/) stopped the spin about a month later.
-- 2022-11-13: CAPSTONE entered its orbit around the Moon, the first spacecraft to fly an NRHO.
-- 2023: The main mission, planned to last six months in lunar orbit, was completed.
-- 2026-06: NASA's work with CAPSTONE ended after an extended mission. Advanced Space keeps using the spacecraft to test technology.
+- 2022-07-04: After six days of orbit-raising burns, Lunar Photon released CAPSTONE onto its lunar transfer trajectory at 07:18 UTC, completing Rocket Lab's part of the mission.
+- 2022-09-08: A thruster valve stuck partly open during a trajectory correction maneuver, putting CAPSTONE into a tumble. [Advanced Space](https://advancedspace.com/capstone-mission-recovery-success-update/) recovered attitude control about a month later.
+- 2022-11-13: CAPSTONE performed NRHO insertion, becoming the first spacecraft to fly an NRHO.
+- 2023: The prime mission, planned for six months in lunar orbit, was completed.
+- 2026-06: NASA's involvement ended after an extended mission. Advanced Space continues to use the spacecraft for technology demonstrations.
 
 ## News
 

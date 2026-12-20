@@ -1,5 +1,5 @@
 ---
-headline: "A test of storing and moving liquid oxygen in orbit, a step toward fuel depots in space. Rocket Lab built the spacecraft, and will launch and operate it."
+headline: "Cryogenic fluid management demonstration that will store and transfer liquid oxygen in orbit, a step toward commercial propellant depots. Rocket Lab built the Photon spacecraft, and will launch and operate it."
 status: Awaiting launch
 role:
   - Spacecraft
@@ -20,30 +20,30 @@ last_checked: 2026-12-19
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> LOXSAT
 ## Summary
 
-LOXSAT is a test of how to keep very cold rocket propellant in space without losing it. Liquid oxygen boils away as it warms, which makes it hard to store in orbit for long. [[Eta Space]], a Florida company founded by former [[NASA]] staff, built a small liquid oxygen tank with the cooling and pumping equipment needed to store the liquid with no loss and to move it between tanks. LOXSAT will run that equipment in orbit for nine months.
+LOXSAT is an in-orbit demonstration of long-duration storage and transfer of cryogenic propellant with zero boil-off. Heat leaking into a liquid oxygen tank vaporizes the propellant, which makes storing it in orbit for extended periods difficult. [[Eta Space]], a Florida company founded by former [[NASA]] staff, built a small liquid oxygen tank with the active cooling and fluid-handling hardware needed to hold the propellant without boil-off losses and to transfer it between tanks. LOXSAT will operate that system in orbit for nine months.
 
-NASA pays for the mission through its Tipping Point program, which helps companies finish technology that future exploration will need. Under Tipping Point the company pays a share of the cost too. NASA's Marshall Space Flight Center leads its side of the work through the Cryogenic Fluid Management Portfolio Project, with help from Glenn Research Center and Kennedy Space Center. NASA calls LOXSAT the first chance to see several of these technologies work together in the conditions a depot would face. Eta Space plans to use what it learns to build Cryo-Dock, a commercial propellant depot in low Earth orbit.
+NASA funds the mission through Tipping Point, a cost-shared program in which NASA and industry jointly mature technologies needed for future exploration. Marshall Space Flight Center leads NASA's participation through the Cryogenic Fluid Management Portfolio Project, supported by Glenn Research Center and Kennedy Space Center. NASA describes LOXSAT as the first opportunity to demonstrate several of these technologies operating together in a depot-representative environment. Eta Space plans to apply the results to Cryo-Dock, a commercial propellant depot in low Earth orbit.
 
 ![[Pasted image 20250112141351.jpg]]
 
 ## Rocket Lab's role
 
-Eta Space chose Rocket Lab in 2020 for both the spacecraft and the launch. Rocket Lab designed and built the spacecraft on its [[Photon]] platform, will launch it on [[Electron]], and will operate the spacecraft in orbit while Eta Space runs the payload. Rocket Lab finished the spacecraft in October 2025. The value of Rocket Lab's contract has not been published.
+Eta Space selected Rocket Lab in 2020 for both the spacecraft and the launch. Rocket Lab designed and built the spacecraft on its [[Photon]] platform, will launch it on [[Electron]], and will fly the spacecraft bus in orbit while Eta Space operates the payload. Rocket Lab completed the spacecraft in October 2025. The value of Rocket Lab's contract has not been published.
 
 ## Launch
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 22, 2026 at 2:45 p.m. New Zealand time, which is 2026-12-22 01:45 UTC. Rocket Lab calls the launch "LOX'd & Loaded". The date moved by a day: [Eta Space](https://etaspace.com/loxsat) had given no earlier than December 20 at 8:45 p.m. Eastern (2026-12-21 01:45 UTC), and its page still said so on 2026-12-19. [NASA](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/) said on 2026-12-18 only that it was planned for late December.
-- **Orbit**: Low Earth orbit at 450 km, inclined 40 degrees, according to Rocket Lab's mission page.
+- **Date**: Not flown yet. [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 22, 2026 at 2:45 p.m. New Zealand time, which is 2026-12-22 01:45 UTC. Rocket Lab's mission name for the launch is "LOX'd & Loaded". The target slipped by a day: [Eta Space](https://etaspace.com/loxsat) had given no earlier than December 20 at 8:45 p.m. Eastern (2026-12-21 01:45 UTC), and its page still did on 2026-12-19. [NASA](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/) said on 2026-12-18 only that it was planned for late December.
+- **Orbit**: 450 km low Earth orbit at 40° inclination, per Rocket Lab's mission page.
 
 ## Spacecraft
 
 ### LOXSAT-1
 
-LOXSAT-1 is the Eta Space payload mounted on a Rocket Lab [[Photon]]. The payload is a round liquid oxygen tank with a cryocooler to remove heat, a pump, a spray bar that mixes cold liquid back into the tank to control pressure, a device that keeps the liquid in place in weightlessness, and couplings for moving it to another tank.
+LOXSAT-1 is the Eta Space payload integrated on a Rocket Lab [[Photon]] bus. The payload consists of a round liquid oxygen tank with a cryocooler for active heat rejection, a pump, a spray bar that recirculates cold liquid into the tank for pressure control, a propellant management device (PMD) that positions the liquid in microgravity, and fluid transfer couplings for tank-to-tank transfer.
 
-NASA's description of 2026-12-18 adds that the tank is wrapped in several layers of reflective insulation against heat from the Sun and the spacecraft, and that the payload has two internal tanks. It will move liquid oxygen between them in three ways: with the mechanical pump, by pushing it with helium gas, and by warming a tank so its own pressure drives the liquid across. A camera inside the tank will film how the liquid behaves, so the results can be compared with the models used to design it.
+NASA's description of 2026-12-18 adds that the tank is wrapped in multilayer insulation (MLI) against radiant heat from the Sun and the spacecraft, and that the payload has two internal tanks. Liquid oxygen will be transferred between them by three methods: mechanical pumping, helium pressurant, and self-pressurization, in which heating a tank raises its vapor pressure to drive the liquid across. An in-tank camera will record fluid behavior for comparison with the models used in the design.
 
 ![[Pasted image 20250816131957.png]]
 
@@ -61,12 +61,12 @@ The unofficial numbers come from an [Eta Space slide shared on X](https://x.com/
 
 ## Objectives
 
-- Store liquid oxygen for months with no loss to boil-off.
-- Control the pressure and temperature in the tank.
-- Move liquid oxygen between tanks through couplings made for the purpose, comparing three ways of doing it: a pump, helium pressure and heating.
-- Film the liquid inside the tank to check the design models.
-- Keep the liquid where it is needed in weightlessness.
-- Collect the engineering data needed to design a full-size depot.
+- Demonstrate zero-boil-off storage of liquid oxygen over a period of months.
+- Demonstrate tank pressure and temperature control.
+- Transfer liquid oxygen between tanks through purpose-built couplings, comparing three methods: pumped, helium-pressurized and self-pressurized transfer.
+- Image the fluid inside the tank to validate the design models.
+- Demonstrate propellant positioning in microgravity.
+- Collect the engineering data needed to design a full-scale depot.
 
 ## Timeline
 
@@ -74,13 +74,13 @@ The unofficial numbers come from an [Eta Space slide shared on X](https://x.com/
 - 2025-09-30: Eta Space said its payload had been shipped to Rocket Lab in Long Beach for joint testing.
 - 2025-10-22: Rocket Lab announced the spacecraft was complete and had passed its Systems Integration Review.
 - 2026-08-12: The payload was on show at Rocket Lab's Spacecraft Production Complex in Long Beach, in a Rocket Lab photo that NASA published later.
-- 2026-12: By now the spacecraft had been shipped to New Zealand and sealed inside Electron's nose cone, according to Eta Space.
+- 2026-12: By this point the spacecraft had been shipped to New Zealand and encapsulated in Electron's fairing, according to Eta Space.
 - 2026-12-18: NASA announced the mission would launch from Launch Complex 1 in late December. Eta Space gave the target as no earlier than 2026-12-21 01:45 UTC.
 - 2026-12-19: Rocket Lab's mission page named the launch "LOX'd & Loaded" and gave it as no earlier than 2026-12-22 01:45 UTC, a day later than Eta Space's date.
 
 ## Cryo-Dock
 
-After LOXSAT, [[Eta Space]] plans to build Cryo-Dock, a commercial propellant depot with a standard connector that could refuel upper stages and space tugs. Rocket Lab's mission page describes it as operational in 2030.
+After LOXSAT, [[Eta Space]] plans to build Cryo-Dock, a commercial propellant depot with a standardized refueling interface for upper stages and orbital transfer vehicles. Rocket Lab's mission page gives 2030 as its operational date.
 
 [Eta Space: Cryo-Dock](https://etaspace.com/cryo-dock)
 
