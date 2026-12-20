@@ -45,6 +45,7 @@ Growth and running costs, which could include buying other companies.
 
 - 2026-03-17: The program was set up. [[03-17-26 8-K - 1 Billion Share Sale Program|SEC filing]]
 - 2026-03-31: \$450.3 million had been sold on the market, for 6,358,097 shares.
+- 2026-04-08: Rocket Lab said the whole \$1 billion was used: 6,726,862 shares sold on the market for about \$474 million, and 7,451,200 shares sold forward. [[Rocket Lab Completes at the Market Offering|Release]]
 - 2026-05-20: The program ended and a larger one replaced it.
 - 2026-09: Rocket Lab was paid \$437.9 million early for the forward sales, and issued the 7,451,200 shares as security.
 - 2028-04: The forward sales are due to be settled.
