@@ -895,7 +895,7 @@ Google Patents shows no patents or applications for these companies on 2026-12-2
 - [[Motiv Space Systems]]
 - [[Optical Support Inc|Optical Support]]. Patents under "Optical Support Ltd" for camera trolleys belong to an unrelated British company.
 - [[Advanced Solutions Inc|Advanced Solutions]]. No space patents under the name. The name is common, so a patent under a slightly different name could be missed.
-- [[Precision Components Limited|Precision Components]]. Not searched yet: the name is too common to search by name alone.
+- [[Precision Components Limited|Precision Components]]. The 13 results under "Precision Components Limited" belong to unrelated companies with similar names (Sigma, Bayliss and Leeds Precision Components in Britain, and a Chinese maker of phone parts), and the only New Zealand result is Lawson Precision Components' shelf bracket of 1989.
 
 [[Rocket Lab National Security (RLNS)|Rocket Lab National Security]], [[Rocket Lab Australia]] and [[Rocket Lab Germany]] are covered by the search for "Rocket Lab", which found nothing filed in their names.
 
