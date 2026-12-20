@@ -1,5 +1,5 @@
 ---
-headline: "Two small U.S. military test satellites that proved laser links between satellites in 2022. Rocket Lab supplied the flight and ground software, operated them, and made several of their parts."
+headline: "Pair of DARPA and SDA demonstration satellites that validated optical intersatellite links in 2022. Rocket Lab supplied the flight and ground software, the GNC design, mission operations and several subsystems."
 status: Completed
 role:
   - Software
@@ -21,17 +21,17 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Mandrake-2
 ## Summary
 
-Mandrake-2 was a pair of small satellites, named Able and Baker, flown by [[DARPA]] and the [[Space Development Agency (SDA)]] to test laser communications between satellites. Such links are the basis of the military network the SDA is now building, which Rocket Lab is making satellites for ([[SDA Tranche 2 - Transport Layer]]).
+Mandrake-2 was a pair of smallsats, Able and Baker, flown by [[DARPA]] and the [[Space Development Agency (SDA)]] to demonstrate optical intersatellite links. Such links form the backbone of the mesh network the SDA is now fielding, for which Rocket Lab is building satellites ([[SDA Tranche 2 - Transport Layer]]).
 
-In June 2022 the two satellites held a laser link for the full 40 minutes of a test, 114 km apart, and passed more than 280 gigabits of data.
+In June 2022 the two satellites sustained an optical link for the full 40-minute test at a range of 114 km, transferring more than 280 Gb of data.
 
 ## Rocket Lab's role
 
-Rocket Lab's part came through [[Advanced Solutions Inc]] (ASI), the Colorado software company it bought in October 2021. ASI had worked on Mandrake-2 from the start of the program.
+Rocket Lab's contribution came through [[Advanced Solutions Inc]] (ASI), the Colorado software company it acquired in October 2021. ASI had been on Mandrake-2 since the program's inception.
 
-- **Software**: [[MAX Flight Software]] on the satellites and the [[MAX Ground Data System]] on the ground, plus the design of the guidance and control.
-- **Operations**: the satellites were run from Rocket Lab's operations center in Littleton, Colorado, including the precise flying needed to keep the two lined up for the laser tests.
-- **Parts**: star trackers, reaction wheels and the separation system.
+- **Software**: [[MAX Flight Software]] on board and the [[MAX Ground Data System]] on the ground, plus the guidance and control design.
+- **Operations**: mission operations from Rocket Lab's operations center in Littleton, Colorado, including the precise relative positioning and pointing needed to keep the two terminals aligned for the link tests.
+- **Subsystems**: star trackers, reaction wheels and the separation system.
 
 Rocket Lab did not build or launch the satellites. The value of its work was not disclosed.
 
@@ -43,8 +43,8 @@ Rocket Lab did not build or launch the satellites. The value of its work was not
 ## Timeline
 
 - 2021-06-30: Launched on a SpaceX rideshare.
-- 2021-10: Rocket Lab bought Advanced Solutions Inc.
-- 2022-06: Able and Baker held a laser link for 40 minutes at 114 km.
+- 2021-10: Rocket Lab acquired Advanced Solutions Inc.
+- 2022-06: Able and Baker sustained an optical link for 40 minutes at 114 km range.
 - 2022-07-13: Rocket Lab announced the result and its part in it.
 
 ## News

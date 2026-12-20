@@ -1,5 +1,5 @@
 ---
-headline: "A NASA mission to study how space weather stirs Earth's upper atmosphere. Rocket Lab will build, launch and operate its first spacecraft, the first Photon driven only by electric thrusters."
+headline: "NASA heliophysics mission to study the response of the ionosphere and thermosphere to space weather. Rocket Lab will build, launch and operate its first spacecraft, the first all-electric-propulsion Photon."
 status: In development
 role:
   - Spacecraft
@@ -21,26 +21,26 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Geospace Dynamics Constellation
 ## Summary
 
-The Geospace Dynamics Constellation (GDC) is a [[NASA]] mission to study the upper layers of Earth's atmosphere, the ionosphere and thermosphere, where space weather heats and stirs the thin gas. That affects satellites in low Earth orbit and radio and navigation signals. GDC is run by the Heliophysics Division of NASA's Science Mission Directorate.
+The Geospace Dynamics Constellation (GDC) is a [[NASA]] mission to study the ionosphere and thermosphere, where space weather deposits energy and drives dynamics in the upper atmosphere. Those effects matter for satellites in low Earth orbit and for the propagation of radio and navigation signals. GDC is managed by the Heliophysics Division of NASA's Science Mission Directorate.
 
-NASA has split GDC into two parts. "Sword" comes first: one spacecraft that collects early data and tests the instruments in orbit. "Shield" follows later, with a full constellation. Rocket Lab's spacecraft is the first step.
+NASA has divided GDC into two phases. "Sword" comes first: a single spacecraft that returns early science data and demonstrates the instruments in orbit. "Shield" follows with the full constellation. Rocket Lab's spacecraft is the first of these.
 
 ## Rocket Lab's role
 
-On December 8, 2026 Rocket Lab announced that NASA had chosen it to design, build, launch and operate the spacecraft, under a contract worth up to \$36.8 million. Earlier in 2026 it had been one of the companies chosen to study designs for the mission.
+On December 8, 2026 Rocket Lab announced that NASA had selected it to design, build, launch and operate the spacecraft under a contract worth up to \$36.8 million. Earlier in 2026 it had been one of several companies selected for mission concept studies.
 
-The spacecraft will be the first all-electric [[Photon]], driven by [[Gauss]], Rocket Lab's own electric thruster. It will carry instruments that measure electric and magnetic fields, charged gas (plasma) and the winds of neutral gas.
+The spacecraft will be the first all-electric [[Photon]], using [[Gauss]], Rocket Lab's in-house electric thruster, for propulsion. Its instruments will measure electric and magnetic fields, plasma and neutral winds.
 
 ## Launch
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. No earlier than late 2027.
+- **Date**: Not flown yet. NET late 2027.
 
 ## Timeline
 
-- 2026: Rocket Lab was chosen to study designs for GDC.
-- 2026-12-08: NASA chose Rocket Lab to build, launch and operate the first spacecraft.
+- 2026: Rocket Lab was selected for a GDC mission concept study.
+- 2026-12-08: NASA selected Rocket Lab to build, launch and operate the first spacecraft.
 
 ## News
 

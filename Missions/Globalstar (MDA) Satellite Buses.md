@@ -1,5 +1,5 @@
 ---
-headline: "Rocket Lab built the bodies of 17 new Globalstar communications satellites for MDA Space. The first eight reached orbit in August 2026."
+headline: "Rocket Lab built the buses for 17 Globalstar replenishment satellites under subcontract to MDA Space. The first eight reached orbit in August 2026."
 status: In orbit
 role:
   - Spacecraft
@@ -20,26 +20,26 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Globalstar (MDA) Satellite Buses
 ## Summary
 
-[[Globalstar]] runs a network of satellites in low Earth orbit for satellite phones, trackers and direct-to-phone messaging. In February 2022 it ordered 17 new satellites from [[MDA]] (MDA Space) of Canada to replace older ones and keep the service going. MDA is the main contractor: it makes the communications payload and puts each satellite together and tests it in Montréal.
+[[Globalstar]] operates a low Earth orbit constellation providing satellite voice, asset tracking and direct-to-device messaging. In February 2022 it ordered 17 replenishment satellites from [[MDA]] (MDA Space) of Canada to sustain the service. MDA is prime contractor, supplying the communications payload and performing satellite integration and test in Montréal.
 
-MDA chose Rocket Lab to design and build the satellite bus, the body of each satellite that carries the payload and supplies power, propulsion and pointing. The first eight satellites launched in August 2026.
+MDA selected Rocket Lab to design and build the satellite bus, which hosts the payload and provides power, propulsion and attitude control. The first eight satellites launched in August 2026.
 
 ## Rocket Lab's role
 
-Rocket Lab announced the \$143 million subcontract on February 24, 2022. It covers 17 buses of about 500 kg each, based on Rocket Lab's [[Lightning]] platform and built at the [[Long Beach Complex]].
+Rocket Lab announced the \$143 million subcontract on February 24, 2022. It covers 17 buses of about 500 kg each, derived from Rocket Lab's [[Lightning]] platform and built at the [[Long Beach Complex]].
 
-Much of each bus is made inside Rocket Lab: solar panels and structures from [[SolAero Technologies]], flight software from [[Advanced Solutions Inc]], reaction wheels from [[Sinclair Interplanetary]], and a C-band version of the [[Frontier Radio]] for commanding the satellite.
+Much of the bus content is vertically integrated: solar panels and structures from [[SolAero Technologies]], flight software from [[Advanced Solutions Inc]], reaction wheels from [[Sinclair Interplanetary]], and a C-band variant of the [[Frontier Radio]] for telemetry, tracking and command (TT&C).
 
-The contract gave MDA options for more work: the satellite operations control center, launch dispensers, launch integration, and up to nine more spacecraft. On November 9, 2022 Rocket Lab announced the first of these, the Satellite Operations Control Center, built on its [[MAX Ground Data System]] software. It monitors and controls the satellites around the clock, plans their maneuvers and helps avoid collisions. Whether the other options were taken up is not confirmed.
+The contract included options for the satellite operations control center, launch dispensers, launch integration and up to nine additional spacecraft. On November 9, 2022 Rocket Lab announced the first of these to be exercised, the Satellite Operations Control Center, built on its [[MAX Ground Data System]] software. It provides 24/7 monitoring and control of the constellation, maneuver planning and collision avoidance support. Whether the remaining options were exercised is not confirmed.
 
 ## Launch
 
-Globalstar bought two Falcon 9 launches from SpaceX: one for eight satellites and one for nine.
+Globalstar procured two Falcon 9 launches from SpaceX: one for eight satellites and one for nine.
 
 - **First eight satellites**: Falcon 9, Cape Canaveral Space Force Station, 2026-08-16 01:12 UTC (9:12 p.m. Eastern on August 15)
 - **Remaining nine satellites**: Not flown yet. No date confirmed.
 
-Globalstar first expected the satellites to launch by the end of 2025. It said in November 2025 that MDA was late delivering them.
+Globalstar originally expected launch by the end of 2025. In November 2025 it said MDA's delivery of the satellites was delayed.
 
 ## Spacecraft
 
@@ -50,9 +50,9 @@ Globalstar first expected the satellites to launch by the end of 2025. It said i
 ## Timeline
 
 - 2022-02-24: Rocket Lab announced the \$143 million subcontract from MDA for 17 buses.
-- 2022-11-09: Rocket Lab was also chosen to build the Satellite Operations Control Center.
-- 2026-08-16: The first eight satellites launched on a Falcon 9. Rocket Lab made contact with all eight and said they were working normally and making power.
-- 2026-11-11: MDA said the eight had passed their first tests in orbit and two had started raising their orbits, with Rocket Lab's support.
+- 2022-11-09: Rocket Lab was also selected to build the Satellite Operations Control Center.
+- 2026-08-16: The first eight satellites launched on a Falcon 9. Rocket Lab established contact with all eight and reported them healthy and power-positive.
+- 2026-11-11: MDA said the eight had completed initial in-orbit testing and two had begun orbit raising, with Rocket Lab's support.
 
 ## Filings
 
