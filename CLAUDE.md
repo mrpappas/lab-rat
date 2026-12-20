@@ -313,7 +313,7 @@ The owner agreed this plan on 2026-12-18. The ripple map, the checker, the SEC w
 - Text for the pages that have none, listed in the pull request from `nav-6-polish`.
 - Old links that have no match, listed in the pull requests from `old-addresses-1` and `old-addresses-2-news`.
 - Capital raises: Rocket Lab's own announcement of the \$150 million Office of Strategic Capital loan, and whether it was signed. The interest rate of Iridium's term loans. How many shares and how much cash Rocket Lab paid for Iridium in total (the first annual report after the purchase will say). The price of Precision Components and Optical Support. The final payment for the forward share sales of March 2026, due by April 2028.
-- Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-21), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. What Rocket Lab does on Space Based Interceptor (its release says almost nothing). The 2026 releases about Globalstar and Maxwell have no News page.
+- Missions: the facts marked "not confirmed" in pull requests 93 to 96. The main ones: the result of Rocket Lab's protest over the Mars Telecommunications Orbiter, the LOXSAT launch (due no earlier than 2026-12-22 01:45 UTC), what became of Varda's fourth spacecraft, which platform Maxwell uses, and whether CADRE and Next-Gen OPIR GEO have flown. What Rocket Lab does on Space Based Interceptor (its release says almost nothing). The 2026 releases about Globalstar and Maxwell have no News page.
 
 ### Done
 
