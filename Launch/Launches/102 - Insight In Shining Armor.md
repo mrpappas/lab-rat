@@ -52,7 +52,11 @@ x1 [[BlackSky#BlackSky Gen-3]]
 
 No official launch video.
 
-<!-- Paste a third-party video here: ![](LINK) -->
+This video is from Dmitry Shulgin's YouTube channel, not from Rocket Lab.
+
+![](https://www.youtube.com/watch?v=Lec16Lv6loI)
+
+🔗Backup Link: https://www.youtube.com/watch?v=Lec16Lv6loI
 
 ## News
 

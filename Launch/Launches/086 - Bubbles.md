@@ -52,7 +52,11 @@ Rocket Lab has not said what was on board. Next Spaceflight lists it as a [[MACH
 
 No official launch video.
 
-<!-- Paste a third-party video here: ![](LINK) -->
+This video is from Dmitry Shulgin's YouTube channel, not from Rocket Lab.
+
+![](https://www.youtube.com/watch?v=o41RYyx3cDs)
+
+🔗Backup Link: https://www.youtube.com/watch?v=o41RYyx3cDs
 
 ## News
 
