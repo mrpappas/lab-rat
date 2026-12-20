@@ -136,7 +136,7 @@ The captive fairing. Its two halves stay on Stage 1, open to release Stage 2 and
 - 2026-09-17: Pre-flight testing finished in Virginia. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
 - 2026-05-07: Thermal protection applied. Avionics and fluid integration under way. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
 - 2026-04-03: Shaun D’Mello: final integration steps, with functional tests outdoors at Wallops to follow. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 9:56]]
-- 2026-01-26: Arrived in Virginia by sea. [Space.com](https://www.space.com/space-exploration/launches-spacecraft/rocket-labs-hungry-hippo-neutron-fairing-arrives-at-spaceport-in-virginia) (report)
+- 2026-01-26: Arrived at Wallops and moved into the Neutron Assembly and Integration Complex, for inspections and then pre-launch tests at Launch Complex 3. [[Rocket Lab's Hungry Hippo Fairing Arrives at Virginia Launch Site Ahead of First Neutron Flight|Rocket Lab release]]
 - 2025-12-08: Qualified: 275,000 lbf applied across the structure, and opened and closed in 1.5 seconds. [[Hungry Hippo Fairing Successfully Qualified Rocket Lab Clears Significant Milestone on Path to First Neutron Launch|Rocket Lab release]]
 - 2021-12-02: The captive fairing was revealed with Neutron’s architecture. [[Rocket Lab Reveals Neutron Launch Vehicle’s Advanced Architecture|Rocket Lab release]]
 

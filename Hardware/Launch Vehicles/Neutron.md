@@ -208,7 +208,8 @@ On November 9, 2026 the Department of War’s Office of Strategic Capital announ
 - 2025-08-28: Launch Complex 3 opens: [[Rocket Lab Opens Launch Complex 3, A Critical Milestone On The Path To Neutron’s First Launch|release]].
 - 2025-11-10: Rocket Lab says Neutron will reach the pad in the first quarter of 2026: [[2025 Q3|results]].
 - 2025-12-08: The Hungry Hippo fairing is qualified for flight: [[Hungry Hippo Fairing Successfully Qualified Rocket Lab Clears Significant Milestone on Path to First Neutron Launch|release]].
-- 2026-01-21: The first stage tank bursts in a pressure test: [[01-22-26 8-K - Neutron Tank Test Failure|filing]].
+- 2026-01-21: The first stage tank bursts in a pressure test: [[Rocket Lab Neutron Test Update|release]] and [[01-22-26 8-K - Neutron Tank Test Failure|filing]].
+- 2026-01-26: The Hungry Hippo fairing arrives at Wallops: [[Rocket Lab's Hungry Hippo Fairing Arrives at Virginia Launch Site Ahead of First Neutron Flight|release]].
 - 2026-02-26: First launch moves to the fourth quarter of 2026. The thrust structure is qualified: [[2025 Q4|results]].
 - 2026-05-07: A confidential customer buys five Neutron launches, Rocket Lab’s largest launch deal: [[Rocket Lab's Biggest Launch Deal Yet Confidential Customer Books Multiple Neutron and Electron Launches|release]].
 - 2026-05-22: The interstage test article reaches qualification load and is then tested to failure. Rocket Lab expects no effect on the schedule.
