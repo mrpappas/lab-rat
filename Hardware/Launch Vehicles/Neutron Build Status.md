@@ -24,7 +24,7 @@ The forward dome and its barrel. This dome is the part that moved the first laun
 - 2026-11-09: The new dome had been laid up on the AFP machine and had finished its cure cycle. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-10-14: Voids found between plies in the thickened sections of the forward dome. First launch moved to 2027. [[10-14-26 8-K - Neutron First Launch Moves to 2027|8-K of October 14, 2026]]
 - 2026-08-10: The quarterly filing said launch timing depended on first stage qualification later in 2026. [[08-10-26 10-Q - Q2 2026|10-Q for Q2 2026]]
-- 2026-04-03: The replacement tank was part-way through its build on the AFP machine. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: The replacement tank was part-way through its build on the AFP machine. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 11:57]]
 - 2026-02-26: First launch moved to Q4 2026 after the tank failure. [[2025 Q4|Q4 2025 results]]
 - 2026-01-21: The first Stage 1 tank ruptured in a hydrostatic qualification test. [[01-22-26 8-K - Neutron Tank Test Failure|8-K of January 22, 2026]]
 
@@ -39,7 +39,7 @@ The large barrel section with the common dome that separates liquid oxygen from 
 - 2026-12-03: Being completed for lift-and-stack, together with the aft assembly. [Rocket Lab on X](https://x.com/RocketLab/status/2128603397821706548)
 - 2026-11-09: Stacked: the barrel with the common dome inside it. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-08-10: Tank production was still aligned with delivering Neutron to the pad in Q4 2026. [Spaceflight Now](https://spaceflightnow.com/2026/08/10/window-for-2026-launch-debut-of-rocket-labs-neutron-rocket-is-narrowing-as-development-continues/) (report)
-- 2026-04-03: The whole tank is being rebuilt by AFP. The first was laid up by hand. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: The whole tank is being rebuilt by AFP. The first was laid up by hand. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 11:57]]
 
 ### Tank: aft assembly
 
@@ -51,7 +51,7 @@ The aft dome inside its barrel, above the thrust module.
 
 - 2026-12-03: Being completed for lift-and-stack. [Rocket Lab on X](https://x.com/RocketLab/status/2128603397821706548)
 - 2026-11-09: Named with the forward assembly as the work left before the tank is complete. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
-- 2026-10-14: The aft dome was made with the revised cure process. [[Peter Beck]] called it the highest-quality dome to date. [[Rocket Lab - Neutron Update|Neutron Update video]]
+- 2026-10-14: The aft dome was made with the revised cure process. [[Peter Beck]] called it the highest-quality dome to date. [[Rocket Lab - Neutron Update#How It Was Fixed (3:16)|Neutron Update video, 3:16]]
 
 ### Thrust module
 
@@ -64,9 +64,10 @@ The largely aluminum structure that carries the nine engines. With no strongback
 - 2026-11-09: The first Neutron flight hardware on the launch mount. It went from the factory to the mount within 48 hours. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-10-26: Left the factory by barge for Wallops Island, with Stage 2. [Motley Fool](https://www.fool.com/investing/2026/10/27/why-rocket-lab-stock-took-flight-on-tuesday/) (report)
 - 2026-09-17: Rocket Lab said it would be tested on the launch mount itself, to check the interfaces before full-vehicle tests. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
-- 2026-08-21: Peter Beck: largely an aluminum structure, with some composite parts and possibly stainless steel heat shielding. [[Dave G Investing Q2 2026 Interview|Dave G interview]]
+- 2026-08-21: Peter Beck: largely an aluminum structure, with some composite parts and possibly stainless steel heat shielding. [[Dave G Investing Q2 2026 Interview#What Neutron Is Made Of (24:23)|Dave G interview, 27:24]]
 - 2026-05-07: Qualification complete. Being fitted with flight avionics and fluid systems. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
-- 2026-04-03: [[Shaun D'Mello]]: recently qualified, tested 25 to 30 percent above flight loads, within a percent or two of the model. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: [[Shaun D'Mello]]: recently qualified, tested 25 to 30 percent above flight loads. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 11:57]]
+- 2026-04-03: Shaun D’Mello: the deflections measured on the test stand were within a percent or two of the model. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#Testing the Thrust Structure to 125% (13:20)|Shaun D’Mello interview, 14:04]]
 
 ### Archimedes engines
 
@@ -76,11 +77,11 @@ The largely aluminum structure that carries the nine engines. With no strongback
 
 Nine sea-level [[Archimedes]] engines: LOX/methane, oxidizer-rich staged combustion.
 
-- 2026-11-21: Peter Beck: the design will be frozen and formally qualified over a couple of weeks, late in the program. [[Scott O Q3 2026 Interview|Scott O interview]]
+- 2026-11-21: Peter Beck: the design will be frozen and formally qualified over a couple of weeks, late in the program. [[Scott O Q3 2026 Interview#Qualifying the Archimedes Engine (4:34)|Scott O interview, 4:48]]
 - 2026-11-09: Qualification nearing completion. The engine set for flight one is being built, with sets for flights two and three behind it. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-08: More than 400 hot fires across both variants. The full engine set for the first launch is in production. [NASASpaceflight](https://www.nasaspaceflight.com/2026/08/rocket-lab-advances-announcements/) (report)
 - 2026-05-07: Hot fires running on both test stands, across the full range of gimbal angles. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
-- 2026-04-03: Build time of 8 to 11 days per engine. Most parts for the first flight were already made. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: Build time of 8 to 11 days per engine. Most parts for the first flight were already made. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#Archimedes: Testing and Build Rate (19:05)|Shaun D’Mello interview, 19:21]]
 - 2025-05: Full-scale production began for the ten engines of the first flight. [NASASpaceflight](https://www.nasaspaceflight.com/2025/05/neutron-update-051625/) (report)
 - 2024-08-08: First hot fire, reaching 102 percent power. [[Rocket Lab Completes Successful First Hot Fire of Archimedes Engine for Neutron Rocket  Rocket Lab|Rocket Lab release]]
 
@@ -92,8 +93,8 @@ Nine sea-level [[Archimedes]] engines: LOX/methane, oxidizer-rich staged combust
 
 Legs for propulsive landing. Flight one will not attempt a landing: Stage 1 is planned to splash down softly at a targeted point.
 
-- 2026-08-21: Peter Beck: the plan of record is to fly the first vehicle without the leg actuators. No change of landing approach is planned. [[Dave G Investing Q2 2026 Interview|Dave G interview]]
-- 2026-04-03: Shaun D’Mello: the first vehicle carries reuse systems and will target a soft water splashdown. He gave no status for the legs. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-08-21: Peter Beck: the plan of record is to fly the first vehicle without the leg actuators. No change of landing approach is planned. [[Dave G Investing Q2 2026 Interview#Landing Neutron (32:30)|Dave G interview, 32:45]]
+- 2026-04-03: Shaun D’Mello: the first vehicle carries reuse systems and will target a soft water splashdown. He gave no status for the legs. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#Splashdown and Landing (24:06)|Shaun D’Mello interview, 24:27]]
 - 2021-12-02: The wide base was presented as a stable base for landing. [[Rocket Lab Reveals Neutron Launch Vehicle’s Advanced Architecture|Rocket Lab release]]
 
 ### Interstage
@@ -105,7 +106,7 @@ Legs for propulsive landing. Flight one will not attempt a landing: Stage 1 is p
 The long section between the tank and the fairing, which holds the suspended second stage and its release systems.
 
 - 2026-05-07: Separation events cleared at full flight loads on the second stage article and the interstage development system. Off-nominal separations were next. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
-- 2026-04-03: Shaun D’Mello: fully built and going through its qualification program. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: Shaun D’Mello: fully built and going through its qualification program. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 9:56]]
 - 2026-02-13: On the test stand for qualification, with static load tests of about 1,000 tonnes. [Rocket Lab on X](https://x.com/RocketLab/status/2022449044925354272)
 - 2025-05: An earlier forward assembly, with the fairing, canards and interstage, was in test. [NASASpaceflight](https://www.nasaspaceflight.com/2025/05/neutron-update-051625/) (report)
 
@@ -117,7 +118,7 @@ The long section between the tank and the fairing, which holds the suspended sec
 
 Titanium control surfaces for descent, mounted at hubs on the fairing structure.
 
-- 2026-08-21: Peter Beck: the canards are titanium, because they take the highest thermal load on the vehicle. [[Dave G Investing Q2 2026 Interview|Dave G interview]]
+- 2026-08-21: Peter Beck: the canards are titanium, because they take the highest thermal load on the vehicle. [[Dave G Investing Q2 2026 Interview#What Neutron Is Made Of (24:23)|Dave G interview, 24:56]]
 - 2025-12-08: Qualified with the fairing: loads at the canard hubs taken to 125 percent, and the canard actuators run with flight avionics and software. [[Hungry Hippo Fairing Successfully Qualified Rocket Lab Clears Significant Milestone on Path to First Neutron Launch|Rocket Lab release]]
 - 2025-05: Tested as part of the forward Stage 1 assembly. [NASASpaceflight](https://www.nasaspaceflight.com/2025/05/neutron-update-051625/) (report)
 
@@ -131,7 +132,7 @@ The captive fairing. Its two halves stay on Stage 1, open to release Stage 2 and
 
 - 2026-09-17: Pre-flight testing finished in Virginia. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
 - 2026-05-07: Thermal protection applied. Avionics and fluid integration under way. [Spaceflight Now](https://spaceflightnow.com/2026/05/07/rocket-lab-announces-five-launch-neutron-deal-as-it-continues-aiming-for-late-2026-debut/) (report)
-- 2026-04-03: Shaun D’Mello: final integration steps, with functional tests outdoors at Wallops to follow. [[Business with Madison - Inside Rocket Lab's Neutron Test Program|Shaun D’Mello interview]]
+- 2026-04-03: Shaun D’Mello: final integration steps, with functional tests outdoors at Wallops to follow. [[Business with Madison - Inside Rocket Lab's Neutron Test Program#The Hungry Hippo Fairing and the Interstage (9:39)|Shaun D’Mello interview, 9:56]]
 - 2026-01-26: Arrived in Virginia by sea. [Space.com](https://www.space.com/space-exploration/launches-spacecraft/rocket-labs-hungry-hippo-neutron-fairing-arrives-at-spaceport-in-virginia) (report)
 - 2025-12-08: Qualified: 275,000 lbf applied across the structure, and opened and closed in 1.5 seconds. [[Hungry Hippo Fairing Successfully Qualified Rocket Lab Clears Significant Milestone on Path to First Neutron Launch|Rocket Lab release]]
 - 2021-12-02: The captive fairing was revealed with Neutron’s architecture. [[Rocket Lab Reveals Neutron Launch Vehicle’s Advanced Architecture|Rocket Lab release]]
@@ -151,7 +152,7 @@ The expendable second stage, hung from its forward end inside Stage 1.
 - 2026-10-26: Left the factory by barge for Wallops Island, with the thrust module. [Motley Fool](https://www.fool.com/investing/2026/10/27/why-rocket-lab-stock-took-flight-on-tuesday/) (report)
 - 2026-09-17: The 10 m test stand for Stage 2 was installed at Launch Complex 3. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
 - 2025-04-01: Qualification complete, including 1.3 million lbf of tension on the structure. [NASASpaceflight](https://www.nasaspaceflight.com/2025/05/neutron-update-051625/) (report)
-- 2024-11-14: Peter Beck: a Stage 2 tank in full flight configuration had completed a wet dress. [[CNBC Closing Bell Overtime - Peter Beck|CNBC interview]]
+- 2024-11-14: Peter Beck: a Stage 2 tank in full flight configuration had completed a wet dress. [[CNBC Closing Bell Overtime - Peter Beck#Launch Business: Electron and Neutron|CNBC interview]]
 - 2021-09-27: The U.S. Space Force awarded \$24.35 million toward the upper stage. [[Rocket Lab Wins $24m U.S. Space Force Contract to Develop Neutron Upper Stage|Rocket Lab release]]
 
 ### Archimedes Vacuum engine
@@ -191,10 +192,10 @@ Neutron’s launch, test and landing site at the Mid-Atlantic Regional Spaceport
 
 *Return On Investment*, a 122 m barge for downrange landings. It is not used on flight one.
 
-- 2026-11-21: Peter Beck: good progress on the first barge. At least two will be needed eventually. [[Scott O Q3 2026 Interview|Scott O interview]]
-- 2026-11-12: Peter Beck: a two to three year build, with about a megawatt of generators and thrusters to hold position autonomously. [[Fun of Investing - Why Neutron Is Delayed|Fun of Investing interview]]
+- 2026-11-21: Peter Beck: good progress on the first barge. At least two will be needed eventually. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 23:17]]
+- 2026-11-12: Peter Beck: a two to three year build, with about a megawatt of generators and thrusters to hold position autonomously. [[Fun of Investing - Why Neutron Is Delayed#Getting Ready to Fly Neutron Often (3:51)|Fun of Investing interview, 4:12]]
 - 2026-11-09: Spending in the quarter included the barge. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
-- 2025-11-10: Peter Beck: the barge should be ready to support the second launch. [Spaceflight Now](https://spaceflightnow.com/2025/11/11/rocket-lab-delays-debut-of-neutron-rocket-to-2026/) (report)
+- 2025-11-10: Peter Beck: not used on the first flight, and on course to enter service in 2026 for the second launch. Its three generator sets had passed factory acceptance tests. [[2025 Q3#Transcript|Q3 2025 call, 13:36]]
 - 2025-07-10: Bollinger Shipyards chosen for the modification, in Amelia, Louisiana. [[Rocket Lab Selects Bollinger Shipyards to Support Modification of Neutron Landing Platform|Rocket Lab release]]
 - 2025-02-27: *Return On Investment* revealed. [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea|Rocket Lab release]]
 

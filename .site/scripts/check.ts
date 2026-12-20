@@ -241,6 +241,11 @@ if (statusNote) {
     if (!part.steps.length) look(BUILD_STATUS, `"${part.name}" has no dated steps. Write one line for each: \`- 2026-12-03: What happened. [source](link)\`.`)
     for (const step of part.steps) if (!step.source) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the line does not end with a link to its source.`)
     for (const step of part.steps) for (const t of targets(step.source)) if (!pageOf(t)) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the source links to "${t}", and there is no page with that name.`)
+    // a source that leads to a heading of a transcript: the heading must still be there
+    for (const step of part.steps) {
+      const [, to, heading] = step.source.match(/\[\[([^\]|#]+)#([^\]|]+)/) ?? []
+      if (heading && pageOf(to.trim()) && !pageOf(to.trim())!.body.split("\n").some((l) => /^#{1,6}\s/.test(l) && l.replace(/^#+\s+/, "").trim() === heading.trim())) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the source leads to the heading "${heading}" on "${to}", and that page has no such heading.`)
+    }
     if (part.status.toLowerCase() !== NOT_CONFIRMED.toLowerCase() && part.steps.length && part.steps.every((s) => s.report)) look(BUILD_STATUS, `"${part.name}" has a status but only press reports as sources. A step up needs Rocket Lab's own words.`)
   }
   // the two Neutron pages are checked together, so they should carry the same day

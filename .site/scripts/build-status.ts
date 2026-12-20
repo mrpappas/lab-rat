@@ -8,6 +8,7 @@
  * - each "### Name" is one part, with the lines `- **Status**:`, `- **Where**:` and `- **Next**:`,
  *   one sentence saying what it is, and one dated line for each step: `- 2026-12-03: What happened. [source](link)`
  * - `- **Shown as**:` is optional: other words for the status (the pad is "Open"), in the same color
+ * - a source inside the archive can lead to the heading the words are under: `[[Interview#Topic (4:34)|Scott O interview, 4:48]]`
  * - a dated line that ends with "(report)" comes from the press, carrying Rocket Lab's words. Every other line is Rocket Lab's own
  * - "## How to read this" is shown as it is written
  * The drawing is a side view of our own, to scale. A part is drawn if its heading is one of the names in DRAWN_AS.
@@ -168,7 +169,7 @@ export function createBuildStatus(pages: Page[], site: Site) {
   // the banner is a link, and a link can only hold spans: `tag` is "span" there
   const bar = (tag: "div" | "span") => `<${tag} class="ns-bar" role="img" aria-label="${esc(counts.filter(([, n]) => n).map(([k, n]) => `${n} ${WORD[k]}`).join(", "))}">${counts.filter(([, n]) => n).map(([k, n]) => `<i class="s-${k}" style="flex:${n}" title="${n} ${WORD[k]}"></i>`).join("")}</${tag}>`
   const keys = (tag: "p" | "span", all: boolean) => `<${tag} class="ns-keys">${counts.filter(([, n]) => all || n).map(([k, n]) => `<span class="s-${k}"><i class="ns-dot"></i><b>${n}</b> ${WORD[k]}</span>`).join("")}</${tag}>`
-  const sources = new Set(parts.flatMap((p) => p.steps.map((s) => s.source.match(/\]\(([^)]+)\)|\[\[([^\]|]+)/)?.slice(1).find(Boolean) ?? "")).filter(Boolean))
+  const sources = new Set(parts.flatMap((p) => p.steps.map((s) => s.source.match(/\]\(([^)]+)\)|\[\[([^\]|#]+)/)?.slice(1).find(Boolean) ?? "")).filter(Boolean))
   const newest = parts.flatMap((p) => p.steps.map((s) => s.date)).filter((d) => d.length === 10).sort().at(-1) ?? ""
   const checked = ymd(note?.data.last_checked)
 
