@@ -114,3 +114,19 @@
   --f-lead: #3a3832; --f-kept: #a39c88;
   --o-lead: color-mix(in srgb, var(--c-org) 20%, var(--light));
 }
+
+/* Neutron build status (scripts/build-status.ts): one color for each step. They are section fills, so text on them is --ink.
+   Each step is also named in words, and "Not confirmed" is dashed. The black of the drawing is the same in both modes. */
+:root {
+  --ns-build: var(--c-interviews);
+  --ns-test: var(--c-news);
+  --ns-qual: var(--c-missions);
+  --ns-pad: var(--c-money);
+  --ns-flown: var(--c-launch);
+  --ns-unknown: var(--dot-ring);
+  --ns-stage: var(--map-sea); /* behind the drawing */
+  --ns-body-1: #040405; --ns-body-2: #303036; --ns-body-3: #121214; --ns-body-4: #020203; /* the sheen across the carbon body, left to right */
+  --ns-ground: #17171a; /* the pad and the barge */
+  --ns-ghost: #3a3a40; /* a part whose status is not confirmed */
+  --ns-on-band: #fff; --ns-on-band-dim: #b9b9c1; /* text on the banner, which is off-black in both modes */
+}

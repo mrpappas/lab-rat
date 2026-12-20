@@ -16,6 +16,7 @@ import fs from "node:fs"
 import path from "node:path"
 import YAML from "yaml"
 import { UPCOMING, readUpcoming } from "./upcoming"
+import { BUILD_STATUS, NOT_CONFIRMED, STEPS, readStatus } from "./build-status"
 
 const args = process.argv.slice(2)
 const vault = path.resolve(args.find((a) => !a.startsWith("--")) ?? "..")
@@ -226,6 +227,32 @@ for (const l of launches) for (const t of targets(l.p.data.contract)) if (!pageO
 for (const p of inFolder("Missions")) {
   for (const t of targets(p.data.contract)) if (!pageOf(t)?.src.startsWith(CONTRACTS + "/")) problem(p.src, `\`contract\` links to "${t}", and there is no contract page with that name.`)
   if (String(p.data.contract ?? "").trim().toLowerCase() === nameOf(p.src).toLowerCase()) problem(p.src, "`contract` repeats the page's own name. Leave it empty: the mission page is the contract's home.")
+}
+
+// ---------- Neutron build status ----------
+// every part has a status the website knows, and every dated step names its source
+const statusNote = pages.find((p) => p.src === BUILD_STATUS)
+if (statusNote) {
+  const allowed = [...STEPS, NOT_CONFIRMED]
+  const { parts } = readStatus(statusNote.body)
+  if (!parts.length) problem(BUILD_STATUS, "No parts were found. Each part is a `### Name` heading under a `## Group` heading.")
+  for (const part of parts) {
+    if (!allowed.some((s) => s.toLowerCase() === part.status.toLowerCase())) problem(BUILD_STATUS, `"${part.name}": \`Status\` is "${part.status}". It must be one of: ${allowed.join(", ")}.`)
+    if (!part.steps.length) look(BUILD_STATUS, `"${part.name}" has no dated steps. Write one line for each: \`- 2026-12-03: What happened. [source](link)\`.`)
+    for (const step of part.steps) if (!step.source) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the line does not end with a link to its source.`)
+    for (const step of part.steps) for (const t of targets(step.source)) if (!pageOf(t)) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the source links to "${t}", and there is no page with that name.`)
+    // a source that leads to a heading of a transcript: the heading must still be there
+    for (const step of part.steps) {
+      const [, to, heading] = step.source.match(/\[\[([^\]|#]+)#([^\]|]+)/) ?? []
+      if (heading && pageOf(to.trim()) && !pageOf(to.trim())!.body.split("\n").some((l) => /^#{1,6}\s/.test(l) && l.replace(/^#+\s+/, "").trim() === heading.trim())) problem(BUILD_STATUS, `"${part.name}", ${step.date}: the source leads to the heading "${heading}" on "${to}", and that page has no such heading.`)
+    }
+    if (part.status.toLowerCase() !== NOT_CONFIRMED.toLowerCase() && part.steps.length && part.steps.every((s) => s.report)) look(BUILD_STATUS, `"${part.name}" has a status but only press reports as sources. A step up needs Rocket Lab's own words.`)
+  }
+  // the two Neutron pages are checked together, so they should carry the same day
+  const rocketNote = pages.find((p) => p.src === "Hardware/Launch Vehicles/Neutron.md")
+  const [mine, theirs] = [day(statusNote.data.last_checked), day(rocketNote?.data.last_checked)]
+  if (!isDay(mine)) look(BUILD_STATUS, "`last_checked` is empty. Write the day the parts were last compared with their sources.")
+  else if (isDay(theirs) && theirs > mine) look(BUILD_STATUS, `Neutron.md was checked on ${theirs}, after this page (${mine}). If Neutron news came in, the parts here may need the same update.`)
 }
 
 // ---------- quarterly reports ----------

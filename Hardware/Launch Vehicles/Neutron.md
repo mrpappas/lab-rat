@@ -4,7 +4,7 @@ status: In development
 first_launch: "No earlier than 2027"
 key_specs: ["Payload to LEO", "Height"]
 picture: "Pasted image 20250109172528.jpg"
-last_checked: 2026-12-18
+last_checked: 2026-12-19
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Neutron
 ## Summary
@@ -23,7 +23,7 @@ https://en.wikipedia.org/wiki/Rocket_Lab_Neutron
 
 ## Development status
 
-*Checked on December 18, 2026.*
+*Checked on December 19, 2026.* The status of each part, with the source for every step, is on [[Neutron Build Status|Neutron build status]].
 
 Flight hardware for the first vehicle is largely built, and several primary structures are qualified. The critical-path item is the Stage 1 tank. The first article ruptured in hydrostatic qualification in January 2026, and the forward dome of the replacement was rejected for voids in October 2026 (see [[#Setbacks]]).
 
@@ -41,12 +41,12 @@ Downstream of tank qualification: engine integration, transport to Wallops, vehi
 
 | Part | Status | Latest |
 | --- | --- | --- |
-| First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. Tank tests are expected in Q1 2027 |
+| First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. The mid assembly is stacked. Tank tests are expected in Q1 2027 |
 | Thrust structure | Qualified. At [[Launch Complex 3]] | Shipped to Virginia in October 2026 for tests on the launch mount |
 | Second stage | At [[Launch Complex 3]] | Shipped with the thrust structure in October 2026, for tests on a stand beside the pad |
 | “Hungry Hippo” fairing | Qualified. In Virginia | Qualified 2025-12-08. Arrived in January 2026. Pre-flight tests finished in September 2026 |
-| Interstage | Went into qualification in early 2026 | Result not confirmed |
-| [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | Formal qualification is planned late in the program, to accumulate test time first |
+| Interstage | In qualification since February 2026 | Separation at full flight loads was cleared by May 2026. The result of the campaign is not confirmed |
+| [[Archimedes]] engines | In test at the [[Archimedes Test Complex]] | More than 400 hot fires by August 2026. The engine set for flight one is being built. Formal qualification is planned late in the program, to accumulate test time first |
 | Launch pad | Open | [[Launch Complex 3]] opened on 2025-08-28 |
 | Landing barge | In modification in Louisiana | Not used on the first flight. Expected to be ready around Q2 2027 |
 

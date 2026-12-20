@@ -30,8 +30,8 @@ type Site = {
   intro: Record<string, string>
 }
 
-/** Pages built elsewhere: Neutron's engine waits for its own page, and Spacecraft.md is an old list. */
-const LEFT_OUT = new Set(["Hardware/Propulsion/Archimedes.md", "Hardware/Spacecraft/Spacecraft.md"])
+/** Pages built elsewhere: Neutron's engine waits for its own page, Spacecraft.md is an old list, and the Neutron build status has its own script (build-status.ts). */
+const LEFT_OUT = new Set(["Hardware/Propulsion/Archimedes.md", "Hardware/Spacecraft/Spacecraft.md", "Hardware/Launch Vehicles/Neutron Build Status.md"])
 const LIST = "Hardware.md"
 /** What one thing of each folder is called, in the line under the title. */
 const KIND: Record<string, string> = {
