@@ -134,6 +134,8 @@ export function createOverview(pages: Page[], site: Site) {
     const launch = [
       ...rockets,
       engines.length ? row("Engines", "/hardware/#propulsion", [...new Set(engines)].map((p) => a(p, esc(fileName(p)))).join(", ") + " · built in-house") : "",
+      // the landing barge and any later recovery vessels: the "Recovery" group of Hardware.md
+      ...of("Recovery").flatMap((g) => g.items).map((p) => row(String(p.data.title ?? fileName(p)), site.url(p.dest), [p.data.status, p.data.in_service && `in service ${String(p.data.in_service).replace(/^./, (c) => c.toLowerCase())}`].filter(Boolean).map((x) => esc(String(x))).join(" · ") || "Recovery")),
       ...pads.map(([p, k]) => row(String(p.data.title ?? fileName(p)), site.url(p.dest), `${esc(String(p.data.place ?? "").split(",").slice(0, 2).join(","))} · ${k ? many(k, "launch", "launches") : p.data.status === "Planned" ? "planned" : "no launch yet"}`)),
     ].filter(Boolean)
     const network = bought.filter((p) => /network|constellation/i.test(String(p.data.headline ?? "")))

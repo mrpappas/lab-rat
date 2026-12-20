@@ -17,6 +17,11 @@ Each `##` heading is a group on the website's Hardware list, and each `###` head
 >- [[Curie#HyperCurie|HyperCurie]]
 >- [[Archimedes]]
 
+## 🚢 Recovery
+
+>[!NAV]
+>- [[Return On Investment]]
+
 ## 🛰️ Spacecraft
 
 > [!NAV]

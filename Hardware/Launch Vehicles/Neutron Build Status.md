@@ -188,13 +188,15 @@ Neutron’s launch, test and landing site at the Mid-Atlantic Regional Spaceport
 - **Status**: In build
 - **Shown as**: In modification
 - **Where**: Bollinger Shipyards, Louisiana
-- **Next**: Delivery. Rocket Lab has not confirmed a date in a source the archive holds.
+- **Next**: Installing the generators and thrusters, sea trials, then delivery. Adam Spice expects it to be ready around Q2 2027.
 
-*Return On Investment*, a 122 m barge for downrange landings. It is not used on flight one.
+[[Return On Investment]], a 122 m barge for downrange landings. It is not used on flight one.
 
+- 2026-11-21: Adam Spice: the barge should be ready in the Q2 2027 time frame, when it was always needed for the second Neutron. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 24:14]]
 - 2026-11-21: Peter Beck: good progress on the first barge. At least two will be needed eventually. [[Scott O Q3 2026 Interview#The Landing Barge (23:01)|Scott O interview, 23:17]]
 - 2026-11-12: Peter Beck: a two to three year build, with about a megawatt of generators and thrusters to hold position autonomously. [[Fun of Investing - Why Neutron Is Delayed#Getting Ready to Fly Neutron Often (3:51)|Fun of Investing interview, 4:12]]
 - 2026-11-09: Spending in the quarter included the barge. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
+- 2026-05-07: Peter Beck: thruster housings, the main cabin and the aft edge installed. The generators and thrusters had arrived at the shipyard, and sea trials were on track to start later in 2026. [Q1 2026 call](https://www.fool.com/earnings/call-transcripts/2026/05/08/rocket-lab-rklb-q1-2026-earnings-transcript/)
 - 2025-11-10: Peter Beck: not used on the first flight, and on course to enter service in 2026 for the second launch. Its three generator sets had passed factory acceptance tests. [[2025 Q3#Transcript|Q3 2025 call, 13:36]]
 - 2025-07-10: Bollinger Shipyards chosen for the modification, in Amelia, Louisiana. [[Rocket Lab Selects Bollinger Shipyards to Support Modification of Neutron Landing Platform|Rocket Lab release]]
 - 2025-02-27: *Return On Investment* revealed. [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea|Rocket Lab release]]
