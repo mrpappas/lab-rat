@@ -31,8 +31,8 @@ type Site = {
   intro: Record<string, string>
 }
 
-/** Pages built elsewhere: Neutron's engine waits for its own page, Spacecraft.md is an old list, and the Neutron build status has its own script (build-status.ts). */
-const LEFT_OUT = new Set(["Hardware/Propulsion/Archimedes.md", "Hardware/Spacecraft/Spacecraft.md", "Hardware/Launch Vehicles/Neutron Build Status.md"])
+/** Pages built elsewhere: Spacecraft.md is an old list, and the Neutron build status has its own script (build-status.ts). */
+const LEFT_OUT = new Set(["Hardware/Spacecraft/Spacecraft.md", "Hardware/Launch Vehicles/Neutron Build Status.md"])
 const LIST = "Hardware.md"
 /** What one thing of each folder is called, in the line under the title. */
 const KIND: Record<string, string> = {
@@ -242,12 +242,25 @@ export function createHardware(pages: Page[], site: Site) {
       .filter(Boolean)
       .join("\n\n")
   }
-  /** "![[Rutherford]]" would put the whole Rutherford page inside this one. A small card leads to it instead. */
+  /** "![[Rutherford]]" would put the whole Rutherford page inside this one. A small card leads to it instead.
+   *  "![[Archimedes#Summary]]" shows that one section of the other page, as it is written there, then the card.
+   *  So a page such as Neutron never keeps its own copy of what the engine's page says. */
   const embeds = (text: string) =>
-    text.replace(/^\s*!\[\[([^\]|#]+)\]\]\s*$/gm, (all, name: string) => {
-      const q = find(name.trim())
-      return q && (isItem(q) || LEFT_OUT.has(q.src)) ? `<ul class="hw-cards small one">${cardOf(q, "")}</ul>` : all
-    })
+    text
+      .replace(/^\s*!\[\[([^\]|#]+)#([^\]|]+)\]\]\s*$/gm, (all, name: string, heading: string) => {
+        const q = find(name.trim())
+        if (!q || !isItem(q)) return all
+        const r = read(q)
+        const want = heading.replace(EMOJI, "").trim().toLowerCase()
+        const found = r.sections.find((s) => s.name.toLowerCase() === want)?.text ?? (/^(?:summary|overview|about)$/.test(want) ? r.intro : "")
+        // without its pictures and its buttons: those belong to the page itself
+        const [kept] = sources(found.replace(new RegExp(PICTURE.source, "gi"), ""))
+        return kept.trim() ? `${kept.trim()}\n\n<ul class="hw-cards small one">${cardOf(q, "")}</ul>` : all
+      })
+      .replace(/^\s*!\[\[([^\]|#]+)\]\]\s*$/gm, (all, name: string) => {
+        const q = find(name.trim())
+        return q && (isItem(q) || LEFT_OUT.has(q.src)) ? `<ul class="hw-cards small one">${cardOf(q, "")}</ul>` : all
+      })
   function section(p: Page, s: { name: string; text: string }, top: [string, string][]) {
     let text = embeds(s.text)
     // "- 2025-08-28: Opened" -> a dated row, as on the mission pages
