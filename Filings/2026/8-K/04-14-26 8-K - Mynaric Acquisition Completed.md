@@ -24,6 +24,7 @@ Attached:
 - Rocket Lab paid **$155.3 million**, made up of a token cash payment and **2,277,002 shares**. Of those, 109,943 are held back for possible claims.
 - The total is above the $75 million first agreed because the sellers put more money into Mynaric before closing. In return they gave up the later payments.
 - The first deal is in [[09-25-25 8-K - Agreement to Acquire Mynaric]].
+- The press release is in [[Rocket Lab Completes Mynaric Acquisition, Adding Laser Optical Communications To Growing Space Systems Portfolio]].
 
 ---
 ## Filing
