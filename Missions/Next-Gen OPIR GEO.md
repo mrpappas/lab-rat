@@ -1,5 +1,5 @@
 ---
-headline: "Three U.S. Space Force missile-warning satellites built by Lockheed Martin. Rocket Lab supplies the solar cells that power them."
+headline: "Three U.S. Space Force missile warning satellites for geostationary orbit, built by Lockheed Martin. Rocket Lab supplies their solar cell assemblies."
 status: Unknown
 role:
   - Solar power
@@ -14,17 +14,17 @@ last_checked: 2026-12-18
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Next-Gen OPIR GEO
 ## Summary
 
-Next Generation Overhead Persistent Infrared (Next-Gen OPIR) is the [[U.S. Space Force]]'s newest missile-warning system. Its satellites watch for the heat of a missile launch from high orbit and are designed to keep working under attack. The GEO part of the program is three satellites in geostationary orbit, built by [[Lockheed Martin]]. They follow the Space Based Infrared System (SBIRS) satellites.
+Next Generation Overhead Persistent Infrared (Next-Gen OPIR) is the [[U.S. Space Force]]'s next missile warning architecture. Its satellites detect the infrared signatures of missile launches from high orbit and are designed for greater resilience against attack. The GEO segment comprises three satellites in geostationary orbit built by [[Lockheed Martin]], succeeding the Space Based Infrared System (SBIRS).
 
 ## Rocket Lab's role
 
-On July 27, 2022 Rocket Lab announced that its solar cell assemblies will power all three satellites. Each assembly is a solar cell with its protective cover glass and connectors already attached, made to resist radiation. Lockheed Martin builds them into the satellites' solar panels.
+On July 27, 2022 Rocket Lab announced that its solar cell assemblies will power all three satellites. Each assembly is a radiation-hardened cell with its coverglass and interconnects pre-attached (a CIC, cell-interconnect-coverglass). Lockheed Martin integrates them into the satellites' solar arrays.
 
-The work continues a long line: [[SolAero Technologies]], which Rocket Lab bought in January 2022, also supplied the SBIRS satellites. The value of the order was not disclosed. Rocket Lab does not build or launch the satellites.
+The order extends existing heritage: [[SolAero Technologies]], which Rocket Lab acquired in January 2022, also supplied the SBIRS satellites. The order value was not disclosed. Rocket Lab does not build or launch the satellites.
 
 ## Launch
 
-When Rocket Lab announced the order, the first satellite was due to launch in 2025. Whether it has flown is not confirmed here.
+At the time of the order, the first satellite was scheduled to launch in 2025. Whether it has flown is not confirmed here.
 
 ## Timeline
 
