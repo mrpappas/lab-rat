@@ -13,6 +13,7 @@
  * Properties: `headline` (one plain sentence), `subsidiary` (the Rocket Lab company that makes it),
  * `key_specs` (names of rows in the specifications table, shown as large numbers) and `title`.
  * A rocket that has not flown yet, such as Neutron, also has `status`, `first_launch` and `last_checked`.
+ * Anything else that is not finished yet, such as Neutron's landing barge, can have `status`, `in_service` and `last_checked`.
  * The rules are in CLAUDE.md under "Hardware pages".
  */
 import path from "node:path"
@@ -48,6 +49,7 @@ const KIND: Record<string, string> = {
   "Electric Propulsion": "Electric thruster",
   Robotics: "Robotics",
   Structures: "Structures",
+  Recovery: "Landing platform",
   Software: "Software",
 }
 /** The address of each group on the list. Old folder addresses lead to them (forwardOf in sections.ts), so keep these. */
@@ -351,7 +353,7 @@ export function createHardware(pages: Page[], site: Site) {
             .join("")}</section>`,
       )
       .join("")
-    return `<p class="lede">Everything Rocket Lab builds: its rockets and engines, its spacecraft, and the parts and software inside other companies’ satellites.</p>\n\n<div class="hw-list">${chips}${search}${sections}<p class="a-none" hidden>Nothing matches. Try fewer words, or clear the filters.</p></div>\n`
+    return `<p class="lede">Everything Rocket Lab builds: its rockets, engines and landing barge, its spacecraft, and the parts and software inside other companies’ satellites.</p>\n\n<div class="hw-list">${chips}${search}${sections}<p class="a-none" hidden>Nothing matches. Try fewer words, or clear the filters.</p></div>\n`
   }
   /** The other things in the same group of the list, so a reader can move across without going back. */
   function siblings(p: Page) {
@@ -400,10 +402,14 @@ export function createHardware(pages: Page[], site: Site) {
     // a rocket that has not flown yet says so, with the date Rocket Lab plans
     const status = String(p.data.status ?? "").trim()
     const waiting = isRocket && !flights.length && !!status
+    // anything else that is not finished yet, such as the landing barge, says so too, with when it should enter service
+    const building = !isRocket && !!status
+    const service = String(p.data.in_service ?? "").trim()
     const checked = ymd(p.data.last_checked)
     const facts = tiles([
-      waiting ? tile("Status", esc(status), checked ? `Checked ${day(checked)}` : "", status.length > 12 ? "main long" : "main") : "",
+      waiting || building ? tile("Status", esc(status), checked ? `Checked ${day(checked)}` : "", status.length > 12 ? "main long" : "main") : "",
       waiting ? tile("First launch", esc(String(p.data.first_launch ?? "Not confirmed")), "Not flown yet", String(p.data.first_launch ?? "").length > 14 ? "long" : "") : "",
+      building && service ? tile("In service", esc(service), /^in service$/i.test(status) ? "" : "Expected", service.length > 14 ? "long" : "") : "",
       flights.length ? tile("Launches", count(flights.length), `${count(won)} successful`, "main") : "",
       flights.length ? tile("Success rate", `${((won / flights.length) * 100).toFixed(1).replace(/\.0$/, "")}%`, `${many(flights.length - won, "failure")}`) : "",
       flights.length ? tile("First flight", month(flights[0].date), esc(flights[0].name)) : "",
@@ -418,7 +424,7 @@ export function createHardware(pages: Page[], site: Site) {
     ])
     const pic = picture ? `<div class="hw-pic">\n\n![[${picture}]]\n\n</div>` : ""
     return [
-      `<div class="filed-by"><p>${esc(makerLine(p))}${waiting ? ` · ${esc(status)}` : ""}</p></div>`,
+      `<div class="filed-by"><p>${esc(makerLine(p))}${waiting || building ? ` · ${esc(status)}` : ""}</p></div>`,
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",
