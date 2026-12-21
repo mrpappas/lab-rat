@@ -35,12 +35,10 @@ Photos on Flickr: https://www.flickr.com/photos/rocketlab/albums/721777203017765
 | Rockets | [[Electron]] and [[HASTE]] |
 | Licensed by | FAA (United States) |
 | Rocket hangar | Holds 2 Electrons at once, being enlarged to hold 3 |
-| Cleanrooms | 2 payload processing rooms, ISO 8 (Class 100,000) |
+| Cleanrooms | 3, ISO 8 (Class 100,000), one of them able to handle hydrazine |
 | Land | Leased to November 30, 2027, with renewals to at least 2036 |
 
 ## Facilities
-
-![[Pasted image 20241219185911.png]]
 
 ### Launch Pad A
 **LC-1A**, the first pad, in use since Electron’s first flight in May 2017. That flight was the first attempt to reach orbit from a private launch site.
@@ -73,7 +71,11 @@ Local control of the range and the pads on launch day. Mission control itself is
 ![[Pasted image 20241221010610.png]]
 
 ### Payload Processing Facilities
-Two identical cleanrooms (ISO 8, also called Class 100,000) where customers’ satellites are checked and joined to Electron’s Kick Stage. Each has its own electrical control room and a lounge and offices for the customer, so two payloads can be prepared at once.
+Three cleanrooms (ISO 8, also called Class 100,000) where customers’ satellites are checked and joined to Electron’s Kick Stage. Each has its own rooms for the customer, so several payloads can be prepared at once.
+
+The third was added by February 2022. Peter Beck said then that Rocket Lab “had to build an entire new clean room” at the site for [[CAPSTONE]], NASA’s mission to the Moon ([[Spaceflight Now - Peter Beck on New Launch Pad#NASA's CAPSTONE Mission|Spaceflight Now interview]]). In August 2022 he said one of the three rooms is compatible with hydrazine, a toxic spacecraft fuel ([[SmallSat 2022 Keynote#The Launch Complex Today|SmallSat keynote]]). NASA says CAPSTONE’s thrusters [burn hydrazine](https://www.nasa.gov/missions/small-satellite-missions/capstones-cubesat-prepares-for-lunar-flight/) and that it was [fueled after it arrived in New Zealand](https://www.nasa.gov/blogs/missions/2022/06/08/capstone-mission-launch-no-longer-targeting-june-13). That points to the same room, but no source found so far says so directly.
+
+Rocket Lab’s documents do not agree on the count. Its February 2022 release and Beck’s interviews up to November 2023 say three, while most press kits since 2023 and the 2025 annual report describe two.
 
 ![[52360875908_3635562dc5_c.jpg]]
 
@@ -86,6 +88,7 @@ Tanks for liquid oxygen and for RP-1, the rocket-grade kerosene that Electron bu
 - 2016-09: Rocket Lab announced that the site was complete: [[Rocket Lab Launch Complex 1 Complete]].
 - 2017-05-25: First launch, [[001 - It's a Test|It's a Test]], from Pad A.
 - 2022-02: Pad B opened: [[Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week]].
+- 2022-02-23: Peter Beck said the site had three cleanrooms, one of them built for [[CAPSTONE]]: [[Spaceflight Now - Peter Beck on New Launch Pad|Spaceflight Now interview]].
 - 2022-02-28: First launch from Pad B, [[024 - The Owl's Night Continues|The Owl's Night Continues]].
 - 2026-02-26: Rocket Lab said it was enlarging the hangar to hold three Electrons, and that New Zealand had raised the number of launches it allows from the country to 1,000.
 
@@ -94,7 +97,10 @@ Tanks for liquid oxygen and for RP-1, the rocket-grade kerosene that Electron bu
 - [[Construction Begins on Rocket Lab’s Orbital Launch Site]]
 - [[Rocket Lab Launch Complex 1 Complete]]
 - [[Rocket Lab Officially Opens Third Launch Pad, First Mission Scheduled to Launch Within a Week]]
-- [[02-26-26 10-K - Fiscal Year 2025|Rocket Lab’s 2025 annual report]] (lease, hangar and cleanrooms)
+- [[02-26-26 10-K - Fiscal Year 2025|Rocket Lab’s 2025 annual report]] (lease and hangar; counts two payload processing facilities)
+- [[Spaceflight Now - Peter Beck on New Launch Pad]], February 23, 2022 (three cleanrooms, and the one built for CAPSTONE)
+- [[SmallSat 2022 Keynote]], August 8, 2022 (three cleanrooms, one compatible with hydrazine)
+- [[NSF - Electrons Return to Flight]], November 12, 2023 (three cleanrooms)
 - [Rocket Lab Establishes New Precision Machining Complex](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-establishes-new-precision-machining-complex-expands), February 26, 2026 (hangar and launch limit)
 
 ## News
