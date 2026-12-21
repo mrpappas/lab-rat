@@ -17,7 +17,7 @@ launched: 2022-06-28
 launch: "[[027 - CAPSTONE]]"
 launch_vehicle: "[[Electron]]"
 launch_site: "[[Launch Complex 1]]"
-last_checked: 2026-12-18
+last_checked: 2026-12-21
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> CAPSTONE
 ## Summary
