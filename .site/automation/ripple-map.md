@@ -114,6 +114,7 @@ Every checklist starts with the same two lines, so they are written once here:
 - The quarterly report page: every property from the press release tables, `headline`, the sections. The `next_...` guidance. The transcript waits for the owner.
 - `Financial/Quarterly Reports/Investor Presentations.md`: add the new slide deck to the table.
 - The 8-K, and later the 10-Q or 10-K page.
+- `Hardware/Launch Vehicles/Electron.md`, from the 10-Q or 10-K: revenue and cost per launch ("Price and cost" and the specifications), Electrons built ("Production"), `last_checked`.
 - Mission pages, contract pages and Upcoming Launches: for each program the release gives news on (a date, a status, a number).
 - People pages: if the release names a change.
 
