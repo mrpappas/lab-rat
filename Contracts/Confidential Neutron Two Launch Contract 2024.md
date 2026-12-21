@@ -8,7 +8,7 @@ period: "Launches from mid-2026, as announced"
 vehicle:
   - "[[Neutron]]"
 launches: 2
-last_checked: 2026-12-18
+last_checked: 2026-12-21
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts]]</span>  <span style="color: LightSlateGray">></span>  Confidential Neutron Two Launch Contract 2024
 
