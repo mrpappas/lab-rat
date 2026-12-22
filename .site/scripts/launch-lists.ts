@@ -70,6 +70,8 @@ export function createLaunchLists(site: Site) {
   }
 
   // ---------- charts ----------
+  /** A share picture with one of the charts below (scripts/share-card.ts). */
+  const chartCard = (file: string, title: string, lede: string, figure: Figure): Card => ({ file, kind: `As of ${show(newest.date)}`, title, lede, filed: "", accent: "launch", figure, tiles: [] })
   /** Every launch as its patch, in the month it flew. It is the Calendar view of the list on the Launches page, so it starts hidden. */
   function calendar() {
     const most = (m: number) => Math.max(...years.map((y) => inYear(y).filter((l) => +l.date.slice(5, 7) === m).length))
@@ -85,16 +87,7 @@ export function createLaunchLists(site: Site) {
     const heading = `${many(now, "launch")} in ${lastYear} so far`
     const before = Math.max(...years.slice(0, -1).map((y) => inYear(y).length))
     const versus = now > before ? `the most in any year; the record before was ${before}` : `the record is ${before}`
-    const card: Card = {
-      file: "launches-by-year",
-      kind: `As of ${show(newest.date)}`,
-      title: "The race through the year",
-      lede: `Rocket Lab launches, one line for each year and one step for each launch. ${heading}, ${versus}.`,
-      filed: "",
-      accent: "launch",
-      figure: raceChart(FIGURE.width, FIGURE.height).figure,
-      tiles: [],
-    }
+    const card = chartCard("launches-by-year", "The race through the year", `Rocket Lab launches, one line for each year and one step for each launch. ${heading}, ${versus}.`, raceChart(FIGURE.width, FIGURE.height).figure)
     const text = `Rocket Lab launches by year: ${heading}, ${versus}`
     const share = site.shares.add(p, data, { card, key: "launches by year", text, description: `${text}.`, to: `${site.url(p.dest)}#the-race-through-the-year` })
     return `## The race through the year\n\n${share}<div class="charts ll-race">${page.svg}</div><p class="small">Each step up is a launch. The thin lines are ${years[0]} to ${years.at(-5)}.</p>\n`
@@ -135,9 +128,11 @@ export function createLaunchLists(site: Site) {
     const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Line chart: how the number of launches grew through each year. The totals are in the bars above.">${grid}${months}${lines}</svg>`
     return { svg, figure }
   }
-  function yearBars() {
+  function yearBars(p: Page, data: Record<string, any>) {
     const most = Math.max(...years.map((y) => inYear(y).length))
-    return `<div class="f-years ll-years"><p class="chart-name">Launches by year</p><p>Select a year to see only its launches. Hatched parts are failures.</p><div>${years
+    const total = `${many(flown.length, "launch")} since ${years[0]}, ${inYear(lastYear).length} of them in ${lastYear}`
+    const share = site.shares.add(p, data, { card: chartCard("launches-each-year", "Launches by year", `${total}. Hatched parts are launches that failed.`, yearFigure()), key: "launches each year", text: `Rocket Lab: ${total}`, to: site.url(p.dest), row: true, second: true })
+    return `${share}<div class="f-years ll-years"><p class="chart-name">Launches by year</p><p>Select a year to see only its launches. Hatched parts are failures.</p><div>${years
       .map((y) => {
         const ls = inYear(y)
         const lost = ls.filter((l) => !l.ok).length
@@ -145,12 +140,61 @@ export function createLaunchLists(site: Site) {
       })
       .join("")}</div></div>`
   }
-  function quarterGrid() {
+  /** The bars for a picture, in the same colors as on the page. */
+  function yearFigure(): Figure {
+    const { width, height } = FIGURE
+    const slot = width / years.length
+    const wide = slot - 14
+    const base = height - 34
+    const most = Math.max(...years.map((y) => inYear(y).length))
+    const labels: Figure["labels"] = []
+    const bars = years.map((yr, i) => {
+      const n = inYear(yr).length
+      const lost = inYear(yr).filter((l) => !l.ok).length
+      const tall = (n / most) * (base - 40)
+      const [x, y, bad] = [i * slot + 7, base - tall, n ? (tall * lost) / n : 0]
+      labels.push({ x: x + wide / 2, y: y - 34, text: String(n), size: 24, bold: true, anchor: "middle" }, { x: x + wide / 2, y: base + 7, text: yr, size: 20, bold: yr === lastYear, color: yr === lastYear ? "var(--a-launch)" : "var(--gray)", anchor: "middle" })
+      return `<rect x="${x}" y="${y}" width="${wide}" height="${tall}" rx="4" fill="var(--c-launch)"${yr === lastYear ? "" : ` fill-opacity=".5"`}/>${bad ? `<rect x="${x}" y="${base - bad}" width="${wide}" height="${bad}" fill="var(--tile)"/><rect x="${x}" y="${base - bad}" width="${wide}" height="${bad}" fill="url(#lost)"/>` : ""}`
+    })
+    return { width, height, labels, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}"><defs><pattern id="lost" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="4" height="9" fill="var(--lost)"/></pattern></defs>${bars.join("")}</svg>` }
+  }
+  /** The grid of quarters for a picture: stronger color means more launches, as on the page. */
+  function quarterFigure(count: Map<string, Launch[]>, most: number, first: string, last: string): Figure {
+    const { width, height } = FIGURE
+    const [left, right, head] = [84, 84, 28]
+    const col = (width - left - right) / 4
+    const row = (height - head) / years.length
+    const size = Math.min(22, row - 10)
+    const labels: Figure["labels"] = [...[1, 2, 3, 4].map((q) => ({ x: left + (q - 0.5) * col, y: 0, text: `Q${q}`, size: 18, color: "var(--gray)", anchor: "middle" as const })), { x: width, y: 0, text: "Year", size: 18, color: "var(--gray)", anchor: "end" }]
+    const cells = years.toReversed().flatMap((yr, i) => {
+      const top = head + i * row
+      const line = top + row / 2 - size * 0.6
+      labels.push({ x: 0, y: line, text: yr, size, bold: true }, { x: width, y: line, text: String(inYear(yr).length), size, bold: true, anchor: "end" })
+      return [1, 2, 3, 4].map((q) => {
+        const k = `${yr} Q${q}`
+        const ls = count.get(k) ?? []
+        const lost = ls.filter((l) => !l.ok).length
+        if (k < first || k > last) return ""
+        const mid = left + (q - 0.5) * col
+        labels.push({ x: mid, y: line, text: String(ls.length), size, bold: !!ls.length, color: ls.length ? undefined : "var(--gray)", anchor: "middle" })
+        if (lost) labels.push({ x: mid + 22, y: top + row / 2 - 9, text: `${lost} failed`, size: 15 })
+        return ls.length ? `<rect x="${left + (q - 1) * col + 3}" y="${top + 2.5}" width="${col - 6}" height="${row - 5}" rx="5" fill="var(--c-launch)" fill-opacity="${(0.12 + (ls.length / most) * 0.5).toFixed(2)}"/>` : ""
+      })
+    })
+    return { width, height, labels, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">${cells.join("")}</svg>` }
+  }
+  function quarterGrid(p: Page, data: Record<string, any>) {
     const count = new Map<string, Launch[]>()
     for (const l of flown) count.set(quarterOf(l.date), [...(count.get(quarterOf(l.date)) ?? []), l])
     const most = Math.max(...[...count.values()].map((ls) => ls.length))
     const [first, last] = [quarterOf(flown[0].date), quarterOf(newest.date)]
-    return `<div class="ll-quarters"><span></span>${[1, 2, 3, 4].map((q) => `<span class="m">Q${q}</span>`).join("")}<span class="m">Year</span>${years
+    // the busiest quarter so far; when several share the record, only the number is given
+    const busiest = [...count].filter(([, ls]) => ls.length === most).map(([k]) => k)
+    const record = busiest.length === 1 ? `${busiest[0].replace(/(\d+) (Q\d)/, "$2 $1")} has the most, with ${most}` : `The most in one quarter is ${most}`
+    const latest = `${many(count.get(last)!.length, "launch")} in ${last.replace(/(\d+) (Q\d)/, "$2 $1")} so far`
+    const text = `Rocket Lab launches by quarter: ${latest}. ${record}`
+    const share = site.shares.add(p, data, { card: chartCard("launches-by-quarter", "Launches by quarter", `${latest}. ${record}. Stronger color means more launches.`, quarterFigure(count, most, first, last)), key: "launches by quarter", text, description: `${text}.`, to: site.url(p.dest), row: true })
+    return `${share}<div class="ll-quarters"><span></span>${[1, 2, 3, 4].map((q) => `<span class="m">Q${q}</span>`).join("")}<span class="m">Year</span>${years
       .toReversed()
       .map(
         (y) =>
@@ -167,8 +211,8 @@ export function createLaunchLists(site: Site) {
       .join("")}</div><p class="small">Stronger color means more launches. Select a quarter to see them.</p>`
   }
   /** Launches in the twelve months up to the end of each month. */
-  function rolling() {
-    const W = 760, H = 270, L = 34, R = 46, T = 22, B = 30 // prettier-ignore
+  function rollChart(W: number, H: number) {
+    const L = 34, R = 46, T = 22, B = 30 // prettier-ignore
     const ends: number[] = []
     for (let y = +years[0] + 1, m = 1; Date.UTC(y, m, 1) <= at(newest.date); m === 12 ? (y++, (m = 1)) : m++) ends.push(Date.UTC(y, m, 1))
     ends.push(at(newest.date) + DAY)
@@ -179,8 +223,38 @@ export function createLaunchLists(site: Site) {
     const y = (n: number) => H - B - (n / top) * (H - T - B)
     const line = vals.map((v, i) => `${i ? "L" : "M"}${x(ends[i]).toFixed(1)} ${y(v).toFixed(1)}`).join("")
     const grid = Array.from({ length: top / 5 + 1 }, (_, i) => i * 5).map((n) => `<line class="grid" x1="${L}" x2="${W - R}" y1="${y(n)}" y2="${y(n)}"/><text class="tick" x="${L - 8}" y="${y(n) + 4}" text-anchor="end">${n}</text>`).join("") // prettier-ignore
-    const labels = years.slice(1).filter((yr) => Date.UTC(+yr, 0, 1) >= ends[0]).map((yr) => `<text class="tick" x="${x(Date.UTC(+yr, 0, 1)).toFixed(1)}" y="${H - 8}" text-anchor="middle">${yr}</text>`).join("") // prettier-ignore
-    return `## Launches in any 12 months\n\n<div class="charts ll-roll"><svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Area chart of launches in the previous 12 months, from ${vals[0]} at first to ${vals.at(-1)} now.">${grid}${labels}<path class="area" d="${line}L${x(ends.at(-1)!).toFixed(1)} ${y(0)}L${L} ${y(0)}z"/><path class="now" d="${line}"/><circle cx="${x(ends.at(-1)!).toFixed(1)}" cy="${y(vals.at(-1)!).toFixed(1)}" r="5"/><text class="value" x="${(x(ends.at(-1)!) + 10).toFixed(1)}" y="${(y(vals.at(-1)!) + 5).toFixed(1)}">${vals.at(-1)}</text></svg></div><p class="small">Each point counts the launches in the 12 months before it. The line ends at the newest launch, on ${show(newest.date)}.</p>\n`
+    const marks = years.slice(1).filter((yr) => Date.UTC(+yr, 0, 1) >= ends[0]).map((yr) => [yr, x(Date.UTC(+yr, 0, 1))] as const) // prettier-ignore
+    const words = marks.map(([yr, v]) => `<text class="tick" x="${v.toFixed(1)}" y="${H - 8}" text-anchor="middle">${yr}</text>`).join("")
+    const [last, ex, ey] = [vals.at(-1)!, x(ends.at(-1)!), y(vals.at(-1)!)]
+    const area = `${line}L${ex.toFixed(1)} ${y(0)}L${L} ${y(0)}z`
+    const svg = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Area chart of launches in the previous 12 months, from ${vals[0]} at first to ${last} now.">${grid}${words}<path class="area" d="${area}"/><path class="now" d="${line}"/><circle cx="${ex.toFixed(1)}" cy="${ey.toFixed(1)}" r="5"/><text class="value" x="${(ex + 10).toFixed(1)}" y="${(ey + 5).toFixed(1)}">${last}</text></svg>`
+    // the same chart for a picture: the words are set by share-card.ts, which has the fonts
+    const steps = Array.from({ length: top / 5 + 1 }, (_, i) => i * 5)
+    const figure: Figure = {
+      width: W,
+      height: H,
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${W} ${H}">${steps.map((n) => `<path d="M${L} ${y(n)}H${W - R}" stroke="var(--tile)"/>`).join("")}<path d="${area}" fill="var(--c-launch)" fill-opacity=".28"/><path d="${line}" fill="none" stroke="var(--a-launch)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/><circle cx="${ex}" cy="${ey}" r="8" fill="var(--a-launch)"/></svg>`,
+      labels: [
+        ...steps.map((n) => ({ x: L - 8, y: y(n) - 10, text: String(n), size: 16, color: "var(--gray)", anchor: "end" as const })),
+        ...marks.map(([yr, v]) => ({ x: v, y: H - 24, text: yr, size: 16, color: "var(--gray)", anchor: "middle" as const })),
+        { x: ex + 14, y: ey - 16, text: String(last), size: 26, bold: true },
+      ],
+    }
+    return { svg, figure, last }
+  }
+  function rolling(p: Page, data: Record<string, any>) {
+    const { svg, last } = rollChart(760, 270)
+    // the count belongs to the day of the newest launch, and the picture says so: the tiles on the page count back from today
+    const heading = `${many(last, "launch")} in the 12 months to ${show(newest.date)}`
+    const text = `Rocket Lab: ${heading}`
+    const share = site.shares.add(p, data, {
+      card: chartCard("launches-in-12-months", "Launches in any 12 months", `${heading}, the day of the newest launch. Each point counts the 12 months before it.`, rollChart(FIGURE.width, FIGURE.height).figure),
+      key: "launches in any 12 months",
+      text,
+      description: `${text}.`,
+      to: `${site.url(p.dest)}#launches-in-any-12-months`,
+    })
+    return `## Launches in any 12 months\n\n${share}<div class="charts ll-roll">${svg}</div><p class="small">Each point counts the launches in the 12 months before it. The line ends at the newest launch, on ${show(newest.date)}.</p>\n`
   }
   /** The numbers here are for the day the site was built. The script in the browser counts them again for today. */
   function periods() {
@@ -255,9 +329,9 @@ export function createLaunchLists(site: Site) {
       const src = p.src as Src
       const body: Record<Src, () => string[]> = {
         "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched since its first test in ${flown[0].date.slice(0, 4)}${nextUp.length ? ", and the launches coming next" : ""}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
-        "Launch/Launches By Year.md": () => [yearBars(), race(p, data), "## Launches", launchTable("year")],
-        "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
-        "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
+        "Launch/Launches By Year.md": () => [yearBars(p, data), race(p, data), "## Launches", launchTable("year")],
+        "Launch/Launches By Quarter.md": () => [quarterGrid(p, data), remarks(p), "## Launches", launchTable("quarter")],
+        "Launch/Launches Trailing.md": () => [periods(), rolling(p, data), "## Launches", launchTable("", { period: "365" })],
       }
       return [...body[src]()].filter(Boolean).join("\n\n") + "\n"
     },
