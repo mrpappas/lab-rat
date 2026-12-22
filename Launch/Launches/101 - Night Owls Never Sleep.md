@@ -36,6 +36,7 @@ It was Rocket Lab's 22nd launch of 2026, beating its 2025 record of 21 launches 
 | **Vehicle**      | [[Electron]]                                                        |
 | **Orbit Type**   | [[Orbits#LEO]]                                                      |
 | **Target Orbit** | 569 km \| 38°                                                       |
+| **Achieved Orbit** | 533 x 576 km \| 38.02° |
 | **Payload Mass** | 100 kg                                                              |
 | **Recovery**     | No Attempt Made                                                     |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/night-owls-never-sleep/ |
@@ -48,6 +49,17 @@ It was Rocket Lab's 22nd launch of 2026, beating its 2025 record of 21 launches 
 x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-13 | 101517 (2026-268A) | [Track on N2YO](https://www.n2yo.com/?s=101517) |
+| Electron kick stage | 101518 (2026-268B) | [Track on N2YO](https://www.n2yo.com/?s=101518) |
+
+Everything catalogued from this launch: [2026-268 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-268)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

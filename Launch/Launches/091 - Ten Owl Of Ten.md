@@ -36,6 +36,7 @@ The mission was Rocket Lab's 12th launch of 2026 and 91st launch overall.
 | **Vehicle**      | [[Electron]]                                             |
 | **Orbit Type**   | [[Orbits#LEO]]                                           |
 | **Target Orbit** | 552 km \| 42°                                            |
+| **Achieved Orbit** | 547 x 560 km \| 41.99° |
 | **Payload Mass** | 100 kg                                                   |
 | **Recovery**     | No Attempt Made                                          |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/tenowloften/ |
@@ -48,6 +49,17 @@ The mission was Rocket Lab's 12th launch of 2026 and 91st launch overall.
 x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-8 | 69701 (2026-146A) | [Track on N2YO](https://www.n2yo.com/?s=69701) |
+| Electron kick stage | 69703 (2026-146C) | [Track on N2YO](https://www.n2yo.com/?s=69703) |
+
+Everything catalogued from this launch: [2026-146 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-146)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

@@ -36,6 +36,7 @@ It was Rocket Lab's 11th launch for iQPS, and all 11 succeeded. iQPS had another
 | **Vehicle**      | [[Electron]]                                                             |
 | **Orbit Type**   | [[Orbits#LEO]]                                                           |
 | **Target Orbit** | 575 km \| 42°                                                            |
+| **Achieved Orbit** | 568 x 583 km \| 42.00° |
 | **Payload Mass** | 100 kg                                                                   |
 | **Recovery**     | No Attempt Made                                                          |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/iqps-the-mountain-god-rises/ |
@@ -48,6 +49,17 @@ It was Rocket Lab's 11th launch for iQPS, and all 11 succeeded. iQPS had another
 x1 [[iQPS#QPS-SAR]]
 
 ![[iQPS#QPS-SAR]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-19 (YAMATSUMI-II) | 101385 (2026-258A) | [Track on N2YO](https://www.n2yo.com/?s=101385) |
+| Electron kick stage | 101387 (2026-258C) | [Track on N2YO](https://www.n2yo.com/?s=101387) |
+
+Everything catalogued from this launch: [2026-258 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-258)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

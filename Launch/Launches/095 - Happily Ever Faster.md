@@ -37,6 +37,7 @@ The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
 | **Vehicle**      | [[Electron]]                                                     |
 | **Orbit Type**   | [[Orbits#LEO]]                                                   |
 | **Target Orbit** | 500 km \| 36°                                                    |
+| **Achieved Orbit** | 491 x 506 km \| 36.02° |
 | **Payload Mass** | 138 kg                                                           |
 | **Recovery**     | No Attempt Made                                                  |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/happily-ever-faster/ |
@@ -49,6 +50,17 @@ The mission was Rocket Lab's 16th launch of 2026 and 95th launch overall.
 x1 [[BlackSky#BlackSky Gen-3]]
 
 ![[BlackSky#BlackSky Gen-3]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| BlackSky Global-36 (Gen-3) | 100682 (2026-207A) | [Track on N2YO](https://www.n2yo.com/?s=100682) |
+| Electron kick stage | 100684 (2026-207C) | Re-entered 2026-10-23 |
+
+Everything catalogued from this launch: [2026-207 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-207)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

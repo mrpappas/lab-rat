@@ -38,6 +38,7 @@ It was the third Electron launch for HawkEye 360, after [[033 - Virginia is for 
 | **Vehicle**      | [[Electron]]                                             |
 | **Orbit Type**   | [[Orbits#LEO]]                                           |
 | **Target Orbit** | 520 km \| 97°                                            |
+| **Achieved Orbits** | **Hawk 16A**: 508 x 528 km \| 97.46°<br>**Hawk 16B**: 510 x 528 km \| 97.46°<br>**Hawk 16C**: 511 x 517 km \| 97.44° |
 | **Payload Mass** | Unknown                                                  |
 | **Recovery**     | No Attempt Made                                          |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/hawkeye-360/ |
@@ -50,6 +51,19 @@ It was the third Electron launch for HawkEye 360, after [[033 - Virginia is for 
 x3 [[HawkEye 360#Hawk Satellite]]
 
 ![[HawkEye 360#Hawk Satellite]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Hawk 16A | 101146 (2026-239C) | [Track on N2YO](https://www.n2yo.com/?s=101146) |
+| Hawk 16B | 101145 (2026-239B) | [Track on N2YO](https://www.n2yo.com/?s=101145) |
+| Hawk 16C | 101144 (2026-239A) | [Track on N2YO](https://www.n2yo.com/?s=101144) |
+| Electron kick stage | 101148 (2026-239E) | Re-entered 2026-11-18 |
+
+Everything catalogued from this launch: [2026-239 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-239)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

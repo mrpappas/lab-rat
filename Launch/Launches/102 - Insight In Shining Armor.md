@@ -35,6 +35,7 @@ It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch 
 | **Vehicle**      | [[Electron]]                                                          |
 | **Orbit Type**   | [[Orbits#LEO]]                                                        |
 | **Target Orbit** | 470 km \| 42°                                                         |
+| **Achieved Orbit** | 462 x 477 km \| 42.00° |
 | **Payload Mass** | 138 kg                                                                |
 | **Recovery**     | No Attempt Made                                                       |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/insight-in-shining-armor/ |
@@ -47,6 +48,17 @@ It was Rocket Lab's 23rd launch of 2026, with no failures, and its 102nd launch 
 x1 [[BlackSky#BlackSky Gen-3]]
 
 ![[BlackSky#BlackSky Gen-3]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| BlackSky Global-37 (Gen-3) | 101678 (2026-285A) | [Track on N2YO](https://www.n2yo.com/?s=101678) |
+| Electron kick stage | 101680 (2026-285C) | [Track on N2YO](https://www.n2yo.com/?s=101680) |
+
+Everything catalogued from this launch: [2026-285 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-285)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

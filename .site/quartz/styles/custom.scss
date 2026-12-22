@@ -300,11 +300,12 @@ article ol.l-steps { list-style: none; max-width: none; padding: 0; margin: 0; d
   li:first-child { border-color: var(--lost); }
   li::marker { content: none; }
 }
-article table.l-orbit { margin-top: 0; tbody th { font-weight: 620; border-bottom: 1px solid var(--lightgray); } .r { text-align: right; padding-right: 0; } svg { display: block; width: 240px; max-width: 100%; } .rail { stroke: var(--lightgray); stroke-width: 2; } .band { fill: var(--l-band); } .aim { stroke: var(--dark); stroke-width: 2.5; } }
-article table.l-orbit { td span { color: var(--gray); font-size: 0.9rem; } th.r, td.r { padding-left: 0.7rem; } }
+article table.l-orbit { margin-top: 0; tbody th { font-weight: 620; border-bottom: 1px solid var(--lightgray); } .r { text-align: right; padding-right: 0; } td > svg { display: block; width: 240px; max-width: 100%; } .rail { stroke: var(--lightgray); stroke-width: 2; } .band { fill: var(--l-band); } .aim { stroke: var(--dark); stroke-width: 2.5; } }
+article table.l-orbit { td span, tbody th span { color: var(--gray); font-size: 0.86rem; } tbody th span { display: block; font-weight: 450; } th.r, td.r { padding-left: 0.7rem; padding-right: 0.7rem; } td:last-child { font-size: 0.95rem; &:has(a) { white-space: nowrap; } } }
+@include small("(max-width: 700px)") { article table.l-orbit tbody th span { display: none; } }
 article p.l-miss { margin: 0 0 0.9rem; font-size: 1.08rem; line-height: 1.45; b { font-weight: 680; } }
 // "Where it is now": the satellites of a launch, each with its catalog number and a link to a live tracker
-.l-track { table { margin-top: 0; width: 100%; } td:first-child { font-weight: 620; } p { color: var(--gray); font-size: 0.94rem; margin: 0.6rem 0 0; } }
+.l-track p { color: var(--gray); font-size: 0.9rem; margin: 0.5rem 0 0; }
 .launch .transclude-src { display: none; }
 article .l-row a, article .l-row a:hover { text-decoration: none; }
 .l-row { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px;
