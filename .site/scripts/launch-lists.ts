@@ -200,7 +200,7 @@ export function createLaunchLists(site: Site) {
     const day = /^\d{4}-\d{2}-\d{2}/.test(l.date) ? `No earlier than ${show(l.date)}` : "Date not announced"
     return `<a data-no-popover="true" class="ll-next-card" href="${url(l)}">${patch(l)}<span class="what"><small>${esc(rocket(l))}${unsure ? " · not confirmed by Rocket Lab" : ""}</small><b>${esc(l.name)}</b><span>${esc([who, place(l)].filter(Boolean).join(" · "))}</span></span><span class="when"><b>${day}</b>${liftoff(l) ? `<span>${l.date.slice(11, 16)} UTC</span><span class="countdown" data-liftoff="${liftoff(l)}"></span>` : ""}</span></a>`
   }
-  const next = nextUp.length ? `<div class="ll-next"><p class="chart-name">Next up <small>Not flown yet, so not counted below</small></p>${nextUp.map(card).join("")}</div>` : ""
+  const next = nextUp.length ? `<div class="ll-next"><p class="chart-name">Next up</p>${nextUp.map(card).join("")}</div>` : ""
   /** The announced launches that have no page yet, and a link to the Upcoming list. */
   const later = announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`)
   const soon = later.length ? `<p class="what"><b>${nextUp.length ? "Announced after that" : "Coming up"}:</b> ${later.slice(0, 3).join(", ")}${later.length > 3 ? ` and ${later.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""

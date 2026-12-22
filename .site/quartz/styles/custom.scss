@@ -432,8 +432,6 @@ article a.ll-next-card { display: grid; grid-template-columns: 64px minmax(0, 1f
   .when { text-align: right; b { display: block; font-weight: 600; } }
   .countdown:not(:empty) { color: var(--a-launch); font-weight: 600; }
 }
-/* the notice at the top of a launch page that has not flown (scripts/launches.ts) */
-article p.l-pending { max-width: none; margin: 0.8rem 0; padding: 0.6rem 0.9rem; border: 1.5px dashed var(--c-launch); border-radius: 8px; color: var(--darkgray); b { color: var(--dark); } p { display: inline; margin: 0; } }
 .l-tiles .countdown:not(:empty) { display: block; color: var(--a-launch); font-weight: 600; }
 @media (max-width: 640px) {
   article a.ll-next-card { grid-template-columns: 52px minmax(0, 1fr); img { width: 52px; height: 52px; grid-row: 1 / 3; } .when { grid-column: 2; text-align: left; b, span { display: inline; font-size: 0.93rem; } b::after, span:not(:last-child):not(:empty)::after { content: " · "; font-weight: 450; } } }

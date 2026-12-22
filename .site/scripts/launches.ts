@@ -343,7 +343,6 @@ export function createLaunches(pages: Page[], site: Site) {
       [
         `<div class="flown-by"><p>${esc(line)}</p><div class="emblem">${l.patch ? `\n\n![[${l.patch}]]\n\n` : emblem(l, `No mission patch. This badge shows ${flightName(flight(l))}.`)}</div></div>`,
         `<div class="quarter-nav">\n\n${link(all[i - 1], `← ${all[i - 1]?.no}. ${all[i - 1]?.name}`) || "<span>First launch</span>"}\n\n${link(next, `${next?.no}. ${next?.name} →`) || "<span>Latest launch</span>"}\n\n</div>`,
-        l.flown ? "" : `<p class="l-pending"><b>Not flown yet.</b> This page was made because the launch is close. The date and details can still change, and it is not counted as a launch until it flies. <a href="/launch/upcoming-launches">Every upcoming launch</a></p>`,
         p.data.headline ? `<p class="lede">${esc(String(p.data.headline).replace(/'/g, "’"))}</p>` : "",
         go ? `<div class="doc-links">${go}</div>` : "",
         `## Key facts\n\n${share}<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,
