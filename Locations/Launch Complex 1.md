@@ -73,7 +73,7 @@ Local control of the range and the pads on launch day. Mission control itself is
 ### Payload Processing Facilities
 Three cleanrooms (ISO 8, also called Class 100,000) where customers’ satellites are checked and joined to Electron’s Kick Stage. Each has its own rooms for the customer, so several payloads can be prepared at once.
 
-The third was added by February 2022. Peter Beck said then that Rocket Lab “had to build an entire new clean room” at the site for [[CAPSTONE]], NASA’s mission to the Moon ([[Spaceflight Now - Peter Beck on New Launch Pad#NASA's CAPSTONE Mission|Spaceflight Now interview]]). In August 2022 he said one of the three rooms is compatible with hydrazine, a toxic spacecraft fuel ([[SmallSat 2022 Keynote#The Launch Complex Today|SmallSat keynote]]). NASA says CAPSTONE’s thrusters [burn hydrazine](https://www.nasa.gov/missions/small-satellite-missions/capstones-cubesat-prepares-for-lunar-flight/) and that it was [fueled after it arrived in New Zealand](https://www.nasa.gov/blogs/missions/2022/06/08/capstone-mission-launch-no-longer-targeting-june-13). That points to the same room, but no source found so far says so directly.
+The third was added by February 2022. Peter Beck said then that Rocket Lab “had to build an entire new clean room” at the site for [[CAPSTONE]], NASA’s mission to the Moon ([[Spaceflight Now - Peter Beck on New Launch Pad#NASA's CAPSTONE Mission|Spaceflight Now interview]]). In August 2022 he said one of the three rooms is compatible with hydrazine, a toxic spacecraft fuel ([[SmallSat 2022 Keynote#The Launch Complex Today|SmallSat keynote]]). NASA says CAPSTONE’s thrusters [burn hydrazine](https://www.nasa.gov/missions/small-satellite-missions/capstones-cubesat-prepares-for-lunar-flight/) and that it was [fueled after it arrived in New Zealand](https://www.nasa.gov/blogs/missions/2022/06/08/capstone-mission-launch-no-longer-targeting-june-13). The two are the same room: on a tour of the site filmed around the November 2026 launch, Rocket Lab staff said Clean Room 3 was first brought in for CAPSTONE and is for hazardous fueling ([[Space Lab - Behind the Scenes at the 100th Electron Launch#Integration and the Growing Site (3:54)|Space Lab tour, 4:42]]).
 
 Rocket Lab’s documents do not agree on the count. Its February 2022 release and Beck’s interviews up to November 2023 say three, while most press kits since 2023 and the 2025 annual report describe two.
 
@@ -101,6 +101,7 @@ Tanks for liquid oxygen and for RP-1, the rocket-grade kerosene that Electron bu
 - [[Spaceflight Now - Peter Beck on New Launch Pad]], February 23, 2022 (three cleanrooms, and the one built for CAPSTONE)
 - [[SmallSat 2022 Keynote]], August 8, 2022 (three cleanrooms, one compatible with hydrazine)
 - [[NSF - Electrons Return to Flight]], November 12, 2023 (three cleanrooms)
+- [[Space Lab - Behind the Scenes at the 100th Electron Launch]], December 20, 2026 (Clean Room 3, built for CAPSTONE and used for hazardous fueling)
 - [Rocket Lab Establishes New Precision Machining Complex](https://investors.rocketlabcorp.com/news-releases/news-release-details/rocket-lab-establishes-new-precision-machining-complex-expands), February 26, 2026 (hangar and launch limit)
 
 ## News
