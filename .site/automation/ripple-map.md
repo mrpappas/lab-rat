@@ -90,6 +90,7 @@ Every checklist starts with the same two lines, so they are written once here:
 - A launch page gets `contract` (and its Contract row) only when Rocket Lab's own words tie that launch to that deal. Never by counting.
 - The mission page, if Rocket Lab builds or operates something: create or update it (`contract_value`, `customer`, `announced`). `contract` there is the name of the outside program the work falls under, or a link to a program page; leave it empty if there is none.
 - A Neutron launch deal: also the "Launch contracts" table on `Neutron.md` (see "Neutron" below).
+- A HASTE launch deal: also the "Orders" table, "What comes next" and `## Timeline` on `HASTE.md`.
 - `Launch/Upcoming Launches.md`: new launches the contract brings, once Rocket Lab lists them.
 - The partner page: create it if missing; `partner_type`.
 - Hardware pages: only if the release gives new facts about the product.
