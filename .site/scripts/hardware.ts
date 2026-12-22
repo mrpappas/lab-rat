@@ -10,6 +10,8 @@
  * - a "###" block with a picture or a table of two columns is laid out like a satellite on a partner page
  * - the list under "Timeline" (`- 2025-08-28: What happened`) is drawn as dated rows
  * - a picture written "![[chart.png|wide]]" (a chart or diagram) is shown across the whole page, under the text
+ * - the "###" blocks under "Videos" are laid out side by side
+ * The Electron page also gets the flight record: one small rocket for every launch, drawn from the launch pages.
  * Properties: `headline` (one plain sentence), `subsidiary` (the Rocket Lab company that makes it),
  * `key_specs` (names of rows in the specifications table, shown as large numbers) and `title`.
  * A rocket that has not flown yet, such as Neutron, also has `status`, `first_launch` and `last_checked`.
@@ -275,6 +277,11 @@ export function createHardware(pages: Page[], site: Site) {
       if (table.length) return `## ${s.name}\n\n${[before.trim() && site.clean(p, before.trim()), grid(p, table), after.trim() && block(p, after.trim())].filter(Boolean).join("\n\n")}\n`
       text = kept
     }
+    // videos, each with a "###" heading, go side by side
+    if (/^videos$/i.test(s.name)) {
+      const videos = text.split(/^(?=###\s)/m).filter((v) => v.startsWith("### "))
+      if (videos.length > 1) return `## ${s.name}\n\n<div class="hw-videos">\n\n${videos.map((v) => `<div>\n\n${site.clean(p, v.trim())}\n\n</div>`).join("\n\n")}\n\n</div>\n`
+    }
     const parts = text.split(/^(?=###\s)/m)
     const head = parts[0].startsWith("### ") ? "" : parts.shift()!
     const body = [
@@ -376,6 +383,34 @@ export function createHardware(pages: Page[], site: Site) {
     return `## Launches\n\n<ul class="o-patches">${newest.slice(0, PATCHES).map(one).join("")}</ul>${newest.length > PATCHES ? `<details class="o-more"><summary>Show all ${newest.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(one).join("")}</ul></details>` : ""}\n`
   }
 
+  /** The flight record on the Electron page: a row for each year and a small rocket for each launch, HASTE included,
+   *  because Rocket Lab counts those as Electron launches too. Everything comes from the launch pages, so it is never typed. */
+  function flightRecord() {
+    const all = site.launches.filter((l) => l.flown && /^(?:electron|haste)$/i.test(l.vehicle))
+    if (!all.length) return ""
+    const isHaste = (l: Launch) => /haste/i.test(l.vehicle)
+    // "Success (Ocean Landing)" and "Partial Failure (Aerial Capture)" brought a booster back. "No Attempt" and "Atmosphere Test" did not
+    const isBack = (l: Launch) => /landing|capture/i.test(String(l.p.data.recovery ?? ""))
+    const kind = (l: Launch) => (!l.ok ? "lost" : isHaste(l) ? "haste" : "orbit")
+    const years = new Map<string, Launch[]>()
+    for (const l of all) years.set(l.date.slice(0, 4), [...(years.get(l.date.slice(0, 4)) ?? []), l])
+    const most = Math.max(...[...years.values()].map((ls) => ls.length))
+    // fairing, second stage, first stage and engines. A failed launch is an outline with a cross, so it does not rest on color alone
+    const rocket = (cls: string, back: boolean) =>
+      `<svg class="fr-${cls}" viewBox="0 0 14 46" aria-hidden="true">${back ? `<path class="fr-chute" d="M1.5 7a5.5 5.5 0 0 1 11 0z"/><path class="fr-line" d="M1.5 7 7 12.5 12.5 7"/>` : ""}<path d="M7 11.5c1.7 1.7 2.5 3.6 2.5 6.3h-5c0-2.7.8-4.6 2.5-6.3zM4.5 18.7h5v4.6h-5zM4.5 24.2h5v16.3h-5zM5 41.3h4l.8 2.7H4.2z"/>${cls === "lost" ? `<path class="fr-cross" d="m2.5 23 9 10M11.5 23l-9 10"/>` : ""}</svg>`
+    const said = (l: Launch) =>
+      `${l.name}, ${day(l.date.slice(0, 10))}, ${isHaste(l) ? "HASTE, " : ""}${l.ok ? "success" : "failed"}${isBack(l) ? ", booster recovered" : ""}`
+    const rows = [...years]
+      .map(
+        ([y, ls]) =>
+          `<div class="fr-row"><b>${y}</b><div class="fr-fleet">${ls.map((l) => a(l.p, rocket(kind(l), isBack(l)), "fr-one").replace("<a ", `<a title="${esc(said(l))}" aria-label="${esc(said(l))}" `)).join("")}</div><span>${ls.length}</span></div>`,
+      )
+      .join("")
+    const key = (cls: string, back: boolean, n: number, name: string) => (n ? `<li>${rocket(cls, back)}<span><b>${count(n)}</b> ${name}</span></li>` : "")
+    const n = (f: (l: Launch) => boolean) => all.filter(f).length
+    return `<div class="flight-record" style="--most:${Math.max(most, 16)}"><p class="fr-title"><small>Flight record</small><b>${many(all.length, "launch", "launches")} since ${all[0].date.slice(0, 4)}, one rocket for each</b></p>${rows}<ul class="fr-key">${key("orbit", false, n((l) => l.ok && !isHaste(l)), "reached orbit")}${key("haste", false, n((l) => l.ok && isHaste(l)), "HASTE, suborbital")}${key("lost", false, n((l) => !l.ok), "failed")}${key("orbit", true, n(isBack), "boosters recovered")}</ul></div>`
+  }
+
   // ---------- one page ----------
   function item(p: Page, data: Record<string, any>) {
     const { intro, sections, picture, moved } = read(p)
@@ -427,6 +462,7 @@ export function createHardware(pages: Page[], site: Site) {
       `<div class="filed-by"><p>${esc(makerLine(p))}${waiting || building ? ` · ${esc(status)}` : ""}</p></div>`,
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
+      nameOf(p) === "Electron" && isRocket ? flightRecord() : "",
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",
       patches(flights),
       ...parts,
