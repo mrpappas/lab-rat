@@ -441,7 +441,7 @@ article a.ll-next-card { display: grid; grid-template-columns: 64px minmax(0, 1f
   .countdown:not(:empty) { color: var(--a-launch); font-weight: 600; }
 }
 .l-tiles .countdown:not(:empty) { display: block; color: var(--a-launch); font-weight: 600; }
-@media (max-width: 640px) {
+@include small("(max-width: 640px)") {
   article a.ll-next-card { grid-template-columns: 52px minmax(0, 1fr); img { width: 52px; height: 52px; grid-row: 1 / 3; } .when { grid-column: 2; text-align: left; b, span { display: inline; font-size: 0.93rem; } b::after, span:not(:last-child):not(:empty)::after { content: " · "; font-weight: 450; } } }
 }
 
