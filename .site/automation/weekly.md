@@ -18,6 +18,7 @@ Read https://rocketlabcorp.com/missions/launches/ and compare its "Upcoming Miss
 - a launch Rocket Lab now lists and the table lacks: add the row
 - a row Rocket Lab no longer lists: delete it, unless it flew (then it is part 3's business)
 - set `Checked` to today on every row you compared
+- a launch page with `outcome: ⌛` stands for a row: compare its date with Rocket Lab's list and its mission page too. If its launch was called off for weeks, say so in the report
 
 ## 3. Anything the watchers missed
 

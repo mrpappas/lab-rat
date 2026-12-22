@@ -19,7 +19,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `scripts/hardware.ts` builds the Hardware list and the hardware and software pages (picture, buttons, key numbers, specifications and the rest of the group), and the flight record on the Electron page (one small rocket for each launch).
 - `scripts/build-status.ts` builds the Neutron build status page from its note (a side view of the rocket that pulls apart, each part outlined in the color of its status, with the dated history of each part), and the banner on the Neutron page that leads to it.
 - `scripts/locations.ts` builds the Locations list (a map of every site, with a list under it) and the location pages (a small map, key facts, facilities, history and the launches from each launch site). `scripts/map/land.svg` holds the coastlines for the maps. `scripts/map/make-map.mjs` drew it, and is not part of the build.
-- `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches).
+- `scripts/launch-lists.ts` builds the four launch lists (charts, filters, search and patches), and the "Next up" cards above the list for launches that are days away and have a page already (`outcome: ⌛`).
 - `scripts/launches.ts` builds the launch pages (patch, key facts, orbit chart and related launches).
 - `scripts/organization.ts` builds the People and Partners pages and lists, and the pages of the companies Rocket Lab owns. Share counts come from the newest SEC filing.
 - `scripts/overview.ts` builds the Company overview (`Rocket Lab.md`): key numbers, how the parts, spacecraft, rockets and operations fit together, the rockets drawn to scale, launches and revenue over time, and a timeline.
