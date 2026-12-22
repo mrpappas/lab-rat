@@ -2,6 +2,13 @@
 @use "./palette.scss";
 @use "./frame.scss";
 
+/* A link preview is as narrow as a phone, however wide the screen is. So every rule for small screens is written
+   with small(), not @media: a preview then gets the phone layout too (.popover-inner is the container "preview"). */
+@mixin small($screen) {
+  @media #{$screen} { @content; }
+  @container preview (width > 0px) { @content; }
+}
+
 /* One typeface. Width does the work: wide for titles, normal for reading, narrow for tables. */
 @font-face {
   font-family: "Archivo";
@@ -32,7 +39,8 @@ a.internal { background: none; padding: 0; border-radius: 0; }
 article a.internal, article a.external { text-decoration: underline; text-decoration-color: color-mix(in srgb, currentColor 35%, transparent); }
 article a:hover { text-decoration-color: currentColor; }
 :focus-visible { outline: 2px solid currentColor; outline-offset: 3px; border-radius: 3px; }
-.popover .popover-inner { border-radius: 6px; background: var(--light); }
+.popover .popover-inner { border-radius: 6px; background: var(--light); container: report preview / inline-size; }
+.popover .f-share { display: none; } /* its menu does not work in a preview */
 .callout { border-radius: 4px; border-width: 0; }
 iframe.external-embed, iframe.pdf { width: 100%; border-radius: 4px; }
 .responsive-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border: 0; border-radius: 4px; }
@@ -304,7 +312,7 @@ article .l-row a, article .l-row a:hover { text-decoration: none; }
   .lost img { filter: grayscale(1); } .lost span { color: var(--lost); font-weight: 620; }
 }
 .l-item { border-bottom: 1px solid var(--lightgray); padding: 0.65rem 0; line-height: 1.4; p { margin: 0; } span { color: var(--gray); font-size: 0.92rem; } }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .l-tiles .tile-num, .l-tiles .w2, .l-tiles .w3, .l-tiles .lead { grid-column: 1 / -1; }
   article ol.l-steps { grid-template-columns: minmax(0, 1fr); }
   .l-row { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -402,7 +410,7 @@ article .as-patches ul.ll-rows { display: grid; grid-template-columns: repeat(au
   .when b { color: var(--gray); font-size: 0.9rem; font-weight: 450; }
   .lost .end { display: block; text-align: center; font-size: 0.9rem; }
 }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .ll-tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .ll-tiles .tile-num.lead { grid-column: auto; }
   .ll-cal { grid-template-columns: 2.5rem repeat(12, minmax(0, 1fr)); .m { padding: 0; text-align: center; font-size: 0; i { display: inline; font-style: normal; font-size: 0.85rem; } }
@@ -593,7 +601,7 @@ article:has(> .markdown-rendered .tiles), article:has(> .tiles) { container: rep
 @media (width <= 1000px) {
   .panel, .panel.wide { grid-column: 1 / -1; }
 }
-@media all and ($mobile) {
+@include small("all and #{$mobile}") {
   .patch { float: none; width: 190px; margin: 0 0 1.25rem; }
   .top, .split { grid-template-columns: minmax(0, 1fr); gap: 1.5rem; }
   /* On a phone the year chart sits right on top of the patches it changes, under the "Latest" tiles,
@@ -662,7 +670,7 @@ article p.newhere { display: flex; flex-wrap: wrap; align-items: center; justify
 }
 .panels { padding-top: 2.4rem; }
 @media (width <= 980px) { .now { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
-@media (width <= 640px) {
+@include small("(width <= 640px)") {
   article ul.a-rows { li, li.two { grid-template-columns: minmax(0, 1fr); } .when { order: 2; } .note { text-align: left; order: 3; }
     &.faces li { grid-template-columns: 48px minmax(0, 1fr); .when { grid-column: 2; text-align: left; } } }
   .a-list.upcoming ul.a-rows li { grid-template-columns: minmax(0, 1fr); }
@@ -687,7 +695,7 @@ article div:has(> p.lede) + div > ul.a-rows { margin-top: 1rem; }
     tr { display: block; padding: 0.6rem 0; border: 0; border-top: 1px solid var(--lightgray); background: none; }
     td { display: block; padding: 0; border: 0; text-align: left; overflow-wrap: anywhere; strong { font-weight: inherit; } }
     td:first-child { color: var(--gray); font-size: 0.86rem; } td:last-child { color: var(--dark); font-weight: 560; line-height: 1.4; } }
-  @media (max-width: 800px) { &.pictured { grid-template-columns: minmax(0, 1fr); } .sat-pic { order: -1; } .sat-specs tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.1rem; } }
+  @include small("(max-width: 800px)") { &.pictured { grid-template-columns: minmax(0, 1fr); } .sat-pic { order: -1; } .sat-specs tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 1.1rem; } }
 }
 
 /* ---------- hardware (built by scripts/hardware.ts) ---------- */
@@ -740,7 +748,7 @@ article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; pad
   .fr-line { fill: none; stroke: var(--c-money); stroke-width: 0.8; }
   ul.fr-key { list-style: none; display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; max-width: none; margin: 0.9rem 0 0; padding: 0; li { display: flex; align-items: center; gap: 0.5rem; margin: 0; padding: 0; color: var(--ns-on-band-dim); font-size: 0.85rem; } svg { flex: none; width: 11px; } b { color: var(--ns-on-band); } }
 }
-@media (max-width: 640px) { .flight-record { padding: 0.9rem 0.9rem 1rem; .fr-row { grid-template-columns: 2.1rem minmax(0, 1fr) 1.2rem; gap: 0.3rem; } .fr-title b { font-size: 1.1rem; } } }
+@include small("(max-width: 640px)") { .flight-record { padding: 0.9rem 0.9rem 1rem; .fr-row { grid-template-columns: 2.1rem minmax(0, 1fr) 1.2rem; gap: 0.3rem; } .fr-title b { font-size: 1.1rem; } } }
 @media (prefers-reduced-motion: reduce) { .flight-record a.fr-one { transition: none; &:hover { transform: none; } } }
 @container report (width <= 640px) {
   .hw-top .hw-pic { width: 100%; img { max-height: 15rem; } }
@@ -752,7 +760,7 @@ article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; pad
     a.internal > span > span { -webkit-line-clamp: 2; }
   }
 }
-@media (max-width: 640px) { .hw-list .find { flex: 1 1 100%; max-width: none; } }
+@include small("(max-width: 640px)") { .hw-list .find { flex: 1 1 100%; max-width: none; } }
 
 /* ---------- locations (built by scripts/locations.ts) ---------- */
 /* the marks: a circle for a launch site, a diamond for a test site, a square for a factory, a ring for an office */
@@ -899,7 +907,7 @@ article ul.a-rows.m-rows {
     .m-value ~ .note { padding-top: 0.45rem; }
   }
 }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   article .m-timeline ul { li { padding-left: 0; } .when { position: static; display: block; width: auto; margin-bottom: 0.1rem; } }
   // on a phone: the picture on the left, and the value and date under the text
   article ul.a-rows.m-rows { li { grid-template-columns: 5.2rem minmax(0, 1fr); gap: 0 0.8rem; }
@@ -966,7 +974,7 @@ article ul.a-rows.c-rows {
 .contract .c-tiles .tile-num.lead { grid-column: auto; background: var(--o-lead); .num { font-size: 1.65rem; } .was { display: flex; flex-wrap: wrap; align-items: center; gap: 0.35rem 0.6rem; } }
 article ul.o-patches.c-boxes { margin-top: 0.8rem; li.c-slot { color: var(--gray); .none { width: 100%; height: auto; aspect-ratio: 1; margin: 0 0 0.35rem; border-width: 2px; background: none; &.d-f { border: 0; background: var(--dot-flown); transform: scale(0.55); } } b { color: var(--dark); } } }
 .contract .c-note { max-width: 46rem; margin: 1rem 0 0; color: var(--gray); font-size: 0.95rem; }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .c-nums.tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   article ul.a-rows.c-rows { li, .c-head { grid-template-columns: minmax(0, 1fr); } li.c-card { padding: 1rem 1rem 0.3rem; &.one { padding-bottom: 0.9rem; } } }
   .c-deal { grid-template-columns: minmax(0, 1fr); }
@@ -1041,7 +1049,7 @@ article ul.a-rows.k-plain { margin-top: 0.4rem; li { grid-template-columns: 7.5r
   }
   li.giant { padding-bottom: 0.9rem; border-bottom: 2px solid var(--lightgray); + li { border-top: 0; } }
 }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .k-nums.tiles.n3 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .k-nums.tiles .tile-num .num { font-size: 1.5rem; }
   .k-chart { padding: 0.9rem 0.8rem 1rem; }
@@ -1073,7 +1081,7 @@ article ul.a-rows.k-plain { margin-top: 0.4rem; li { grid-template-columns: 7.5r
   &.none { background: none; box-shadow: inset 0 0 0 1px var(--lightgray); > b { opacity: 0.6; } }
 }
 article ul.a-rows.p-other { margin-top: 0.6rem; li { grid-template-columns: 7.5rem minmax(0, 1fr); } }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .p-latest { grid-template-columns: minmax(0, 1fr); padding: 1rem; b { font-size: 1.6rem; } .doc-links { flex-direction: row; } }
   .p-year { grid-template-columns: minmax(0, 1fr); h3 { margin: 0.2rem 0 0.5rem; } }
   .p-quarters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -1132,11 +1140,11 @@ article ol.v-time { list-style: none; max-width: 52rem; margin: 1rem 0 0; paddin
   ul { list-style: none; max-width: none; margin: 0; padding: 0; .list-bullet { display: none; } }
   ul li { display: grid; grid-template-columns: 10px 3.6rem minmax(0, 1fr); align-items: baseline; gap: 0 0.6rem; margin: 0; padding: 0.22rem 0; line-height: 1.4; .when { color: var(--gray); font-size: 0.86rem; white-space: nowrap; } a, a.internal { font-weight: 600; } }
 }
-@media (max-width: 900px) {
+@include small("(max-width: 900px)") {
   .v-flow { grid-template-columns: repeat(2, minmax(0, 1fr)); .v-col + .v-col::before { display: none; } }
   .v-rockets, .v-charts { grid-template-columns: minmax(0, 1fr); }
 }
-@media (max-width: 700px) {
+@include small("(max-width: 700px)") {
   .v-flow { grid-template-columns: minmax(0, 1fr); gap: 0.9rem; }
   .v-specs { grid-template-columns: minmax(0, 1fr); }
   .v-revenue.k-cols { gap: 2px; .k-sum { display: none; } }
@@ -1224,7 +1232,7 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
   .ns-b-go { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.5rem 0.95rem; border-radius: 999px; background: var(--fill); color: var(--ink); font-size: 0.95rem; font-weight: 700; white-space: nowrap; i { font-style: normal; transition: transform 0.2s; } }
   &:hover .ns-b-go i { transform: translateX(4px); }
   &:hover { background: color-mix(in srgb, var(--band) 88%, var(--fill)); } }
-@media (width <= 900px) {
+@include small("(width <= 900px)") {
   .ns-work { grid-template-columns: minmax(0, 1fr); }
   .ns-stage { position: relative; top: 0; }
   .ns-row { grid-template-columns: 14px minmax(0, 1fr) auto; .c-where, .c-date, .c-latest { display: none; } }
