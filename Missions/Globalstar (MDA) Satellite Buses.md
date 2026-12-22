@@ -47,6 +47,23 @@ Globalstar originally expected launch by the end of 2025. In November 2025 it sa
 
 ![[Globalstar#Globalstar M104 - 120 (Globalstar-3) Bus]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Globalstar M098 | 100325 (2026-185A) | [Track on N2YO](https://www.n2yo.com/?s=100325) |
+| Globalstar M102 | 100326 (2026-185B) | [Track on N2YO](https://www.n2yo.com/?s=100326) |
+| Globalstar M099 | 100327 (2026-185C) | [Track on N2YO](https://www.n2yo.com/?s=100327) |
+| Globalstar M104 | 100328 (2026-185D) | [Track on N2YO](https://www.n2yo.com/?s=100328) |
+| Globalstar M106 | 100329 (2026-185E) | [Track on N2YO](https://www.n2yo.com/?s=100329) |
+| Globalstar M101 | 100330 (2026-185F) | [Track on N2YO](https://www.n2yo.com/?s=100330) |
+| Globalstar M105 | 100331 (2026-185G) | [Track on N2YO](https://www.n2yo.com/?s=100331) |
+| Globalstar M100 | 100332 (2026-185H) | [Track on N2YO](https://www.n2yo.com/?s=100332) |
+
+These are the first eight satellites, launched on 2026-08-16, under the names the catalogs give them.
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2022-02-24: Rocket Lab announced the \$143 million subcontract from MDA for 17 buses.

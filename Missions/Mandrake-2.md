@@ -40,6 +40,15 @@ Rocket Lab did not build or launch the satellites. The value of its work was not
 - **Vehicle**: Falcon 9 (SpaceX), on the Transporter-2 rideshare
 - **Date**: 2021-06-30
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Mandrake-2 Able | 48907 (2021-059AE) | [Track on N2YO](https://www.n2yo.com/?s=48907) |
+| Mandrake-2 Baker | 48908 (2021-059AF) | [Track on N2YO](https://www.n2yo.com/?s=48908) |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2021-06-30: Launched on a SpaceX rideshare.

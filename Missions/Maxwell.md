@@ -49,6 +49,14 @@ Rocket Lab did not launch it. At the time of the announcement, launch was planne
 
 ![[Viasat#Maxwell]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Maxwell | 101139 (2026-237AE) | [Track on N2YO](https://www.n2yo.com/?s=101139) |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Objectives
 
 - Demonstrate real-time data relay from low Earth orbit through Viasat's Ka-band satellites in high orbit.

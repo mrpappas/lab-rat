@@ -70,6 +70,17 @@ The target, built by [[True Anomaly]] on its [[True Anomaly#Jackal|Jackal]] bus.
 
 ![[True Anomaly#Jackal]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| VICTUS HAZE 2 (Rocket Lab Pioneer, "Puma") | 69646 (2026-142A) | [Track on N2YO](https://www.n2yo.com/?s=69646) |
+| VICTUS HAZE 1 (True Anomaly Jackal) | 69012 (2026-100AJ) | [Track on N2YO](https://www.n2yo.com/?s=69012) |
+
+Rocket Lab does not name the target spacecraft. GCAT identifies it as this Jackal, launched on 2026-05-03, and CelesTrak lists it as JACKAL-004.
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Objectives
 
 - Launch within 24 hours of the launch order.

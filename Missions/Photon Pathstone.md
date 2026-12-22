@@ -34,6 +34,14 @@ End to end: Rocket Lab designed, built, launched and operated the spacecraft.
 - **Location**: [[Launch Complex 1]]
 - **Date**: 2021-03-22 22:30 UTC
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Photon Pathstone | 47972 (2021-023H) | Re-entered 2023-03-14 |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Objectives
 
 - Further demonstrate the power, thermal control and attitude control subsystems.

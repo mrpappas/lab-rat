@@ -33,6 +33,16 @@ Rocket Lab did not build or launch the satellite. How much of the planned operat
 - **Location**: Vandenberg Space Force Base, California
 - **Date**: 2024-03-04
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| MethaneSAT | 59101 (2024-043D) | [Track on N2YO](https://www.n2yo.com/?s=59101) |
+
+The satellite is still in orbit, though contact with it was lost in June 2025.
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2021-04-22: Rocket Lab announced it would build and operate the MOCC in Auckland.

@@ -34,6 +34,14 @@ End to end: Rocket Lab designed, built, launched and operated the spacecraft. It
 - **Location**: [[Launch Complex 1]]
 - **Date**: 2020-08-31 03:05 UTC
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Photon First Light | 46268 (2020-060A) | Re-entered 2025-01-19 |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Objectives
 
 - Demonstrate the new power, thermal control and attitude control subsystems over a long-duration mission.

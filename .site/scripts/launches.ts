@@ -310,7 +310,9 @@ export function createLaunches(pages: Page[], site: Site) {
     const far = aim ? Math.max(...off.map((o) => Math.abs(o.km))) : 0
     const tilts = off.flatMap((o) => (o.tilt === null ? [] : [Math.abs(o.tilt)]))
     const turn = tilts.length ? Math.max(...tilts) : null
-    const who = got.length > 1 ? (got.length === 2 ? "Both payloads were" : `All ${got.length} payloads were`) : "The payload was"
+    // a row can stand for a group, such as "SpaceBEE (24 satellites)"
+    const count = got.reduce((n, o) => n + +(o.name.match(/\((\d+) satellites\)/)?.[1] ?? 1), 0)
+    const who = count > 1 ? (count === 2 ? "Both payloads were" : `All ${count} payloads were`) : "The payload was"
     const close = (v: number, unit: string, places: number) => (+v.toFixed(places) === 0 ? `less than ${places ? "0.01" : "1"}${unit}` : `${v.toFixed(places)}${unit}`)
     const km = aim?.lo.toLocaleString("en-US")
     const said = !aim

@@ -74,6 +74,18 @@ W-4 launched on June 23, 2025 and was the first to use a spacecraft that Varda d
 [Varda: W-4](https://www.varda.com/mission/w-4)
 [SpaceNews: Varda to launch its first in-house spacecraft](https://spacenews.com/varda-to-launch-its-first-in-house-designed-spacecraft-for-on-orbit-manufacturing/)
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| W-1 | 56959 (2023-084AD) | Re-entered 2024-02-21 |
+| W-2 | 62662 (2025-009BF) | Re-entered 2025-02-27 |
+| W-3 | 63224 (2025-052Q) | Re-entered 2025-05-14 |
+
+Each spacecraft re-entered when its capsule came back to Earth. CelesTrak lists them as Winnebago-1 to 3.
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2021-08-11: Varda ordered three spacecraft from Rocket Lab, with an option for a fourth.

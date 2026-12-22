@@ -35,6 +35,14 @@ Rocket Lab describes SWFO-L1 as a "Rocket Lab-powered spacecraft", indicating th
 
 It flew as a secondary payload with NASA's IMAP and the Carruthers Geocorona Observatory ([[GLIDE]]), which also carries a Rocket Lab solar array panel.
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| SOLAR-1 (SWFO-L1) | 65726 (2025-215B) | No public tracker: it is near the Sun-Earth L1 point, beyond Earth orbit |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2025-09-24: Launched on a Falcon 9 with IMAP and Carruthers.
