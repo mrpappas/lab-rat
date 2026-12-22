@@ -726,7 +726,7 @@ article ul.hw-cards { list-style: none; max-width: none; margin: 0.9rem 0 0; pad
 .hw-more { margin-top: 2.4rem; }
 .hw-videos { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1.2rem 1.5rem; margin-top: 0.8rem; h3 { margin: 0 0 0.5rem; } p { margin: 0; } iframe { display: block; } }
 /* the flight record on the Electron page: a small rocket for every launch, one row a year */
-.flight-record { margin: 1.8rem 0 0.4rem; padding: 1.1rem 1.4rem 1.2rem; border-left: 6px solid var(--fill); border-radius: 8px; background: var(--band); color: var(--ns-on-band);
+.flight-record { margin: 0.9rem 0 1.6rem; padding: 1.1rem 1.4rem 1.2rem; border-left: 6px solid var(--fill); border-radius: 8px; background: var(--band); color: var(--ns-on-band);
   .fr-title { margin: 0 0 0.8rem; small { display: block; color: var(--c-hardware); font-size: 0.75rem; font-weight: 700; } b { color: var(--ns-on-band); font-size: 1.3rem; line-height: 1.25; } }
   .fr-row { display: grid; grid-template-columns: 2.6rem minmax(0, 1fr) 1.6rem; align-items: end; gap: 0.5rem; padding: 0.15rem 0; & > b, & > span { color: var(--ns-on-band); font-size: 0.8rem; line-height: 1.3; font-variant-numeric: tabular-nums; } & > span { color: var(--ns-on-band-dim); text-align: right; } }
   .fr-fleet { display: flex; min-width: 0; }

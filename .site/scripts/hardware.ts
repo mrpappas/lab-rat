@@ -375,12 +375,12 @@ export function createHardware(pages: Page[], site: Site) {
   }
 
   /** Every flight of a rocket, newest first, as patches. Launches without a patch have a badge in the same place. */
-  function patches(flights: Launch[]) {
+  function patches(flights: Launch[], record = "") {
     if (!flights.length) return ""
     const one = (l: Launch) =>
       `<li>${a(l.p, `<img loading="lazy" alt="" src="/assets/patches/${l.no}.webp"><b>${esc(l.name)}</b>`)}<span>${month(l.date)}</span>${l.ok ? "" : "<em>Failed</em>"}</li>`
     const newest = flights.toReversed()
-    return `## Launches\n\n<ul class="o-patches">${newest.slice(0, PATCHES).map(one).join("")}</ul>${newest.length > PATCHES ? `<details class="o-more"><summary>Show all ${newest.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(one).join("")}</ul></details>` : ""}\n`
+    return `## Launches\n\n${record && `${record}\n\n`}<ul class="o-patches">${newest.slice(0, PATCHES).map(one).join("")}</ul>${newest.length > PATCHES ? `<details class="o-more"><summary>Show all ${newest.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(one).join("")}</ul></details>` : ""}\n`
   }
 
   /** The flight record on the Electron page: a row for each year and a small rocket for each launch, HASTE included,
@@ -462,9 +462,8 @@ export function createHardware(pages: Page[], site: Site) {
       `<div class="filed-by"><p>${esc(makerLine(p))}${waiting || building ? ` · ${esc(status)}` : ""}</p></div>`,
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
-      nameOf(p) === "Electron" && isRocket ? flightRecord() : "",
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",
-      patches(flights),
+      patches(flights, nameOf(p) === "Electron" && isRocket ? flightRecord() : ""),
       ...parts,
       siblings(p),
     ]
