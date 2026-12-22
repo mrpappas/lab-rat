@@ -14,6 +14,7 @@ import { createTables } from "./dataview"
 import { createEarnings } from "./earnings"
 import { emblemSvg, flightName, flightNumbers } from "./emblem"
 import { createFilings } from "./filings"
+import { createShares } from "./share"
 import { renderCards, renderSiteCard } from "./share-card"
 import { createLaunchLists } from "./launch-lists"
 import { createLaunches } from "./launches"
@@ -135,7 +136,8 @@ function fixLinks(text: string) {
 
 // ---------- Dataview tables, built fresh from each page's metadata ----------
 const table = createTables(pages)
-const earnings = createEarnings(pages)
+// the shares are made further down, once the filings and launches have their short codes
+const earnings = createEarnings(pages, { url: (p) => newUrl(p.dest), shares: () => shares })
 const tables = { built: 0, failed: 0 }
 function buildTable(p: Page, query: string, saved: string) {
   try {
@@ -401,6 +403,9 @@ const MOVED_HERE: Record<string, string> = {
   "Organization/Partners/Mynaric.md": "Organization/Subsidiaries/Mynaric.md",
   "Organization/Partners/Iridium.md": "Organization/Subsidiaries/Iridium.md",
 }
+/** A page's first address in the vault, from MOVED_HERE. Its short link is worked out from it, so renaming a page keeps the link. */
+const RENAMED = Object.entries(MOVED_HERE)
+const firstPath = (p: { src: string }) => RENAMED.find(([, to]) => to === p.src)?.[0] ?? p.src
 // the folder "Contracts & Vehicles" became "Contracts" on 2026-12-19: every old address forwards
 for (const p of pages) {
   if (p.src !== "Contracts.md" && !p.src.startsWith("Contracts/")) continue
@@ -445,6 +450,8 @@ const launchPages = createLaunches(pages, {
   flights,
   taken: filings.takenCodes,
 })
+// the shares of every other page (scripts/share.ts). Their short codes come after those of the filings and launches
+const shares = createShares(filings.takenCodes)
 const lists = createLists({
   pages,
   url: newUrl,
@@ -455,7 +462,7 @@ const lists = createLists({
   launches,
   filings,
 })
-const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages })
+const launchLists = createLaunchLists({ url: newUrl, flights, launches, pages, shares })
 // The file name of a page's small picture. "+" and Greek letters are spelled out, so ZTJ, ZTJ+ and ZTJ-Ω get a picture each.
 const GREEK: Record<string, string> = { α: "alpha", β: "beta", γ: "gamma", δ: "delta", ω: "omega" }
 const thumbOwners = new Map<string, string>() // folder/file -> the page that has it
@@ -479,6 +486,8 @@ function thumbName(folder: string, p: { src: string }): string {
 const missionPictures = new Map<string, string>() // file in assets/missions -> image in the vault
 const missions = createMissions(pages, {
   url: newUrl,
+  shares,
+  key: firstPath,
   thumb: (p, picture) => {
     const img = imagePath.get(path.basename(picture).toLowerCase())
     if (!img) return ""
@@ -487,12 +496,13 @@ const missions = createMissions(pages, {
     return `/assets/missions/${file}`
   },
 })
-const contracts = createContracts(pages, { url: newUrl, launches })
+const contracts = createContracts(pages, { url: newUrl, launches, shares, key: firstPath })
 const capital = createCapital(pages, { url: newUrl })
 const overview = createOverview(pages, { url: newUrl, launches })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
 const hardware = createHardware(pages, {
   url: newUrl,
+  shares,
   clean: (p, body) => clean({ ...p, body }),
   thumb: (p) => {
     const img = imagePath.get(hardwarePictures.get(p.src)?.toLowerCase() ?? "")
@@ -506,7 +516,7 @@ const hardware = createHardware(pages, {
 })
 const hardwarePictures = new Map(hardware.pictures().map(([p, img]) => [p.src, img]))
 // the Neutron build status page, and the banner that leads to it from the Neutron page
-const buildStatus = createBuildStatus(pages, { url: newUrl, clean: (p, body) => clean({ ...p, body }) })
+const buildStatus = createBuildStatus(pages, { url: newUrl, shares, clean: (p, body) => clean({ ...p, body }) })
 const placePictures = new Map<string, string>() // file in assets/locations -> image in the vault
 const locations = createLocations(pages, {
   url: newUrl,
@@ -566,7 +576,7 @@ for (const p of pages) {
     else data.date = String(data.launch_date).slice(0, 10)
   } else if (launchLists.applies(p)) body = launchLists.build(p, data)
   else if (lists.applies(p)) body = lists.build(p)
-  else if (earnings.applies(p)) body = earnings.build(p, body)
+  else if (earnings.applies(p)) body = earnings.build(p, body, data)
   else if (filings.applies(p)) body = filings.build(p, data)
   else if (organization.applies(p)) {
     body = organization.build(p, data)
@@ -684,16 +694,25 @@ for (const [name, file] of portraits) {
   fs.copyFileSync(cached, path.join(out, "assets/people", file))
 }
 // the share pictures of the Form 4 and Form 144 pages, with the person's photo from above,
-// and of the launch pages, with the mission patch (or badge) from above
+// of the launch pages, with the mission patch (or badge) from above, and of every other page with a Share button (scripts/share.ts)
 {
   const started = Date.now()
-  const cards = [...filings.cards(), ...launchPages.cards()]
+  const cards = [...filings.cards(), ...launchPages.cards(), ...shares.cards()]
   for (const c of cards) {
     if (!c.emblem) continue
     const patch = launches.find((l) => l.no === c.emblem)
     const svg = patch && !patch.patch ? emblemSvg(flights.get(patch.p)!) : ""
     const cached = patch && path.join(cache, patch.patch ? `patch-${patch.no}.webp` : `badge-${createHash("md5").update(svg).digest("hex")}.webp`)
     c.emblem = cached && fs.existsSync(cached) ? `data:image/png;base64,${(await sharp(cached).resize(160, 160, { fit: "contain", background: { r: 0, g: 0, b: 0, alpha: 0 } }).png().toBuffer()).toString("base64")}` : undefined
+  }
+  for (const c of cards) {
+    // a mission's photo, cut to the shape of its panel
+    const file = c.picture && imagePath.get(c.picture.toLowerCase())
+    // a table or a diagram on white paper can't be read at this size, so only photos and renderings are used
+    const flat = file && sharp(path.join(vault, file)).flatten({ background: "#fff" }).toColourspace("srgb")
+    const corner = flat ? await flat.clone().extract({ left: 2, top: 2, width: 1, height: 1 }).raw().toBuffer() : [0]
+    const average = flat ? await flat.clone().resize(1, 1, { fit: "fill" }).raw().toBuffer() : [0]
+    c.picture = file && Math.min(...corner) < 240 && Math.min(...average) < 200 ? `data:image/jpeg;base64,${(await sharp(path.join(vault, file)).rotate().resize(740, 440, { fit: "cover", position: "attention" }).flatten({ background: "#fff" }).jpeg({ quality: 88 }).toBuffer()).toString("base64")}` : undefined
   }
   const photos = new Map<string, string>() // person -> small photo, made once per person
   for (const c of cards) {
@@ -800,7 +819,7 @@ for (const [from, to] of Object.entries(MOVED_HERE)) {
 for (const [tag, to] of Object.entries(TAGS)) forwards.push([`/tags/${tag}`, "/" + encodeURI(to)])
 // short links for sharing, such as /s/k7m2xq9 (scripts/filings.ts). /s/ is kept for them: no page may live there.
 if (pages.some((p) => /^s\//i.test(p.dest))) console.warn("a page is in a folder named s, which is kept for short links")
-for (const [code, to] of [...filings.shortLinks(), ...launchPages.shortLinks()]) forwards.push([`/s/${code}`, to])
+for (const [code, to] of [...filings.shortLinks(), ...launchPages.shortLinks(), ...shares.shortLinks()]) forwards.push([`/s/${code}`, to])
 const forwarded = forwards.flatMap(([from, to]) => [`${from} ${to} 301`, `${from}/ ${to} 301`])
 redirects.push(...forwarded, ...looseRedirects)
 // tags without a page of their own lead to News: the redirect helper does that, in place of a rule with a *

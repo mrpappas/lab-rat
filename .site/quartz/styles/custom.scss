@@ -927,8 +927,9 @@ article ul.a-rows.m-rows {
   .m-key button { padding: 0 0.65rem; font-size: 0.88rem; }
 }
 
-/* the Share button on a Form 4, Form 144 or launch page: on the line of the "Key facts" heading, at the right (scripts/filings.ts, scripts/launches.ts) */
+/* the Share button (scripts/share.ts): on the line of the heading above it, at the right. With .on-row it has a line of its own, for a page whose numbers have no heading */
 .f-share { position: relative; height: 0; z-index: 20;
+  &.on-row { height: auto; margin: 0 0 0.7rem; display: flex; justify-content: flex-end; .share-btn { position: static; } .share-menu { top: calc(100% + 0.4rem); } }
   .share-btn { position: absolute; right: 0; bottom: 0.35rem; display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0 0.95rem; border: 0; border-radius: 5px; background: var(--fill); color: var(--ink); font: inherit; font-weight: 620; cursor: pointer;
     svg { width: 17px; height: 17px; }
     &:hover, &[aria-expanded="true"] { filter: brightness(0.93); }

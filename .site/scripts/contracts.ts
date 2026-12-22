@@ -13,10 +13,18 @@
  * The rules are in CLAUDE.md under "Contract pages".
  */
 import path from "node:path"
+import { fileOf, type Shares } from "./share"
+import type { Card, CardTile } from "./share-card"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Launch = { p: Page; no: string; name: string; date: string; flown: boolean; ok: boolean }
-type Site = { url: (dest: string) => string; launches: Launch[] }
+type Site = {
+  url: (dest: string) => string
+  launches: Launch[]
+  shares: Shares
+  /** What a page's short link is worked out from: its first path in the vault, which a rename does not change. */
+  key: (p: Page) => string
+}
 
 const LIST = "Contracts.md"
 const DIR = "Contracts/"
@@ -162,6 +170,39 @@ export function createContracts(pages: Page[], site: Site) {
     `<div class="tile-num spec${value.length > 14 ? " long" : ""}${cls}"><div class="top"><span>${esc(name)}</span></div><div class="num">${esc(value)}</div>${under ? `<div class="was">${under}</div>` : ""}</div>`
   const box = (s: Slot) => `<li>${a(s.l!.p, `<img loading="lazy" alt="" src="/assets/patches/${s.l!.no}.webp"><b>${esc(s.l!.name)}</b>`)}<span>${day(s.l!.date.slice(0, 10))}${s.star ? " *" : ""}</span>${s.l!.ok ? "" : "<em>Failed</em>"}</li>`
   const empty = (c: string) => `<li class="c-slot"><i class="none d-${c}"></i><b>${c === "f" ? "Flown" : c === "u" ? "Not known" : "Still to fly"}</b><span>${c === "f" ? "Rocket Lab has not named the launch" : c === "u" ? "Not confirmed" : "No launch page yet"}</span></li>`
+  /** The share picture (scripts/share-card.ts): the same facts as the tiles, as plain words. */
+  function cardOf(p: Page): Card {
+    const d = progress(p)
+    const status = STATUS[statusOf(p)][0]
+    const program = p.data.kind === "Program"
+    const kind = KINDS.find(([k]) => k === p.data.kind)
+    const who = list(p.data.customer).map(plain)
+    const headline = plain(String(p.data.headline ?? "")).replace(/'/g, "’")
+    const amount = String((program ? p.data.ceiling : p.data.value) ?? "Not disclosed")
+    const money: CardTile = { label: program ? "Ceiling" : "Value", value: amount, under: program ? "The most all orders can add up to" : undefined, words: true }
+    const rocket = list(p.data.vehicle).map(plain).join(", ")
+    const [count, ...more] = d.words.split(", ")
+    // the star has to be explained in the picture too, because it travels without the page
+    const star = d.guess ? "* Includes launches that Rocket Lab has not tied to one deal" : ""
+    const extra = d.extra ? `${d.extra} more can be ordered` : ""
+    return {
+      file: `contract-${fileOf(nameOf(p))}`,
+      kind: kind ? kind[2].replace(/s$/, "") : "Contract",
+      title: nameOf(p),
+      lede: d.total ? headline : "",
+      filed: p.data.last_checked ? `checked ${day(p.data.last_checked)}` : "",
+      accent: "org",
+      lead: d.total
+        ? { label: program ? "Launches ordered" : "Progress", value: count, dots: [...d.slots.map((s) => s.c), ...Array.from({ length: d.extra }, () => "u")], note: [more.join(", ").replace(/^./, (ch) => ch.toUpperCase()), extra, star].filter(Boolean).join(". ") || undefined }
+        : { label: money.label, value: amount, note: headline },
+      who: { label: p.data.kind === "Funding" ? "From" : who.length > 1 ? "Customers" : "Customer", name: who.join(", ") || "Not disclosed", role: "", more: rocket ? [{ label: "Rocket", name: rocket }] : undefined },
+      tiles: [
+        { label: "Status", value: status, words: true },
+        ...(d.total ? [money] : []),
+        { label: program ? "Rocket Lab added" : p.data.kind === "Deal" ? "Signed" : "Awarded", value: p.data.awarded ? day(p.data.awarded) : "Not confirmed", under: String(p.data.period ?? "") || undefined, words: true },
+      ],
+    }
+  }
   function item(p: Page, body: string, data: Record<string, any>) {
     const kind = KINDS.find(([k]) => k === p.data.kind)
     data.description ??= plain(String(p.data.headline ?? ""))
@@ -195,10 +236,12 @@ export function createContracts(pages: Page[], site: Site) {
       const rows = text.replace(/^- (\d{4}(?:-\d\d){0,2}): /gm, (_, when: string) => `- <span class="when">${day(when)}</span> `)
       return rows === text ? whole : `## Timeline\n\n<div class="m-timeline">\n\n${rows.trim()}\n\n</div>\n`
     })
+    const headline = plain(String(p.data.headline ?? "")).replace(/'/g, "’")
+    const share = site.shares.add(p, data, { card: cardOf(p), key: site.key(p), text: `${nameOf(p)}. ${headline}`, description: headline, to: site.url(p.dest), row: true })
     return [
       `<div class="filed-by"><p>${esc(kind ? kind[2].replace(/s$/, "") : "Contract")} · ${esc(STATUS[status][0])}</p></div>`,
       `<div class="o-top hw-top"><div><p class="lede">${esc(plain(String(p.data.headline ?? "")))}</p>${who.length ? `<p class="m-for">${p.data.kind === "Funding" ? "From" : "For"} ${who.map((w) => (targets(w)[0] ? anchor(targets(w)[0], plain(w)) : esc(w))).join(", ")}</p>` : ""}</div></div>`,
-      `<div class="tiles o-tiles hw-tiles c-tiles">${tiles.join("")}</div>`,
+      `${share}<div class="tiles o-tiles hw-tiles c-tiles">${tiles.join("")}</div>`,
       body.trim(),
     ].join("\n\n")
   }

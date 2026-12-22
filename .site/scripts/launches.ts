@@ -5,6 +5,7 @@
 import path from "node:path"
 import { flightName, type Flight } from "./emblem"
 import { listTitle } from "./sections"
+import { shareButton } from "./share"
 import type { Card, CardTile } from "./share-card"
 import { assignShortCodes } from "./short-links"
 
@@ -289,7 +290,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const file = `launch-${String(l.no).padStart(3, "0")}`
     data.socialImage = `assets/share/${file}.png`
     if (p.data.headline) data.socialDescription = String(p.data.headline)
-    const share = `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(l) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${file}.png" data-share-text="${esc(`${l.no}. ${l.name}${p.data.headline ? `. ${String(p.data.headline).replace(/\.$/, "")}` : ""}`)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
+    const share = shareButton({ code: shorts.get(l) ?? "", image: data.socialImage, name: file, text: `${l.no}. ${l.name}${p.data.headline ? `. ${String(p.data.headline).replace(/\.$/, "")}` : ""}` })
 
     const album = body.match(/https:\/\/www\.flickr\.com\/[^)\s]+/)?.[0]
     body = body

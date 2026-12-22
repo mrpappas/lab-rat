@@ -6,6 +6,8 @@
  * The properties are listed in CLAUDE.md. A property left blank shows as "Not confirmed".
  */
 import path from "node:path"
+import type { Shares } from "./share"
+import { PANEL, type Card, type CardTile, type Figure } from "./share-card"
 
 type Page = { src: string; data: Record<string, any>; body: string }
 type Basis = "gaap" | "non-gaap" | ""
@@ -578,8 +580,78 @@ function transcript(section: string) {
   )
 }
 
+// ---------- the share picture (scripts/share-card.ts): the same numbers as the tiles, as plain words ----------
+/** A change as the tiles show it, without its arrow: "73%", "$0.07 smaller loss". */
+function changeWords(m: Measure, p: Page, before: Page | undefined) {
+  const [now, then] = [num(p, m.key), num(before, m.key)]
+  if (now === null || then === null) return null
+  const html = change(m, now, then)
+  return { text: html.replace(/<[^>]+>/g, "").trim(), good: html.includes("change good"), up: html.includes("M5.5 1 "), same: !/good|bad/.test(html) }
+}
+function cardOf(p: Page, before: Page | undefined, trend: Page[]): Card {
+  const [year, q] = quarterOf(p).split(" ")
+  const tile = (m: Measure): CardTile => {
+    const v = num(p, m.key)
+    const name = m.loss && v !== null && v < 0 ? m.name.replace("Loss", "Profit").replace("loss", "profit") : m.name
+    const c = changeWords(m, p, before)
+    const basis = m.basis === "gaap" ? "GAAP" : m.basis === "non-gaap" ? "Non-GAAP" : ""
+    // "up 3.4 points in a year", "44% bigger loss in a year": the words that the arrow on the page stands for
+    const moved = !c || c.same ? "" : `${m.loss ? c.text.replace("From", "from") : `${c.up ? "up" : "down"} ${c.text}`} in a year`
+    return {
+      label: name,
+      value: v === null ? "Not confirmed" : show(v, m.unit),
+      under: [basis, moved].filter(Boolean).join(", ").replace(/^./, (ch) => ch.toUpperCase()) || undefined,
+      words: v === null,
+    }
+  }
+  const revenue = num(p, M.revenue.key)
+  const grew = changeWords(M.revenue, p, before)
+  const space = num(p, "space_systems_revenue")
+  const launch = num(p, "launch_services_revenue")
+  return {
+    file: `quarter-${year}-${q.toLowerCase()}`,
+    kind: "Quarterly report",
+    title: `Rocket Lab ${q} ${year} results`,
+    lede: String(p.data.headline).replace(/'/g, "’"),
+    filed: `posted ${new Date(String(p.data.date).slice(0, 10) + "T00:00:00Z").toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" })}`,
+    lead: {
+      label: "Revenue, GAAP",
+      value: revenue === null ? "Not confirmed" : show(revenue, "money"),
+      change: grew && !grew.same ? { text: `${grew.text} from a year ago`, good: grew.good } : undefined,
+      bar: space && launch ? { kept: space, part: launch, keptLabel: `Space Systems ${show(space, "money")}`, partLabel: `Launch Services ${show(launch, "money")}`, down: false, colors: ["var(--q-now)", "var(--q-launch)"] } : undefined,
+    },
+    panel: trend.length > 1 ? { label: "Revenue by quarter", figure: revenueFigure(trend) } : undefined,
+    tiles: [tile(M.margin), tile(M.net), tile(M.ebitda), tile(M.backlog)],
+  }
+}
+/** The page's revenue chart, small enough for the panel: a bar for each quarter, with the first and the newest named. */
+function revenueFigure(ps: Page[]): Figure {
+  const { width, height } = PANEL
+  const vals = ps.map((x) => num(x, M.revenue.key)!)
+  const most = Math.max(...vals)
+  const base = height - 26
+  const slot = width / TREND_QUARTERS
+  const from = width - slot * ps.length // with fewer quarters, the newest one still ends at the right
+  const bars = vals.map((v, i) => {
+    const tall = Math.max(3, (v / most) * (base - 26))
+    return { x: from + i * slot + 4, y: base - tall, tall, v }
+  })
+  const label = (i: number, anchor?: "end"): Figure["labels"][number] => ({ x: anchor ? width - 4 : bars[i].x, y: base + 5, text: quarterOf(ps[i]), size: 16, color: "var(--gray)", anchor })
+  const mid = (i: number) => bars[i].x + (slot - 8) / 2
+  return {
+    width,
+    height,
+    svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">${bars.map((b, i) => `<rect x="${b.x.toFixed(1)}" y="${b.y.toFixed(1)}" width="${(slot - 8).toFixed(1)}" height="${b.tall.toFixed(1)}" rx="3" fill="var(--${i === bars.length - 1 ? "q-now" : "q-then"})"/>`).join("")}</svg>`,
+    labels: [
+      ...(ps.length > 3 ? [label(0)] : []),
+      label(ps.length - 1, "end"),
+      ...[...new Set(ps.length > 3 ? [0, ps.length - 1] : [ps.length - 1])].map((i) => ({ x: mid(i), y: bars[i].y - 22, text: String(Math.round(vals[i])), size: 16, bold: true, anchor: "middle" as const })),
+    ],
+  }
+}
+
 // ---------- the page ----------
-export function createEarnings(pages: Page[]) {
+export function createEarnings(pages: Page[], site: { url: (p: any) => string; shares: () => Shares }) {
   const quarters = pages
     .filter((p) => p.src.startsWith(FOLDER) && /^\d{4} Q\d$/.test(quarterOf(p)))
     .sort((a, b) => a.src.localeCompare(b.src))
@@ -587,7 +659,7 @@ export function createEarnings(pages: Page[]) {
 
   return {
     applies: (p: Page) => quarters.includes(p) && Boolean(p.data.headline),
-    build(p: Page, body: string) {
+    build(p: Page, body: string, data: Record<string, any>) {
       const i = quarters.indexOf(p)
       const [year, q] = quarterOf(p).split(" ")
       const yearAgo = `${+year - 1} ${q}`
@@ -615,6 +687,14 @@ export function createEarnings(pages: Page[]) {
       const link = (to: Page | undefined, text: string) =>
         to ? `[[${quarterOf(to)}|${text}]]` : ""
       const summary = take("summary")
+      const headline = String(p.data.headline).replace(/'/g, "’")
+      const share = site.shares().add(p, data, {
+        card: cardOf(p, before, trend),
+        key: `quarter ${quarterOf(p)}`,
+        text: `Rocket Lab ${q} ${year} results. ${headline}`,
+        description: headline,
+        to: site.url(p),
+      })
       return (
         [
           `<div class="quarter-nav">\n\n${[link(last, `← ${last ? quarterOf(last) : ""}`) || `<span>First quarter</span>`, link(next, `${next ? quarterOf(next) : ""} →`) || `<span>Latest quarter</span>`].join("\n\n")}\n\n</div>`,
@@ -622,7 +702,7 @@ export function createEarnings(pages: Page[]) {
           buttons(take("links")),
           part(
             "Key numbers",
-            tiles(p, before) + small.map((s) => `<p class="small">${esc(s)}</p>`).join(""),
+            `${share}${tiles(p, before)}` + small.map((s) => `<p class="small">${esc(s)}</p>`).join(""),
           ),
           trend.length > 1 ? part("Trends", trends(trend, before)) : "",
           last ? part("Guidance and actual", guidance(p, last)) : "",
