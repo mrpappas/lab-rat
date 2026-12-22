@@ -74,6 +74,7 @@ Every checklist starts with the same two lines, so they are written once here:
 - The quarterly report page for that quarter, if it exists already: `launches`.
 - `Launch/Launches By Quarter.md`: only if the launch falls in a different quarter in UTC than Rocket Lab counts it in.
 - Loose ends in `CLAUDE.md`: a missing patch, video or orbit.
+- The orbit reached and the trackers: not on launch day. The catalogs need a week or two to list and name the satellites, so the weekly check adds the `Achieved Orbit` row and `## Where it is now` later (see "Achieved orbit and trackers" in `CLAUDE.md`).
 
 ### A launch failed, or an investigation moved on
 

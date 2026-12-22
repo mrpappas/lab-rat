@@ -37,6 +37,7 @@ Two earlier attempts, on December 11 and 16, 2025, were called off.
 | **Vehicle**      | [[Electron]]                                                                                   |
 | **Orbit Type**   | [[Orbits#SSO]]                                                                                 |
 | **Target Orbit** | 540 km \| 97.4°                                                                                |
+| **Achieved Orbit** | 535 x 552 km \| 97.41° |
 | **Payload Mass** | < 100 kg                                                                                       |
 | **Recovery**     | No Attempt Likely                                                                              |
 | **Mission Link** | [Bridging The Swarm](https://rocketlabcorp.com/missions/missions-launched/bridging-the-swarm/) |
@@ -49,6 +50,17 @@ Two earlier attempts, on December 11 and 16, 2025, were called off.
 x1 [[KAIST#NEONSAT]]
 
 ![[KAIST#NeonSat]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| NEONSAT-1A | 67614 (2026-019A) | [Track on N2YO](https://www.n2yo.com/?s=67614) |
+| Electron kick stage | 67616 (2026-019C) | Re-entered 2026-03-18 |
+
+Everything catalogued from this launch: [2026-019 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-019)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

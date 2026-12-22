@@ -34,6 +34,7 @@ Navigation satellites such as Europe's Galileo fly much higher. ESA wants to lea
 | **Vehicle**      | [[Electron]]                                                       |
 | **Orbit Type**   | [[Orbits#LEO]]                                                     |
 | **Target Orbit** | 510 km \| 97°                                                      |
+| **Achieved Orbits** | **Celeste IOD-1**: 500 x 521 km \| 97.41°<br>**Celeste IOD-2**: 502 x 519 km \| 97.41° |
 | **Payload Mass** | 50 kg                                                              |
 | **Recovery**     | No Attempt Made                                                    |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/daughter-of-the-stars/ |
@@ -50,6 +51,18 @@ Navigation satellites such as Europe's Galileo fly much higher. ESA wants to lea
 
 ![[ESA#Celeste IOD-2]]
 
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Celeste IOD-1 | 68408 (2026-065A) | [Track on N2YO](https://www.n2yo.com/?s=68408) |
+| Celeste IOD-2 | 68409 (2026-065B) | [Track on N2YO](https://www.n2yo.com/?s=68409) |
+| Electron kick stage | 68411 (2026-065D) | Re-entered 2026-04-16 |
+
+Everything catalogued from this launch: [2026-065 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-065)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

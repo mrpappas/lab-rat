@@ -35,6 +35,7 @@ Rocket Lab has launched every Synspective satellite since 2020. Another 19 missi
 | **Vehicle**      | [[Electron]]                                                   |
 | **Orbit Type**   | [[Orbits#LEO]]                                                 |
 | **Target Orbit** | 573 km \| 50.2°                                                |
+| **Achieved Orbit** | 556 x 579 km \| 50.28° |
 | **Payload Mass** | 100 kg                                                         |
 | **Recovery**     | No Attempt Made                                                |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/eight-days-a-week/ |
@@ -48,6 +49,17 @@ x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
 
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-6 | 68291 (2026-056A) | [Track on N2YO](https://www.n2yo.com/?s=68291) |
+| Electron kick stage | 68293 (2026-056C) | Re-entered 2026-12-07 |
+
+Everything catalogued from this launch: [2026-056 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-056)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

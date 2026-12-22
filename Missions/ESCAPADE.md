@@ -50,6 +50,17 @@ Because it launched outside a standard Earth–Mars transfer window, ESCAPADE fl
 
 ![[Explorer#ESCAPADE]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| ESCAPADE Blue | 66451 (2025-260A) | [NASA Eyes on the Solar System](https://eyes.nasa.gov/apps/solar-system/#/sc_escapade_blue) |
+| ESCAPADE Gold | 66452 (2025-260B) | [NASA Eyes on the Solar System](https://eyes.nasa.gov/apps/solar-system/#/sc_escapade_gold) |
+
+Both spacecraft are on their way to Mars, beyond the reach of the trackers that follow satellites around Earth, so the links go to NASA's own 3D view of the solar system.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked 2026-12-22.
+
 ## Objectives
 
 - Characterize the processes that control the structure of Mars' hybrid magnetosphere, formed by its crustal magnetic fields and the induced field from the solar wind, and how it guides ion flows.

@@ -95,11 +95,12 @@ export function createLaunches(pages: Page[], site: Site) {
         (deal.length ? `<div class="was">\n\nContract: ${deal.join(", ")}\n\n</div>` : ""),
     )
   }
-  type Orbit = { name: string; lo: number; hi: number; tilt: number | null }
+  type Orbit = { name: string; lo: number; hi: number; tilt: number | null; places?: number }
   const num = (s: string) => +s.replace(/,/g, "")
   function aimed(l: Launch): Orbit | null {
     const m = String(l.p.data.target_orbit ?? "").match(/^\s*([\d,.]+)(?: x ([\d,.]+))? km(?: \| ([\d.]+)°)?\s*$/)
-    return m ? { name: "", lo: num(m[1]), hi: num(m[2] ?? m[1]), tilt: m[3] ? +m[3] : null } : null
+    // `places`: how many decimals the target tilt was published with ("97°" is 0, "97.45°" is 2)
+    return m ? { name: "", lo: num(m[1]), hi: num(m[2] ?? m[1]), tilt: m[3] ? +m[3] : null, places: m[3]?.split(".")[1]?.length ?? 0 } : null
   }
   function reached(l: Launch): Orbit[] {
     const raw = l.rows.get("achieved orbit") ?? l.rows.get("achieved orbits") ?? l.rows.get("achieve orbits") ?? ""
@@ -258,8 +259,27 @@ export function createLaunches(pages: Page[], site: Site) {
     const x = (v: number) => 8 + ((v - lo) / gap) * 224
     const strip = (o: Orbit) =>
       `<svg viewBox="0 0 240 26" aria-hidden="true"><line class="rail" x1="0" x2="240" y1="13" y2="13"/><rect class="band" x="${(x(o.lo) - 4).toFixed(1)}" y="6" width="${(x(o.hi) - x(o.lo) + 8).toFixed(1)}" height="14" rx="4"/><line class="aim" x1="${x(a.lo).toFixed(1)}" x2="${x(a.lo).toFixed(1)}" y1="0" y2="26"/></svg>`
-    const rows = got.map((o, i) => `<tr><th scope="row">${esc(o.name || (got.length > 1 ? `Satellite ${i + 1}` : "Payload"))}</th><td class="wide-only">${strip(o)}</td><td class="nw">${o.lo.toLocaleString("en-US")} to ${o.hi.toLocaleString("en-US")} km</td><td class="r">${o.tilt === null ? "–" : `${o.tilt.toFixed(1)}°`}</td></tr>`)
-    return `## Orbit reached\n\n<table class="l-orbit"><thead><tr><th scope="col">Satellite</th><th scope="col" class="wide-only">Against the target</th><th scope="col">Lowest to highest</th><th scope="col" class="r">Tilt</th></tr></thead><tbody>${rows.join("")}</tbody></table><p class="small">The black line marks the ${a.lo.toLocaleString("en-US")} km target. The whole strip covers only ${Math.round(gap)} km.</p>\n`
+    // How far from the target: the middle of each orbit against the target altitude, and the tilt against the target tilt.
+    // A target tilt in whole degrees is too rough to measure against ("97°" stands for any sun-synchronous tilt near it),
+    // so the tilt is only compared when the target was published with a decimal, such as 97.45°.
+    const off = got.map((o) => {
+      const tilt = a.tilt === null || o.tilt === null ? null : o.tilt - a.tilt
+      return { km: (o.lo + o.hi) / 2 - a.lo, tilt: a.places ? tilt : null }
+    })
+    // more than this many km out is not a near miss: the payload was bound elsewhere, or the published target is rough
+    const NEAR = 25
+    const signed = (v: number, unit: string, places = 0) => (+v.toFixed(places) === 0 ? `0${unit}` : `${v > 0 ? "+" : "−"}${Math.abs(v).toFixed(places)}${unit}`)
+    const rows = got.map((o, i) => `<tr><th scope="row">${esc(o.name || (got.length > 1 ? `Satellite ${i + 1}` : "Payload"))}</th><td class="wide-only">${strip(o)}</td><td class="nw">${o.lo.toLocaleString("en-US")} to ${o.hi.toLocaleString("en-US")} km</td><td class="r">${o.tilt === null ? "–" : `${o.tilt.toFixed(1)}°`}</td><td class="r nw">${Math.abs(off[i].km) > NEAR ? "–" : `${signed(off[i].km, " km")}${off[i].tilt === null ? "" : `<br><span>${signed(off[i].tilt!, "°", 2)}</span>`}`}</td></tr>`)
+    const far = Math.max(...off.map((o) => Math.abs(o.km)))
+    const tilts = off.flatMap((o) => (o.tilt === null ? [] : [Math.abs(o.tilt)]))
+    const turn = tilts.length ? Math.max(...tilts) : null
+    const who = got.length > 1 ? (got.length === 2 ? "Both payloads were" : `All ${got.length} payloads were`) : "The payload was"
+    const close = (v: number, unit: string, places: number) => (+v.toFixed(places) === 0 ? `less than ${places ? "0.01" : "1"}${unit}` : `${v.toFixed(places)}${unit}`)
+    const said =
+      far > NEAR
+        ? `<p class="l-miss">${got.length > 1 ? "Not every payload" : "The payload"} ended up near the ${a.lo.toLocaleString("en-US")} km target. A difference this large usually means a payload was bound for a different orbit than the published target, or had moved by the time it was first catalogued, so no distance is given for it.</p>`
+        : `<p class="l-miss">${who} placed within <b>${close(far, " km", 0)}</b> of the ${a.lo.toLocaleString("en-US")} km target altitude${far ? ` (${((far / a.lo) * 100).toFixed(1)}%)` : ""}${turn === null ? "" : ` and within <b>${close(turn, "°", 2)}</b> of the ${a.tilt}° target tilt`}.</p>`
+    return `## Orbit reached\n\n${said}<table class="l-orbit"><thead><tr><th scope="col">Satellite</th><th scope="col" class="wide-only">Against the target</th><th scope="col">Lowest to highest</th><th scope="col" class="r">Tilt</th><th scope="col" class="r">From target</th></tr></thead><tbody>${rows.join("")}</tbody></table><p class="small">The black line marks the ${a.lo.toLocaleString("en-US")} km target. The whole strip covers only ${Math.round(gap)} km. “From target” compares the middle of each orbit, halfway between its lowest and highest point, with the target altitude, and the tilt with the target tilt${a.tilt !== null && turn === null ? " (not given here: the target tilt is only published to the nearest degree)" : ""}. The orbits are the first ones catalogued after deployment, so they can include a satellite’s own early manoeuvres.</p>\n`
   }
 
   // ---------- other launches ----------
@@ -315,6 +335,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const wrong = take(/^What went wrong/i)
     const back = take(/^Return to flight/i)
     const contract = take(/^Contract/i)
+    const tracking = take(/^Where it is now/i)
     let video = take(/Launch Video/i)
     let news = take(/^News/i)
     const posts = [...(video + "\n" + news).matchAll(/!\[[^\]]*\]\((https:\/\/(?:x|twitter)\.com\/[^)]+)\)/g)].map((m) => `![](${m[1]})`)
@@ -332,6 +353,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const page = String(p.data.mission_link ?? "") || l.rows.get("mission link")?.match(/https?:[^)\s]+/)?.[0]
     const go = [
       video.includes("youtu") ? `<a data-no-popover="true" href="#launch-video">Watch the launch</a>` : "",
+      /\]\(https?:/.test(tracking.split("\n").filter((t) => t.startsWith("|")).join("\n")) ? `<a data-no-popover="true" href="#where-it-is-now">Where it is now</a>` : "",
       ...[["Photos", album], ["Press kit", kit], ["Rocket Lab’s page", page]].filter(([, u]) => u).map(([n, u]) => `<a data-no-popover="true" href="${esc(u)}">${n}</a>`),
     ].filter(Boolean).join("") // prettier-ignore
     const steps = [...back.matchAll(/^- (\d{4}-\d\d-\d\d): (.*)$/gm)].map((m) => `<li>\n\n**${day(at(m[1] + " 00:00"))}**\n\n${m[2]}\n\n</li>`)
@@ -348,6 +370,7 @@ export function createLaunches(pages: Page[], site: Site) {
         go ? `<div class="doc-links">${go}</div>` : "",
         `## Key facts\n\n${share}<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,
         accuracy(l),
+        part("Where it is now", tracking ? `<div class="l-track">\n\n${tracking}\n\n</div>` : ""),
         part("What went wrong", wrong ? `<div class="l-cause">\n\n${wrong}\n\n</div>` : ""),
         steps.length ? `## Return to flight\n\n${days ? `<p class="l-gap"><b>${days} days</b> between this launch and the next</p>\n\n` : ""}<ol class="l-steps">${steps.join("")}</ol>\n` : "",
         part("About the mission", intro.trim()),

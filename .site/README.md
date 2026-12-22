@@ -34,6 +34,7 @@ This folder turns the Obsidian vault into the website. Obsidian hides folders th
 - `automation/watch-launches.mjs` is the launch watcher. Once an hour `.github/workflows/watch-launches.yml` runs it. It asks a launch tracker, and opens an issue when a Rocket Lab launch has flown or is close and the archive doesn't show it. `automation/lib.mjs` holds what the watchers share.
 - `automation/agent.md` is what the inbox agent is told to do: the scheduled Claude session that turns inbox issues into pull requests.
 - `automation/weekly.md` is what the weekly check is told to do: catch quiet changes and report on the automation's health. `automation/health.mjs` prints that health report, and `automation/status.mjs` writes it into the issue "Automation status" every three hours (`.github/workflows/status.yml`).
+- `automation/orbits.mjs` prints the orbit a launch reached and the table of its satellites with their trackers, from the public satellite catalogs, ready to copy into the launch page. With `--check` it lists satellites that have since re-entered. It is run by hand and is not part of the build.
 - `automation/ripple-map.md` is the checklist of which pages change for each kind of event (a launch, a release, a filing). It is not part of the build.
 - `overrides/` holds smaller copies of PDFs that are over Cloudflare's 25 MB limit.
 
