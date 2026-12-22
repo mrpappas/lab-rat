@@ -14,12 +14,17 @@
  * The rules are in CLAUDE.md under "Mission pages".
  */
 import path from "node:path"
+import { fileOf, type Shares } from "./share"
+import type { Card } from "./share-card"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Site = {
   url: (dest: string) => string
   /** The address of the small picture of a mission for the list, made from a picture in the vault. "" if the file is missing. */
   thumb: (p: Page, picture: string) => string
+  shares: Shares
+  /** What a page's short link is worked out from: its first path in the vault, which a rename does not change. */
+  key: (p: Page) => string
 }
 
 const LIST = "Missions.md"
@@ -112,6 +117,39 @@ export function createMissions(pages: Page[], site: Site) {
     return ["Launch", String(p.data.launch_window ?? "Not announced"), rocket ? `on ${rocket}` : ""]
   }
 
+  // ---------- the share picture (scripts/share-card.ts): the same facts as the tiles, as plain words ----------
+  const patchOf = (p: Page) => link(String(p.data.launch ?? ""))[0].match(/^(\d+) - /)?.[1]
+  const pictureOf = (p: Page) => (String(p.data.picture ?? "").match(/[^[\]|]+\.\w+/)?.[0] ?? p.body.match(PICTURE)?.[1])?.trim()
+  function cardOf(p: Page): Card {
+    const status = statusOf(p)
+    const [what, when, how] = launch(p)
+    const customers = list(p.data.customer).map((c) => link(c)[1])
+    const role = list(p.data.role)
+    // "$9.95 million (launch)" -> the amount, with the note in brackets under it
+    const [, amount, noted] = String(p.data.contract_value ?? "").trim().match(/^(.*?)\s*(?:\(([^)]*)\))?$/) ?? []
+    // as many customers as fit on two lines, and a count of the rest
+    let named = customers.length
+    while (named > 1 && customers.slice(0, named).join(", ").length > 34) named--
+    const who = { label: customers.length > 1 ? "Customers" : "Customer", value: customers.length > named ? `${customers.slice(0, named).join(", ")} and ${customers.length - named} more` : customers.join(", ") || "Not disclosed" }
+    return {
+      file: `mission-${fileOf(nameOf(p))}`,
+      kind: "Mission",
+      title: nameOf(p),
+      lede: "",
+      filed: p.data.last_checked ? `checked ${day(p.data.last_checked)}` : "",
+      emblem: patchOf(p),
+      accent: "missions",
+      lead: { label: "Status", value: status === "Unknown" ? "Not confirmed" : status, note: plain(String(p.data.headline)).replace(/'/g, "’") },
+      picture: pictureOf(p),
+      who: { label: who.label, name: who.value, role: "" },
+      tiles: [
+        { label: "Rocket Lab’s part", value: role.join(", ") || "Not confirmed", words: true },
+        { label: what, value: when, under: how || undefined, words: true },
+        { label: "Contract", value: amount || "Not disclosed", under: noted ? noted[0].toUpperCase() + noted.slice(1) : undefined, words: true },
+      ],
+    }
+  }
+
   // ---------- one page ----------
   function item(p: Page, body: string, data: Record<string, any>) {
     data.description ??= plain(String(p.data.headline))
@@ -133,6 +171,8 @@ export function createMissions(pages: Page[], site: Site) {
       tile(what, when, how),
       tile("Contract", String(p.data.contract_value ?? "Not disclosed"), plain(String(p.data.contract ?? ""))),
     ]
+    const headline = plain(String(p.data.headline)).replace(/'/g, "’")
+    const share = site.shares.add(p, data, { card: cardOf(p), key: site.key(p), text: `${nameOf(p)}. ${headline}`, description: headline, to: site.url(p.dest), row: true })
     // "- 2025-11-13: Launched" -> a dated row
     body = body.replace(/^## Timeline\n([\s\S]*?)(?=\n## |$(?![\s\S]))/m, (whole, text: string) => {
       const rows = text.replace(/^- (\d{4}(?:-\d\d){0,2}): /gm, (_, d: string) => `- <span class="when">${day(d)}</span> `)
@@ -141,7 +181,7 @@ export function createMissions(pages: Page[], site: Site) {
     return [
       `<div class="filed-by"><p>Mission · ${esc(status === "Unknown" ? "status not confirmed" : status)}</p></div>`,
       `<div class="o-top hw-top">${pic ? `<div class="hw-pic">\n\n![[${pic[1]}]]\n\n</div>` : ""}<div><p class="lede">${esc(plain(String(p.data.headline)))}</p>${customers.length ? `<p class="m-for">For ${customers.map(anchor).join(", ")}</p>` : ""}${buttons}</div></div>`,
-      `<div class="tiles o-tiles hw-tiles">${tiles.join("")}</div>`,
+      `${share}<div class="tiles o-tiles hw-tiles">${tiles.join("")}</div>`,
       body.trim(),
     ].join("\n\n")
   }
@@ -156,9 +196,9 @@ export function createMissions(pages: Page[], site: Site) {
       const kind = kindOf(p)
       const to = esc(site.url(p.dest))
       // the picture: the page's own (`picture`, or the first one on the page), or the patch of its launch, or a drawn sign
-      const own = String(p.data.picture ?? "").match(/[^[\]|]+\.\w+/)?.[0] ?? p.body.match(PICTURE)?.[1]
-      const src = own ? site.thumb(p, own.trim()) : ""
-      const patch = link(String(p.data.launch ?? ""))[0].match(/^(\d+) - /)?.[1]
+      const own = pictureOf(p)
+      const src = own ? site.thumb(p, own) : ""
+      const patch = patchOf(p)
       const thumb = src
         ? `<a class="m-thumb" href="${to}" tabindex="-1" aria-hidden="true"><img src="${esc(src)}" alt="" loading="lazy" width="336" height="252"></a>`
         : patch

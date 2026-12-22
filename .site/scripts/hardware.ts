@@ -19,6 +19,8 @@
  * The rules are in CLAUDE.md under "Hardware pages".
  */
 import path from "node:path"
+import type { Shares } from "./share"
+import { FIGURE, type Card, type Figure } from "./share-card"
 
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Launch = { p: Page; no: string; name: string; date: string; flown: boolean; ok: boolean; vehicle: string }
@@ -29,6 +31,7 @@ type Site = {
   /** Address of a small copy of the page's first picture, or "". */
   thumb: (p: Page) => string
   launches: Launch[]
+  shares: Shares
   /** What the website says about a page that has no text yet, such as Neutron. */
   intro: Record<string, string>
 }
@@ -385,7 +388,7 @@ export function createHardware(pages: Page[], site: Site) {
 
   /** The flight record on the Electron page: a row for each year and a small rocket for each launch, HASTE included,
    *  because Rocket Lab counts those as Electron launches too. Everything comes from the launch pages, so it is never typed. */
-  function flightRecord() {
+  function flightRecord(p: Page, data: Record<string, any>) {
     const all = site.launches.filter((l) => l.flown && /^(?:electron|haste)$/i.test(l.vehicle))
     if (!all.length) return ""
     const isHaste = (l: Launch) => /haste/i.test(l.vehicle)
@@ -396,8 +399,9 @@ export function createHardware(pages: Page[], site: Site) {
     for (const l of all) years.set(l.date.slice(0, 4), [...(years.get(l.date.slice(0, 4)) ?? []), l])
     const most = Math.max(...[...years.values()].map((ls) => ls.length))
     // fairing, second stage, first stage and engines. A failed launch is an outline with a cross, so it does not rest on color alone
-    const rocket = (cls: string, back: boolean) =>
-      `<svg class="fr-${cls}" viewBox="0 0 14 46" aria-hidden="true">${back ? `<path class="fr-chute" d="M1.5 7a5.5 5.5 0 0 1 11 0z"/><path class="fr-line" d="M1.5 7 7 12.5 12.5 7"/>` : ""}<path d="M7 11.5c1.7 1.7 2.5 3.6 2.5 6.3h-5c0-2.7.8-4.6 2.5-6.3zM4.5 18.7h5v4.6h-5zM4.5 24.2h5v16.3h-5zM5 41.3h4l.8 2.7H4.2z"/>${cls === "lost" ? `<path class="fr-cross" d="m2.5 23 9 10M11.5 23l-9 10"/>` : ""}</svg>`
+    const shape = (cls: string, back: boolean) =>
+      `${back ? `<path class="fr-chute" d="M1.5 7a5.5 5.5 0 0 1 11 0z"/><path class="fr-line" d="M1.5 7 7 12.5 12.5 7"/>` : ""}<path d="M7 11.5c1.7 1.7 2.5 3.6 2.5 6.3h-5c0-2.7.8-4.6 2.5-6.3zM4.5 18.7h5v4.6h-5zM4.5 24.2h5v16.3h-5zM5 41.3h4l.8 2.7H4.2z"/>${cls === "lost" ? `<path class="fr-cross" d="m2.5 23 9 10M11.5 23l-9 10"/>` : ""}`
+    const rocket = (cls: string, back: boolean) => `<svg class="fr-${cls}" viewBox="0 0 14 46" aria-hidden="true">${shape(cls, back)}</svg>`
     const said = (l: Launch) =>
       `${l.name}, ${day(l.date.slice(0, 10))}, ${isHaste(l) ? "HASTE, " : ""}${l.ok ? "success" : "failed"}${isBack(l) ? ", booster recovered" : ""}`
     const rows = [...years]
@@ -408,7 +412,59 @@ export function createHardware(pages: Page[], site: Site) {
       .join("")
     const key = (cls: string, back: boolean, n: number, name: string) => (n ? `<li>${rocket(cls, back)}<span><b>${count(n)}</b> ${name}</span></li>` : "")
     const n = (f: (l: Launch) => boolean) => all.filter(f).length
-    return `<div class="flight-record" style="--most:${Math.max(most, 16)}"><p class="fr-title"><small>Flight record</small><b>${many(all.length, "launch", "launches")} since ${all[0].date.slice(0, 4)}, one rocket for each</b></p>${rows}<ul class="fr-key">${key("orbit", false, n((l) => l.ok && !isHaste(l)), "reached orbit")}${key("haste", false, n((l) => l.ok && isHaste(l)), "HASTE, suborbital")}${key("lost", false, n((l) => !l.ok), "failed")}${key("orbit", true, n(isBack), "boosters recovered")}</ul></div>`
+    const heading = `${many(all.length, "launch", "launches")} since ${all[0].date.slice(0, 4)}, one rocket for each`
+
+    // the share picture: the same rows and key, in two columns so the rockets stay large enough to see on a phone
+    function card(): Card {
+      const { width, height } = FIGURE
+      const labels: Figure["labels"] = []
+      const INK: Record<string, string> = { orbit: "var(--ns-on-band)", haste: "var(--c-news)", lost: "var(--c-launch)" }
+      // the colors that .flight-record in custom.scss gives the same shapes
+      const draw = (cls: string, back: boolean, x: number, y: number, tall: number) =>
+        `<g transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) scale(${(tall / 46).toFixed(4)})" fill="${cls === "lost" ? "none" : INK[cls]}"${cls === "lost" ? ` stroke="${INK.lost}" stroke-width=".9"` : ""}>${shape(cls, back)
+          .replace('class="fr-chute"', 'fill="var(--c-money)" stroke="none"')
+          .replace('class="fr-line"', 'fill="none" stroke="var(--c-money)" stroke-width=".8"')
+          .replace('class="fr-cross"', 'stroke-width="1.8"')}</g>`
+      const KEY = 40
+      const GAP = 44
+      const list = [...years]
+      const perColumn = Math.ceil(list.length / 2)
+      const column = (width - GAP) / 2
+      const row = (height - KEY) / perColumn
+      // a year's rockets fit between the year and the count, and a row is never fuller than its height
+      const step = Math.min((column - 104) / most, 30)
+      const tall = Math.min(row - 8, (step - 2) * (46 / 14))
+      const marks = list.map(([y, ls], i) => {
+        const left = i < perColumn ? 0 : column + GAP
+        const top = (i % perColumn) * row
+        const words = top + row / 2 - 13
+        labels.push({ x: left, y: words, text: y, size: 22, bold: true }, { x: left + column, y: words, text: String(ls.length), size: 22, color: "var(--gray)", anchor: "end" })
+        return ls.map((l, k) => draw(kind(l), isBack(l), left + 62 + k * step, top + (row - tall) / 2, tall)).join("")
+      })
+      let x = 0
+      const keys = ([["orbit", false, n((l) => l.ok && !isHaste(l)), "reached orbit"], ["haste", false, n((l) => l.ok && isHaste(l)), "HASTE, suborbital"], ["lost", false, n((l) => !l.ok), "failed"], ["orbit", true, n(isBack), "boosters recovered"]] as const)
+        .filter(([, , k]) => k)
+        .map(([cls, back, k, name]) => {
+          const words = `${k} ${name}`
+          labels.push({ x: x + 20, y: height - 25, text: words, size: 19, color: "var(--ns-on-band-dim)" })
+          const mark = draw(cls, back, x, height - 34, 34)
+          x += 20 + words.length * 9.6 + 40
+          return mark
+        })
+      return {
+        file: "electron-flight-record",
+        kind: `As of ${day(all.at(-1)!.date.slice(0, 10))}`,
+        title: "Electron flight record",
+        lede: `${heading}. HASTE is Electron’s suborbital version.`,
+        filed: "",
+        accent: "hardware",
+        figure: { width, height, labels, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">${marks.join("")}${keys.join("")}</svg>` },
+        tiles: [],
+      }
+    }
+    const text = `Electron flight record: ${heading}`
+    const share = site.shares.add(p, data, { card: card(), key: "electron flight record", text, description: `${text}.`, to: `${site.url(p.dest)}#launches` })
+    return share + `<div class="flight-record" style="--most:${Math.max(most, 16)}"><p class="fr-title"><small>Flight record</small><b>${heading}</b></p>${rows}<ul class="fr-key">${key("orbit", false, n((l) => l.ok && !isHaste(l)), "reached orbit")}${key("haste", false, n((l) => l.ok && isHaste(l)), "HASTE, suborbital")}${key("lost", false, n((l) => !l.ok), "failed")}${key("orbit", true, n(isBack), "boosters recovered")}</ul></div>`
   }
 
   // ---------- one page ----------
@@ -463,7 +519,7 @@ export function createHardware(pages: Page[], site: Site) {
       `<div class="o-top hw-top">${pic}<div>${first ? `<p class="lede">${esc(plain(first))}</p>` : ""}${buttons(top)}</div></div>`,
       facts,
       rest.trim() ? `## About\n\n${site.clean(p, rest.trim())}\n` : "",
-      patches(flights, nameOf(p) === "Electron" && isRocket ? flightRecord() : ""),
+      patches(flights, nameOf(p) === "Electron" && isRocket ? flightRecord(p, data) : ""),
       ...parts,
       siblings(p),
     ]

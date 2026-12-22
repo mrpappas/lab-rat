@@ -6,6 +6,7 @@
  * The optional properties are listed in CLAUDE.md. A fact that is missing is left out or shown as "Not confirmed".
  */
 import path from "node:path"
+import { shareButton } from "./share"
 import type { Card, CardTile } from "./share-card"
 import { assignShortCodes } from "./short-links"
 
@@ -718,7 +719,7 @@ export function createFilings(pages: Page[], site: Site) {
       if (lede) data.socialDescription = lede
     }
     const share = card
-      ? `<div class="f-share"><button type="button" class="share-btn" data-share-link="/s/${shorts.get(f) ?? ""}" data-share-img="/${esc(data.socialImage)}" data-share-name="${esc(card.file)}.png" data-share-text="${esc(lede ? `${f.title}. ${lede}` : f.title)}" aria-haspopup="true" aria-expanded="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Share</button></div>`
+      ? shareButton({ code: shorts.get(f) ?? "", image: data.socialImage, name: card.file, text: lede ? `${f.title}. ${lede}` : f.title })
       : ""
     // a link to another filing shows that filing's title instead of its file name
     const notes = [f.notes, f.rest].filter(Boolean).join("\n\n").replace(/\[\[([^\]|#]+)\]\]/g, (link, to: string) => {
@@ -927,7 +928,7 @@ export const filterScript = `document.addEventListener("nav", () => {
     to.searchParams.set("year", a.dataset.listYear)
     a.href = to.href
   }
-  // the Share button above the key facts of a filing or a launch. On a phone it opens the phone's own share menu with the picture;
+  // the Share button (scripts/share.ts), the same on every page that has one. On a phone it opens the phone's own share menu with the picture;
   // elsewhere a small menu: post on X, copy the link, or save the picture.
   // X's post link can't carry a picture, so "Post on X" copies the picture first and the reader pastes it into the post.
   // The post holds only the link, whose preview is the same picture, so it shows even if nothing is pasted.
@@ -982,6 +983,8 @@ export const filterScript = `document.addEventListener("nav", () => {
       if (!t) return
       if (t.hasAttribute("data-x")) {
         e.preventDefault()
+        // X's own script for posts shown in a page (widgets.js) also opens links like this one, which gave the reader two windows
+        e.stopPropagation()
         // the copy starts straight away, inside the click, as Safari requires; the picture is handed over when it has arrived
         if (canCopy) {
           try { await navigator.clipboard.write([new ClipboardItem({ "image/png": load() })]) } catch {}

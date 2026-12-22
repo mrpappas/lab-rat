@@ -14,11 +14,15 @@
  * The drawing is a side view of our own, to scale. A part is drawn if its heading is one of the names in DRAWN_AS.
  * The rules are in CLAUDE.md under "Neutron build status".
  */
+import type { Shares } from "./share"
+import { FIGURE, type Card, type Figure } from "./share-card"
+
 type Page = { src: string; dest: string; data: Record<string, any>; body: string }
 type Site = {
   url: (dest: string) => string
   /** Cleans text that stays as it was written. */
   clean: (p: Page, body: string) => string
+  shares: Shares
 }
 
 export const BUILD_STATUS = "Hardware/Launch Vehicles/Neutron Build Status.md"
@@ -251,6 +255,65 @@ export function createBuildStatus(pages: Page[], site: Site) {
       .join("")}</div>`
   }
 
+  // ---------- the share picture (scripts/share-card.ts): the small drawing, and every part with its status ----------
+  function shareCard(): Card {
+    const { width, height } = FIGURE
+    const labels: Figure["labels"] = []
+    const color = (k: string) => `var(--ns-${k})`
+    /** A filled dot, or a ring for "not confirmed", as on the page. */
+    const dot = (k: string, x: number, y: number, r: number) => (k === "unknown" ? `<circle cx="${x}" cy="${y}" r="${r - 1}" fill="none" stroke="${color(k)}" stroke-width="2"/>` : `<circle cx="${x}" cy="${y}" r="${r}" fill="${color(k)}"/>`)
+    // the drawing of the banner, with the rules that custom.scss gives it written out
+    const style = `<style>${order.map((k) => `.s-${k} .sh{stroke:${color(k)}}`).join("")}.sh{stroke-width:4;stroke-linejoin:round}.s-unknown .sh{fill:var(--ns-ghost);fill-opacity:.5;stroke-dasharray:5 4}${[1, 2, 3, 4].map((i) => `#ns-sheen stop:nth-child(${i}){stop-color:var(--ns-body-${i})}`).join("")}</style>`
+    const [, , vw, vh] = VIEW.mini
+    const tall = height - 16
+    const wide = (tall * vw) / vh
+    const rocketDrawing = drawing(true).replace(/^<svg [^>]*>/, `<svg x="24" y="8" width="${wide.toFixed(1)}" height="${tall}" viewBox="${VIEW.mini.join(" ")}">${style}`)
+    // the bar of counts
+    const left = 24 + wide + 40
+    const across = width - left
+    let x = left
+    const bar = counts
+      .filter(([, n]) => n)
+      .map(([k, n]) => {
+        const w = (across * n) / parts.length
+        const piece = `<rect x="${x.toFixed(1)}" y="4" width="${(w - 3).toFixed(1)}" height="14" fill="${k === "unknown" ? "none" : color(k)}"${k === "unknown" ? ` stroke="${color(k)}" stroke-width="2" stroke-dasharray="5 4"` : ""}/>`
+        x += w
+        return piece
+      })
+      .join("")
+    x = left
+    const key = counts
+      .filter(([, n]) => n)
+      .map(([k, n]) => {
+        const words = `${n} ${WORD[k]}`
+        labels.push({ x: x + 22, y: 28, text: words, size: 19, bold: true })
+        const mark = dot(k, x + 7, 40, 7)
+        x += 22 + words.length * 10 + 24
+        return mark
+      })
+      .join("")
+    // every part, in two columns
+    const rows = Math.ceil(parts.length / 2)
+    const step = Math.min(44, (height - 72) / rows)
+    const column = (across - 36) / 2
+    const lines = parts.map((q, i) => {
+      const at = left + (i < rows ? 0 : column + 36)
+      const y = 72 + (i % rows) * step
+      labels.push({ x: at + 22, y: y + step / 2 - 12, text: q.name, size: 20, bold: true }, { x: at + column, y: y + step / 2 - 11, text: labelOf(q).length > 16 ? WORD[cls(q)].replace(/^./, (ch) => ch.toUpperCase()) : labelOf(q), size: 18, color: "var(--gray)", anchor: "end" })
+      return `<path d="M${at.toFixed(1)} ${y.toFixed(1)}h${column.toFixed(1)}" stroke="var(--ns-ghost)" stroke-width="1"/>${dot(cls(q), at + 7, y + step / 2, 7)}`
+    })
+    return {
+      file: "neutron-build-status",
+      kind: checked ? `As of ${day(checked)}` : "Build status",
+      title: "Neutron build status",
+      lede: "Where every major part of the first Neutron stands, each step from a named source.",
+      filed: "",
+      accent: "hardware",
+      figure: { width, height, labels, svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">${rocketDrawing}${bar}${key}${lines.join("")}</svg>` },
+      tiles: [],
+    }
+  }
+
   function build(p: Page, data: Record<string, any>) {
     data.title = String(p.data.title ?? "Neutron build status").trim()
     data.description ??= plain(p.data.headline)
@@ -259,10 +322,20 @@ export function createBuildStatus(pages: Page[], site: Site) {
     const [gate] = text(/^summary$/i).split(/\n\s*\n/)
     const how = text(/^how to read this$/i)
     const first = String(rocket?.data.first_launch ?? "")
+    const said = counts.filter(([, n]) => n).map(([k, n]) => `${n} ${WORD[k]}`).join(", ")
+    const share = site.shares.add(p, data, {
+      card: shareCard(),
+      key: "neutron build status",
+      text: `Neutron build status: ${said}`,
+      description: `Where every major part of the first Neutron stands: ${said}.`,
+      to: site.url(p.dest),
+      row: true,
+    })
     const facts = [checked && `Checked ${day(checked)}`, newest && `Newest source ${day(newest)}`, `${sources.size} sources`, first && `First launch: ${first.replace(/^./, (c) => c.toLowerCase())}`].filter(Boolean)
     return [
       `<div class="filed-by"><p>${rocket ? `<a class="internal" href="${esc(site.url(rocket.dest))}">Neutron</a> · ` : ""}${esc(facts.join(" · "))}</p></div>`,
       `<p class="lede">${esc(plain(p.data.headline))}</p>`,
+      share,
       `<div class="ns-page">`,
       `<div class="ns-sum">${bar("div")}${keys("p", true)}</div>`,
       gate ? `<div class="ns-gate">\n\n${site.clean(p, gate)}\n\n</div>` : "",
