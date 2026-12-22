@@ -52,6 +52,17 @@ It was Rocket Lab's fifth launch for Capella since 2020, and the first since [[0
 
 ![[Capella Space#Acadia]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Capella-13 (Acadia-3) | 60419 (2024-142A) | [Track on N2YO](https://www.n2yo.com/?s=60419) |
+| Electron kick stage | 60420 (2024-142B) | [Track on N2YO](https://www.n2yo.com/?s=60420) |
+
+Everything catalogued from this launch: [2024-142 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-142)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

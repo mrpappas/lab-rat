@@ -49,6 +49,19 @@ Each satellite is the size of a shoebox. From separate orbits, the two cross the
 
 x1 PREFIRE satellite, a shoebox-size CubeSat for [[NASA]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| PREFIRE 2 | 59881 (2024-099A) | [Track on N2YO](https://www.n2yo.com/?s=59881) |
+| Electron kick stage | 59883 (2024-099C) | Re-entered 2025-06-01 |
+
+Everything catalogued from this launch: [2024-099 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-099)
+
+Both catalogs list the satellite of this launch as PREFIRE 2, and the one launched in June 2024 as PREFIRE 1.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

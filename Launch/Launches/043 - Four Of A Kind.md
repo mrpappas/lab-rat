@@ -50,6 +50,22 @@ After the launch, Electron's first stage came down in the ocean and was recovere
 
 x4 satellites for [[NorthStar Earth & Space]], built and operated by [[Spire Global]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| NorthStar 1 | 58899 (2024-022A) | [Track on N2YO](https://www.n2yo.com/?s=58899) |
+| NorthStar 2 | 58900 (2024-022B) | [Track on N2YO](https://www.n2yo.com/?s=58900) |
+| NorthStar 3 | 58902 (2024-022D) | Re-entered 2026-06-13 |
+| NorthStar 4 | 58903 (2024-022E) | [Track on N2YO](https://www.n2yo.com/?s=58903) |
+| Electron kick stage | 58901 (2024-022C) | [Track on N2YO](https://www.n2yo.com/?s=58901) |
+
+Everything catalogued from this launch: [2024-022 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-022)
+
+The catalogs list the four satellites under Spire's names for them: Lemur-2 Nimbus2000, Valhalla, Oba-Ni-Jesu and Cael.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

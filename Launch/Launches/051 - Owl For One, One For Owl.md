@@ -51,6 +51,17 @@ x1 [[Synspective#StriX]] 'StriX-4'
 
 ![[Synspective#StriX]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-4 | 60352 (2024-137A) | [Track on N2YO](https://www.n2yo.com/?s=60352) |
+| Electron kick stage | 60353 (2024-137B) | Re-entered 2025-04-04 |
+
+Everything catalogued from this launch: [2024-137 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-137)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

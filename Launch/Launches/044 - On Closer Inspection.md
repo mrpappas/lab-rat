@@ -51,6 +51,17 @@ That made the launch unusually exact. Rocket Lab got the final orbit only 20 day
 
 x1 ADRAS-J (Active Debris Removal by Astroscale-Japan), a 150 kg inspection satellite for [[Astroscale-Japan]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| ADRAS-J | 58992 (2024-034A) | Re-entered 2026-12-07 |
+| Electron kick stage | 58993 (2024-034B) | Re-entered 2026-09-08 |
+
+Everything catalogued from this launch: [2024-034 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-034)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

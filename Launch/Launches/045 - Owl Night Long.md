@@ -49,6 +49,17 @@ Rocket Lab had launched all of Synspective's satellites so far: [[017 - The Owl'
 x1 [[Synspective#StriX]] - "StriX-3"
 
 ![[Synspective#StriX]]
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-3 | 59224 (2024-047A) | [Track on N2YO](https://www.n2yo.com/?s=59224) |
+| Electron kick stage | 59225 (2024-047B) | [Track on N2YO](https://www.n2yo.com/?s=59225) |
+
+Everything catalogued from this launch: [2024-047 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-047)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">
