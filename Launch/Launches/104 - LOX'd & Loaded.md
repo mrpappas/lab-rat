@@ -3,7 +3,7 @@ tags:
  - launch
  - electron
 mission_name: LOX'd & Loaded
-launch_date: 2026-12-23 01:45
+launch_date: 2026-12-23 04:45
 outcome: "⌛"
 customer:
  - "[[NASA]]"
@@ -23,11 +23,11 @@ mission_link: https://rocketlabcorp.com/missions/launches/loxsat/
 
 "LOX'd & Loaded" is a dedicated Electron launch for [[Eta Space]] and [[NASA]], planned from [[Launch Complex 1]] in New Zealand. It carries [[LOXSAT]], which will store liquid oxygen in orbit for nine months without boil-off and transfer it between tanks, a step toward propellant depots. Rocket Lab also built the [[Photon]] spacecraft that carries the payload, and will operate it.
 
-[Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 23, 2026 at 2:45 p.m. New Zealand time, which is 2026-12-23 01:45 UTC. The date has moved twice: [Eta Space](https://etaspace.com/loxsat) first gave 2026-12-21 01:45 UTC, and Rocket Lab's page gave 2026-12-22 01:45 UTC until December 21. Rocket Lab's page does not name the launch pad or the mass of the spacecraft.
+[Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) and its [post of December 22](https://x.com/RocketLab/status/2135472121287745999) give the launch as no earlier than December 23, 2026 at 5:45 p.m. New Zealand time, which is 2026-12-23 04:45 UTC. The target has moved three times: [Eta Space](https://etaspace.com/loxsat) first gave 2026-12-21 01:45 UTC, Rocket Lab's page gave 2026-12-22 01:45 UTC until December 21 and then 2026-12-23 01:45 UTC, and on December 22 it moved the time on that day three hours later, to 04:45 UTC. Neither gives a reason for the later time. Rocket Lab's page does not name the launch pad or the mass of the spacecraft.
 
 | **Mission Name** | LOX'd & Loaded                                      |
 | ---------------- | --------------------------------------------------- |
-| **Launch Date**  | No earlier than 2026-12-23 01:45 UTC                |
+| **Launch Date**  | No earlier than 2026-12-23 04:45 UTC                |
 | **Outcome**      | ⌛ Not flown yet                                     |
 | **Customer**     | [[NASA]], [[Eta Space]]                             |
 | **Location**     | [[Launch Complex 1]]                                |
