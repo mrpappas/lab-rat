@@ -55,7 +55,7 @@ x4 satellites, not confirmed by the [[National Reconnaissance Office (NRO)|NRO]]
 
 | Object | Catalog number | Live position |
 | --- | --- | --- |
-| USA 352 | 59288 (2024-053A) | [Track on N2YO](https://www.n2yo.com/?s=59288) |
+| USA 352 | 59288 (2024-053A) | No public tracker: its orbit data is not published |
 | Mola | 59289 (2024-053B) | [Track on N2YO](https://www.n2yo.com/?s=59289) |
 | AeroCube 16A | 59290 (2024-053C) | [Track on N2YO](https://www.n2yo.com/?s=59290) |
 | AeroCube 16B | 59291 (2024-053D) | [Track on N2YO](https://www.n2yo.com/?s=59291) |
