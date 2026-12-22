@@ -218,7 +218,7 @@ export function createLaunchLists(site: Site) {
       data.cssclasses = [...list(data.cssclasses), "launch-lists"]
       const src = p.src as Src
       const body: Record<Src, () => string[]> = {
-        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
+        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched since its first test in ${flown[0].date.slice(0, 4)}${nextUp.length ? ", and the launches coming next" : ""}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
         "Launch/Launches By Year.md": () => [yearBars(), race(), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
         "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
