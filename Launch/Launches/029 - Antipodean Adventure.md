@@ -54,7 +54,7 @@ A classified payload from the [[National Reconnaissance Office (NRO)]] and Austr
 
 | Object | Catalog number | Live position |
 | --- | --- | --- |
-| USA 335 | 53352 (2022-091A) | [Track on N2YO](https://www.n2yo.com/?s=53352) |
+| USA 335 | 53352 (2022-091A) | No public tracker: its orbit data is not published |
 | Electron kick stage | 53354 (2022-091C) | [Track on N2YO](https://www.n2yo.com/?s=53354) |
 
 Everything catalogued from this launch: [2022-091 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-091)
