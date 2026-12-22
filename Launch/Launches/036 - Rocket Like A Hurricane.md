@@ -48,6 +48,18 @@ TROPICS is a group of four small satellites that measure the rain and strength o
 
 x2 TROPICS satellites, small storm-watching CubeSats for [[NASA]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| TROPICS SV05 | 56442 (2023-062A) | Re-entered 2025-12-04 |
+| TROPICS SV06 | 56444 (2023-062C) | Re-entered 2025-10-25 |
+| Electron kick stage | 56443 (2023-062B) | Re-entered 2025-04-09 |
+
+Everything catalogued from this launch: [2023-062 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-062)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

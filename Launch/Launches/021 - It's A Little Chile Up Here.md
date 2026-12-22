@@ -51,6 +51,17 @@ x1 Monolith (STP-27RM), a research satellite for the [[U.S. Space Force]]
 
 More about the satellite: [SpaceNews](https://spacenews.com/electron-rocket-successfully-launches-satellite-for-us-space-force-from-rocket-lab-usaaeurs-new-zealand-launch-site/), and the [New Zealand government's permit (PDF)](https://www.mbie.govt.nz/dmsdocument/16454-permitting-decision-summary-stp-27rm-monolith-us-air-force-research-laboratory-united-states-air-force-pdf)
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Monolith | 49052 (2021-068A) | [Track on N2YO](https://www.n2yo.com/?s=49052) |
+| Electron kick stage | 49054 (2021-068C) | Re-entered 2022-10-13 |
+
+Everything catalogued from this launch: [2021-068 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2021-068)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

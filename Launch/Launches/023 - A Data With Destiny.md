@@ -53,6 +53,18 @@ x2 [[BlackSky#BlackSky Gen-2]]
 ![[BlackSky#BlackSky Gen-2]]
 
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Global-16 | 49950 (2021-120B) | [Track on N2YO](https://www.n2yo.com/?s=49950) |
+| Global-17 | 49949 (2021-120A) | [Track on N2YO](https://www.n2yo.com/?s=49949) |
+| Electron kick stage | 49953 (2021-120E) | Re-entered 2021-12-14 |
+
+Everything catalogued from this launch: [2021-120 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2021-120)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

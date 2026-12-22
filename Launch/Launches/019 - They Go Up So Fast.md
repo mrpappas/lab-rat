@@ -46,6 +46,7 @@ The seventh was Rocket Lab's own. [[Photon]] Pathstone stayed in orbit to try ou
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                                                                                                        |
 | **Payload Mass** | Unknown                                                                                                                                                                               |
 | **Target Orbit** | 450 km and 550 km &#124; 45°                                                                                                                                                          |
+| **Achieved Orbits** | **BlackSky Global-9**: 448 x 460 km \| 45.00°<br>**Photon Pathstone**: 448 x 457 km \| 45.00°<br>**Centauri 3**: 542 x 558 km \| 45.00°<br>**Myriota 7**: 543 x 558 km \| 45.00°<br>**M2-A**: 544 x 559 km \| 45.00°<br>**M2-B**: 545 x 558 km \| 45.00°<br>**Veery Hatchling**: 538 x 558 km \| 45.00°<br>**Gunsmoke-J 3**: 547 x 558 km \| 45.00° |
 | **Recovery**     | No Attempt                                                                                                                                                                            |
 | **Mission Link** | [They Go Up So Fast](https://rocketlabcorp.com/missions/launches/they-go-up-so-fast/)                                                                                     |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/Flight-19-They-Go-Up-So-Fast-Press-Kit-small.pdf)                                                                            |
@@ -60,6 +61,25 @@ The seventh was Rocket Lab's own. [[Photon]] Pathstone stayed in orbit to try ou
 - x1 weather satellite test for [[Care Weather]]
 - x1 technology test for the [[U.S. Army Space and Missile Defense Command]], arranged by [[TriSept]]
 - x1 [[Photon]] Pathstone, Rocket Lab's own spacecraft
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| BlackSky Global-9 | 47971 (2021-023G) | [Track on N2YO](https://www.n2yo.com/?s=47971) |
+| Photon Pathstone | 47972 (2021-023H) | Re-entered 2023-03-14 |
+| Centauri 3 | 47966 (2021-023B) | Re-entered 2024-06-21 |
+| Myriota 7 | 47968 (2021-023D) | Re-entered 2024-12-04 |
+| M2-A | 47967 (2021-023C) | Re-entered 2025-04-02 |
+| M2-B | 47973 (2021-023J) | Re-entered 2025-03-29 |
+| Veery Hatchling | 47965 (2021-023A) | Re-entered 2024-03-22 |
+| Gunsmoke-J 3 | 47969 (2021-023E) | Re-entered 2025-04-24 |
+
+Everything catalogued from this launch: [2021-023 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2021-023)
+
+Photon Pathstone was the kick stage of this launch, so there is no separate kick stage. M2 flew as one satellite and split into M2-A and M2-B in orbit: M2-B's orbit is the one catalogued on 2021-09-09.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

@@ -48,6 +48,20 @@ It was Capella's second launch with Rocket Lab, after [[014 - I Can't Believe It
 
 x2 Whitney radar satellites for [[Capella Space]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Whitney 8 | 55909 (2023-035B) | Re-entered 2025-05-05 |
+| Whitney 7 | 55910 (2023-035C) | Re-entered 2025-03-29 |
+| Electron kick stage | 55908 (2023-035A) | [Track on N2YO](https://www.n2yo.com/?s=55908) |
+
+Everything catalogued from this launch: [2023-035 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-035)
+
+The catalogs list Whitney 7 and 8 as Capella 9 and Capella 10.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

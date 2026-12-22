@@ -49,6 +49,18 @@ TROPICS is a group of four small satellites that pass over tropical storms again
 
 x2 TROPICS satellites, small storm-watching CubeSats for [[NASA]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| TROPICS SV03 | 56753 (2023-073B) | Re-entered 2025-12-11 |
+| TROPICS SV07 | 56754 (2023-073C) | Re-entered 2025-09-05 |
+| Electron kick stage | 56752 (2023-073A) | Re-entered 2025-05-16 |
+
+Everything catalogued from this launch: [2023-073 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-073)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## 📽️ Launch Video
 
 <div class="responsive-video">
