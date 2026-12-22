@@ -36,6 +36,8 @@ export function createLaunchLists(site: Site) {
   const coming = all.filter((l) => !l.flown)
   const newest = flown.at(-1)!
   const lastYear = newest.date.slice(0, 4)
+  /** The day the site is built. */
+  const built = new Date().toISOString().slice(0, 10)
   const years = Array.from({ length: +lastYear - +flown[0].date.slice(0, 4) + 1 }, (_, i) => String(+flown[0].date.slice(0, 4) + i))
   const inYear = (y: string) => flown.filter((l) => l.date.startsWith(y))
   const rate = (ls: Launch[]) => `${Math.round((ls.filter((l) => l.ok).length / ls.length) * 1000) / 10}%`
@@ -210,12 +212,14 @@ export function createLaunchLists(site: Site) {
       )
       .join("")}</div><p class="small">Stronger color means more launches. Select a quarter to see them.</p>`
   }
-  /** Launches in the twelve months up to the end of each month. */
+  /** Launches in the twelve months up to the start of each month, the newest launch and today. It ends today so that its last number is the one in the "Last 12 months" panel. */
   function rollChart(W: number, H: number) {
     const L = 34, R = 46, T = 22, B = 30 // prettier-ignore
     const ends: number[] = []
-    for (let y = +years[0] + 1, m = 1; Date.UTC(y, m, 1) <= at(newest.date); m === 12 ? (y++, (m = 1)) : m++) ends.push(Date.UTC(y, m, 1))
-    ends.push(at(newest.date) + DAY)
+    for (let y = +years[0] + 1, m = 1; Date.UTC(y, m, 1) <= at(built); m === 12 ? (y++, (m = 1)) : m++) ends.push(Date.UTC(y, m, 1))
+    // the end of the newest launch's day, so the line shows that launch, and the end of today
+    for (const d of [newest.date, built]) if (!ends.includes(at(d) + DAY)) ends.push(at(d) + DAY)
+    ends.sort((a, b) => a - b)
     const back = (t: number) => Date.UTC(new Date(t).getUTCFullYear() - 1, new Date(t).getUTCMonth(), new Date(t).getUTCDate())
     const vals = ends.map((t) => flown.filter((l) => at(l.date) < t && at(l.date) >= back(t)).length)
     const top = Math.ceil((Math.max(...vals) + 1) / 5) * 5
@@ -240,29 +244,48 @@ export function createLaunchLists(site: Site) {
         { x: ex + 14, y: ey - 16, text: String(last), size: 26, bold: true },
       ],
     }
-    return { svg, figure, last }
+    return { svg, figure }
   }
-  function rolling(p: Page, data: Record<string, any>) {
-    const { svg, last } = rollChart(760, 270)
-    // the count belongs to the day of the newest launch, and the picture says so: the tiles on the page count back from today
-    const heading = `${many(last, "launch")} in the 12 months to ${show(newest.date)}`
-    const text = `Rocket Lab: ${heading}`
-    const share = site.shares.add(p, data, {
-      card: chartCard("launches-in-12-months", "Launches in any 12 months", `${heading}, the day of the newest launch. Each point counts the 12 months before it.`, rollChart(FIGURE.width, FIGURE.height).figure),
-      key: "launches in any 12 months",
-      text,
-      description: `${text}.`,
-      to: `${site.url(p.dest)}#launches-in-any-12-months`,
+  function rolling() {
+    return `## Trailing 12-month launches\n\n<div class="charts ll-roll">${rollChart(760, 270).svg}</div><p class="small">Each point counts the launches in the 12 months before it. The line ends on ${show(built)}, when this page was last updated.</p>\n`
+  }
+  /** The three panels above that chart. The numbers are for the day the site was built, and the script in the browser counts them again for today, by the same rule. */
+  const PERIODS = ([["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]] as const).map(([d, name]) => {
+    const age = (l: Launch) => Math.floor((at(built) - at(l.date)) / DAY)
+    const count = (from: number, to: number) => flown.filter((l) => age(l) >= from && age(l) < to).length
+    return { d, name, now: count(0, +d), prior: count(+d, +d * 2), before: `in the ${name.slice(5)} before` }
+  })
+  /** The panels, with the page's Share button above them. Its picture holds the panels and the chart, as on the page. */
+  function periods(p: Page, data: Record<string, any>) {
+    const { width, height } = FIGURE
+    const [tall, gap] = [104, 12]
+    const chart = rollChart(width, height - tall - gap)
+    const wide = (width - 2 * gap) / 3
+    const panels = PERIODS.map((k, i) => {
+      const x = i * (wide + gap)
+      // the last panel is filled, as on the page, where its launches are the ones listed
+      const [ink, dim] = i === 2 ? ["var(--ink)", "var(--ink)"] : [undefined, "var(--gray)"]
+      return {
+        svg: `<rect x="${x}" width="${wide}" height="${tall}" rx="8" fill="var(--${i === 2 ? "c-launch" : "tile"})"/>`,
+        labels: [
+          { x: x + 18, y: 10, text: k.name, size: 18, bold: true, color: ink },
+          { x: x + 18, y: 27, text: String(k.now), size: 40, bold: true, color: ink },
+          { x: x + 18, y: 74, text: `${k.prior} ${k.before}`, size: 16, color: dim },
+        ],
+      }
     })
-    return `## Launches in any 12 months\n\n${share}<div class="charts ll-roll">${svg}</div><p class="small">Each point counts the launches in the 12 months before it. The line ends at the newest launch, on ${show(newest.date)}.</p>\n`
-  }
-  /** The numbers here are for the day the site was built. The script in the browser counts them again for today. */
-  function periods() {
-    const now = Date.now()
-    const within = (from: number, to: number) => flown.filter((l) => at(l.date) >= now - from * DAY && at(l.date) < now - to * DAY).length
-    return `<div class="tiles ll-periods">${([["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]] as const)
-      .map(([d, name]) => `<button type="button" class="tile-num" data-set="period" data-value="${d}" aria-pressed="${d === "365"}"><span class="top">${name}</span><span class="num">${within(+d, 0)}</span><span class="was"><span class="prior">${within(+d * 2, +d)}</span> in the ${name.slice(5)} before</span></button>`)
-      .join("")}</div>`
+    const figure: Figure = {
+      width,
+      height,
+      svg: `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}">${panels.map((k) => k.svg).join("")}<g transform="translate(0 ${tall + gap})">${chart.figure.svg.replace(/^<svg[^>]*>|<\/svg>$/g, "")}</g></svg>`,
+      labels: [...panels.flatMap((k) => k.labels), ...chart.figure.labels.map((l) => ({ ...l, y: l.y + tall + gap }))],
+    }
+    // the panels and the end of the line both count back from the day the picture was drawn, so the picture gives that day
+    const card = { ...chartCard("launches-in-12-months", "Trailing 12-month launches", `Rocket Lab launches. Each point on the line counts the 12 months before it.`, figure), kind: `As of ${show(built)}` }
+    const text = `Rocket Lab: ${PERIODS.map((k) => `${k.now} in the ${k.name.toLowerCase()}`).join(", ").replace(" in", " launches in")}, as of ${show(built)}`
+    // the key keeps the chart's first name, because the short link is worked out from it
+    const share = site.shares.add(p, data, { card, key: "launches in any 12 months", text, description: `${text}.`, to: site.url(p.dest), row: true })
+    return `${share}<div class="tiles ll-periods">${PERIODS.map((k) => `<button type="button" class="tile-num" data-set="period" data-value="${k.d}" aria-pressed="${k.d === "365"}"><span class="top">${k.name}</span><span class="num">${k.now}</span><span class="was"><span class="prior">${k.prior}</span> ${k.before}</span></button>`).join("")}</div>`
   }
 
   // ---------- the list ----------
@@ -331,7 +354,7 @@ export function createLaunchLists(site: Site) {
         "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched since its first test in ${flown[0].date.slice(0, 4)}${nextUp.length ? ", and the launches coming next" : ""}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
         "Launch/Launches By Year.md": () => [yearBars(p, data), race(p, data), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(p, data), remarks(p), "## Launches", launchTable("quarter")],
-        "Launch/Launches Trailing.md": () => [periods(), rolling(p, data), "## Launches", launchTable("", { period: "365" })],
+        "Launch/Launches Trailing.md": () => [periods(p, data), rolling(), "## Launches", launchTable("", { period: "365" })],
       }
       return [...body[src]()].filter(Boolean).join("\n\n") + "\n"
     },
