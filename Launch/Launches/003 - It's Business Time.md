@@ -36,6 +36,7 @@ Electron first reached a stretched-out orbit. Its small upper stage then lifted 
 | **Vehicle**      | [[Electron]]                                                                                     |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                |
 | **Target Orbit** | 500 km &#124; 85°                                                                                |
+| **Achieved Orbits** | **CICERO-10**: 490 x 515 km \| 85.04°<br>**NABEO**: 496 x 512 km \| 85.03°<br>**IRVINE01**: 496 x 517 km \| 85.03°<br>**Proxima I**: 491 x 517 km \| 85.03°<br>**Proxima II**: 490 x 514 km \| 85.03°<br>**Lemur-2-Zupanski**: 499 x 517 km \| 85.04°<br>**Lemur-2-Chanusiak**: 497 x 518 km \| 85.03° |
 | **Payload Mass** | 45 kg                                                                                            |
 | **Recovery**     | No Attempt                                                                                       |
 | **Mission Link** | [It's Business Time](https://rocketlabcorp.com/missions/launches/its-business-time/) |
@@ -50,6 +51,24 @@ Seven payloads, including:
 - satellites for [[Spire Global]], [[Tyvak Nano-Satellite Systems]] and [[Fleet Space]]
 - a satellite from the Irvine CubeSat STEM Program
 - a drag sail test from HPS
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| CICERO-10 | 43690 (2018-088A) | Re-entered 2024-07-20 |
+| NABEO | 43692 (2018-088C) | Re-entered 2023-11-10 |
+| IRVINE01 | 43693 (2018-088D) | Re-entered 2023-01-31 |
+| Proxima I | 43694 (2018-088E) | Re-entered 2024-05-18 |
+| Proxima II | 43696 (2018-088G) | Re-entered 2024-05-20 |
+| Lemur-2-Zupanski | 43695 (2018-088F) | Re-entered 2023-10-04 |
+| Lemur-2-Chanusiak | 43697 (2018-088H) | Re-entered 2023-08-31 |
+
+Everything catalogued from this launch: [2018-088 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2018-088)
+
+NABEO, a drag sail test, stayed attached to the kick stage, so the two share one catalog entry.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

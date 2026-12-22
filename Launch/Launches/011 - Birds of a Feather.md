@@ -35,6 +35,7 @@ Electron's first stage was guided back through the atmosphere, as on [[010 - Run
 | **Vehicle**      | [[Electron]]                                                                                        |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                   |
 | **Target Orbit** | 400 km &#124; 37°                                                                                   |
+| **Achieved Orbit** | 586 x 588 km \| 70.00° |
 | **Payload Mass** | Classified                                                                                          |
 | **Recovery**     | Controlled (Atmosphere Test)                                                                        |
 | **Mission Link** | [Birds of a Feather](https://rocketlabcorp.com/missions/launches/birds-of-a-feather/)   |
@@ -46,6 +47,19 @@ Electron's first stage was guided back through the atmosphere, as on [[010 - Run
 ## Payload
 
 A classified payload from the [[National Reconnaissance Office (NRO)]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| USA 294 | 45110 (2020-007A) | No public tracker: its orbit data is not published |
+| Electron kick stage | 45111 (2020-007B) | Re-entered 2026-03-21 |
+
+Everything catalogued from this launch: [2020-007 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2020-007)
+
+The satellite is classified and no orbit data is published for it, so no tracker can show it. Its orbit here is the one GCAT lists.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

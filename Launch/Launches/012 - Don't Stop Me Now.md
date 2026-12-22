@@ -43,6 +43,7 @@ Rocket Lab had launched for the first two before, on [[011 - Birds of a Feather]
 | **Vehicle**      | [[Electron]]                                                                                       |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                  |
 | **Target Orbit** | 570 x 590 km &#124; 97.75°                                                                         |
+| **Achieved Orbits** | **USA 301**: 585 x 600 km \| 97.70°<br>**USA 302**: 585 x 600 km \| 97.70°<br>**USA 303**: 585 x 600 km \| 97.70°<br>**ANDESITE**: 582 x 600 km \| 97.71°<br>**M2 Pathfinder**: 586 x 602 km \| 97.70° |
 | **Payload Mass** | Classified                                                                                         |
 | **Recovery**     | No Attempt                                                                                         |
 | **Mission Link** | [Don't Stop Me Now](https://rocketlabcorp.com/missions/launches/dont-stop-me-now/)     |
@@ -56,6 +57,23 @@ Rocket Lab had launched for the first two before, on [[011 - Birds of a Feather]
 - x3 classified satellites for the [[National Reconnaissance Office (NRO)]]
 - x1 ANDESITE for [[Boston University]], launched by [[NASA]]'s program for student satellites
 - x1 M2 Pathfinder for [[UNSW Canberra Space]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| USA 301 | 45723 (2020-037A) | No public tracker: its orbit data is not published |
+| USA 302 | 45724 (2020-037B) | No public tracker: its orbit data is not published |
+| USA 303 | 45725 (2020-037C) | No public tracker: its orbit data is not published |
+| ANDESITE | 45726 (2020-037D) | [Track on N2YO](https://www.n2yo.com/?s=45726) |
+| M2 Pathfinder | 45727 (2020-037E) | [Track on N2YO](https://www.n2yo.com/?s=45727) |
+| Electron kick stage | 45728 (2020-037F) | [Track on N2YO](https://www.n2yo.com/?s=45728) |
+
+Everything catalogued from this launch: [2020-037 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2020-037)
+
+The three USA satellites are classified and no orbit data is published for them, so no tracker can show them. Their orbits here are the ones GCAT lists.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

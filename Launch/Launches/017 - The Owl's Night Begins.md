@@ -49,6 +49,17 @@ x1 [[Synspective#StriX]] - "StriX-Alpha"
 
 ![[Synspective#StriX]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-Alpha | 47253 (2020-098A) | Re-entered 2023-10-27 |
+| Electron kick stage | 47254 (2020-098B) | Re-entered 2024-01-10 |
+
+Everything catalogued from this launch: [2020-098 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2020-098)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">
