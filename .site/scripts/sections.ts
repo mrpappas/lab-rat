@@ -137,7 +137,7 @@ export const TITLES: Record<string, string> = {
   resources: "Explainers",
   "launch/launches-by-year": "Launches by year",
   "launch/launches-by-quarter": "Launches by quarter",
-  "launch/launches-trailing": "Launches in any 12 months",
+  "launch/launches-trailing": "Launches in the last 12 months",
   "launch/upcoming-launches": "Upcoming launches",
   "filings/filing-definitions": "SEC filing types",
 }
