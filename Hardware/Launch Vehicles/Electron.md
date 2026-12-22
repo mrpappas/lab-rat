@@ -12,7 +12,7 @@ It first flew in May 2017, reached orbit on its second flight in January 2018, a
 
 Electron flies as an expendable vehicle. Rocket Lab brought nine first stages back from the ocean between 2020 and 2024 and flew one recovered engine again, but it has never reflown a stage, and the recovery team moved to [[Neutron]].
 
-Rocket Lab’s own launch numbers include [[HASTE]], the suborbital version. The launch count and success rate at the top of this page are for orbital Electron only.
+Rocket Lab’s own launch numbers include [[HASTE]], the suborbital version. The launch count and success rate at the top of this page are for orbital Electron only, and the flight record below shows both.
 
 https://rocketlabcorp.com/launch/electron/
 [Payload User’s Guide](https://rocketlabcorp.com/assets/Rocket-Lab-Electron-Payload-User-Guide-8.0.pdf)
