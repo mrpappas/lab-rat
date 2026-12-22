@@ -246,8 +246,8 @@ export function createLaunchLists(site: Site) {
     }
     return { svg, figure }
   }
-  function rolling() {
-    return `## Trailing 12-month launches\n\n<div class="charts ll-roll">${rollChart(760, 270).svg}</div><p class="small">Each point counts the launches in the 12 months before it. The line ends on ${show(built)}, when this page was last updated.</p>\n`
+  function rolling(p: Page, data: Record<string, any>) {
+    return `## Trailing 12-month launches\n\n${shareTrailing(p, data)}<div class="charts ll-roll">${rollChart(760, 270).svg}</div><p class="small">Each point counts the launches in the 12 months before it. The line ends on ${show(built)}, when this page was last updated.</p>\n`
   }
   /** The three panels above that chart. The numbers are for the day the site was built, and the script in the browser counts them again for today, by the same rule. */
   const PERIODS = ([["30", "Last 30 days"], ["90", "Last 90 days"], ["365", "Last 12 months"]] as const).map(([d, name]) => {
@@ -255,8 +255,8 @@ export function createLaunchLists(site: Site) {
     const count = (from: number, to: number) => flown.filter((l) => age(l) >= from && age(l) < to).length
     return { d, name, now: count(0, +d), prior: count(+d, +d * 2), before: `in the ${name.slice(5)} before` }
   })
-  /** The panels, with the page's Share button above them. Its picture holds the panels and the chart, as on the page. */
-  function periods(p: Page, data: Record<string, any>) {
+  /** The Share button, on the line of the chart's heading. Its picture holds the panels and the chart, as on the page. */
+  function shareTrailing(p: Page, data: Record<string, any>) {
     const { width, height } = FIGURE
     const [tall, gap] = [104, 12]
     const chart = rollChart(width, height - tall - gap)
@@ -284,8 +284,10 @@ export function createLaunchLists(site: Site) {
     const card = { ...chartCard("launches-in-12-months", "Trailing 12-month launches", `Rocket Lab launches. Each point on the line counts the 12 months before it.`, figure), kind: `As of ${show(built)}` }
     const text = `Rocket Lab: ${PERIODS.map((k) => `${k.now} in the ${k.name.toLowerCase()}`).join(", ").replace(" in", " launches in")}, as of ${show(built)}`
     // the key keeps the chart's first name, because the short link is worked out from it
-    const share = site.shares.add(p, data, { card, key: "launches in any 12 months", text, description: `${text}.`, to: site.url(p.dest), row: true })
-    return `${share}<div class="tiles ll-periods">${PERIODS.map((k) => `<button type="button" class="tile-num" data-set="period" data-value="${k.d}" aria-pressed="${k.d === "365"}"><span class="top">${k.name}</span><span class="num">${k.now}</span><span class="was"><span class="prior">${k.prior}</span> ${k.before}</span></button>`).join("")}</div>`
+    return site.shares.add(p, data, { card, key: "launches in any 12 months", text, description: `${text}.`, to: site.url(p.dest) })
+  }
+  function periods() {
+    return `<div class="tiles ll-periods">${PERIODS.map((k) => `<button type="button" class="tile-num" data-set="period" data-value="${k.d}" aria-pressed="${k.d === "365"}"><span class="top">${k.name}</span><span class="num">${k.now}</span><span class="was"><span class="prior">${k.prior}</span> ${k.before}</span></button>`).join("")}</div>`
   }
 
   // ---------- the list ----------
@@ -354,7 +356,7 @@ export function createLaunchLists(site: Site) {
         "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched since its first test in ${flown[0].date.slice(0, 4)}${nextUp.length ? ", and the launches coming next" : ""}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
         "Launch/Launches By Year.md": () => [yearBars(p, data), race(p, data), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(p, data), remarks(p), "## Launches", launchTable("quarter")],
-        "Launch/Launches Trailing.md": () => [periods(p, data), rolling(), "## Launches", launchTable("", { period: "365" })],
+        "Launch/Launches Trailing.md": () => [periods(), rolling(p, data), "## Launches", launchTable("", { period: "365" })],
       }
       return [...body[src]()].filter(Boolean).join("\n\n") + "\n"
     },
