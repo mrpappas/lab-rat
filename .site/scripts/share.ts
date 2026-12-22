@@ -8,7 +8,7 @@
  * - the Share button, whose menu runs in the reader's browser (`.share-btn` in filterScript, scripts/filings.ts)
  * Filings and launches make their own picture and short link, and use the same button from here.
  *
- * One page has one share, because a link preview can only show one picture.
+ * A link preview can only show one picture, so a page has one share, or one main share and others marked `second`.
  */
 import type { Card } from "./share-card"
 import { assignShortCodes } from "./short-links"
@@ -33,6 +33,8 @@ export type Share = {
   /** The address the short link leads to, with "#heading" if the thing shared is further down the page. */
   to: string
   row?: boolean
+  /** A further share on a page that has one already. The link preview keeps showing the main one's picture. */
+  second?: boolean
 }
 
 /** `taken` holds the short codes already given out, to the filings and the launches. */
@@ -46,8 +48,10 @@ export function createShares(taken: Map<string, string>) {
       const image = `assets/share/${s.card.file}.png`
       cards.push(s.card)
       links.push([code, s.to])
-      data.socialImage = image
-      if (s.description) data.socialDescription = s.description
+      if (!s.second) {
+        data.socialImage = image
+        if (s.description) data.socialDescription = s.description
+      }
       return shareButton({ code, image, name: s.card.file, text: s.text, row: s.row })
     },
     /** The share pictures to draw, once every page is built (scripts/share-card.ts). */
