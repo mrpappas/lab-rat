@@ -147,7 +147,7 @@ export const WikiFrame: PageFrame = {
         <nav class={end ? "near end" : "near"} aria-label={end ? "Previous and next, again" : "Previous and next"}>
           {before ? <a class="internal" href={String(before.properties.href)}><span>← {name(before)}</span></a> : <p>First {series[0]}</p>}
           <a class="up" href={url(place.up!)} data-no-popover="true">{place.up === "insider-sales" ? "All insider filings" : series[1]}</a>
-          {after ? <a class="internal" href={String(after.properties.href)}><span>{name(after)} →</span></a> : <p>Latest {series[0]}</p>}
+          {after ? <a class="internal" href={String(after.properties.href)}><span>{name(after)} →</span></a> : <p>{own.includes("pending") ? "Nothing later yet" : `Latest ${series[0]}`}</p>}
         </nav>
       ) : null
     // a transcript topic such as "Neutron Update (12:34)": the time becomes a small label, so the names are easier to scan

@@ -5,7 +5,7 @@
  * Everything comes from the notes, so nothing here needs updating by hand. The rules are in CLAUDE.md under "Navigation and colors".
  */
 import { KINDS, hasTranscript, kindOf as kindOfTalk, lengthOf } from "./interviews"
-import { readUpcoming, missionName, UPCOMING } from "./upcoming"
+import { readUpcoming, readDate, missionName, UPCOMING } from "./upcoming"
 import { TITLES, addressOf, listTitle, placeOf } from "./sections"
 
 export type Page = { src: string; dest: string; data: Record<string, any>; body: string }
@@ -300,16 +300,28 @@ export function createLists(site: Site) {
     const xs = readUpcoming(pages)
     const checked = xs.map((u) => u.checked).filter((d) => /^\d{4}-\d{2}-\d{2}/.test(d)).sort().at(-1)
     const named = (x: { name: string; page?: Page }) => (x.page ? a(x.page, x.name) : esc(x.name))
+    // launches that are days away have a page of their own (`outcome: ⌛`), and no row in the table
+    const close = site.launches.filter((l) => !l.flown).map((l) => {
+      const when = readDate(l.date.trim())
+      const who = list(l.p.data.customer).map(plain).filter(Boolean).join(" and ")
+      const where = plain(String(l.p.data.location ?? ""))
+      return {
+        date: when.earliest.slice(0, 10),
+        kind: l.vehicle.toLowerCase(),
+        words: `${l.name} ${who} ${l.vehicle} ${where}`,
+        html: `<span class="when">${esc(when.earliest ? `No earlier than ${when.when}` : "Date not announced")}</span><div>${a(l.p, l.name)}<span>${[esc(who), esc(l.vehicle), esc(where)].filter(Boolean).join(" · ")}</span></div><span class="note">${list(l.p.data.unconfirmed).some((k) => /launch_date|customer/.test(k)) ? "Not confirmed by Rocket Lab" : "Has a launch page"}</span>`,
+      }
+    })
     return [
       lede(`Launches Rocket Lab has announced but not flown yet, soonest first. “NET” means no earlier than, so “NET June 2027” is listed from June 1, 2027.`),
-      `<p class="aside">From Rocket Lab’s own list of upcoming missions${checked ? `, last checked on ${day(checked)}` : ""}. Once a launch flies, it moves to ${go("launches", "all launches")}.</p>`,
+      `<p class="aside">From Rocket Lab’s own list of upcoming missions${checked ? `, last checked on ${day(checked)}` : ""}. A launch that is days away gets a page of its own. Once a launch flies, it moves to ${go("launches", "all launches")}.</p>`,
       filtered(
-        xs.map((u) => ({
+        [...close, ...xs.map((u) => ({
           date: u.earliest.slice(0, 10),
           kind: u.rocket.toLowerCase(),
           words: `${missionName(u)} ${u.customers.map((c) => c.name).join(" ")} ${u.rocket} ${u.site.name}`,
           html: `<span class="when">${esc(u.when)}</span><div>${u.missionPage ? a(u.missionPage, missionName(u)) : `<b>${esc(missionName(u))}</b>`}<span>${[u.customers.map(named).join(" and "), esc(u.rocket), u.site.name && !/^undisclosed$/i.test(u.site.name) ? named(u.site) : "Launch site not disclosed"].filter(Boolean).join(" · ")}</span></div><span class="note">${u.source ? `<a href="${esc(u.source)}">Rocket Lab’s page</a>` : ""}</span>`,
-        })),
+        }))],
         ["launch", "launches"],
         { kinds: [["electron", "Electron"], ["haste", "HASTE"], ["neutron", "Neutron"]], soonest: true },
       ).replace('class="a-list"', 'class="a-list upcoming"'),

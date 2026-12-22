@@ -6,9 +6,10 @@
  * source. So what it opens is a TIP: the issue says "look for Rocket Lab's own word first".
  *
  * Once an hour, .github/workflows/watch-launches.yml runs this. It opens one issue when:
- *   - a Rocket Lab launch has flown and the archive has no launch page dated within a day and a half of it
+ *   - a Rocket Lab launch has flown and the archive has no flown launch page dated within a day and a half of it.
+ *     A page made before the launch (`outcome: ⌛`) does not count: it still has to be told that the launch flew.
  *   - a Rocket Lab launch gets a day (not just a month or a year) that is within the next two weeks,
- *     and no row in Upcoming Launches has that day
+ *     and neither a row in Upcoming Launches nor a ⌛ launch page has that day
  * It asks once per launch for each of the two. A date that slips is not asked again: whoever works
  * the issue looks up the date as it stands then.
  *
@@ -40,13 +41,15 @@ const folder = path.join(vault, "Launch/Launches")
 const pages = fs
   .readdirSync(folder)
   .filter((f) => f.endsWith(".md"))
-  .map((f) => ({ name: f.replace(/\.md$/, ""), date: fs.readFileSync(path.join(folder, f), "utf8").match(/^launch_date:\s*["']?(\d{4}-\d{2}-\d{2})(?:[ T](\d{2}:\d{2}))?/m) }))
+  .map((f) => ({ name: f.replace(/\.md$/, ""), text: fs.readFileSync(path.join(folder, f), "utf8") }))
+  .map((p) => ({ ...p, date: p.text.match(/^launch_date:\s*["']?(\d{4}-\d{2}-\d{2})(?:[ T](\d{2}:\d{2}))?/m), flown: /^outcome:\s*["']?(✅|❌)/m.test(p.text) }))
   .filter((p) => p.date)
-  .map((p) => ({ name: p.name, at: +new Date(`${p.date[1]}T${p.date[2] ?? "12:00"}:00Z`) }))
+  .map((p) => ({ name: p.name, flown: p.flown, day: p.date[1], at: +new Date(`${p.date[1]}T${p.date[2] ?? "12:00"}:00Z`) }))
 if (pages.length < 50) throw new Error(`Only ${pages.length} launch pages found. Something is wrong with the checkout, so nothing was opened.`)
-const upcomingDays = new Set(
-  (fs.readFileSync(path.join(vault, "Launch/Upcoming Launches.md"), "utf8").match(/^\|.*$/gm) ?? []).flatMap((row) => row.match(/\b\d{4}-\d{2}-\d{2}\b/g)?.slice(0, -1) ?? []), // the last date in a row is Checked
-)
+const upcomingDays = new Set([
+  ...(fs.readFileSync(path.join(vault, "Launch/Upcoming Launches.md"), "utf8").match(/^\|.*$/gm) ?? []).flatMap((row) => row.match(/\b\d{4}-\d{2}-\d{2}\b/g)?.slice(0, -1) ?? []), // the last date in a row is Checked
+  ...pages.filter((p) => !p.flown).map((p) => p.day), // a launch that is days away has a page instead of a row
+])
 
 // ---------- what the tracker has ----------
 async function ask(kind, query) {
@@ -66,7 +69,7 @@ const link = (l) => `https://spacelaunchnow.app/launch/${l.slug}/`
 
 const flown = previous
   .filter((l) => /^(Success|Failure|Partial Failure)$/.test(l.status?.abbrev ?? "") && now - +new Date(l.net) < FLOWN_DAYS * 864e5)
-  .filter((l) => !pages.some((p) => Math.abs(p.at - +new Date(l.net)) < SAME_LAUNCH_HOURS * 36e5))
+  .filter((l) => !pages.some((p) => p.flown && Math.abs(p.at - +new Date(l.net)) < SAME_LAUNCH_HOURS * 36e5))
 const close = upcoming
   .filter((l) => /^(Day|Hour|Minute|Second)$/.test(l.net_precision?.name ?? "") && +new Date(l.net) > now && +new Date(l.net) - now < CLOSE_DAYS * 864e5)
   .filter((l) => !upcomingDays.has(day(l.net)))
@@ -94,11 +97,11 @@ const foot = `<sub>Opened by the launch watcher (\`.site/automation/watch-launch
 const items = [
   ...flown.map((l) => ({
     title: `Launch flown: ${nameOf(l)}, ${day(l.net)} (flown ${l.slug})`,
-    body: `A launch tracker says this Rocket Lab launch has flown, and the archive has no launch page dated near it.\n\n${facts(l)}\n\n**What to do:** follow "A tip" and then "A launch has flown" in \`.site/automation/ripple-map.md\`. Look for Rocket Lab's release first. If there is none yet, mark what comes from the tracker "(unofficial)" and list it in \`unconfirmed\`.\nIf this is not a launch the archive should have, close this issue. The watcher won't open it again.\n\n${foot}`,
+    body: `A launch tracker says this Rocket Lab launch has flown, and the archive has no flown launch page dated near it.\n\n${facts(l)}\n\n**What to do:** follow "A tip" and then "A launch has flown" in \`.site/automation/ripple-map.md\`. If the launch has a page already, marked ⌛, update that page. Look for Rocket Lab's release first. If there is none yet, mark what comes from the tracker "(unofficial)" and list it in \`unconfirmed\`.\nIf this is not a launch the archive should have, close this issue. The watcher won't open it again.\n\n${foot}`,
   })),
   ...close.map((l) => ({
     title: `Launch close: ${nameOf(l)}, ${day(l.net)} (close ${l.slug})`,
-    body: `A launch tracker gives this Rocket Lab launch a day within the next ${CLOSE_DAYS} days, and no row in Upcoming Launches has that day.\n\n${facts(l)}\n\n**What to do:** follow "A tip" and then "A launch is announced or scheduled" in \`.site/automation/ripple-map.md\`. Compare with Rocket Lab's list and releases. Change the row only to what Rocket Lab itself says, and set \`Checked\`.\nThe day may have moved since this was opened: look it up again. If nothing needs changing, close this issue and say why.\n\n${foot}`,
+    body: `A launch tracker gives this Rocket Lab launch a day within the next ${CLOSE_DAYS} days, and neither a row in Upcoming Launches nor a ⌛ launch page has that day.\n\n${facts(l)}\n\n**What to do:** follow "A tip" and then "A launch is announced or scheduled" in \`.site/automation/ripple-map.md\`. Compare with Rocket Lab's list and releases. Change the row (or the ⌛ launch page) only to what Rocket Lab itself says, and set \`Checked\`.\nThe day may have moved since this was opened: look it up again. If nothing needs changing, close this issue and say why.\n\n${foot}`,
   })),
 ].filter((item) => !titles.some((t) => t.includes(item.title.match(/\((flown|close) [^)]+\)$/)[0])))
 console.log(`${flown.length + close.length - items.length} of them already have an issue.`)

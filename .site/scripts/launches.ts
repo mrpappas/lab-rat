@@ -79,9 +79,11 @@ export function createLaunches(pages: Page[], site: Site) {
     const same = thereDay === day(t, "long", false)
     return `${l.date.slice(11, 16)} UTC. At the launch site it ${l.flown ? "was" : "will be"} ${there}${same ? "" : ` on ${thereDay}`}.`
   }
+  /** The planned liftoff of a launch that has not flown, for the countdown: "2026-12-23T01:45Z". */
+  const planned = (l: Launch) => (!l.flown && /^\d{4}-\d{2}-\d{2} \d{2}:\d{2}/.test(l.date) ? `${l.date.slice(0, 10)}T${l.date.slice(11, 16)}Z` : "")
   function outcome(l: Launch) {
     const unofficial = /unofficial/i.test((l.rows.get("outcome") ?? "") + (l.rows.get("launch date") ?? ""))
-    return `<div class="tile-num lead${l.ok ? " won" : l.flown ? " lost" : ""}"><div class="top"><span>Outcome</span>${unofficial ? `<span class="tag">Not confirmed by Rocket Lab</span>` : ""}</div><div class="num">${l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet"}</div><div class="day">${dated(l)}</div><div class="was">${when(l)}</div></div>`
+    return `<div class="tile-num lead${l.ok ? " won" : l.flown ? " lost" : ""}"><div class="top"><span>Outcome</span>${unofficial ? `<span class="tag">Not confirmed by Rocket Lab</span>` : ""}</div><div class="num">${l.ok ? "Success" : l.flown ? "Failed" : "Not flown yet"}</div><div class="day">${l.flown || isNaN(+at(l.date)) ? dated(l) : `No earlier than ${dated(l)}`}</div><div class="was">${when(l)}${planned(l) ? ` <span class="countdown" data-liftoff="${planned(l)}"></span>` : ""}</div></div>`
   }
   const customer = (l: Launch) => {
     const known = l.customers.filter((c) => c.includes("[["))
@@ -282,7 +284,7 @@ export function createLaunches(pages: Page[], site: Site) {
     const l = all.find((x) => x.p === p)!
     const i = all.indexOf(l)
     data.title = `${l.no}. ${l.name}`
-    data.cssclasses = [...list(data.cssclasses), "launch", ...(l.ok || !l.flown ? [] : ["lost"])]
+    data.cssclasses = [...list(data.cssclasses), "launch", ...(l.ok || !l.flown ? [] : ["lost"]), ...(l.flown ? [] : ["pending"])] // "pending": the frame then says "Nothing later yet", not "Latest launch"
     // a picture of the key facts, for link previews and the Share button (as on the Form 4 pages)
     const file = `launch-${String(l.no).padStart(3, "0")}`
     data.socialImage = `assets/share/${file}.png`
@@ -336,11 +338,12 @@ export function createLaunches(pages: Page[], site: Site) {
     const days = next?.flown && !l.ok ? Math.round((+at(next.date) - +at(l.date)) / 864e5) : 0
     const part = (title: string, html: string) => (html.trim() ? `## ${title}\n\n${html}\n` : "")
     const by = l.customers.filter((c) => c.includes("[[")).map(plain)
-    const line = `${plain(String(l.p.data.vehicle ?? "")) || "Rocket Lab"} launch${by.length === 1 ? ` for ${/^(U\.S\.|National|Missile|University)/.test(by[0]) ? "the " : ""}${by[0]}` : by.length ? ` for ${by.length} customers` : ""}, ${dated(l)}`
+    const line = `${l.flown ? "" : "Planned "}${plain(String(l.p.data.vehicle ?? "")) || "Rocket Lab"} launch${by.length === 1 ? ` for ${/^(U\.S\.|National|Missile|University)/.test(by[0]) ? "the " : ""}${by[0]}` : by.length ? ` for ${by.length} customers` : ""}, ${l.flown || isNaN(+at(l.date)) ? "" : "no earlier than "}${dated(l)}`
     return (
       [
         `<div class="flown-by"><p>${esc(line)}</p><div class="emblem">${l.patch ? `\n\n![[${l.patch}]]\n\n` : emblem(l, `No mission patch. This badge shows ${flightName(flight(l))}.`)}</div></div>`,
         `<div class="quarter-nav">\n\n${link(all[i - 1], `← ${all[i - 1]?.no}. ${all[i - 1]?.name}`) || "<span>First launch</span>"}\n\n${link(next, `${next?.no}. ${next?.name} →`) || "<span>Latest launch</span>"}\n\n</div>`,
+        l.flown ? "" : `<p class="l-pending"><b>Not flown yet.</b> This page was made because the launch is close. The date and details can still change, and it is not counted as a launch until it flies. <a href="/launch/upcoming-launches">Every upcoming launch</a></p>`,
         p.data.headline ? `<p class="lede">${esc(String(p.data.headline).replace(/'/g, "’"))}</p>` : "",
         go ? `<div class="doc-links">${go}</div>` : "",
         `## Key facts\n\n${share}<div class="tiles l-tiles">${[outcome(l), customer(l), orbit(l), payload(l), pad(l), count(l), recovery(l)].join("")}</div>\n`,

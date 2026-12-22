@@ -56,11 +56,12 @@ Every checklist starts with the same two lines, so they are written once here:
 - The mission page, if there is one: `launch_window`, `launch_vehicle`, `launch_site`, a `## Timeline` line, `last_checked`.
 - The customer's partner page: create it if missing.
 - A contract page, if the launch belongs to one: nothing to type. Its dots show the launch as still to fly until its launch page says it flew.
-- Close to launch (the rocket is on the pad): make the launch page with `outcome: ⌛` and delete the row from Upcoming Launches.
+- Days from launch (Rocket Lab gives a day and a time, or the rocket is on the pad): make the launch page with `outcome: ⌛` and delete the row from Upcoming Launches. Follow "Launches that are days away" in `CLAUDE.md`. If the launch has a mission page, set its `launch` to the new page.
+- A ⌛ launch page whose date moves: `launch_date`, the Launch Date row of its table and a sentence in its text.
 
 ### A launch has flown (`launch-result`)
 
-- The launch page: create it from the newest launch page, or update the ⌛ page. `launch_date` is liftoff in UTC, from the release after the launch. For a failure add `## What went wrong`.
+- The launch page: create it from the newest launch page, or update the ⌛ page (`outcome`, the liftoff time, the past tense, the callout, the patch and video; rename it if Rocket Lab's name differs, with the old path in `MOVED_HERE`). If another ⌛ page has a lower number, swap the numbers so the flown launch comes first. `launch_date` is liftoff in UTC, from the release after the launch. For a failure add `## What went wrong`.
 - `Launch/Upcoming Launches.md`: delete the row. If the row stands for a whole program with more flights to come (as `RSLP` does), keep it while Rocket Lab still lists it. Compare every row with Rocket Lab's list and set `Checked`.
 - Pages with `unconfirmed`: if this launch has a page already, made from unofficial sources, correct it now.
 - The mission page, if there is one: `status`, `launched`, `launch`, a `## Timeline` line, `last_checked`.
