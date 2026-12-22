@@ -130,7 +130,7 @@ So, like, there's a standard Kick Stage. So, right, so essentially what we use f
 
 ### Watching the 100th Launch (11:27)
 
-**Mrs. Iglesias (Host) (11:27):** All right, we're up here at range control, and it has just been incredible. All the folks are up here from iQPS. Sir Peter Beck is up here. [unclear] Spice is up here. Literally, everyone is up here. And it's so exciting. So, I could not be more thrilled to be here. Right behind me, you're going to see Electron go off in a few minutes. I think we're T-minus about 13 minutes now. And we're all going to be here to watch it.
+**Mrs. Iglesias (Host) (11:27):** All right, we're up here at range control, and it has just been incredible. All the folks are up here from iQPS. Sir Peter Beck is up here. Adam Spice is up here. Literally, everyone is up here. And it's so exciting. So, I could not be more thrilled to be here. Right behind me, you're going to see Electron go off in a few minutes. I think we're T-minus about 13 minutes now. And we're all going to be here to watch it.
 
 **Speaker (11:58):** 22 seconds. 22 seconds.
 
