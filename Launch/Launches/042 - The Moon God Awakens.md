@@ -52,6 +52,17 @@ x1 [[iQPS#QPS-SAR]] - "Tsukuyomi-I"
 
 ![[iQPS#QPS-SAR]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-5 (TSUKUYOMI-I) | 58578 (2023-196A) | [Track on N2YO](https://www.n2yo.com/?s=58578) |
+| Electron kick stage | 58579 (2023-196B) | [Track on N2YO](https://www.n2yo.com/?s=58579) |
+
+Everything catalogued from this launch: [2023-196 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-196)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

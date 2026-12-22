@@ -50,6 +50,19 @@ PREFIRE is a pair of satellites, each the size of a shoebox. They measure how mu
 
 x1 PREFIRE satellite, a shoebox-size CubeSat for [[NASA]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| PREFIRE 1 | 59965 (2024-108A) | [Track on N2YO](https://www.n2yo.com/?s=59965) |
+| Electron kick stage | 59967 (2024-108C) | Re-entered 2025-04-04 |
+
+Everything catalogued from this launch: [2024-108 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-108)
+
+Both catalogs list the satellite of this launch as PREFIRE 1, and the one launched in May 2024 as PREFIRE 2.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

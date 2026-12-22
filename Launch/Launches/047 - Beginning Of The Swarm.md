@@ -57,6 +57,18 @@ x1 [[KAIST#NEONSAT]]
 
 x1 Advanced Composite Solar Sail System (ACS3), a solar sail test for [[NASA]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Neonsat-1 | 59587 (2024-077A) | [Track on N2YO](https://www.n2yo.com/?s=59587) |
+| ACS3 | 59588 (2024-077B) | [Track on N2YO](https://www.n2yo.com/?s=59588) |
+| Electron kick stage | 59590 (2024-077D) | [Track on N2YO](https://www.n2yo.com/?s=59590) |
+
+Everything catalogued from this launch: [2024-077 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-077)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

@@ -51,6 +51,17 @@ x1 [[Synspective#StriX]]
 
 ![[Synspective#StriX]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-2 | 62406 (2024-248A) | [Track on N2YO](https://www.n2yo.com/?s=62406) |
+| Electron kick stage | 62407 (2024-248B) | [Track on N2YO](https://www.n2yo.com/?s=62407) |
+
+Everything catalogued from this launch: [2024-248 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-248)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=-7VZB4pHJrQ)

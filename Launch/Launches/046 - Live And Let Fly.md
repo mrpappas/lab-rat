@@ -51,6 +51,20 @@ The payloads were classified. They were later identified as [USA 352](https://sp
 
 x4 satellites, not confirmed by the [[National Reconnaissance Office (NRO)|NRO]]: USA 352, Mola, AeroCube 16A and AeroCube 16B
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| USA 352 | 59288 (2024-053A) | No public tracker: its orbit data is not published |
+| Mola | 59289 (2024-053B) | [Track on N2YO](https://www.n2yo.com/?s=59289) |
+| AeroCube 16A | 59290 (2024-053C) | [Track on N2YO](https://www.n2yo.com/?s=59290) |
+| AeroCube 16B | 59291 (2024-053D) | [Track on N2YO](https://www.n2yo.com/?s=59291) |
+| Electron kick stage | 59292 (2024-053E) | [Track on N2YO](https://www.n2yo.com/?s=59292) |
+
+Everything catalogued from this launch: [2024-053 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2024-053)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">
