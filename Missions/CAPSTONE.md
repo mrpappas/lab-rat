@@ -50,6 +50,17 @@ NASA selected Rocket Lab for the launch in February 2020. The launch was origina
 
 ![[Explorer#Lunar Photon]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| CAPSTONE | 52914 (2022-070A) | [NASA Eyes on the Solar System](https://eyes.nasa.gov/apps/solar-system/#/sc_capstone) |
+| Lunar Photon | 52916 (2022-070C) | No public tracker. It left Earth orbit with CAPSTONE. |
+
+CAPSTONE flies a near rectilinear halo orbit around the Moon, beyond the reach of the trackers that follow satellites around Earth, so its link goes to NASA's own 3D view.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked 2026-12-22.
+
 ## Objectives
 
 - **Verify the orbit.** Insert into the NRHO, demonstrate station-keeping, and confirm that its dynamics match the predictive models, reducing risk for later missions.

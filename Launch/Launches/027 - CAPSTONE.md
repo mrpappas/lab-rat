@@ -38,6 +38,7 @@ Electron is too small to reach the Moon by itself, so Rocket Lab added a [[Photo
 | **Orbit Type**   | [[Orbits#TLI]]                                                                    |
 | **Payload Mass** | 320kg LEO / 80kg TLI                                                              |
 | **Target Orbit** | Translunar Injection (TLI)                                                        |
+| **Achieved Orbit** | 260 x 1,167,300 km \| 38.96° (the transfer orbit towards the Moon, as catalogued on 2022-07-06) |
 | **Recovery**     | No Attempt                                                                        |
 | **Mission Link** | [CAPSTONE](https://rocketlabcorp.com/missions/launches/capstone/)     |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/CAPSTONE-Press-Kit3.pdf) |
@@ -58,6 +59,19 @@ Electron is too small to reach the Moon by itself, so Rocket Lab added a [[Photo
 ### [[Advanced Space#CAPSTONE]]
 
 ![[Advanced Space#CAPSTONE]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| CAPSTONE | 52914 (2022-070A) | [NASA Eyes on the Solar System](https://eyes.nasa.gov/apps/solar-system/#/sc_capstone) |
+| Lunar Photon | 52916 (2022-070C) | No public tracker. It left Earth orbit with CAPSTONE. |
+
+Everything catalogued from this launch: [2022-070 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-070)
+
+CAPSTONE is beyond the reach of the trackers that follow satellites around Earth, so its link goes to NASA's own 3D view.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked 2026-12-22.
 
 ## 📽️ Launch Video
 

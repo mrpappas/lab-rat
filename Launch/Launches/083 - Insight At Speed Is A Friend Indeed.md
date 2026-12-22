@@ -34,6 +34,7 @@ Rocket Lab listed the customer as confidential. BlackSky [announced days later](
 | **Vehicle**      | [[Electron]]                                         |
 | **Orbit Type**   | [[Orbits#LEO]]                                       |
 | **Target Orbit** | 470 km \| 42°                                        |
+| **Achieved Orbit** | 466 x 476 km \| 42.02° |
 | **Payload Mass** | 138 kg                                               |
 | **Recovery**     | No Attempt                                           |
 | **Mission Link** | [Insight At Speed Is A Friend Indeed](https://rocketlabcorp.com/missions/launches/insight-at-speed-is-a-friend-indeed/) |
@@ -47,6 +48,17 @@ Rocket Lab listed the customer as confidential. BlackSky [announced days later](
 x1 [[BlackSky#BlackSky Gen-3]]
 
 ![[BlackSky#BlackSky Gen-3]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| BlackSky Global-34 (Gen-3) | 68098 (2026-043A) | [Track on N2YO](https://www.n2yo.com/?s=68098) |
+| Electron kick stage | 68099 (2026-043B) | Re-entered 2026-03-13 |
+
+Everything catalogued from this launch: [2026-043 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-043)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

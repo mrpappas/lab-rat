@@ -34,6 +34,7 @@ It was Rocket Lab's first launch of 2026.
 | **Vehicle**      | [[Electron]]                                                             |
 | **Orbit Type**   | LEO                                                                      |
 | **Target Orbit** | 1050 km \| 89°                                                           |
+| **Achieved Orbits** | **MR 1**: 1059 x 1065 km \| 89.00°<br>**MR 2**: 1059 x 1065 km \| 89.00° |
 | **Payload Mass** | Unknown                                                                  |
 | **Recovery**     | No Attempt                                                               |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/the-cosmos-will-see-you-now/ |
@@ -45,6 +46,18 @@ It was Rocket Lab's first launch of 2026.
 ## Payload
 
 Two [[Open Cosmos]] satellites
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| MR 1 | 67557 (2026-015B) | [Track on N2YO](https://www.n2yo.com/?s=67557) |
+| MR 2 | 67556 (2026-015A) | [Track on N2YO](https://www.n2yo.com/?s=67556) |
+| Electron kick stage | 67559 (2026-015D) | [Track on N2YO](https://www.n2yo.com/?s=67559) |
+
+Everything catalogued from this launch: [2026-015 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-015)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 
