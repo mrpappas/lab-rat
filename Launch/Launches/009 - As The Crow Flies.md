@@ -33,6 +33,7 @@ The name refers to Corvus, Astro Digital's line of satellites. *Corvus* is also 
 | **Vehicle**      | [[Electron]]                                                                                                  |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                                             |
 | **Target Orbit** | 1200 km &#124; 87.9°                                                                                          |
+| **Achieved Orbit** | 1207 x 1224 km \| 87.90° |
 | **Payload Mass** | 20 kg                                                                                                         |
 | **Recovery**     | No Attempt                                                                                                    |
 | **Mission Link** | [As The Crow Flies](https://rocketlabcorp.com/missions/launches/as-the-crow-flies/)               |
@@ -43,6 +44,17 @@ The name refers to Corvus, Astro Digital's line of satellites. *Corvus* is also 
 ## Payload
 
 x1 Palisade, a technology test satellite from [[Astro Digital]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Palisade | 44634 (2019-069A) | [Track on N2YO](https://www.n2yo.com/?s=44634) |
+| Electron kick stage | 44636 (2019-069C) | [Track on N2YO](https://www.n2yo.com/?s=44636) |
+
+Everything catalogued from this launch: [2019-069 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2019-069)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

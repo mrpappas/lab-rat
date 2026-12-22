@@ -36,6 +36,7 @@ The name is a joke about the weather. It rains a lot in Seattle, where Spaceflig
 | **Vehicle**      | [[Electron]]                                                                                    |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                               |
 | **Target Orbit** | 450 km &#124; 45°                                                                               |
+| **Achieved Orbits** | **Global-3**: 450 x 461 km \| 45.01°<br>**ACRUX-1**: 439 x 460 km \| 45.01°<br>**PAINANI-1**: 447 x 460 km \| 45.01°<br>**Prometheus 2.7**: 437 x 460 km \| 45.01°<br>**Prometheus 2.9**: 437 x 460 km \| 45.01°<br>**SpaceBEE 8**: 447 x 460 km \| 45.01°<br>**SpaceBEE 9**: 446 x 460 km \| 45.01° |
 | **Payload Mass** | 80 kg                                                                                           |
 | **Recovery**     | No Attempt                                                                                      |
 | **Mission Link** | [Make It Rain](https://rocketlabcorp.com/missions/launches/make-it-rain/)            |
@@ -49,6 +50,23 @@ Seven satellites, booked through [[Spaceflight]]. They include:
 
 - Global-3 for [[BlackSky]]
 - ACRUX-1 for the [[Melbourne Space Program]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Global-3 | 44367 (2019-037C) | Re-entered 2023-05-15 |
+| ACRUX-1 | 44369 (2019-037E) | Re-entered 2022-06-17 |
+| PAINANI-1 | 44365 (2019-037A) | Re-entered 2023-01-13 |
+| Prometheus 2.7 | 44374 (2019-037K) | Re-entered 2022-05-20 |
+| Prometheus 2.9 | 44366 (2019-037B) | Re-entered 2022-06-06 |
+| SpaceBEE 8 | 44371 (2019-037G) | Re-entered 2021-04-26 |
+| SpaceBEE 9 | 44370 (2019-037F) | Re-entered 2021-12-16 |
+| Electron kick stage | 44368 (2019-037D) | Re-entered 2022-04-14 |
+
+Everything catalogued from this launch: [2019-037 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2019-037)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

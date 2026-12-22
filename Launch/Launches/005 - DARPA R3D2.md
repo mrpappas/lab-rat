@@ -35,6 +35,7 @@ It was Rocket Lab's first launch of 2019.
 | **Vehicle**      | [[Electron]]                                                                                  |
 | **Orbit Type**   | [[Orbits#LEO]]                                                                             |
 | **Target Orbit** | 425 km &#124; 39.5°                                                                           |
+| **Achieved Orbit** | 422 x 437 km \| 39.52° |
 | **Payload Mass** | 150 kg                                                                                        |
 | **Recovery**     | No Attempt                                                                                    |
 | **Mission Link** | [DARPA R3D2](https://rocketlabcorp.com/missions/launches/darpa-r3d2/)             |
@@ -46,6 +47,17 @@ It was Rocket Lab's first launch of 2019.
 ## Payload
 
 x1 R3D2 (Radio Frequency Risk Reduction Deployment Demonstration), a 150 kg test satellite for [[DARPA]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| R3D2 | 44073 (2019-016A) | Re-entered 2021-05-23 |
+| Electron kick stage | 44074 (2019-016B) | Re-entered 2021-06-25 |
+
+Everything catalogued from this launch: [2019-016 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2019-016)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

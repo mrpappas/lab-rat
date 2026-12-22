@@ -41,6 +41,7 @@ Both customers had lost satellites on [[013 - Pics Or It Didn't Happen]] four mo
 | **Orbit Type**   | [[Orbits#SSO]]                                                                             |
 | **Payload Mass** | 72 kg                                                                                      |
 | **Target Orbit** | 500 km &#124; 97.5°                                                                        |
+| **Achieved Orbits** | **SuperDove (9 satellites)**: 504 x 527 km \| 97.50°<br>**CE-SAT-IIB**: 507 x 523 km \| 97.50° |
 | **Recovery**     | No Attempt                                                                                 |
 | **Mission Link** | [In Focus](https://rocketlabcorp.com/missions/launches/in-focus/)              |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/final-F15-Press-Kit-In-Focus.pdf) |
@@ -51,6 +52,20 @@ Both customers had lost satellites on [[013 - Pics Or It Didn't Happen]] four mo
 
 - x9 SuperDove satellites for [[Planet Labs]]
 - x1 CE-SAT-IIB for [[Canon Electronics]], booked through [[Spaceflight]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| SuperDove (9 satellites) | 9 objects (2020-077A to K, except F) | All re-entered by 2024-03-28 |
+| CE-SAT-IIB | 46818 (2020-077F) | Re-entered 2026-07-14 |
+| Electron kick stage | 46824 (2020-077M) | Re-entered 2024-01-14 |
+
+Everything catalogued from this launch: [2020-077 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2020-077)
+
+The row for the nine SuperDoves gives the lowest and highest point across the group.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 
