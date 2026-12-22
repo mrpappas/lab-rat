@@ -420,9 +420,8 @@ article .as-patches ul.ll-rows { display: grid; grid-template-columns: repeat(au
 }
 
 /* "Next up": launches that are days away and have a page already (scripts/launch-lists.ts). A dashed edge says "not flown yet". */
-.ll-next { margin: 0 0 0.9rem; display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.5rem;
-  .chart-name { grid-column: 1 / -1; margin: 0; max-width: none; font-weight: 650; color: var(--dark); small { margin-left: 0.5rem; font-weight: 450; font-size: 0.93rem; color: var(--gray); } }
-}
+.launch-list section.ll-next { margin-bottom: 0.6rem; a.ll-next-card { margin-top: 0.5rem; } a.ll-next-card[hidden] { display: none; } }
+.launch-list.as-patches section.ll-next { display: none; }
 article a.ll-next-card { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 0 1rem; align-items: center; padding: 0.7rem 0.9rem; border: 1.5px dashed var(--c-launch); border-radius: 8px; background: var(--l-tile); color: var(--dark); text-decoration: none; line-height: 1.35; font-variant-numeric: tabular-nums;
   &:hover { background: var(--highlight); b { text-decoration: underline; } .when b { text-decoration: none; } }
   img { display: block; width: 64px; height: 64px; margin: 0; object-fit: contain; border-radius: 0; }

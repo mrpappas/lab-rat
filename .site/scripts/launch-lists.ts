@@ -164,7 +164,7 @@ export function createLaunchLists(site: Site) {
     const data = { date: l.date.slice(0, 10), year: l.date.slice(0, 4), quarter: quarterOf(l.date), rocket: rocket(l), result: l.ok ? "won" : "lost", site: place(l), customer: who.map((w) => w.name).join("|"), words: `${+l.no} ${l.name} ${l.customer} ${rocket(l)}`.toLowerCase() } // prettier-ignore
     return `<li${l.ok ? "" : ` class="lost"`} ${Object.entries(data).map(([k, v]) => `data-${k}="${esc(v)}"`).join(" ")}><a data-no-popover="true" class="pic" href="${url(l)}" tabindex="-1" aria-hidden="true">${patch(l)}</a><div class="what"><a href="${url(l)}">${+l.no}. ${esc(l.name)}</a><span>${who.slice(0, 3).map((w) => (w.to ? `<a href="${site.url(w.to.dest)}">${esc(w.words)}</a>` : esc(w.words))).join(", ")}${who.length > 3 ? ` and ${who.length - 3} more` : ""}</span></div><div class="when"><b>${show(l.date)}</b><span>${flightName(site.flights.get(l.p)!)}</span></div><div class="facts">${esc(facts)}</div><div class="end">${l.ok ? "Success" : "Failed"}</div></li>`
   }
-  function launchTable(by: "year" | "quarter" | "", preset: Record<string, string> = {}, chart = "") {
+  function launchTable(by: "year" | "quarter" | "", preset: Record<string, string> = {}, chart = "", first = "") {
     const groups = new Map<string, Launch[]>()
     for (const l of flown.toReversed()) {
       const k = by === "year" ? l.date.slice(0, 4) : by === "quarter" ? quarterOf(l.date) : ""
@@ -178,7 +178,7 @@ export function createLaunchLists(site: Site) {
     return (
       `<div class="launch-list" data-preset="${esc(JSON.stringify(preset))}"><div class="f-chips" role="group" aria-label="Rocket or result"><button type="button" data-set="all" data-value="" aria-pressed="true">Everything <small>${flown.length}</small></button>${["Electron", "HASTE", "Neutron"].map((r) => chip("rocket", r, r, flown.filter((l) => rocket(l) === r).length)).join("")}${chip("result", "lost", "Failed", flown.filter((l) => !l.ok).length)}</div>` +
       `<div class="f-pick"><label class="ll-find">Find<input type="search" data-by="words" placeholder="Name, number or customer" autocomplete="off"></label>${options("Year", "year", tally(flown.map((l) => l.date.slice(0, 4))).toReversed(), "All years")}${options("Customer", "customer", who, "Everyone")}${options("Launch site", "site", tally(flown.map(place).filter(Boolean)).sort(), "All sites")}</div>` +
-      `<div class="ll-bar"><p class="f-count" aria-live="polite"><span>${many(flown.length, "launch")}, ${rate(flown)} successful</span><button type="button" class="f-clear" hidden>Clear filters</button></p><div class="ll-view" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="patches" aria-pressed="false">Patches</button>${chart ? `<button type="button" data-view="calendar" aria-pressed="false">Calendar</button>` : ""}</div></div>${chart}` +
+      `<div class="ll-bar"><p class="f-count" aria-live="polite"><span>${many(flown.length, "launch")}, ${rate(flown)} successful</span><button type="button" class="f-clear" hidden>Clear filters</button></p><div class="ll-view" role="group" aria-label="View"><button type="button" data-view="list" aria-pressed="true">List</button><button type="button" data-view="patches" aria-pressed="false">Patches</button>${chart ? `<button type="button" data-view="calendar" aria-pressed="false">Calendar</button>` : ""}</div></div>${chart}${first}` +
       [...groups]
         .map(([k, ls]) => `<section>${k ? `<h3>${k} <small>${tell(ls.length, ls.filter((l) => !l.ok).length)}</small></h3>` : ""}<ul class="ll-rows">${ls.map(row).join("")}</ul></section>`)
         .join("") +
@@ -198,12 +198,17 @@ export function createLaunchLists(site: Site) {
     const who = customers(l).map((w) => w.words).join(", ")
     const unsure = list(l.p.data.unconfirmed).some((k) => /launch_date|customer/.test(k))
     const day = /^\d{4}-\d{2}-\d{2}/.test(l.date) ? `No earlier than ${show(l.date)}` : "Date not announced"
-    return `<a data-no-popover="true" class="ll-next-card" href="${url(l)}">${patch(l)}<span class="what"><small>${esc(rocket(l))}${unsure ? " · not confirmed by Rocket Lab" : ""}</small><b>${esc(l.name)}</b><span>${esc([who, place(l)].filter(Boolean).join(" · "))}</span></span><span class="when"><b>${day}</b>${liftoff(l) ? `<span>${l.date.slice(11, 16)} UTC</span><span class="countdown" data-liftoff="${liftoff(l)}"></span>` : ""}</span></a>`
+    const data = { date: l.date.slice(0, 10), year: l.date.slice(0, 4), quarter: quarterOf(l.date), rocket: rocket(l), result: "", site: place(l), customer: customers(l).map((w) => w.name).join("|"), words: `${+l.no} ${l.name} ${l.customer} ${rocket(l)}`.toLowerCase() } // prettier-ignore
+    return `<a data-no-popover="true" class="ll-next-card" ${Object.entries(data).map(([k, v]) => `data-${k}="${esc(v)}"`).join(" ")} href="${url(l)}">${patch(l)}<span class="what"><small>${esc(rocket(l))}${unsure ? " · not confirmed by Rocket Lab" : ""}</small><b>${esc(l.name)}</b><span>${esc([who, place(l)].filter(Boolean).join(" · "))}</span></span><span class="when"><b>${day}</b>${liftoff(l) ? `<span>${l.date.slice(11, 16)} UTC</span><span class="countdown" data-liftoff="${liftoff(l)}"></span>` : ""}</span></a>`
   }
-  const next = nextUp.length ? `<div class="ll-next"><p class="chart-name">Next up</p>${nextUp.map(card).join("")}</div>` : ""
-  /** The announced launches that have no page yet, and a link to the Upcoming list. */
-  const later = announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`)
-  const soon = later.length ? `<p class="what"><b>${nextUp.length ? "Announced after that" : "Coming up"}:</b> ${later.slice(0, 3).join(", ")}${later.length > 3 ? ` and ${later.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""
+  /** The first group of the list on Launches, above the newest year. The filters hide the cards that don't match, and the counts leave them out. */
+  const next = nextUp.length ? `<section class="ll-next"><h3>Next up <small>Not flown yet</small></h3>${nextUp.map(card).join("")}</section>` : ""
+  /** One line at the top of Launches: the next few launches, those with a page first, and a link to the Upcoming list. */
+  const later = [
+    ...nextUp.map((l) => `<a href="${url(l)}">${esc(l.name)}</a>${/^\d{4}-\d{2}-\d{2}/.test(l.date) ? ` <small>(${show(l.date, false)})</small>` : ""}`),
+    ...announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`),
+  ]
+  const soon = later.length ? `<p class="what"><b>Coming up:</b> ${later.slice(0, 3).join(", ")}${later.length > 3 ? ` and ${later.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""
   /** Lines in the note about one launch, such as why it is listed in a certain quarter. They start with a link to it. */
   const remarks = (p: Page) => (p.body.match(/^\[\[\d{3} - .*$/gm) ?? []).map((s) => `<p class="small">\n\n${s}\n\n</p>`).join("\n\n")
 
@@ -213,7 +218,7 @@ export function createLaunchLists(site: Site) {
       data.cssclasses = [...list(data.cssclasses), "launch-lists"]
       const src = p.src as Src
       const body: Record<Src, () => string[]> = {
-        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, next, soon, summary(), "## Find a launch", launchTable("year", {}, calendar())],
+        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar(), next)],
         "Launch/Launches By Year.md": () => [yearBars(), race(), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
         "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
@@ -238,7 +243,7 @@ export const launchListScript = `document.addEventListener("nav", () => {
   const asked = new URLSearchParams(location.search)
   for (const k in none) if (asked.has(k)) on[k] = asked.get(k)
   const plain = (s) => s.normalize("NFD").replace(/[\\u0300-\\u036f’']/g, "").toLowerCase().trim()
-  for (const r of rows) r.words = plain(r.dataset.words)
+  for (const r of [...rows, ...box.querySelectorAll(".ll-next-card")]) r.words = plain(r.dataset.words)
   const today = Date.now()
   const age = (r) => (today - Date.parse(r.dataset.date + "T00:00:00Z")) / 864e5
   const fits = (r, skip) => Object.entries(on).every(([k, v]) => !v || k === skip || (
@@ -259,7 +264,14 @@ export const launchListScript = `document.addEventListener("nav", () => {
     // the calendar keeps every launch in its month, and fades the ones that don't match
     const links = new Set(hits.map((r) => r.querySelector(".pic").href))
     for (const a of box.querySelectorAll(".ll-cal a")) a.inert = !links.has(a.href)
-    for (const s of box.querySelectorAll("section")) {
+    // "Next up": the same filters, but never counted. A filter on the result hides them, because they have none
+    const ahead = box.querySelector(".ll-next")
+    if (ahead) {
+      let shown = 0
+      for (const c of ahead.querySelectorAll(".ll-next-card")) { c.hidden = !fits(c); shown += c.hidden ? 0 : 1 }
+      ahead.hidden = !shown
+    }
+    for (const s of box.querySelectorAll("section:not(.ll-next)")) {
       const seen = [...s.querySelectorAll("li")].filter((r) => open.has(r))
       const n = seen.length
       const lost = seen.filter((r) => r.dataset.result === "lost").length

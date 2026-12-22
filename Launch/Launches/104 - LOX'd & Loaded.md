@@ -39,7 +39,7 @@ mission_link: https://rocketlabcorp.com/missions/launches/loxsat/
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/loxsat/ |
 | **Press Kit**    | No Press Kit                                        |
 
-<!-- Mission Patch Here -->
+![[F104-LOXd-And-Loaded-Patch.png|300]]
 
 ## Payload
 

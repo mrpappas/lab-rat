@@ -19,6 +19,6 @@ Launches Rocket Lab has announced but not flown yet, copied from its list of upc
 - One row per launch, in any order. The website sorts it, soonest first.
 - **Date**: write it as Rocket Lab does: `2026`, `NET June 2027`, `NET Q2 2027`, `TBC` or `Undisclosed`. NET means "no earlier than", so `NET June 2027` is listed from June 1, 2027. Once Rocket Lab gives a day, write `2027-02-12`, and once it gives the liftoff time, `2027-02-12 03:00` in UTC.
 - **Checked**: the day the row was last compared with Rocket Lab's page. Change it whenever you check, even if nothing else changed.
-- When a launch is days away (Rocket Lab gives a day and a time, or the rocket is on the pad), make its page in `Launch/Launches` with `outcome: ⌛` and delete the row here, because the page takes its place. The website shows such a page as "Next up" above the list of launches and at the top of the Upcoming tab, and does not count it as a launch until `outcome` says it flew.
+- When a launch is days away (Rocket Lab gives a day and a time, or the rocket is on the pad), make its page in `Launch/Launches` with `outcome: ⌛` and delete the row here, because the page takes its place. The website shows such a page as "Next up" at the top of the list of launches and at the top of the Upcoming tab, and does not count it as a launch until `outcome` says it flew.
 - When a launch flies without such a page, delete its row and make its page.
 - If Rocket Lab drops a launch from its list, delete the row.
