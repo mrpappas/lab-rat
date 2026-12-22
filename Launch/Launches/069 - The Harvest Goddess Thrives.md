@@ -54,6 +54,17 @@ x 1 [[iQPS#QPS-SAR]]
 
 This is the **fourth** and **final** launch in a [[iQPS Four Launch Contract 2024|Four Launch Contract]] signed in 2024. 
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-12 (KUSHINADA-I) | 65116 (2025-169A) | [Track on N2YO](https://www.n2yo.com/?s=65116) |
+| Electron kick stage | 65117 (2025-169B) | [Track on N2YO](https://www.n2yo.com/?s=65117) |
+
+Everything catalogued from this launch: [2025-169 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-169)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=_LAy4XiKNvQ)

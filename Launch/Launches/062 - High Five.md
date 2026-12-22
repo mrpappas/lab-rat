@@ -51,6 +51,21 @@ x5 [[Kinéis#Kinéis IoT]]
 
 ![[Kinéis#Kinéis IoT]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Kineis-4A | 63303 (2025-056D) | [Track on N2YO](https://www.n2yo.com/?s=63303) |
+| Kineis-4B | 63304 (2025-056E) | [Track on N2YO](https://www.n2yo.com/?s=63304) |
+| Kineis-4C | 63301 (2025-056B) | [Track on N2YO](https://www.n2yo.com/?s=63301) |
+| Kineis-4D | 63302 (2025-056C) | [Track on N2YO](https://www.n2yo.com/?s=63302) |
+| Kineis-4E | 63300 (2025-056A) | [Track on N2YO](https://www.n2yo.com/?s=63300) |
+| Electron kick stage | 63306 (2025-056G) | [Track on N2YO](https://www.n2yo.com/?s=63306) |
+
+Everything catalogued from this launch: [2025-056 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-056)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=d-31hJeW1ec)

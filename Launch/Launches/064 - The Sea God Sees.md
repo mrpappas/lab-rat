@@ -54,6 +54,17 @@ x 1 [[iQPS#QPS-SAR]]
 
 This is the **second** launch in a [[iQPS Four Launch Contract 2024|Four Launch Contract]] signed in 2024. 
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-10 (WADATSUMI-I) | 64055 (2025-104A) | [Track on N2YO](https://www.n2yo.com/?s=64055) |
+| Electron kick stage | 64057 (2025-104C) | Re-entered 2025-09-20 |
+
+Everything catalogued from this launch: [2025-104 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-104)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 ![](https://www.youtube.com/watch?v=5ikgtJOeDW4)
 

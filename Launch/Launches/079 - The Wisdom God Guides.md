@@ -51,6 +51,17 @@ x1 [[iQPS#QPS-SAR]]
 
 ![[iQPS#QPS-SAR]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-15 (SUKUNAMI-I) | 67228 (2025-307A) | [Track on N2YO](https://www.n2yo.com/?s=67228) |
+| Electron kick stage | 67230 (2025-307C) | Re-entered 2026-01-16 |
+
+Everything catalogued from this launch: [2025-307 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-307)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## 📽️ Launch Video
 
 ![](https://www.youtube.com/watch?v=qqhWp-kgGkg)

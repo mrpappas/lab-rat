@@ -49,6 +49,17 @@ x1 [[EchoStar#Lyra Block-1]]
 
 ![[EchoStar#Lyra Block-1]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Lyra-4 | 64691 (2025-140A) | [Track on N2YO](https://www.n2yo.com/?s=64691) |
+| Electron kick stage | 64692 (2025-140B) | [Track on N2YO](https://www.n2yo.com/?s=64692) |
+
+Everything catalogued from this launch: [2025-140 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-140)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=ewgd5BPw4tc)

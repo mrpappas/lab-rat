@@ -54,6 +54,17 @@ x 1 [[iQPS#QPS-SAR]]
 
 This is the **third** launch in a [[iQPS Four Launch Contract 2024|Four Launch Contract]] signed in 2024. 
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-11 (YAMATSUMI-I) | 64340 (2025-125A) | [Track on N2YO](https://www.n2yo.com/?s=64340) |
+| Electron kick stage | 64341 (2025-125B) | Re-entered 2025-09-17 |
+
+Everything catalogued from this launch: [2025-125 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-125)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 
