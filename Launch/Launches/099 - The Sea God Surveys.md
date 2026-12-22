@@ -36,6 +36,7 @@ The mission was Rocket Lab's 20th launch of 2026 and 99th launch overall.
 | **Vehicle**      | [[Electron]]                                                          |
 | **Orbit Type**   | [[Orbits#LEO]]                                                        |
 | **Target Orbit** | 575 km \| 42°                                                         |
+| **Achieved Orbit** | 570 x 582 km \| 42.01° |
 | **Payload Mass** | 100 kg                                                                |
 | **Recovery**     | No Attempt Made                                                       |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/iqps-the-sea-god-surveys/ |
@@ -48,6 +49,17 @@ The mission was Rocket Lab's 20th launch of 2026 and 99th launch overall.
 x1 [[iQPS#QPS-SAR]]
 
 ![[iQPS#QPS-SAR]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-20 (WADATSUMI-II) | 101257 (2026-247A) | [Track on N2YO](https://www.n2yo.com/?s=101257) |
+| Electron kick stage | 101259 (2026-247C) | [Track on N2YO](https://www.n2yo.com/?s=101259) |
+
+Everything catalogued from this launch: [2026-247 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-247)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

@@ -36,6 +36,7 @@ Rocket Lab has launched every StriX satellite so far, and had another 18 Synspec
 | **Vehicle**      | [[Electron]]                                                 |
 | **Orbit Type**   | [[Orbits#LEO]]                                               |
 | **Target Orbit** | 572 km \| 44.8°                                              |
+| **Achieved Orbit** | 542 x 580 km \| 44.91° |
 | **Payload Mass** | 100 kg                                                       |
 | **Recovery**     | No Attempt Made                                              |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/viva-la-strix-2/ |
@@ -48,6 +49,17 @@ Rocket Lab has launched every StriX satellite so far, and had another 18 Synspec
 x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-7 | 69177 (2026-112A) | [Track on N2YO](https://www.n2yo.com/?s=69177) |
+| Electron kick stage | 69178 (2026-112B) | [Track on N2YO](https://www.n2yo.com/?s=69178) |
+
+Everything catalogued from this launch: [2026-112 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-112)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

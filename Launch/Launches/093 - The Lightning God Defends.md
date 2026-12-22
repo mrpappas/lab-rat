@@ -36,6 +36,7 @@ The mission was Rocket Lab's 14th launch of 2026 and 93rd launch overall.
 | **Vehicle**      | [[Electron]]                                                           |
 | **Orbit Type**   | [[Orbits#LEO]]                                                         |
 | **Target Orbit** | 575 km \| 42°                                                          |
+| **Achieved Orbit** | 569 x 582 km \| 42.01° |
 | **Payload Mass** | 100 kg                                                                 |
 | **Recovery**     | No Attempt Made                                                        |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/the-lightning-god-defends/ |
@@ -48,6 +49,17 @@ The mission was Rocket Lab's 14th launch of 2026 and 93rd launch overall.
 x1 [[iQPS#QPS-SAR]]
 
 ![[iQPS#QPS-SAR]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| QPS-SAR-18 (SUSANOO-II) | 100401 (2026-191A) | [Track on N2YO](https://www.n2yo.com/?s=100401) |
+| Electron kick stage | 100403 (2026-191C) | Re-entered 2026-11-26 |
+
+Everything catalogued from this launch: [2026-191 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-191)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

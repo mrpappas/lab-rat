@@ -36,6 +36,7 @@ The mission was Rocket Lab's 18th launch of 2026 and 97th launch overall.
 | **Vehicle**      | [[Electron]]                                                            |
 | **Orbit Type**   | [[Orbits#LEO]]                                                          |
 | **Target Orbit** | 559 km \| 37°                                                           |
+| **Achieved Orbit** | 543 x 566 km \| 37.87° |
 | **Payload Mass** | 100 kg                                                                  |
 | **Recovery**     | No Attempt Made                                                         |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/owlright-owlright-owlright/ |
@@ -48,6 +49,17 @@ The mission was Rocket Lab's 18th launch of 2026 and 97th launch overall.
 x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-12 | 100829 (2026-223A) | [Track on N2YO](https://www.n2yo.com/?s=100829) |
+| Electron kick stage | 100831 (2026-223C) | [Track on N2YO](https://www.n2yo.com/?s=100831) |
+
+Everything catalogued from this launch: [2026-223 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-223)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

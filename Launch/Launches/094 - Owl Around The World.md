@@ -36,6 +36,7 @@ The mission was Rocket Lab's 15th launch of 2026 and 94th launch overall.
 | **Vehicle**      | [[Electron]]                                                      |
 | **Orbit Type**   | [[Orbits#LEO]]                                                    |
 | **Target Orbit** | 575 km \| 38°                                                     |
+| **Achieved Orbit** | 538 x 582 km \| 38.05° |
 | **Payload Mass** | 100 kg                                                            |
 | **Recovery**     | No Attempt Made                                                   |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/owl-around-the-world/ |
@@ -48,6 +49,17 @@ The mission was Rocket Lab's 15th launch of 2026 and 94th launch overall.
 x1 [[Synspective#StriX|StriX]] SAR Satellite
 
 ![[Synspective#StriX]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-9 | 100561 (2026-201A) | [Track on N2YO](https://www.n2yo.com/?s=100561) |
+| Electron kick stage | 100563 (2026-201C) | [Track on N2YO](https://www.n2yo.com/?s=100563) |
+
+Everything catalogued from this launch: [2026-201 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-201)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 
