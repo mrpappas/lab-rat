@@ -54,6 +54,20 @@ Cluster 12 - "a trio of microsats called Cluster 12 to collect and geolocate rad
 
 ![[HawkEye 360#Hawk Satellite]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Hawk 12A | 64623 (2025-138C) | [Track on N2YO](https://www.n2yo.com/?s=64623) |
+| Hawk 12B | 64622 (2025-138B) | [Track on N2YO](https://www.n2yo.com/?s=64622) |
+| Hawk 12C | 64621 (2025-138A) | [Track on N2YO](https://www.n2yo.com/?s=64621) |
+| Kestrel-0A | 64624 (2025-138D) | [Track on N2YO](https://www.n2yo.com/?s=64624) |
+| Electron kick stage | 64625 (2025-138E) | Re-entered 2025-07-01 |
+
+Everything catalogued from this launch: [2025-138 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-138)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=sincLVbpw4w)

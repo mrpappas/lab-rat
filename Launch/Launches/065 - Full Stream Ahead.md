@@ -49,6 +49,17 @@ The satellite separated from the rocket using Rocket Lab's own [[Motorized Light
 
 ![[BlackSky#BlackSky Gen-3]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| BlackSky Global-32 (Gen-3) | 64231 (2025-118B) | [Track on N2YO](https://www.n2yo.com/?s=64231) |
+| Electron kick stage | 64230 (2025-118A) | Re-entered 2026-10-13 |
+
+Everything catalogued from this launch: [2025-118 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-118)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 

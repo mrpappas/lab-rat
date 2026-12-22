@@ -48,6 +48,26 @@ x8 [[OroraTech#OTC-P1]] satellites
 
 ![[OroraTech#OTC-P1]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| OTC-P1-1 | 63351 (2025-061A) | [Track on N2YO](https://www.n2yo.com/?s=63351) |
+| OTC-P1-2 | 63352 (2025-061B) | [Track on N2YO](https://www.n2yo.com/?s=63352) |
+| OTC-P1-3 | 63353 (2025-061C) | [Track on N2YO](https://www.n2yo.com/?s=63353) |
+| OTC-P1-4 | 63354 (2025-061D) | [Track on N2YO](https://www.n2yo.com/?s=63354) |
+| OTC-P1-5 | 63355 (2025-061E) | [Track on N2YO](https://www.n2yo.com/?s=63355) |
+| OTC-P1-6 | 63356 (2025-061F) | [Track on N2YO](https://www.n2yo.com/?s=63356) |
+| OTC-P1-7 | 63357 (2025-061G) | [Track on N2YO](https://www.n2yo.com/?s=63357) |
+| OTC-P1-8 | 63358 (2025-061H) | [Track on N2YO](https://www.n2yo.com/?s=63358) |
+| Electron kick stage | 63359 (2025-061J) | Re-entered 2025-04-04 |
+
+Everything catalogued from this launch: [2025-061 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-061)
+
+CelesTrak lists the eight satellites under Spire's names for them, such as LEMUR-2-ESPERANZA.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=M-ozUCTeDFE)

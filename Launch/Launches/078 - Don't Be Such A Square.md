@@ -41,7 +41,7 @@ Rocket Lab launched the mission five months ahead of schedule.
 | **Orbit Type**      | [[Orbits#LEO]]                                                                                                                                                   |
 | **Payload Mass**    | Unknown                                                                                                                                                          |
 | **Target Orbit**    | 550 km \| 45°                                                                                                                                                    |
-| **Achieved Orbits** | **DiscSat A**: 541 x 553 km \| 45.05°<br>**DiscSat B**: 547 x 552 km \| 45.01°<br>**DiscSat C**: 545 x 551 km \| 45.01°<br>**DiscSat D**: 471 x 558 km \| 45.02° |
+| **Achieved Orbits** | **DiskSat A**: 541 x 553 km \| 45.05°<br>**DiskSat B**: 547 x 552 km \| 45.01°<br>**DiskSat C**: 545 x 551 km \| 45.01°<br>**DiskSat D**: 471 x 558 km \| 45.02° |
 | **Recovery**        | No Attempt Likely                                                                                                                                                |
 | **Mission Link**    | [Dont Be Such A Square](https://rocketlabcorp.com/missions/missions-launched/dont-be-such-a-square/)                                                             |
 | **Press Kit**       | No press kit                                                                                                                                                     |
@@ -53,6 +53,20 @@ Rocket Lab launched the mission five months ahead of schedule.
 x4 [[The Aerospace Corporation#DiskSat]]
 
 ![[The Aerospace Corporation#DiskSat]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| DiskSat A | 67222 (2025-305D) | [Track on N2YO](https://www.n2yo.com/?s=67222) |
+| DiskSat B | 67220 (2025-305B) | [Track on N2YO](https://www.n2yo.com/?s=67220) |
+| DiskSat C | 67219 (2025-305A) | [Track on N2YO](https://www.n2yo.com/?s=67219) |
+| DiskSat D | 67221 (2025-305C) | [Track on N2YO](https://www.n2yo.com/?s=67221) |
+| Electron kick stage | 67223 (2025-305E) | Re-entered 2026-04-02 |
+
+Everything catalogued from this launch: [2025-305 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2025-305)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 
