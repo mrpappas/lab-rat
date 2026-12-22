@@ -52,6 +52,19 @@ x3 [[HawkEye 360#Hawk Satellite]]
 ![[HawkEye 360#Hawk Satellite]]
 
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Hawk 6A | 55327 (2023-011D) | [Track on N2YO](https://www.n2yo.com/?s=55327) |
+| Hawk 6B | 55324 (2023-011A) | [Track on N2YO](https://www.n2yo.com/?s=55324) |
+| Hawk 6C | 55326 (2023-011C) | [Track on N2YO](https://www.n2yo.com/?s=55326) |
+| Electron kick stage | 55325 (2023-011B) | Re-entered 2025-10-20 |
+
+Everything catalogued from this launch: [2023-011 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-011)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

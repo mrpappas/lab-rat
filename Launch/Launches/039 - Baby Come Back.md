@@ -58,6 +58,25 @@ Electron's first stage came down by parachute, landed in the ocean and was lifte
 - x2 [[Spire Global]] 3U Satellites
 - x1 Telesat LEO
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Starling 1 | 57388 (2023-100C) | [Track on N2YO](https://www.n2yo.com/?s=57388) |
+| Starling 2 | 57387 (2023-100B) | [Track on N2YO](https://www.n2yo.com/?s=57387) |
+| Starling 3 | 57389 (2023-100D) | [Track on N2YO](https://www.n2yo.com/?s=57389) |
+| Starling 4 | 57386 (2023-100A) | [Track on N2YO](https://www.n2yo.com/?s=57386) |
+| Lemur-2(a) | 57390 (2023-100E) | Re-entered 2026-05-25 |
+| Lemur-2(b) | 57391 (2023-100F) | [Track on N2YO](https://www.n2yo.com/?s=57391) |
+| Telesat-LEO-3 | 57392 (2023-100G) | [Track on N2YO](https://www.n2yo.com/?s=57392) |
+| Electron kick stage | 57393 (2023-100H) | [Track on N2YO](https://www.n2yo.com/?s=57393) |
+
+Everything catalogued from this launch: [2023-100 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-100)
+
+Lemur-2(a) is Lemur-2-Mano in the catalogs, and Lemur-2(b) is Lemur-2-Deverill-M-T.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

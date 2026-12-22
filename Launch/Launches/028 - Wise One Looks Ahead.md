@@ -51,6 +51,17 @@ This was mission NROL-162 for the [[National Reconnaissance Office (NRO)]], the 
 
 A classified payload from the [[National Reconnaissance Office (NRO)]] and Australia's Department of Defence
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| USA 334 | 53102 (2022-079A) | No public tracker: its orbit data is not published |
+| Electron kick stage | 53104 (2022-079C) | [Track on N2YO](https://www.n2yo.com/?s=53104) |
+
+Everything catalogued from this launch: [2022-079 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-079)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

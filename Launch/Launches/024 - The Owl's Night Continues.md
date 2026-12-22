@@ -52,6 +52,17 @@ x1 [[Synspective#StriX]] - "StriX-Beta"
 
 ![[Synspective#StriX]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-Beta | 51847 (2022-020A) | Re-entered 2026-04-16 |
+| Electron kick stage | 51848 (2022-020B) | Re-entered 2024-05-21 |
+
+Everything catalogued from this launch: [2022-020 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-020)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

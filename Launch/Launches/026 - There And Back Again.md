@@ -42,6 +42,7 @@ On top were 34 satellites for several customers: [[Alba Orbital]], [[Astrix Astr
 | **Orbit Type**   | [[Orbits#SSO]]                                                                                                              |
 | **Payload Mass** | Unknown                                                                                                                     |
 | **Target Orbit** | 520 km &#124; 94°                                                                                                           |
+| **Achieved Orbits** | **SpaceBEE (24 satellites)**: 521 x 534 km \| 97.45°<br>**TRSI-2**: 524 x 535 km \| 97.45°<br>**TRSI-3**: 525 x 535 km \| 97.45°<br>**MyRadar 1**: 524 x 535 km \| 97.45°<br>**Unicorn-2**: 525 x 534 km \| 97.45°<br>**BRO-6**: 524 x 534 km \| 97.45°<br>**E-Space (3 satellites)**: 522 x 534 km \| 97.45°<br>**Copia**: 525 x 536 km \| 97.45°<br>**AuroraSat 1**: 522 x 533 km \| 97.45° |
 | **Recovery**     | Partial Failure (Aerial Capture)                                                                                            |
 | **Mission Link** | [There And Back Again](https://rocketlabcorp.com/missions/launches/there-and-back-again/)                       |
 | **Press Kit**    | [Press Kit PDF](https://rocketlabcorp.com/assets/Uploads/There-And-Back-Again-Press-Kit2.pdf)                               |
@@ -52,6 +53,26 @@ On top were 34 satellites for several customers: [[Alba Orbital]], [[Astrix Astr
 ## Payload
 
 34 small satellites for [[Alba Orbital]], [[Astrix Astronautics]], [[Aurora Propulsion Technologies]], [[E-Space]], [[Spaceflight]] and [[Unseenlabs]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| SpaceBEE (24 satellites) | 52394 to 52417 (2022-047A to Z) | All re-entered by 2024-05-09 |
+| TRSI-2 | 52420 (2022-047AC) | Re-entered 2024-05-31 |
+| TRSI-3 | 52418 (2022-047AA) | Re-entered 2024-06-07 |
+| MyRadar 1 | 52419 (2022-047AB) | Re-entered 2024-08-20 |
+| Unicorn-2 | 52421 (2022-047AD) | Re-entered 2023-06-04 |
+| BRO-6 | 52422 (2022-047AE) | [Track on N2YO](https://www.n2yo.com/?s=52422) |
+| E-Space (3 satellites) | 52423 to 52425 (2022-047AF to AH) | All re-entered by 2024-10-12 |
+| Copia | 52426 (2022-047AJ) | Re-entered 2025-01-19 |
+| AuroraSat 1 | 52427 (2022-047AK) | Re-entered 2023-11-14 |
+
+Everything catalogued from this launch: [2022-047 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-047)
+
+The rows for the 24 SpaceBEE and the 3 E-Space satellites give the lowest and highest point across the group. CelesTrak never named objects AD and AF to AK: which satellite each one is follows GCAT. The catalogs list no separate kick stage for this launch.
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
 
 ## Launch Video
 

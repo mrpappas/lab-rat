@@ -49,6 +49,17 @@ It was Rocket Lab's eighth launch of 2022, one more than its previous record of 
 
 x1 GAzelle, a satellite from [[General Atomics Electromagnetic Systems]] that carries the Argos-4 instrument
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| GAzelle | 54023 (2022-127A) | [Track on N2YO](https://www.n2yo.com/?s=54023) |
+| Electron kick stage | 54024 (2022-127B) | [Track on N2YO](https://www.n2yo.com/?s=54024) |
+
+Everything catalogued from this launch: [2022-127 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-127)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

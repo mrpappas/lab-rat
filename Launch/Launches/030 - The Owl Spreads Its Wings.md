@@ -52,6 +52,17 @@ x1 [[Synspective#StriX]] - "StriX-1"
 
 ![[Synspective#StriX]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| StriX-1 | 53815 (2022-113A) | [Track on N2YO](https://www.n2yo.com/?s=53815) |
+| Electron kick stage | 53817 (2022-113C) | Re-entered 2026-08-08 |
+
+Everything catalogued from this launch: [2022-113 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-113)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

@@ -52,6 +52,17 @@ x1 [[Capella Space#Acadia]] - "Capella 11"
 
 ![[Capella Space#Acadia]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Capella-11 (Acadia-1) | 57693 (2023-126A) | [Track on N2YO](https://www.n2yo.com/?s=57693) |
+| Electron kick stage | 57694 (2023-126B) | [Track on N2YO](https://www.n2yo.com/?s=57694) |
+
+Everything catalogued from this launch: [2023-126 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2023-126)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">

@@ -50,6 +50,17 @@ It followed [[028 - Wise One Looks Ahead]] by 22 days. The NRO ordered the pair 
 
 A classified payload from the [[National Reconnaissance Office (NRO)]] and Australia's Department of Defence
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| USA 335 | 53352 (2022-091A) | No public tracker: its orbit data is not published |
+| Electron kick stage | 53354 (2022-091C) | [Track on N2YO](https://www.n2yo.com/?s=53354) |
+
+Everything catalogued from this launch: [2022-091 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2022-091)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## 📽️ Launch Video
 
 <div class="responsive-video">

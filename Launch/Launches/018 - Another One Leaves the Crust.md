@@ -47,6 +47,17 @@ The target was a circular orbit 1,200 km up, about 700 km higher than usual. To 
 
 x1 GMS-T, a 50 kg communications satellite for [[OHB Group]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| GMS-T | 47346 (2021-004A) | [Track on N2YO](https://www.n2yo.com/?s=47346) |
+| Electron kick stage | 47347 (2021-004B) | [Track on N2YO](https://www.n2yo.com/?s=47347) |
+
+Everything catalogued from this launch: [2021-004 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2021-004)
+
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Launch Video
 
 <div class="responsive-video">
