@@ -1,0 +1,61 @@
+---
+tags:
+ - launch
+ - electron
+mission_name: LOX'd & Loaded
+launch_date: 2026-12-23 01:45
+outcome: "⌛"
+customer:
+ - "[[NASA]]"
+ - "[[Eta Space]]"
+location: "[[Launch Complex 1]]"
+vehicle: "[[Electron]]"
+orbit_type: "[[Orbits#LEO]]"
+target_orbit: 450 km | 40°
+payload_mass: Unknown
+recovery: Unknown
+headline: "Electron is due to carry LOXSAT, a NASA-funded Eta Space demonstration of storing and transferring liquid oxygen in orbit, on a Rocket Lab Photon spacecraft."
+mission_link: https://rocketlabcorp.com/missions/launches/loxsat/
+---
+[[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 104 - LOX'd & Loaded
+
+>[!warning] Mission Pending
+
+"LOX'd & Loaded" is a dedicated Electron launch for [[Eta Space]] and [[NASA]], planned from [[Launch Complex 1]] in New Zealand. It carries [[LOXSAT]], which will store liquid oxygen in orbit for nine months without boil-off and transfer it between tanks, a step toward propellant depots. Rocket Lab also built the [[Photon]] spacecraft that carries the payload, and will operate it.
+
+[Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 23, 2026 at 2:45 p.m. New Zealand time, which is 2026-12-23 01:45 UTC. The date has moved twice: [Eta Space](https://etaspace.com/loxsat) first gave 2026-12-21 01:45 UTC, and Rocket Lab's page gave 2026-12-22 01:45 UTC until December 21. Rocket Lab's page does not name the launch pad or the mass of the spacecraft.
+
+| **Mission Name** | LOX'd & Loaded                                      |
+| ---------------- | --------------------------------------------------- |
+| **Launch Date**  | No earlier than 2026-12-23 01:45 UTC                |
+| **Outcome**      | ⌛ Not flown yet                                     |
+| **Customer**     | [[NASA]], [[Eta Space]]                             |
+| **Location**     | [[Launch Complex 1]]                                |
+| **Vehicle**      | [[Electron]]                                        |
+| **Orbit Type**   | [[Orbits#LEO]]                                      |
+| **Target Orbit** | 450 km \| 40°                                       |
+| **Payload Mass** | Unknown                                             |
+| **Recovery**     | Unknown                                             |
+| **Mission Link** | https://rocketlabcorp.com/missions/launches/loxsat/ |
+| **Press Kit**    | No Press Kit                                        |
+
+<!-- Mission Patch Here -->
+
+## Payload
+
+x1 [[LOXSAT#LOXSAT-1]]
+
+![[LOXSAT#LOXSAT-1]]
+
+## Launch Video
+
+<!-- ![]() -->
+
+## News
+
+```dataview
+table published as "Published"
+from "News"
+where contains(mission, [[]])
+sort published desc
+```

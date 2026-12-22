@@ -187,10 +187,23 @@ export function createLaunchLists(site: Site) {
   }
 
   // ---------- pages ----------
-  /** The next few announced launches, and a link to the Upcoming list. Launch pages marked ⌛ come first, because they are the furthest along. */
+  /**
+   * "Next up": the launch pages marked ⌛, soonest first. They are the launches that are days away, so each has a page already.
+   * They are not in the list, the charts or any count until their page says they flew.
+   */
   const announced = readUpcoming(site.pages)
-  const next = [...coming.map((l) => `<a href="${url(l)}">${esc(l.name)}</a>`), ...announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`)]
-  const soon = next.length ? `<p class="what"><b>Coming up:</b> ${next.slice(0, 3).join(", ")}${next.length > 3 ? ` and ${next.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""
+  const liftoff = (l: Launch) => (/^\d{4}-\d{2}-\d{2} \d{2}:\d{2}/.test(l.date) ? `${l.date.slice(0, 10)}T${l.date.slice(11, 16)}Z` : "")
+  const nextUp = coming.toSorted((a, b) => (a.date || "9").localeCompare(b.date || "9") || a.no.localeCompare(b.no))
+  const card = (l: Launch) => {
+    const who = customers(l).map((w) => w.words).join(", ")
+    const unsure = list(l.p.data.unconfirmed).some((k) => /launch_date|customer/.test(k))
+    const day = /^\d{4}-\d{2}-\d{2}/.test(l.date) ? `No earlier than ${show(l.date)}` : "Date not announced"
+    return `<a data-no-popover="true" class="ll-next-card" href="${url(l)}">${patch(l)}<span class="what"><small>${esc(rocket(l))}${unsure ? " · not confirmed by Rocket Lab" : ""}</small><b>${esc(l.name)}</b><span>${esc([who, place(l)].filter(Boolean).join(" · "))}</span></span><span class="when"><b>${day}</b>${liftoff(l) ? `<span>${l.date.slice(11, 16)} UTC</span><span class="countdown" data-liftoff="${liftoff(l)}"></span>` : ""}</span></a>`
+  }
+  const next = nextUp.length ? `<div class="ll-next"><p class="chart-name">Next up</p>${nextUp.map(card).join("")}</div>` : ""
+  /** The announced launches that have no page yet, and a link to the Upcoming list. */
+  const later = announced.map((u) => `${esc(missionName(u))} <small>(${esc(u.when.replace(/^No earlier than /, "NET "))})</small>`)
+  const soon = later.length ? `<p class="what"><b>${nextUp.length ? "Announced after that" : "Coming up"}:</b> ${later.slice(0, 3).join(", ")}${later.length > 3 ? ` and ${later.length - 3} more` : ""}. <a href="/launch/upcoming-launches">See every upcoming launch</a></p>` : ""
   /** Lines in the note about one launch, such as why it is listed in a certain quarter. They start with a link to it. */
   const remarks = (p: Page) => (p.body.match(/^\[\[\d{3} - .*$/gm) ?? []).map((s) => `<p class="small">\n\n${s}\n\n</p>`).join("\n\n")
 
@@ -200,7 +213,7 @@ export function createLaunchLists(site: Site) {
       data.cssclasses = [...list(data.cssclasses), "launch-lists"]
       const src = p.src as Src
       const body: Record<Src, () => string[]> = {
-        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, soon, summary(), "## Find a launch", launchTable("year", {}, calendar())],
+        "Launches.md": () => [`<p class="lede">Every rocket Rocket Lab has launched, from the first test in 2017 to ${esc(newest.name)} on ${show(newest.date)}.</p>`, next, soon, summary(), "## Find a launch", launchTable("year", {}, calendar())],
         "Launch/Launches By Year.md": () => [yearBars(), race(), "## Launches", launchTable("year")],
         "Launch/Launches By Quarter.md": () => [quarterGrid(), remarks(p), "## Launches", launchTable("quarter")],
         "Launch/Launches Trailing.md": () => [periods(), rolling(), "## Launches", launchTable("", { period: "365" })],
@@ -291,4 +304,16 @@ export const launchListScript = `document.addEventListener("nav", () => {
   })
   if (chart && asked.get("view") === "calendar") look("calendar")
   draw()
+})`
+
+
+/** Runs in the reader's browser: how long until a planned liftoff ("in 2 days 4 hours"). Without it, only the date shows. */
+export const countdownScript = `document.addEventListener("nav", () => {
+  const n = (k, word) => k + " " + word + (k === 1 ? "" : "s")
+  for (const el of document.querySelectorAll("[data-liftoff]")) {
+    const left = Date.parse(el.dataset.liftoff) - Date.now()
+    if (isNaN(left)) continue
+    const mins = Math.floor(left / 6e4), hours = Math.floor(mins / 60), days = Math.floor(hours / 24)
+    el.textContent = left <= 0 ? "The planned time has passed" : days ? "In " + n(days, "day") + (hours % 24 ? " " + n(hours % 24, "hour") : "") : hours ? "In " + n(hours, "hour") + (mins % 60 ? " " + n(mins % 60, "minute") : "") : "In " + n(Math.max(mins, 1), "minute")
+  }
 })`

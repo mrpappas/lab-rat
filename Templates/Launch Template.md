@@ -26,7 +26,7 @@ Summary Goes Here
 | **Mission Name** |     |
 | ---------------- | --- |
 | **Launch Date**  |     |
-| **Outcome**      |     |
+| **Outcome**      | ⌛ Not flown yet |
 | **Customer**     |     |
 | **Location**     |     |
 | **Vehicle**      |     |

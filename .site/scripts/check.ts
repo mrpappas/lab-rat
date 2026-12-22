@@ -88,6 +88,15 @@ for (const l of launches) {
   if (flown && day(row) && day(row) !== day(l.date)) problem(l.p.src, `The table says the launch was on ${day(row)}, but \`launch_date\` says ${day(l.date)}.`)
   for (const name of list(l.p.data.unconfirmed)) if (!(name in l.p.data)) problem(l.p.src, `\`unconfirmed\` names "${name}", which is not a property of this page.`)
 }
+// launch pages made before the launch (`outcome: ⌛`): only for launches that are days away, and always numbered after every flown launch
+const waiting = launches.filter((l) => !isNaN(l.no) && l.outcome === "⌛")
+const lastFlown = launches.filter((l) => /✅|❌/.test(l.outcome)).at(-1)
+for (const l of waiting) {
+  if (lastFlown && l.no < lastFlown.no) problem(l.p.src, `It has not flown, but launch ${lastFlown.no} has. A later launch flew first: give the flown one the lower number (rename both pages), so the counts stay right.`)
+  if (!isDay(day(l.date))) look(l.p.src, "`outcome` is ⌛ and `launch_date` has no day. A page before the launch is for a launch that is days away: write the planned day, or move it back to Upcoming Launches.")
+  else if (daysBetween(today, day(l.date)) > 21) look(l.p.src, `\`outcome\` is ⌛ and \`launch_date\` (${day(l.date)}) is more than three weeks away. Is it close enough for a page yet?`)
+}
+if (waiting.length > 3) look("Launch/Launches", `${waiting.length} launch pages have \`outcome: ⌛\`. Pages before the launch are for the one or two that are days away.`)
 launches.filter((l) => !isNaN(l.no)).forEach((l, i, all) => {
   const before = all[i - 1]
   if (i === 0 ? l.no !== 1 : l.no !== before.no + 1) problem(l.p.src, i && l.no === before.no ? `Two pages have launch number ${l.no}.` : `Launch number ${l.no} does not follow ${before?.no ?? 0}: a page is missing or misnumbered.`)
