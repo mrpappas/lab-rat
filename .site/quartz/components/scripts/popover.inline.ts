@@ -1,4 +1,4 @@
-import { computePosition, flip, inline, shift } from "@floating-ui/dom"
+import { computePosition, flip, inline, shift, size } from "@floating-ui/dom"
 import { normalizeRelativeURLs } from "../../util/path"
 import { fetchCanonical } from "./util"
 import { popoverPlacement, scrollTopFor } from "./popover-layout"
@@ -16,9 +16,25 @@ async function mouseEnterHandler(
   }
 
   async function setPosition(popoverElement: HTMLElement) {
+    const inner = popoverElement.querySelector(".popover-inner") as HTMLElement
+    inner.style.maxHeight = "" // back to the full height, to measure again
+    // stay clear of the menu, which is fixed to the top of the window
+    const padding = { top: document.querySelector("header.bar")?.getBoundingClientRect().bottom ?? 0 }
     const { x, y } = await computePosition(link, popoverElement, {
       strategy: "fixed",
-      middleware: [inline({ x: clientX, y: clientY }), shift(), flip()],
+      middleware: [
+        inline({ x: clientX, y: clientY }),
+        shift(),
+        flip({ padding }),
+        // no room above or below the link: make the preview shorter instead of cutting it off
+        size({
+          padding,
+          apply({ availableHeight, rects }) {
+            const over = rects.floating.height - availableHeight
+            if (over > 0) inner.style.maxHeight = `${parseFloat(getComputedStyle(inner).maxHeight) - over}px`
+          },
+        }),
+      ],
     })
     Object.assign(popoverElement.style, popoverPlacement(x, y))
   }
