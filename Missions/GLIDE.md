@@ -39,6 +39,14 @@ In June 2022 [[Ball Aerospace]] selected Rocket Lab to supply the spacecraft's s
 
 It flew as a rideshare with NASA's IMAP, the primary payload, and NOAA's [[NOAA SWFO-L1|SWFO-L1]], which also carries Rocket Lab solar hardware.
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Carruthers Geocorona Observatory | 65727 (2025-215C) | No public tracker: it is near the Sun-Earth L1 point, beyond Earth orbit |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Timeline
 
 - 2022-06-09: Rocket Lab announced it would make the solar array panel.

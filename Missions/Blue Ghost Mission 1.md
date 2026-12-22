@@ -38,6 +38,14 @@ The value of the work was not disclosed.
 - **Date**: 2025-01-15
 - **Landing**: 2025-03-02 08:34 UTC
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| Blue Ghost | 62716 (2025-010A) | On the Moon: it landed on 2025-03-02 |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked 2026-12-22.
+
 ## Timeline
 
 - 2025-01-15: Launched.

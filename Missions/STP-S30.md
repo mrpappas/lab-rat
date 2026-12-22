@@ -41,6 +41,17 @@ x4 [[The Aerospace Corporation#DiskSat|DiskSat]]
 
 The four DiskSats were carried in an enclosed dispenser that deployed them sequentially. The dispenser remained attached to the upper stage. This flight carried four; the dispenser design scales to as many as 20.
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| DiskSat A | 67222 (2025-305D) | [Track on N2YO](https://www.n2yo.com/?s=67222) |
+| DiskSat B | 67220 (2025-305B) | [Track on N2YO](https://www.n2yo.com/?s=67220) |
+| DiskSat C | 67219 (2025-305A) | [Track on N2YO](https://www.n2yo.com/?s=67219) |
+| DiskSat D | 67221 (2025-305C) | [Track on N2YO](https://www.n2yo.com/?s=67221) |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+
 ## Objectives
 
 - Demonstrate the DiskSat bus and its dispenser in orbit.
