@@ -64,6 +64,7 @@ Neutron can come back in two ways. On some missions it flies back to land at Lau
 - 2023: Construction began late in the year.
 - 2025-02-27: Rocket Lab named its landing barge: [[Rocket Lab Reveals Ocean Platform for Neutron Rocket Landings at Sea]].
 - 2025-08-28: The site opened: [[Rocket Lab Opens Launch Complex 3, A Critical Milestone On The Path To Neutron’s First Launch]].
+- 2026-12-23: Rocket Lab said integrated testing of Neutron’s thrust module with the pad’s ground systems was complete (functional, high-pressure and cryogenic tests), with engine integration and static fires at the site next: [Rocket Lab on X](https://x.com/RocketLab/status/2135830768090075570).
 
 ## Sources
 
