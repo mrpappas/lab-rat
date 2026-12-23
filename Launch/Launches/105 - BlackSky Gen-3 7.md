@@ -19,7 +19,7 @@ unconfirmed: ["mission_name", "launch_date", "customer", "target_orbit", "payloa
 
 >[!warning] Mission Pending
 
-A second Electron launch from [[Launch Complex 1]] is expected before the end of 2026, after [[104 - LOX'd & Loaded]]. Rocket Lab has not announced it.
+A second Electron launch from [[Launch Complex 1]] is expected before the end of 2026, after [[104 - LOX'd & Loaded]], which flew on December 23. Rocket Lab has not announced it.
 
 >[!info] Nothing here is from Rocket Lab yet
 The date comes from a navigation warning for the South Pacific (HYDROPAC 3783/26, "hazardous operations, space debris"), which lists a window of 05:15 to 15:00 UTC on each day from December 26, 2026 into early January. It was [reported on X by Cosmic Penguin](https://x.com/Cosmic_Penguin/status/2135208201893064957) on 2026-12-22, with a map from Space Notices; the warning itself was not read for this page. The post says the launch heads northeast and that its drop zones are close to those of [[095 - Happily Ever Faster]], a launch for [[BlackSky]].

@@ -7,10 +7,10 @@ customer:
   - "[[NASA]]"
 contract: "[[VADR]]"
 announced: 2025-05-14
-launch_window: "2026"
+launch_window: "NET 2027"
 launch_vehicle: "[[Electron]]"
 launch_site: "[[Launch Complex 1]]"
-last_checked: 2026-12-21
+last_checked: 2026-12-23
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Aspera
 ## Summary
@@ -29,12 +29,13 @@ Rocket Lab's scope is launch only. It does not build the spacecraft or any annou
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. The award gave a target of "no earlier than Q1 2026". On 2026-12-18 Rocket Lab's upcoming missions list gave "2026".
+- **Date**: Not flown yet. The award gave a target of "no earlier than Q1 2026". On 2026-12-18 Rocket Lab's upcoming missions list gave "2026", and on 2026-12-23 it gave "NET 2027".
 
 ## Timeline
 
 - 2025-05-14: NASA selected Rocket Lab to launch Aspera, NET Q1 2026.
 - 2026-12-18: Still on Rocket Lab's upcoming launches list, with the date given as "2026".
+- 2026-12-23: Rocket Lab's upcoming launches list gave the date as "NET 2027".
 
 ## News
 

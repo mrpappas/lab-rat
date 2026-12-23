@@ -1,6 +1,6 @@
 ---
-headline: "Cryogenic fluid management demonstration that will store and transfer liquid oxygen in orbit, a step toward commercial propellant depots. Rocket Lab built the Photon spacecraft, and will launch and operate it."
-status: Awaiting launch
+headline: "Cryogenic fluid management demonstration that will store and transfer liquid oxygen in orbit, a step toward commercial propellant depots. Rocket Lab built the Photon spacecraft, launched it on Electron on 2026-12-23, and operates it."
+status: In orbit
 role:
   - Spacecraft
   - Launch
@@ -12,16 +12,16 @@ hardware:
   - "[[Photon]]"
 contract: NASA's Tipping Point Program
 announced: 2020-10-14
-launch_window: "No earlier than December 23, 2026"
+launched: 2026-12-23
 launch: "[[104 - LOX'd & Loaded]]"
 launch_vehicle: "[[Electron]]"
 launch_site: "[[Launch Complex 1]]"
-last_checked: 2026-12-22
+last_checked: 2026-12-23
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> LOXSAT
 ## Summary
 
-LOXSAT is an in-orbit demonstration of long-duration storage and transfer of cryogenic propellant with zero boil-off. Heat leaking into a liquid oxygen tank vaporizes the propellant, which makes storing it in orbit for extended periods difficult. [[Eta Space]], a Florida company founded by former [[NASA]] staff, built a small liquid oxygen tank with the active cooling and fluid-handling hardware needed to hold the propellant without boil-off losses and to transfer it between tanks. LOXSAT will operate that system in orbit for nine months.
+LOXSAT is an in-orbit demonstration of long-duration storage and transfer of cryogenic propellant with zero boil-off. Heat leaking into a liquid oxygen tank vaporizes the propellant, which makes storing it in orbit for extended periods difficult. [[Eta Space]], a Florida company founded by former [[NASA]] staff, built a small liquid oxygen tank with the active cooling and fluid-handling hardware needed to hold the propellant without boil-off losses and to transfer it between tanks. LOXSAT is to operate that system in orbit for nine months. It was launched on 2026-12-23.
 
 NASA funds the mission through Tipping Point, a cost-shared program in which NASA and industry jointly mature technologies needed for future exploration. Marshall Space Flight Center leads NASA's participation through the Cryogenic Fluid Management Portfolio Project, supported by Glenn Research Center and Kennedy Space Center. NASA describes LOXSAT as the first opportunity to demonstrate several of these technologies operating together in a depot-representative environment. Eta Space plans to apply the results to Cryo-Dock, a commercial propellant depot in low Earth orbit.
 
@@ -29,14 +29,15 @@ NASA funds the mission through Tipping Point, a cost-shared program in which NAS
 
 ## Rocket Lab's role
 
-Eta Space selected Rocket Lab in 2020 for both the spacecraft and the launch. Rocket Lab designed and built the spacecraft on its [[Photon]] platform, will launch it on [[Electron]], and will fly the spacecraft bus in orbit while Eta Space operates the payload. Rocket Lab completed the spacecraft in October 2025. The value of Rocket Lab's contract has not been published.
+Eta Space selected Rocket Lab in 2020 for both the spacecraft and the launch. Rocket Lab designed and built the spacecraft on its [[Photon]] platform, launched it on [[Electron]], and flies the spacecraft bus in orbit while Eta Space operates the payload. Rocket Lab completed the spacecraft in October 2025. The value of Rocket Lab's contract has not been published.
 
 ## Launch
 
 - **Vehicle**: [[Electron]]
 - **Location**: [[Launch Complex 1]]
-- **Date**: Not flown yet. [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gives the launch as no earlier than December 23, 2026 at 5:45 p.m. New Zealand time, which is 2026-12-23 04:45 UTC. Rocket Lab's mission name for the launch is "LOX'd & Loaded", and the launch has its own page: [[104 - LOX'd & Loaded]]. The target has moved three times: [Eta Space](https://etaspace.com/loxsat) had given no earlier than December 20 at 8:45 p.m. Eastern (2026-12-21 01:45 UTC), Rocket Lab's page gave 2026-12-22 01:45 UTC until December 21 and then 2026-12-23 01:45 UTC, and on December 22 it moved the time on that day three hours later. [NASA](https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/) said on 2026-12-18 only that it was planned for late December.
-- **Orbit**: 450 km low Earth orbit at 40° inclination, per Rocket Lab's mission page.
+- **Date**: 2026-12-23 05:16 UTC (6:16 p.m. New Zealand time), per [Rocket Lab's release](https://rocketlabcorp.com/updates/mission-success-rocket-lab-delivers-loxsat-launch-and-spacecraft-mission-for-eta-space-and-nasa/). Rocket Lab's mission name for the launch is "LOX'd & Loaded", and the launch has its own page: [[104 - LOX'd & Loaded]]. The target had moved four times: [Eta Space](https://etaspace.com/loxsat) had given no earlier than 2026-12-21 01:45 UTC, [Rocket Lab's mission page](https://rocketlabcorp.com/missions/launches/loxsat/) gave 2026-12-22 01:45 UTC and then 2026-12-23 01:45 UTC, on December 22 it moved the time on that day to 04:45 UTC, and shortly before the launch to 05:16 UTC.
+- **Result**: Rocket Lab says the spacecraft was deployed and that its operations team is commissioning the Photon bus before Eta Space's nine-month campaign begins. No result from the payload has been published yet.
+- **Orbit**: 450 km low Earth orbit at 40° inclination, per Rocket Lab's mission page. The release confirms 450 km; the catalogued orbit is not available yet.
 
 ## Spacecraft
 
@@ -80,10 +81,12 @@ The unofficial numbers come from an [Eta Space slide shared on X](https://x.com/
 - 2026-12-19: Rocket Lab's mission page named the launch "LOX'd & Loaded" and gave it as no earlier than 2026-12-22 01:45 UTC, a day later than Eta Space's date.
 - 2026-12-21: Rocket Lab's mission page moved the launch to no earlier than 2026-12-23 01:45 UTC.
 - 2026-12-22: Rocket Lab's mission page moved the time three hours later, to no earlier than 2026-12-23 04:45 UTC.
+- 2026-12-23: Rocket Lab's mission page moved the time once more, to no earlier than 05:16 UTC.
+- 2026-12-23: Launched on Electron from Launch Complex 1 at 05:16 UTC ([[104 - LOX'd & Loaded]]) and deployed to a 450 km orbit. Rocket Lab began commissioning the Photon bus.
 
 ## Cryo-Dock
 
-After LOXSAT, [[Eta Space]] plans to build Cryo-Dock, a commercial propellant depot with a standardized refueling interface for upper stages and orbital transfer vehicles. Rocket Lab's mission page gives 2030 as its operational date.
+After LOXSAT, [[Eta Space]] plans to build Cryo-Dock, a commercial propellant depot with a standardized refueling interface for upper stages and orbital transfer vehicles. Rocket Lab's mission page gives 2030 as its operational date, and its release of 2026-12-23 says "early 2030".
 
 [Eta Space: Cryo-Dock](https://etaspace.com/cryo-dock)
 
