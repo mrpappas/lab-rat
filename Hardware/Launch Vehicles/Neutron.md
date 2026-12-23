@@ -4,7 +4,7 @@ status: In development
 first_launch: "No earlier than 2027"
 key_specs: ["Payload to LEO", "Height"]
 picture: "Pasted image 20250109172528.jpg"
-last_checked: 2026-12-19
+last_checked: 2026-12-23
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> Neutron
 ## Summary
@@ -23,7 +23,7 @@ https://en.wikipedia.org/wiki/Rocket_Lab_Neutron
 
 ## Development status
 
-*Checked on December 19, 2026.* The status of each part, with the source for every step, is on [[Neutron Build Status|Neutron build status]].
+*Checked on December 23, 2026.* The status of each part, with the source for every step, is on [[Neutron Build Status|Neutron build status]].
 
 Flight hardware for the first vehicle is largely built. The fairing, the second stage and the thrust structure are qualified, and the interstage has passed its qualification loads. The critical-path item is the Stage 1 tank. The first article ruptured in hydrostatic qualification in January 2026, and the forward dome of the replacement was rejected for voids in October 2026 (see [[#Setbacks]]).
 
@@ -35,14 +35,14 @@ On October 14, 2026 [[Peter Beck]] set three gates ahead of a new launch date, w
 - [x] **Post-cure inspection** of the dome by ultrasonic testing and other NDI, to confirm it is free of voids. Passed, per Rocket Lab on December 3, 2026.
 - [ ] **Integrate the Stage 1 tank and requalify it**: a hydrostatic campaign, then a cryogenic campaign. On December 3 the dome was being joined to the forward assembly, with the mid and aft assemblies in completion ahead of lift-and-stack.
 
-Downstream of tank qualification: engine integration, transport to Wallops, vehicle integration, and the pad campaign, including a wet dress rehearsal and a Stage 1 static fire. An FAA launch licence is also required. In April 2026 [[Shaun D'Mello]], Vice President for Neutron, said licensing was on track.
+Downstream of tank qualification: engine integration, transport to Wallops, vehicle integration, and the pad campaign, including a wet dress rehearsal and a Stage 1 static fire. On December 23, 2026 Rocket Lab said integrated testing of the thrust module with the ground systems at Launch Complex 3 was complete, and named integration with the Archimedes engines and static fires there as the next phase, without a date. An FAA launch licence is also required. In April 2026 [[Shaun D'Mello]], Vice President for Neutron, said licensing was on track.
 
 ### Hardware status
 
 | Part | Status | Latest |
 | --- | --- | --- |
 | First stage tank | Being rebuilt and assembled at the [[Space Structures Complex - Middle River]] | Forward dome passed inspection on 2026-12-03. The mid assembly is stacked. Tank tests are expected in Q1 2027 |
-| Thrust structure | Qualified. At [[Launch Complex 3]] | Qualification reported on 2026-02-26. Shipped to Virginia in October 2026 and placed on the launch mount for interface tests without engines |
+| Thrust structure | Qualified. At [[Launch Complex 3]] | Qualification reported on 2026-02-26. Shipped to Virginia in October 2026 and placed on the launch mount. Integrated tests with the ground systems (functional, high-pressure and cryogenic) were complete on 2026-12-23. Engine integration and static fires are next |
 | Second stage | Qualified. At [[Launch Complex 3]] | Qualification reported on 2025-05-08. Shipped with the thrust structure in October 2026. Cryogenic proof tests and wet dress rehearsals without an engine are next, on a stand beside the pad |
 | “Hungry Hippo” fairing | Qualified. In Virginia | Qualified 2025-12-08. Arrived in January 2026. Pre-flight tests finished in September 2026 |
 | Interstage | Qualification loads passed. Flight unit in assembly | The test article reached qualification load, about 125% of flight load, in May 2026 and was then tested to failure. Panels for the flight unit were in assembly by August 2026 |
@@ -242,6 +242,7 @@ On November 9, 2026 the Department of War’s Office of Strategic Capital announ
 - 2026-11-09: Eight launches worth more than \$515 million are announced, for 16 on the books: [[Rocket Lab Lands Over $515M in Neutron Launch Deals from Constellation Operators in Q3|release]].
 - 2026-11-09: The thrust structure is on the launch mount, the first flight hardware there. The Office of Strategic Capital announces a conditional \$150 million loan commitment.
 - 2026-12-03: The new forward dome passes its inspection.
+- 2026-12-23: Integrated testing of the thrust structure and the ground systems at Launch Complex 3 is complete. Engine integration and static fires are next: [Rocket Lab on X](https://x.com/RocketLab/status/2135830768090075570).
 
 ## Sources
 
@@ -259,5 +260,5 @@ Rocket Lab’s own pages, releases and filings come first. Where the archive has
 - [[Business with Madison - Inside Rocket Lab's Neutron Test Program]], April 3, 2026, with Shaun D’Mello (tank parts, engine build time, splashdown, licence, later rockets)
 - [[Scott O Q3 2026 Interview]], November 21, 2026 (engine qualification, barge date, loan, what the first flight carries)
 - [[The Angry Astronaut - Face to Face With Peter Beck]] (what Beck expects of the first launch), [[Fun of Investing - Why Neutron Is Delayed]] (green light schedule, price) and [[TBPN - Becoming a Fully Integrated Space Company]] (people on Neutron)
-- Rocket Lab on X: [interstage reaches qualification load and is tested to failure](https://x.com/RocketLab/status/2057986956811010282), [forward dome built and cured](https://x.com/RocketLab/status/2118804214831042777), [forward dome passes inspection](https://x.com/RocketLab/status/2128603397821706548), [fairing tests and second stage test stand](https://x.com/RocketLab/status/2100714367998378272)
+- Rocket Lab on X: [interstage reaches qualification load and is tested to failure](https://x.com/RocketLab/status/2057986956811010282), [forward dome built and cured](https://x.com/RocketLab/status/2118804214831042777), [forward dome passes inspection](https://x.com/RocketLab/status/2128603397821706548), [fairing tests and second stage test stand](https://x.com/RocketLab/status/2100714367998378272), [thrust module testing complete](https://x.com/RocketLab/status/2135830768090075570)
 - [NASASpaceflight: Neutron progresses toward debut mission](https://www.nasaspaceflight.com/2026/11/rocket-lab-update-1126/) (second stage and thrust structure arrive in Virginia; reports Rocket Lab’s own post)

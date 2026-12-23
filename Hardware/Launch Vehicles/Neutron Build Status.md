@@ -1,7 +1,7 @@
 ---
 title: Neutron build status
 headline: "Every major part of the first Neutron and how far it has come: in build, in test, qualified or at the pad. Each step is dated and linked to its source."
-last_checked: 2026-12-19
+last_checked: 2026-12-23
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> [[Neutron]] <span style="color: LightSlateGray">></span> Build status
 ## Summary
@@ -56,11 +56,12 @@ The aft dome inside its barrel, above the thrust module.
 ### Thrust module
 
 - **Status**: At the pad
-- **Where**: On the launch mount at [[Launch Complex 3]]
-- **Next**: Tests on the mount without engines: hold-downs, release systems, quick disconnects and propellant pressure tests. Engines are fitted later.
+- **Where**: [[Launch Complex 3]], where it was tested on the launch mount
+- **Next**: Integration with the Archimedes engines, then static fires at Launch Complex 3. Rocket Lab has given no date.
 
 The largely aluminum structure that carries the nine engines. With no strongback, it is the vehicle’s only physical connection to the pad.
 
+- 2026-12-23: Integrated testing with the ground systems is complete: functional, high-pressure and cryogenic tests. Rocket Lab named the next phase as integration with the Archimedes engines and static fires at Launch Complex 3. [Rocket Lab on X](https://x.com/RocketLab/status/2135830768090075570)
 - 2026-11-09: The first Neutron flight hardware on the launch mount. It went from the factory to the mount within 48 hours. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-10-26: Left the factory by barge for Wallops Island, with Stage 2. [Motley Fool](https://www.fool.com/investing/2026/10/27/why-rocket-lab-stock-took-flight-on-tuesday/) (report)
 - 2026-09-17: Rocket Lab said it would be tested on the launch mount itself, to check the interfaces before full-vehicle tests. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
@@ -73,10 +74,11 @@ The largely aluminum structure that carries the nine engines. With no strongback
 
 - **Status**: In test
 - **Where**: [[Archimedes Test Complex]], Mississippi (test) and [[Engine Development Center]], California (build)
-- **Next**: The formal qualification of a frozen design, which Rocket Lab plans to run late so the engine gathers test time first. Then acceptance tests of the flight set and shipment to Launch Complex 3.
+- **Next**: The formal qualification of a frozen design, which Rocket Lab plans to run late so the engine gathers test time first. Then acceptance tests of the flight set, shipment to Launch Complex 3 and integration with the thrust module, which finished its tests without engines in December 2026.
 
 Nine sea-level [[Archimedes]] engines: LOX/methane, oxidizer-rich staged combustion.
 
+- 2026-12-23: With the thrust module’s tests complete, Rocket Lab named integration with the Archimedes engines as the next phase at Launch Complex 3. It gave no date and no status for the flight engines. [Rocket Lab on X](https://x.com/RocketLab/status/2135830768090075570)
 - 2026-11-21: Peter Beck: testing has already covered what a qualification program asks of the engine (durations, the qualification box, TVC slews, mixture ratios). The formal qualification is still to come: the design is frozen and one engine is put through all of it over a couple of weeks, late in the program. [[Scott O Q3 2026 Interview#Qualifying the Archimedes Engine (4:34)|Scott O interview, 6:40]]
 - 2026-11-09: Peter Beck: significant progress toward finalizing the engine. The engine set for flight one is being built, with sets for flights two and three behind it. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-08: More than 400 hot fires across both variants. The full engine set for the first launch is in production. [NASASpaceflight](https://www.nasaspaceflight.com/2026/08/rocket-lab-advances-announcements/) (report)
@@ -178,10 +180,11 @@ One vacuum-optimized Archimedes, 890 kN.
 - **Status**: At the pad
 - **Shown as**: Open
 - **Where**: Wallops Island, Virginia
-- **Next**: The pad campaign with the full vehicle: wet dress rehearsal and a Stage 1 static fire.
+- **Next**: Engine integration on the thrust module and static fires, then the pad campaign with the full vehicle, including a wet dress rehearsal.
 
 Neutron’s launch, test and landing site at the Mid-Atlantic Regional Spaceport: [[Launch Complex 3]].
 
+- 2026-12-23: The ground-side systems were validated with the thrust module in functional, high-pressure and cryogenic tests. [Rocket Lab on X](https://x.com/RocketLab/status/2135830768090075570)
 - 2026-11-09: The thrust module is on the launch mount for interface tests. [Q3 2026 call](https://www.fool.com/earnings/call-transcripts/2026/11/10/rocket-lab-rklb-q3-2026-earnings-call-transcript/)
 - 2026-09-17: The Stage 2 test stand was installed. [Rocket Lab on X](https://x.com/RocketLab/status/2100714367998378272)
 - 2025-08-28: Launch Complex 3 opened. [[Rocket Lab Opens Launch Complex 3, A Critical Milestone On The Path To Neutron’s First Launch|Rocket Lab release]]
