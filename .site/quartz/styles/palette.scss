@@ -130,3 +130,28 @@
   --ns-ghost: #3a3a40; /* a part whose status is not confirmed */
   --ns-on-band: #fff; --ns-on-band-dim: #b9b9c1; /* text on the banner, which is off-black in both modes */
 }
+
+/* The Satellite tracker (scripts/tracker.ts). Its globe and the panel beside it are a console: off-black in both modes,
+   like the title band, so these colors are the same in light and dark. One color for each kind of satellite; each kind
+   also has its own shape (circle, hollow square, diamond, square, ring) and is named in words.
+   The drawing reads these names in the reader's browser (scripts/orbits/client.ts), so each must end in a plain color. */
+:root {
+  --trk-back: #131315; /* the console */
+  --trk-sea: #1a1b20; /* the globe */
+  --trk-land: #26282f;
+  --trk-coast: #8f86a8; /* coastlines */
+  --trk-grid: #2e3038;
+  --trk-limb: #b392f0;
+  --trk-line: #3a3a42; /* rules and frames on the console */
+  --trk-iridium: #b392f0; /* Iridium at its mission altitude: the Missions violet */
+  --trk-spare: #dbb662; /* Iridium off its mission altitude: brass */
+  --trk-launched: #ff6a45;
+  --trk-other: #62a2dc;
+  --trk-kick: #9a9aa3;
+  --trk-site: #ffffff; /* launch sites */
+  --trk-pick: #ffffff; /* the chosen satellite */
+  --trk-sun: #dbb662; /* the line between day and night */
+  --trk-text: #ffffff;
+  --trk-dim: #b1b1b9;
+  --trk-field: #1f2025; /* the search box and the row under the pointer */
+}

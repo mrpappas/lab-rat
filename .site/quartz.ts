@@ -7,6 +7,7 @@ import { hardwareScript } from "./scripts/hardware"
 import { buildStatusScript } from "./scripts/build-status"
 import { locationsScript } from "./scripts/locations"
 import { searchScript } from "./scripts/search"
+import { trackerScript } from "./scripts/tracker"
 
 const config = await loadQuartzConfig()
 
@@ -101,7 +102,7 @@ const script = `document.addEventListener("nav", () => {
 
 config.plugins.transformers.push({
   name: "WikiExtras",
-  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script: frameScript }, { loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: hardwareScript }, { loadTime: "afterDOMReady", contentType: "inline", script: buildStatusScript }, { loadTime: "afterDOMReady", contentType: "inline", script: locationsScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }, { loadTime: "afterDOMReady", contentType: "inline", script: countdownScript }, { loadTime: "afterDOMReady", contentType: "inline", script: listScript }, { loadTime: "afterDOMReady", contentType: "inline", script: searchScript }] }),
+  externalResources: () => ({ js: [{ loadTime: "afterDOMReady", contentType: "inline", script: frameScript }, { loadTime: "afterDOMReady", contentType: "inline", script }, { loadTime: "afterDOMReady", contentType: "inline", script: filterScript }, { loadTime: "afterDOMReady", contentType: "inline", script: orgScript }, { loadTime: "afterDOMReady", contentType: "inline", script: hardwareScript }, { loadTime: "afterDOMReady", contentType: "inline", script: buildStatusScript }, { loadTime: "afterDOMReady", contentType: "inline", script: locationsScript }, { loadTime: "afterDOMReady", contentType: "inline", script: launchListScript }, { loadTime: "afterDOMReady", contentType: "inline", script: countdownScript }, { loadTime: "afterDOMReady", contentType: "inline", script: listScript }, { loadTime: "afterDOMReady", contentType: "inline", script: searchScript }, { loadTime: "afterDOMReady", contentType: "inline", script: trackerScript }] }),
 })
 
 export default config
