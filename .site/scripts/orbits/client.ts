@@ -176,7 +176,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     }
     shownCount.textContent = String(k)
   }
-  const row = (label: string, id: string, big = false) => `<dt>${label}</dt><dd data-f="${id}"${big ? ' class="big"' : ""}></dd>`
+  const row = (label: string, id: string, big = false, wide = false) => `<div${wide ? ' class="wide"' : ""}><dt>${label}</dt><dd data-f="${id}"${big ? ' class="big"' : ""}></dd></div>`
   const showInfo = () => {
     for (const [, li] of items) li.classList.toggle("on", !!chosen && li.dataset.id === chosen.id)
     if (place) {
@@ -194,7 +194,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
         : s.no
           ? `${s.group === "kick" ? "Electron kick stage from" : "Launched on"} <a class="internal" href="${esc(s.url)}">${esc(s.from)}</a>${s.date ? `, ${day(s.date)}` : ""}${s.customer && s.group !== "kick" ? `, for ${esc(s.customer)}` : ""}`
           : `From the mission <a class="internal" href="${esc(s.url)}">${esc(s.from)}</a>`
-    info.innerHTML = `${s.no ? `<img src="/assets/patches/${esc(s.no)}.webp" alt="" width="64" height="64">` : ""}<h3>${esc(s.name)}</h3><p class="trk-what">${what}</p><dl>${row("Latitude", "lat", true)}${row("Longitude", "lon", true)}${row("Altitude", "alt", true)}${row("Speed", "vel", true)}${row("One orbit", "per")}${row("Inclination", "inc")}${row("Catalog number", "id")}</dl><p class="trk-links"><a href="https://www.n2yo.com/?s=${esc(s.id)}">Track on N2YO</a></p>`
+    info.innerHTML = `${s.no ? `<img src="/assets/patches/${esc(s.no)}.webp" alt="" width="64" height="64">` : ""}<h3>${esc(s.name)}</h3><p class="trk-what">${what}</p><dl>${row("Latitude", "lat", true)}${row("Longitude", "lon", true)}${row("Altitude", "alt", true)}${row("Speed", "vel", true)}${row("One orbit", "per")}${row("Inclination", "inc")}${row("Catalog number", "id", false, true)}</dl><p class="trk-links"><a href="https://www.n2yo.com/?s=${esc(s.id)}">Track on N2YO</a></p>`
     set("per", `${s.period.toFixed(1)} min`)
     set("inc", `${s.inc.toFixed(2)}°`)
     set("id", `${s.id} (${s.cospar})`)
@@ -213,10 +213,18 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     set("alt", `${thousands(chosen.alt)} km`)
     set("vel", `${thousands(chosen.vel * 3600)} km/h`)
   }
+  /** A satellite named in the address (`#sat-68408`, from a link on a launch or mission page) is brought to the middle once its position is known. */
+  let bringToMiddle: Sat | null = null
   const pick = (s: Sat | null, p: Place | null = null) => {
     chosen = s
     place = p
     track = null
+    // the address follows the choice, so the page can be shared with a satellite chosen
+    try {
+      history.replaceState(history.state, "", s ? `${location.pathname}#sat-${s.id}` : location.pathname)
+    } catch {
+      // some browsers refuse this in a private window: the page works without it
+    }
     if (s && !on.has(s.group)) press(s.group, true)
     showInfo()
   }
@@ -370,6 +378,11 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     }
 
     if (opts.spin && !dragging) lon0 = wrap(lon0 + dt * 0.00002)
+    if (bringToMiddle?.ok) {
+      lon0 = bringToMiddle.lon
+      lat0 = Math.max(-70 * D2R, Math.min(70 * D2R, bringToMiddle.lat))
+      bringToMiddle = null
+    }
     cx = W / 2
     // the globe sits under the readouts at the top
     const top = statsBox.offsetHeight
@@ -592,7 +605,20 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     }
   }
   box.classList.add("live")
+  const asked = byId.get(location.hash.match(/^#sat-(\d+)$/)?.[1] ?? "")
+  if (asked) {
+    pick(asked)
+    bringToMiddle = asked
+    // the globe stays still, so the chosen satellite is easy to follow
+    opts.spin = false
+    box.querySelector('[data-opt="spin"]')?.setAttribute("aria-pressed", "false")
+    // arriving from far down another page, the reader starts at the top, where the globe is
+    window.scrollTo(0, 0)
+  }
   refreshList()
+  // its row is brought into view in the list, without moving the page
+  const rows = asked?.li?.parentElement
+  if (asked?.li && rows) rows.scrollTop = asked.li.offsetTop - rows.offsetTop
   raf = requestAnimationFrame(tick)
   return () => {
     cancelAnimationFrame(raf)

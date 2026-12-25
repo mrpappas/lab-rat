@@ -51,6 +51,12 @@ const day = (d: string) => {
   return isNaN(+t) ? "" : t.toLocaleDateString("en-US", { year: "numeric", month: "short", day: "numeric", timeZone: "UTC" })
 }
 
+/** How long something stayed in orbit: "23 days", "7 months" or "5.6 years". */
+const lasted = (from: string, to: string) => {
+  const days = Math.round((+new Date(to) - +new Date(from)) / 864e5)
+  return days < 60 ? `${days} ${days === 1 ? "day" : "days"}` : days < 365 ? `${Math.round(days / 30.44)} months` : `${(days / 365.25).toFixed(1)} years`
+}
+
 /** The rows of a page's "Where it is now" table: [object, catalog number, live position]. */
 function rowsOf(body: string): string[][] {
   const section = body.match(/^## Where it is now\s*\n([\s\S]*?)(?=^## |(?![\s\S]))/m)?.[1] ?? ""
@@ -106,6 +112,9 @@ export async function createTracker(pages: Page[], site: Site) {
     const link = row[2].match(/\[([^\]]+)\]\((https?:[^)\s]+)\)/)
     far.push({ id, name: plain(row[0]), from, url, where: link ? `<a href="${esc(link[2])}">${esc(link[1])}</a>` : esc(plain(row[2]).replace(/^No public tracker[:.]\s*(\w)/i, (_, c) => `No public tracker: ${c.toLowerCase()}`).replace(/\.$/, "")) })
   }
+  // what has come back down: every row that says "Re-entered", with the launch it flew on
+  const down: { name: string; many: number; from: string; url: string; launched: string; on: string; by: boolean }[] = []
+  let kicksDown = 0
   for (const l of site.launches.filter((l) => l.flown)) {
     const rows = rowsOf(l.p.body)
     if (rows.length) tally.launches++
@@ -115,7 +124,12 @@ export async function createTracker(pages: Page[], site: Site) {
       const kick = /kick stage/i.test(row[0])
       if (!kick) tally.catalogued += many
       if (add(row, { from: l.name, url: site.url(l.p.dest), no: l.no, date: l.date.slice(0, 10), customer: l.customer })) continue
-      if (kick) continue
+      const back = row[2].match(/re-entered (by )?(\d{4}-\d\d-\d\d)/i)
+      if (kick) {
+        if (back) kicksDown++
+        continue
+      }
+      if (back) down.push({ name: plain(row[0]), many, from: l.name, url: site.url(l.p.dest), launched: l.date.slice(0, 10), on: back[2], by: !!back[1] })
       if (/re-entered/i.test(row[2])) tally.down += many
       else tally.hidden += many // classified, or beyond Earth orbit: no public orbit data
     }
@@ -199,13 +213,19 @@ export async function createTracker(pages: Page[], site: Site) {
 <h2 id="what-is-shown">What is shown</h2>
 <p>${[
       `All ${count("iridium")} satellites of the <a class="internal" href="${esc(iridiumPage ? site.url(iridiumPage.dest) : "")}">Iridium</a> constellation. ${inService} are at the mission altitude of about 780 km, in ${planes.length} planes. The other ${iridium.length - inService} are off it: spares kept in a lower orbit, or satellites being moved. Which is which is worked out from each orbit, not published by Rocket Lab.`,
-      `${n(tally.catalogued)} satellites have been catalogued from ${tally.launches} Electron launches: ${count("launched")} are still in orbit and shown here, ${n(tally.down)} have re-entered${tally.hidden ? `, and ${tally.hidden} have no public orbit data (classified payloads, and spacecraft that left Earth orbit, listed below)` : ""}.`,
+      `${n(tally.catalogued)} satellites have been catalogued from ${tally.launches} Electron launches: ${count("launched")} are still in orbit and shown here, ${n(tally.down)} have re-entered (listed below)${tally.hidden ? `, and ${tally.hidden} have no public orbit data (classified payloads, and spacecraft that left Earth orbit, listed below)` : ""}.`,
       count("kick") ? `${count("kick")} kick stages are still in orbit.` : "",
       count("other") ? `${count("other")} more spacecraft come from the mission pages: built or supplied by Rocket Lab and launched on other rockets.` : "",
     ].filter(Boolean).join(" ")}</p>
 ${far.length ? `<h2 id="beyond-earth-orbit">Beyond Earth orbit</h2>
 <p>These spacecraft have left Earth orbit, so they can't be on the globe. Where one has a public tracker, it is linked.</p>
 <div class="trk-far">${far.map((f) => `<div><b>${esc(f.name)}</b><span><a class="internal" href="${esc(f.url)}">${esc(f.from)}</a></span><span>${f.where}</span></div>`).join("")}</div>` : ""}
+${down.length ? `<h2 id="re-entered">Re-entered</h2>
+<p>${n(down.reduce((k, d) => k + d.many, 0))} satellites launched by Rocket Lab have since come back down into the atmosphere${kicksDown ? `, and ${kicksDown} kick stages` : ""}. Newest first, with how long each stayed up.</p>
+<details class="trk-down"><summary>Show the list</summary><div class="trk-far">${down
+      .sort((a, b) => b.on.localeCompare(a.on))
+      .map((d) => `<div><b>${esc(d.name)}</b><span><a class="internal" href="${esc(d.url)}">${esc(d.from)}</a>, launched ${day(d.launched)}</span><span>${d.by ? "All re-entered by" : "Re-entered"} ${day(d.on)}, after ${lasted(d.launched, d.on)}</span></div>`)
+      .join("")}</div></details>` : ""}
 <p class="f-fresh">Positions are worked out in your browser from each satellite's orbital elements (SGP4), so they are estimates: usually within a few kilometres, less exact for a satellite that is manoeuvring or about to re-enter. Elements: <a href="https://celestrak.org">CelesTrak</a>, downloaded ${fetched}. Which satellites, and their catalog numbers: the launch and mission pages, from <a href="https://planet4589.org/space/gcat/">GCAT</a> (Jonathan McDowell). Coastlines: Natural Earth.</p>
 </div>
 `
@@ -220,7 +240,22 @@ ${far.length ? `<h2 id="beyond-earth-orbit">Beyond Earth orbit</h2>
     console.log(`Satellite tracker: ${all.length} satellites (${GROUPS.map(([g, name]) => `${count(g)} ${name}`).join(", ")}; ${inService} Iridium at mission altitude in ${planes.length} planes), ${sites.length} launch sites, elements from ${elements.fetched.slice(0, 10)}`)
   }
 
-  return { applies: (p: Page) => p === note, build, write }
+  /**
+   * On every other page: beside each "Track on N2YO" link of a satellite that is on the globe, a link that opens the tracker
+   * with that satellite chosen (`/satellite-tracker#sat-68408`; a "?" in a link is lost when Quartz rewrites it, so the number is after a "#"). It covers launch pages, mission pages and any page that
+   * gets such a link later, so nothing is typed in the vault.
+   */
+  const onGlobe = new Set(all.map((s) => s.id))
+  const address = note ? site.url(note.dest) : ""
+  const go = (id: string) => `<a class="internal trk-go" data-no-popover="true" href="${address}#sat-${id}">See it on the globe</a> · `
+  function link(body: string) {
+    if (!address) return body
+    return body
+      .replace(/<a\b[^>]*href="https?:\/\/www\.n2yo\.com\/\?s=(\d+)"[^>]*>/g, (a, id) => (onGlobe.has(id) ? go(id) + a : a))
+      .replace(/\[[^\]\n]*\]\(https?:\/\/www\.n2yo\.com\/\?s=(\d+)\)/g, (a, id) => (onGlobe.has(id) ? go(id) + a : a))
+  }
+
+  return { applies: (p: Page) => p === note, build, write, link }
 }
 
 /** Runs in the reader's browser, on every page: on the tracker page it fetches the program that draws the globe. Other pages download nothing. */
