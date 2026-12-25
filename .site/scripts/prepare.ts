@@ -550,6 +550,7 @@ const organization = createOrganization(pages, {
   news: newsItems,
   filed: filings.filed,
   holdings: filings.holdings,
+  fleet: tracker.fleet,
 })
 /** Addresses on this website that now lead somewhere else: [from, to]. */
 const forwards: [string, string][] = []

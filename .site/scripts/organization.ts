@@ -35,6 +35,8 @@ type Site = {
   news: Page[]
   filed: (name: string) => Filed[]
   holdings: (name: string) => Holding[]
+  /** The roster of the Iridium constellation, drawn by scripts/tracker.ts from the orbital elements. */
+  fleet?: () => string
 }
 
 const PEOPLE = "Organization/People/"
@@ -275,7 +277,66 @@ export function createOrganization(pages: Page[], site: Site) {
     const start = blocks.length ? site.clean(p, intro) : system(p, intro)
     return [start, ...named].filter((s) => s.trim()).join("\n\n")
   }
+  // ---------- the pages of the companies Rocket Lab owns ----------
+  /** A chart or diagram written "![[file.png|wide]]" on a line of its own, as on the hardware pages. */
+  const WIDE = /^\s*!\[\[([^\]|]+\.(?:png|jpe?g|webp|avif|gif))\|\s*wide\s*\]\]\s*$/i
+  const TWO_COLUMNS = /^\|\s*:?-{3,}[-\s:]*\|\s*:?-{3,}[-\s:]*\|\s*$/m
+  /** "2019-02-05", "2019-02" or "2019", as written in a timeline. */
+  const when = (d: string) => {
+    const m = d.match(/^(\d{4})(?:-(\d\d))?(?:-(\d\d))?$/)
+    return !m ? d : m[3] ? `${MONTHS[+m[2] - 1].slice(0, 3)} ${+m[3]}, ${m[1]}` : m[2] ? `${MONTHS[+m[2] - 1].slice(0, 3)} ${m[1]}` : m[1]
+  }
+  /** The rows of the "Key facts" table of a company page: [fact, detail]. */
+  const keyFacts = (sections: { name: string; text: string }[]) =>
+    (sections.find((x) => /^key facts$/i.test(x.name))?.text ?? "")
+      .split("\n")
+      .filter((l) => l.trim().startsWith("|"))
+      .slice(2)
+      .map((l) => l.replace(/\\\|/g, "\u0000").split("|").slice(1, -1).map((c) => c.replace(/\u0000/g, "|").trim()))
+      .filter((c) => c.length >= 2)
+  /**
+   * A section of a company page. It can hold what the hardware pages can:
+   * - "## Timeline" with one dated step per line ("- 2019-02-05: What happened") is drawn as dated rows;
+   * - a chart or diagram written "![[file.png|wide]]" is shown across the whole page, where it is written;
+   * - a table of two columns is drawn as a grid of numbers, with the text and picture of its "###" block beside it;
+   * - the heading "### Every satellite" gets the roster of the Iridium constellation under its text.
+   */
+  function companySection(p: Page, s: { name: string; text: string }) {
+    if (/^timeline$/i.test(s.name)) {
+      const rows = s.text.replace(/^- (\d{4}(?:-\d\d){0,2}): /gm, (_, d: string) => `- <span class="when">${when(d)}</span> `)
+      if (rows !== s.text) return `## ${s.name}\n\n<div class="m-timeline">\n\n${site.clean(p, rows.trim())}\n\n</div>\n`
+    }
+    const out: string[] = []
+    let run: string[] = []
+    const flush = () => {
+      const text = run.join("\n").trim()
+      run = []
+      if (!text) return
+      // the blocks ("###") of this run, each laid out by itself, so only the ones with numbers become a grid
+      for (const block of text.split(/^(?=###\s)/m)) {
+        if (!block.trim()) continue
+        const roster = /^###\s+Every satellite\s*$/im.test(block) && site.fleet ? site.fleet() : ""
+        if (!TWO_COLUMNS.test(block)) out.push(site.clean(p, block.trim()))
+        else {
+          // what is written under the table (a note on the numbers, their sources) stays under the grid
+          const lines = block.split("\n")
+          let end = lines.findIndex((l) => TWO_COLUMNS.test(l))
+          while (lines[end + 1]?.trim().startsWith("|")) end++
+          out.push(systems(p, lines.slice(0, end + 1).join("\n")))
+          const under = lines.slice(end + 1).join("\n").trim()
+          if (under) out.push(site.clean(p, under))
+        }
+        if (roster) out.push(roster)
+      }
+    }
+    for (const l of s.text.split("\n"))
+      if (WIDE.test(l)) flush(), out.push(`<div class="hw-wide">\n\n![[${l.match(WIDE)![1]}]]\n\n</div>`)
+      else run.push(l)
+    flush()
+    return `## ${s.name}\n\n${out.filter((x) => x.trim()).join("\n\n")}\n`
+  }
   const section = (p: Page, s: { name: string; text: string }) => {
+    if (p.src.startsWith(COMPANIES) && !SYSTEMS.test(s.name)) return companySection(p, s)
     if ((p.src.startsWith(PARTNERS) || p.src.startsWith(COMPANIES)) && SYSTEMS.test(s.name)) {
       const body = systems(p, s.text)
       return body && `## ${s.name}\n\n${body}\n`
@@ -533,6 +594,21 @@ export function createOrganization(pages: Page[], site: Site) {
             ? tile("Latest launch", month(flown.at(-1)!.date), esc(flown.at(-1)!.name))
             : "",
         ]),
+        // up to four rows of "## Key facts", named in `key_facts`, as large numbers: "66 (plus spares)" is 66 with a line under it
+        own
+          ? tiles(
+              list(p.data.key_facts)
+                .map(String)
+                .slice(0, 4)
+                .map((k) => [k, keyFacts(sections).find(([n]) => plain(n).toLowerCase() === k.toLowerCase())?.[1]] as const)
+                .filter((r): r is readonly [string, string] => !!r[1])
+                .map(([k, v]) => {
+                  const text = plain(v).replace(/\\\$/g, "$") // "\$" in the note is a plain dollar sign
+                  const m = text.match(/^(.*?)\s*\((.*)\)\s*$/)
+                  return tile(esc(k), esc(m ? m[1] : text), m ? rich(m[2]) : "")
+                }),
+            ).replace("o-tiles", "o-tiles o-facts")
+          : "",
         about ? `## About\n\n${site.clean(p, about)}\n` : "",
         all.length
           ? `## Launches\n\n<ul class="o-patches">${newest.slice(0, PATCHES).map(patch).join("")}</ul>${all.length > PATCHES ? `<details class="o-more"><summary>Show all ${all.length} launches</summary><ul class="o-patches">${newest.slice(PATCHES).map(patch).join("")}</ul></details>` : ""}\n`

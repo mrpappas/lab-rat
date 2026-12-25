@@ -251,11 +251,43 @@ ${down.length ? `<h2 id="re-entered">Re-entered</h2>
   function link(body: string) {
     if (!address) return body
     return body
-      .replace(/<a\b[^>]*href="https?:\/\/www\.n2yo\.com\/\?s=(\d+)"[^>]*>/g, (a, id) => (onGlobe.has(id) ? go(id) + a : a))
+      .replace(/<a\b[^>]*href="https?:\/\/www\.n2yo\.com\/\?s=(\d+)"[^>]*>/g, (a, id) => (onGlobe.has(id) && !a.includes("data-roster") ? go(id) + a : a)) // the roster on the Iridium page links the globe from each name already
       .replace(/\[[^\]\n]*\]\(https?:\/\/www\.n2yo\.com\/\?s=(\d+)\)/g, (a, id) => (onGlobe.has(id) ? go(id) + a : a))
   }
 
-  return { applies: (p: Page) => p === note, build, write, link }
+  /**
+   * The roster on the Iridium page ("Every satellite"): each satellite under its orbital plane, with the launch that carried it,
+   * its average altitude and links to see it. It is built from the same orbital elements as the globe, so nothing is typed.
+   * The launches come from the table on the Iridium page: a row with a designator such as "2017-003" names that launch.
+   */
+  function fleet() {
+    if (!iridium.length) return ""
+    const launchOf = new Map<string, { name: string; date: string }>()
+    for (const l of (iridiumPage?.body ?? "").split("\n")) {
+      if (!l.trim().startsWith("|")) continue
+      const cells = l.split("|").slice(1, -1).map((c) => plain(c))
+      const tag = cells.find((c) => /^\d{4}-\d{3}$/.test(c))
+      const date = cells.find((c) => /^\d{4}-\d\d-\d\d/.test(c))
+      if (tag && cells[0]) launchOf.set(tag, { name: cells[0], date: date?.slice(0, 10) ?? "" })
+    }
+    // the average height above the equator, from the number of orbits a day
+    const altitude = (e: Record<string, any>) => Math.round(Math.cbrt(398600.4418 / ((+e.MEAN_MOTION * 2 * Math.PI) / 86400) ** 2) - 6378.137)
+    const row = (s: Sat) => {
+      const from = launchOf.get(s.cospar.slice(0, 8))
+      return `<li${s.ops ? "" : ' class="off"'}><i class="ir-${s.ops ? "on" : "off"}" aria-hidden="true"></i><b>${address ? `<a class="internal" data-no-popover="true" href="${address}#sat-${s.id}" title="See it on the globe">${esc(s.name)}</a>` : esc(s.name)}</b><span>${esc([from ? `${from.name}, ${from.date.slice(0, 4)}` : `Launched ${s.cospar.slice(0, 4)}`, s.e ? `${altitude(s.e)} km${s.ops ? "" : ", below mission altitude"}` : ""].filter(Boolean).join(" · "))}</span><a data-roster href="https://www.n2yo.com/?s=${s.id}" title="Track ${esc(s.name)} on N2YO">${s.id}</a></li>`
+    }
+    const groups = planes.map((_, i) => iridium.filter((s) => s.plane === i + 1))
+    const off = iridium.length - inService
+    return `<div class="ir-fleet">
+<p>${inService} of the ${iridium.length} satellites are at the mission altitude of about 780 km, in ${planes.length} planes. ${off ? `The other ${off} are below it: spares, or satellites being moved. ` : ""}Which is which is worked out from each orbit, not published by Rocket Lab. A name opens the satellite on the <a class="internal" href="${address}">Satellite tracker</a>, and its catalog number opens N2YO.</p>
+<div class="ir-planes">${groups
+      .map((g, i) => `<section><h4>Plane ${i + 1} <small>${g.filter((s) => s.ops).length} at mission altitude${g.some((s) => !s.ops) ? `, ${g.filter((s) => !s.ops).length} below` : ""}</small></h4><ul>${g.map(row).join("")}</ul></section>`)
+      .join("")}</div>
+<p class="f-fresh">A filled dot is a satellite at mission altitude, a hollow square one below it. Altitude is the average for the orbit. Orbital elements: <a href="https://celestrak.org">CelesTrak</a>, downloaded ${day(elements.fetched)}.</p>
+</div>`
+  }
+
+  return { applies: (p: Page) => p === note, build, write, link, fleet }
 }
 
 /** Runs in the reader's browser, on every page: on the tracker page it fetches the program that draws the globe. Other pages download nothing. */
