@@ -187,8 +187,8 @@ def planes():
         if i:
             line(c, px + 30, y - 26, px + 610, y - 26, FAINT, 1)
 
-    text(c, px, 492, "Each satellite talks to four others", 20, bold=True)
-    text(c, px, 520, "Two in its own plane, one in the plane on each side, at 23 GHz.", 15, DIM)
+    text(c, px, 492, "Four inter-satellite links per satellite", 20, bold=True)
+    text(c, px, 520, "Fore and aft in plane, one to each adjacent plane. K-band, 23 GHz.", 15, DIM)
     gx, gy, dx, dy = px + 120, 590, 200, 62
     pts = {}
     for col in range(3):
@@ -196,7 +196,7 @@ def planes():
             pts[(col, r)] = (gx + col * dx, gy + r * dy + (dy / 2 if col % 2 else 0))
     for col in range(3):
         line(c, gx + col * dx, gy - 30, gx + col * dx, gy + 3.5 * dy + 20, FAINT, 1.5, [4, 6])
-        text(c, gx + col * dx, gy + 3.5 * dy + 48, ["Plane to the west", "Same plane", "Plane to the east"][col], 14, DIM, align="center")
+        text(c, gx + col * dx, gy + 3.5 * dy + 48, ["Adjacent plane", "Own plane", "Adjacent plane"][col], 14, DIM, align="center")
     me = pts[(1, 1)]
     for other in (pts[(1, 0)], pts[(1, 2)], pts[(0, 1)], pts[(2, 1)]):
         line(c, me[0], me[1], other[0], other[1], GREEN, 3)
@@ -212,8 +212,8 @@ def planes():
 def path():
     W, H = 1600, 860
     surf, c = canvas(W, H)
-    text(c, 60, 62, "How a message crosses the network", 26, bold=True)
-    text(c, 60, 92, "From a device anywhere on Earth, satellite to satellite, down to a gateway. Not to scale.", 15, DIM)
+    text(c, 60, 62, "Signal path", 26, bold=True)
+    text(c, 60, 92, "Service link, inter-satellite mesh, feeder link. Not to scale.", 15, DIM)
 
     # the ground, as an arc
     gx, gy, gr = W / 2, 2640, 2050
@@ -235,8 +235,8 @@ def path():
     # crosslinks
     for a, b in zip(sats, sats[1:]):
         line(c, a, orbit(a), b, orbit(b), GREEN, 3)
-    text(c, (sats[1] + sats[2]) / 2, orbit(665) - 50, "Crosslinks, 23 GHz (K-band)", 15, GREEN, bold=True, align="center")
-    text(c, (sats[1] + sats[2]) / 2, orbit(665) - 26, "the traffic hops from satellite to satellite", 13, DIM, align="center")
+    text(c, (sats[1] + sats[2]) / 2, orbit(665) - 50, "Inter-satellite links, 23 GHz (K-band)", 15, GREEN, bold=True, align="center")
+    text(c, (sats[1] + sats[2]) / 2, orbit(665) - 26, "regenerative payload, routed on board", 13, DIM, align="center")
 
     # user link
     ux = 230
@@ -244,10 +244,10 @@ def path():
     line(c, ux, uy - 16, ux, orbit(ux) + 16, VIOLET, 3, [10, 7])
     text(c, ux + 18, (uy + orbit(ux)) / 2 - 8, "Service link, L-band", 15, VIOLET, bold=True)
     text(c, ux + 18, (uy + orbit(ux)) / 2 + 14, "1,617.775 to 1,626.5 MHz", 14, INK)
-    text(c, ux + 18, (uy + orbit(ux)) / 2 + 34, "the same band both ways, 48 beams a satellite", 13, DIM)
+    text(c, ux + 18, (uy + orbit(ux)) / 2 + 34, "TDD, 48 spot beams per satellite", 13, DIM)
     dot(c, ux, uy - 8, 9, INK)
-    text(c, ux, uy + 28, "Phone, tracker, ship, aircraft", 14, INK, bold=True, align="center")
-    text(c, ux, uy + 48, "or sensor, anywhere", 13, DIM, align="center")
+    text(c, ux, uy + 28, "User terminal", 14, INK, bold=True, align="center")
+    text(c, ux, uy + 48, "handset, modem or IoT module", 13, DIM, align="center")
 
     # feeder link
     fx = 1100
@@ -264,7 +264,7 @@ def path():
     c.stroke()
     line(c, fx, fy - 10, fx, fy, AMBER, 3)
     text(c, fx, fy + 28, "Gateway, Tempe, Arizona", 14, INK, bold=True, align="center")
-    text(c, fx, fy + 48, "to phone networks and the internet", 13, DIM, align="center")
+    text(c, fx, fy + 48, "PSTN and internet interconnect", 13, DIM, align="center")
 
     # satellites on top of the links
     for i, x in enumerate(sats):
@@ -276,15 +276,15 @@ def path():
     # control
     tx = sats[4]
     line(c, tx, orbit(tx) + 16, tx, ground(tx) - 16, BLUE, 2, [3, 6])
-    text(c, tx - 16, (ground(tx) + orbit(tx)) / 2 - 8, "Tracking and commands", 15, BLUE, bold=True, align="right")
-    text(c, tx - 16, (ground(tx) + orbit(tx)) / 2 + 14, "telemetry down, orders up", 13, DIM, align="right")
+    text(c, tx - 16, (ground(tx) + orbit(tx)) / 2 - 8, "TT&C", 15, BLUE, bold=True, align="right")
+    text(c, tx - 16, (ground(tx) + orbit(tx)) / 2 + 14, "telemetry, tracking and control", 13, DIM, align="right")
     dot(c, tx, ground(tx) - 8, 7, BLUE)
-    text(c, tx, ground(tx) + 28, "Ground stations", 14, INK, bold=True, align="center")
+    text(c, tx, ground(tx) + 28, "Teleports", 14, INK, bold=True, align="center")
     text(c, tx, ground(tx) + 48, "Alaska, Arizona, Svalbard, Chile", 13, DIM, align="center")
 
     box(c, 60, 760, 1480, 70, PANEL)
-    text(c, 84, 792, "Controlled from the satellite network operations center in Leesburg, Virginia.", 15, INK)
-    text(c, 84, 816, "U.S. government traffic lands at a separate gateway that the government owns and runs.", 15, DIM)
+    text(c, 84, 792, "Operated from the satellite network operations center (SNOC) in Leesburg, Virginia.", 15, INK)
+    text(c, 84, 816, "U.S. government traffic uses a separate, government-owned gateway.", 15, DIM)
     surf.write_to_png(f"{OUT}/Iridium network path.png")
 
 
@@ -307,10 +307,10 @@ def spectrum():
         line(c, fx(g), y - 6, fx(g), y + 6, FAINT, 2)
         text(c, fx(g), y + 30, f"{g} GHz", 13, DIM, align="center")
     marks = [
-        (1.622, VIOLET, "L-band", "to and from devices", -1, 0),
-        (19.5, AMBER, "Ka-band, down", "satellite to gateway", -1, -40),
-        (23.28, GREEN, "K-band", "satellite to satellite", 1, 0),
-        (29.2, AMBER, "Ka-band, up", "gateway to satellite", -1, 50),
+        (1.622, VIOLET, "L-band", "service link", -1, 0),
+        (19.5, AMBER, "Ka-band, down", "feeder downlink", -1, -40),
+        (23.28, GREEN, "K-band", "inter-satellite links", 1, 0),
+        (29.2, AMBER, "Ka-band, up", "feeder uplink", -1, 50),
     ]
     for g, col, name, what, side, shift in marks:
         x = fx(g)

@@ -15,11 +15,11 @@ last_checked: 2026-12-25
 
 **Website**: https://www.iridium.com/
 
-Iridium Communications runs the only satellite network that reaches the whole planet, poles included, from a single constellation: 66 satellites in six polar planes at 780 km, each linked by radio to four neighbours, so traffic can cross the sky from satellite to satellite and come down at one gateway. It works in L-band, a low frequency that passes through rain and cloud and needs only a small antenna, which is why it is used where a lost connection is a safety matter: ships, aircraft, armed forces, remote workers and unattended machines.
+Iridium Communications operates a cross-linked LEO constellation of 66 satellites in six near-polar planes at 780 km, providing L-band mobile satellite services with pole-to-pole coverage: voice, narrowband and midband data, IoT, an authenticated PNT signal and, through Aireon, space-based ADS-B surveillance. Traffic is routed between satellites on K-band crosslinks and lands on Ka-band feeder links, so the network needs few gateways. Its markets are those where availability matters more than throughput: maritime and aviation safety services, government and defense, and remote IoT.
 
 Rocket Lab completed the purchase on December 17, 2026, and the company now operates as "Iridium, a Rocket Lab Company". With it Rocket Lab owns and operates a network as well as building and launching satellites, and holds L-band spectrum that is coordinated worldwide. Iridium had revenue of \$871.7 million in 2025 and about 2.7 million billable subscribers in September 2026.
 
-Where each satellite is right now: [[Satellite Tracker]]. This page is the reference behind it: the constellation, the satellites, the spectrum, the services and products, the customers, the money and the history.
+Where each satellite is right now: [[Satellite Tracker]]. This page is the reference behind it: the constellation, the satellites, the spectrum, the services and products, the customers, the financials and the history.
 
 ## Key facts
 
@@ -36,23 +36,23 @@ Where each satellite is right now: [[Satellite Tracker]]. This page is the refer
 | Headquarters | McLean, Virginia |
 | In service since | November 1, 1998 |
 
-Sources: Iridium’s [annual report for 2025](https://www.iridium.com/sites/default/files/2026-04/Iridium_Communications_Inc_2025_Annual_Report.pdf) (satellites, orbit, spectrum, largest customer, employees), its [results for the third quarter of 2026](https://www.sec.gov/Archives/edgar/data/0001418819/000141881926000053/pressreleaseq32026.htm) (subscribers), its [results for 2025](https://investor.iridium.com/2026-02-12-Iridium-Announces-2025-Results-Issues-2026-Outlook) (revenue, OEBITDA) and [[Rocket Lab to Acquire Iridium in Historic Deal, Creating A Fully Vertically Integrated Space Powerhouse Primed for Growth|Rocket Lab’s release of June 29, 2026]] (partners, headquarters). OEBITDA is Iridium’s own measure: earnings before interest, tax, depreciation and amortization, also leaving out share-based pay, deal costs and results from companies it part-owns.
+Sources: Iridium’s [annual report for 2025](https://www.iridium.com/sites/default/files/2026-04/Iridium_Communications_Inc_2025_Annual_Report.pdf) (satellites, orbit, spectrum, largest customer, employees), its [results for the third quarter of 2026](https://www.sec.gov/Archives/edgar/data/0001418819/000141881926000053/pressreleaseq32026.htm) (subscribers), its [results for 2025](https://investor.iridium.com/2026-02-12-Iridium-Announces-2025-Results-Issues-2026-Outlook) (revenue, OEBITDA) and [[Rocket Lab to Acquire Iridium in Historic Deal, Creating A Fully Vertically Integrated Space Powerhouse Primed for Growth|Rocket Lab’s release of June 29, 2026]] (partners, headquarters). OEBITDA is Iridium’s non-GAAP measure: EBITDA before share-based compensation, transaction costs and equity-method results.
 
 ## The network
 
-The constellation is a polar pattern: six orbital planes with eleven satellites in each, at about 780 km and 86.4° inclination, one orbit every 100 minutes or so. Because every plane crosses both poles, coverage overlaps most at high latitudes and is thinnest at the equator, the opposite of a geostationary network. A satellite stays in view of a point on the ground for about seven minutes, and a call is handed from beam to beam and satellite to satellite as they pass (Iridium’s annual report for 2025; [Wikipedia](https://en.wikipedia.org/wiki/Iridium_satellite_constellation)).
+The constellation is a near-polar star pattern: six planes of eleven satellites at about 780 km and 86.4° inclination, with a period of about 100 minutes. Coverage overlap increases with latitude and is least at the equator. A satellite is in view of a fixed user for about seven minutes, so a session is handed over between beams and between satellites (Iridium’s annual report for 2025; [Wikipedia](https://en.wikipedia.org/wiki/Iridium_satellite_constellation)).
 
-Five of the gaps between planes are 31.6° wide. The sixth, between planes 1 and 6, is 22°: there the satellites on either side travel in opposite directions, one stream northbound and the other southbound. This is the seam. The plane spacing here is worked out from the orbital elements the Satellite tracker uses, not quoted from Iridium.
+The ascending nodes of adjacent co-rotating planes are 31.6° apart. Planes 1 and 6 are 22° apart and counter-rotating where they meet: the seam. These spacings are computed from the orbital elements the Satellite tracker uses, not quoted from Iridium.
 
 ![[Iridium constellation planes.png|wide]]
 
 Our own drawing, not Iridium or Rocket Lab artwork. The altitude is not to scale.
 
-### How traffic moves
+### Signal path
 
-Each satellite carries four crosslinks at 23 GHz: one to the satellite ahead and one to the satellite behind in its own plane, and one to each neighbouring plane ([Orbital ATK’s fact sheet](https://www.manualsdir.com/manuals/569842/orbital-iridium-next.html?page=2); [Airport Technology](https://www.airport-technology.com/projects/iridium-next-satellite-constellation/)). A call or message goes up to whichever satellite is overhead in L-band, is routed across the mesh by the satellites’ on-board processors, and comes down on a Ka-band feeder link to a gateway, which hands it to the phone network or the internet.
+Each satellite carries four K-band (23 GHz) inter-satellite links: fore and aft in its own plane, and one to each adjacent plane ([Orbital ATK’s fact sheet](https://www.manualsdir.com/manuals/569842/orbital-iridium-next.html?page=2); [Airport Technology](https://www.airport-technology.com/projects/iridium-next-satellite-constellation/)). The payload is regenerative: traffic received on the L-band service link is demodulated and routed on board, crosses the mesh, and comes down on a Ka-band feeder link at a gateway, which interconnects with the PSTN and the internet.
 
-That is the design choice that sets Iridium apart. A network without crosslinks needs a ground station within sight of every satellite that is carrying traffic, which means stations in many countries and none over the open ocean. Iridium’s annual report puts it plainly: the mesh "minimizes the need for local ground facilities", so it can serve places where it has no ground presence at all.
+The mesh decouples coverage from gateway placement. A bent-pipe LEO system needs a gateway inside the footprint of every satellite that is carrying traffic, which rules out mid-ocean and polar service. Iridium’s annual report says the architecture "minimizes the need for local ground facilities", and its commercial traffic runs through one primary gateway.
 
 ![[Iridium network path.png|wide]]
 
@@ -65,7 +65,7 @@ Iridium owns or leases the sites below. Commercial traffic lands at Tempe. The U
 | Site | What it does | Size and tenure |
 | --- | --- | --- |
 | McLean, Virginia | Headquarters (new offices from 2026) | 55,200 sq ft, leased |
-| Leesburg, Virginia | Satellite network operations center: where the satellites are flown from | 40,000 sq ft, owned |
+| Leesburg, Virginia | Satellite network operations center (SNOC) | 40,000 sq ft, owned |
 | Tempe, Arizona | Main commercial gateway and teleport | 31,000 sq ft, owned building on leased land |
 | Chandler, Arizona | Technical support center, distribution, warehouse and teleport | 197,000 sq ft, leased |
 | Chandler, Arizona | Operations offices | 24,000 sq ft, leased |
@@ -127,11 +127,11 @@ Source: [GCAT](https://planet4589.org/space/gcat/), Jonathan McDowell’s Genera
 
 ### Every satellite
 
-All 80 satellites that were launched are still in orbit. Iridium counts 66 as the operating constellation and the rest as spares: Peter Beck gave the number as 14 in June 2026 ([[Rocket Lab - Iridium Acquisition Update#The Iridium Network (1:37)|Rocket Lab’s update, 1:37]]). The list below is built from each satellite’s orbit today, so its counts can differ by one or two from Iridium’s. Most of the spares sit below the operating altitude, where a satellite drifts slowly from plane to plane until it is raised into a slot.
+All 80 satellites that were launched are still in orbit. Iridium counts 66 as the operating constellation and the rest as spares: Peter Beck gave the number as 14 in June 2026 ([[Rocket Lab - Iridium Acquisition Update#The Iridium Network (1:37)|Rocket Lab’s update, 1:37]]). The list below is built from each satellite’s orbit today, so its counts can differ by one or two from Iridium’s. Most of the spares are in storage orbits below the operating altitude, where the different rate of nodal precession lets a spare drift relative to the planes before it is raised into a slot.
 
 ### The first generation
 
-The original constellation was designed and paid for by Motorola: 95 satellites launched between May 1997 and 2002 on Delta II, Proton, Long March and Rokot rockets, each about 690 kg on a Lockheed Martin LM-700 bus. The plan had been for 77 satellites, the atomic number of iridium, which is where the name comes from; the design was cut to 66 and the name stayed. Their polished antennas caught the Sun and threw a bright flash on the ground, the "Iridium flare" that satellite watchers could predict to the second. The new satellites do not flare (Wikipedia).
+The original constellation was designed and financed by Motorola: 95 satellites launched between May 1997 and 2002 on Delta II, Proton, Long March and Rokot, each about 690 kg on the Lockheed Martin LM-700 bus. The design called for 77 satellites, hence the name, after the atomic number of iridium, and was reduced to 66. Their main mission antennas produced predictable specular reflections of the Sun, the Iridium flares; the second generation does not flare (Wikipedia).
 
 On February 10, 2009, Iridium 33 was destroyed in a collision with the dead Russian satellite Kosmos 2251, the first high-speed collision between two satellites in low Earth orbit. A spare took its place within a month (Wikipedia; Iridium’s annual report).
 
@@ -139,9 +139,9 @@ No satellites were added between 2002 and 2017, so the first generation carried 
 
 ## Spectrum
 
-Spectrum is what Rocket Lab said it was buying. Launch and satellites can be built; a worldwide allocation cannot. [[Peter Beck]] called it "a very, very scarce resource" and gave two reasons this one matters: it is global, and it is L-band ([[Rocket Lab - Iridium Acquisition Update#Why Spectrum Matters (3:38)|Rocket Lab’s update, 3:38]]).
+Rocket Lab gave the spectrum as a principal reason for the purchase. [[Peter Beck]] called it "a very, very scarce resource" and cited two properties: it is coordinated globally, and it is L-band ([[Rocket Lab - Iridium Acquisition Update#Why Spectrum Matters (3:38)|Rocket Lab’s update, 3:38]]).
 
-Iridium holds licences for up to 8.725 MHz of contiguous L-band spectrum for its service links, coordinated through the ITU, where the United States files on its behalf. The top 7.775 MHz is Iridium’s alone. The bottom 0.95 MHz is shared with [[Globalstar]], which has the rest of the band below it. Unlike most satellite systems, Iridium uses the same frequencies for the uplink and the downlink and takes turns in time (time-division duplex).
+Iridium holds licences for up to 8.725 MHz of contiguous L-band spectrum for its service links, coordinated through the ITU, where the United States files on its behalf. The top 7.775 MHz is Iridium’s alone. The bottom 0.95 MHz is shared with [[Globalstar]], which has the rest of the band below it. The service links are time-division duplex: uplink and downlink share the same band.
 
 ![[Iridium spectrum.png|wide]]
 
@@ -159,41 +159,41 @@ Sources: Iridium’s annual report for 2025 for the amounts, the feeder and cros
 
 ## Services
 
-Iridium sells airtime, not hardware: service was 73% of its revenue in 2025. Almost all of it reaches users through partners, about 120 service providers, 310 resellers, 90 manufacturers and 110 developers who build Iridium into their own products (Iridium’s annual report for 2025).
+Service revenue was 73% of the total in 2025. Distribution is almost entirely indirect: about 120 service providers, 310 value-added resellers, 90 value-added manufacturers and 110 value-added developers (Iridium’s annual report for 2025).
 
 | Service | What it is |
 | --- | --- |
-| Voice | Calls and push-to-talk from handsets and installed terminals, anywhere on Earth |
-| Short Burst Data (SBD) | Small packets from trackers and sensors: the workhorse of its IoT business |
-| Iridium Burst | One-way broadcast to any number of devices at once |
-| Iridium Messaging Transport (IMT) | Larger messages over the Certus waveform, for industrial IoT |
-| Iridium Certus | The broadband and midband family (Certus 100, 200 and 700), up to 704 kbps |
-| Iridium OpenPort | The older maritime broadband service, up to 134 kbps |
-| GMDSS | Maritime distress and safety: one of two providers the IMO recognises |
-| Aviation safety | Cockpit voice and data. The FAA has approved it for FANS, including ADS-C and CPDLC |
-| Iridium PNT | A timing and location signal that complements GPS |
-| Iridium NTN Direct | Standard NB-IoT from ordinary chips, for phones, watches and trackers |
-| Aireon | Tracking of aircraft worldwide, from receivers on the satellites |
-| Hosted payloads | Space on each satellite for other owners’ instruments |
-| U.S. government services | Unlimited voice and data under the EMSS contract, with secure handsets and netted radio (DTCS) |
+| Voice | Voice and push-to-talk on handsets and fixed terminals |
+| Short Burst Data (SBD) | Short-message packet service for trackers and sensors |
+| Iridium Burst | One-to-many broadcast data service |
+| Iridium Messaging Transport (IMT) | Message service on the Certus waveform, with larger payloads than SBD |
+| Iridium Certus | Midband and broadband IP service in classes 100, 200 and 700, up to 704 kbps |
+| Iridium OpenPort | Legacy maritime broadband, up to 134 kbps |
+| GMDSS | Recognised by the IMO for maritime distress and safety, one of two providers |
+| Aviation safety | FAA-approved for FANS (ADS-C and CPDLC), with cockpit voice |
+| Iridium PNT | Authenticated timing and positioning signal, independent of GNSS |
+| Iridium NTN Direct | 3GPP Release 19 NB-IoT NTN service for standard chipsets |
+| Aireon | Space-based ADS-B surveillance from hosted receivers |
+| Hosted payloads | Payload capacity on each satellite. L3Harris sells what Aireon does not use |
+| U.S. government services | Unlimited voice and narrowband data under EMSS, with secure handsets and DTCS netted radio |
 
 Source: Iridium’s annual report for 2025.
 
 ### Iridium PNT
 
-A positioning, navigation and timing signal broadcast from the satellites, sold as a backup to GPS and as a check on it. Iridium says the signal reaches the ground about 1,000 times (30 dB) stronger than GPS, enough to work indoors, and that it is cryptographically secured, so that a receiver can tell it has not been faked ([Iridium](https://www.iridium.com/pnt/asic)). The service came with Satelles, which Iridium bought on April 1, 2024 for \$110.7 million in cash, net of the cash Satelles held (annual report for 2025).
+An authenticated PNT signal broadcast from the constellation, offered as an alternative or complement to GNSS under jamming and spoofing. Iridium gives the received signal as about 1,000 times (30 dB) stronger than GPS, enough for indoor reception, with cryptographic authentication ([Iridium](https://www.iridium.com/pnt/asic)). The service came with Satelles, which Iridium bought on April 1, 2024 for \$110.7 million in cash, net of the cash Satelles held (annual report for 2025).
 
-On July 14, 2026 Iridium began selling a receiver for it on a single chip, 8 mm square and under 0.2 g, and said more than 150 organisations had asked for it since it was shown in October 2025 ([Iridium](https://investor.iridium.com/2026-07-14-Iridium-Announces-Commercial-Availability-of-Iridium-PNT-ASIC,-Bringing-Resilient-GNSS-Protection-to-Devices-Worldwide?asPDF=1)). Rocket Lab names PNT first among the services it means to improve with new payloads and spacecraft.
+On July 14, 2026 Iridium made a receiver ASIC commercially available, 8 mm square and under 0.2 g, and said more than 150 organisations had asked for it since it was shown in October 2025 ([Iridium](https://investor.iridium.com/2026-07-14-Iridium-Announces-Commercial-Availability-of-Iridium-PNT-ASIC,-Bringing-Resilient-GNSS-Protection-to-Devices-Worldwide?asPDF=1)). Rocket Lab names PNT first among the services it means to improve with new payloads and spacecraft.
 
 ### Iridium NTN Direct
 
-Iridium’s own services need Iridium’s own chips. NTN Direct is the other route: narrowband IoT to the 3GPP standard, so a mass-market cellular chip can roam onto the satellites. Iridium’s frequencies were accepted into 3GPP Release 19, the first messages were sent over the constellation in January 2026, and commercial service was switched on on November 17, 2026 ([Iridium](https://investor.iridium.com/2026-01-21-On-Air-Trials-Underway-Iridium-NTN-Direct-Prepares-to-Enter-Beta-as-Testing-Continues?asPDF=1); [Satnews](https://satnews.com/2026/11/18/iridium-activates-commercial-service-on-standards-based-nb-iot-direct-to-device-network/)). Deutsche Telekom IoT and Vodafone IoT are among the operators working with it, and Altair Semiconductor, Mlink Technology and Nordic Semiconductor among the chip and module makers. It began as "Project Stardust".
+Iridium’s established services use a proprietary air interface and Iridium transceivers. NTN Direct adds a 3GPP NB-IoT NTN service on the same satellites and spectrum, so standard cellular chipsets can roam onto the network through mobile operators. Iridium’s frequencies were accepted into 3GPP Release 19, the first messages were sent over the constellation in January 2026, and commercial service was switched on on November 17, 2026 ([Iridium](https://investor.iridium.com/2026-01-21-On-Air-Trials-Underway-Iridium-NTN-Direct-Prepares-to-Enter-Beta-as-Testing-Continues?asPDF=1); [Satnews](https://satnews.com/2026/11/18/iridium-activates-commercial-service-on-standards-based-nb-iot-direct-to-device-network/)). Deutsche Telekom IoT and Vodafone IoT are among the operators working with it, and Altair Semiconductor, Mlink Technology and Nordic Semiconductor among the chip and module makers. It began as "Project Stardust".
 
-It is a messaging and tracking service, not broadband to a phone. Iridium told investors it needs only 100 to 200 kHz of spectrum ([call of February 12, 2026](https://www.fool.com/earnings/call-transcripts/2026/02/12/iridium-irdm-q4-2025-earnings-call-transcript/)).
+It is a narrowband service for messaging, tracking and emergency use, not direct-to-device broadband. Iridium told investors it occupies only 100 to 200 kHz of spectrum ([call of February 12, 2026](https://www.fool.com/earnings/call-transcripts/2026/02/12/iridium-irdm-q4-2025-earnings-call-transcript/)).
 
 ### Aireon
 
-The satellites carry Aireon receivers that pick up ADS-B, the position reports aircraft broadcast, and so track flights over oceans and poles where no radar or ground receiver can. Aireon follows about 190,000 flights a day and is certified by the European aviation regulator, and air traffic agencies that between them manage more than half the world’s airspace use it.
+The satellites host Aireon ADS-B receivers, giving surveillance of oceanic, polar and remote airspace that has no radar or terrestrial ADS-B coverage. Aireon tracks about 190,000 flights a day, is certified by EASA, and supplies air navigation service providers responsible for more than half of the world’s airspace.
 
 Iridium founded Aireon in 2011 with air traffic agencies and held about 39.5% of it. On May 14, 2026 it agreed to buy the other 61% from NAV CANADA, NATS, AirNav Ireland, ENAV and Naviair for about \$366.7 million, half paid at closing and half a year later, and to take on about \$155 million of Aireon’s debt. The purchase closed on July 2, 2026, so Aireon was part of Iridium when Rocket Lab bought it. Iridium expected it to add at least \$100 million of service revenue a year. NAV CANADA and NATS signed data agreements to 2035 and beyond, which also cover joint work on carrying pilots’ VHF radio by satellite ([Iridium, May 14, 2026](https://investor.iridium.com/2026-05-14-Iridium-to-Acquire-Aireon,-Advancing-its-Strategy-to-Lead-the-Future-of-Aviation-Safety?asPDF=1); Iridium’s results for the third quarter of 2026).
 
@@ -221,13 +221,13 @@ Sources: Iridium’s annual report for 2025, and its releases on the [9604](http
 
 ### Commercial
 
-Commercial service was \$525.9 million of the \$871.7 million of revenue in 2025. By number, the customers are mostly machines: 1,998,000 of the 2,416,000 commercial subscribers at the end of 2025 were IoT devices, many of them personal trackers and messengers, paying about \$7.70 a month each at the end of 2025. The 402,000 voice and data subscribers paid several times that, about \$48 a month in the third quarter of 2026, and brought in more revenue than all the IoT devices together (Iridium’s results for 2025 and for the third quarter of 2026).
+Commercial service was \$525.9 million of the \$871.7 million of revenue in 2025. IoT devices were 1,998,000 of the 2,416,000 commercial subscribers at the end of 2025 (83%), many of them personal trackers and messengers, at an ARPU of about \$7.70 a month. The 402,000 voice and data subscribers had an ARPU of about \$48 in the third quarter of 2026 and produced more revenue than IoT (Iridium’s results for 2025 and for the third quarter of 2026).
 
 Maritime and aviation are the regulated safety markets. In its February 2026 call Iridium put the market for replacing older maritime safety terminals at 130,000 to 140,000 terminals.
 
 ### U.S. government
 
-The U.S. government is the largest customer: \$257.0 million in 2025, 29% of revenue, counting both airtime and engineering work (annual report for 2025). The relationship is as old as the company: a Department of Defense contract was the condition for rescuing the network from bankruptcy in 2000.
+The U.S. government is the largest customer: \$257.0 million in 2025, 29% of revenue, counting both airtime and engineering work (annual report for 2025). The relationship dates from the restructuring of 2000, when a Department of Defense contract was a condition of the sale out of bankruptcy.
 
 | Contract | Value | What it covers |
 | --- | --- | --- |
