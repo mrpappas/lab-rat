@@ -40,6 +40,7 @@ ${report.replace(/^# .*\n\n.*\n\n/, "").replace(/^!! /gm, "🔴 ").replace(/^## 
 | --- | --- | --- | --- |
 | SEC watcher | every 15 minutes | GitHub: Actions > Watch the SEC | "..." > Disable workflow |
 | Launch watcher | every hour | GitHub: Actions > Watch the launches | "..." > Disable workflow |
+| Satellite watcher and orbit data | once a day | GitHub: Actions > Orbit elements | "..." > Disable workflow |
 | News by email | when an alert arrives | Cloudflare: rklb.wiki > Email > Email Routing | set the rule for alerts@rklb.wiki to "Send to an email" |
 | Inbox agent | every hour, at 31 past | Claude: Scheduled > RKLB Wiki inbox agent | switch the task off |
 | Weekly check | Mondays, 6:40 am Eastern | Claude: Scheduled > RKLB Wiki weekly check | switch the task off |

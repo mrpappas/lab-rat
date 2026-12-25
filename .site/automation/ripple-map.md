@@ -74,7 +74,27 @@ Every checklist starts with the same two lines, so they are written once here:
 - The quarterly report page for that quarter, if it exists already: `launches`.
 - `Launch/Launches By Quarter.md`: only if the launch falls in a different quarter in UTC than Rocket Lab counts it in.
 - Loose ends in `CLAUDE.md`: a missing patch, video or orbit.
-- The orbit reached and the trackers: not on launch day. The catalogs need a week or two to list and name the satellites, so the weekly check adds the `Achieved Orbit` row and `## Where it is now` later (see "Achieved orbit and trackers" in `CLAUDE.md`).
+- The orbit reached and the trackers: not on launch day. The catalogs need days to list and name the satellites. The satellite watcher looks every day and opens an issue once they are listed: see "Satellites are catalogued, or one comes down" below.
+
+### Satellites are catalogued, or one comes down (`satellites`)
+
+The satellite watcher opens these issues (`New satellites: launch 104 (...)` and `Re-entered: ... (59292)`). The catalogs are sources that can be checked, so nothing here is "(unofficial)". Follow "Achieved orbit and trackers" in `CLAUDE.md`.
+
+New satellites:
+
+- Run `node .site/automation/orbits.mjs 104` (the launch number). It prints the `Achieved Orbit` row and the `## Where it is now` table.
+- The launch page: add `## Where it is now` above `## Launch Video`, with one row per payload and one for the kick stage, the line that links the launch on CelesTrak and the line that names the sources and today's date. Use the satellite names the page already uses, not the catalog's.
+- The `Achieved Orbit` row: add it if the script prints one. GCAT often lists a satellite days before it gives its first orbit; the script then says so. In that case add the table now, leave the row out, and say so in the pull request: the weekly check adds the row later.
+- An object the catalog has not named yet ("OBJECT A", "TBA"): don't guess which satellite it is. Leave its row out and say so. If no payload can be named, comment, take `inbox` off and add `waiting-for-source`.
+- The mission page, if the launch has one and its spacecraft is now in orbit: the same table, before `## Objectives` (or before `## Timeline`), and `last_checked`.
+- Run `node .site/automation/elements.mjs` and commit `.site/scripts/orbits/elements.json` in the same pull request. That puts the new satellites on the Satellite tracker as soon as it is merged. If the build log says a satellite has no orbital elements yet, say so: it appears once CelesTrak publishes them.
+- Loose ends in `CLAUDE.md`: take off "its `Achieved Orbit` row and `## Where it is now`" for this launch once both are in.
+
+One has come down:
+
+- The page the issue names: replace the tracker link in its row with `Re-entered YYYY-MM-DD`, the day from CelesTrak's catalog. Do the same on the mission page if it has the same row.
+- Nothing else needs doing: the Satellite tracker takes it off the globe and adds it to its "Re-entered" list by itself.
+- A mission page whose only spacecraft has come down: look at `status` (`Completed` or `Ended`) only if a source says the mission is over. A re-entry alone does not say why.
 
 ### A launch failed, or an investigation moved on
 

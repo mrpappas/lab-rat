@@ -1,10 +1,13 @@
-# Keeps the Satellite tracker's orbit data fresh.
+# Keeps the Satellite tracker's orbit data fresh, and watches the catalog for new and re-entered satellites.
 #
 # Once a day this downloads the orbital elements of the Iridium constellation and of every satellite the launch and
 # mission pages link to a tracker (.site/automation/elements.mjs, from CelesTrak), and saves them as one file,
 # elements.json, on the GitHub release "orbit-elements". The website's build downloads that file (.site/scripts/tracker.ts)
 # and uses it when it is newer than the copy in the repo. Nothing is added to the vault or to main.
 # The website picks the new file up the next time it is built, which is whenever main changes.
+# Then .site/automation/watch-satellites.mjs opens an issue for the inbox when the catalog lists the satellites of a new
+# launch whose page has no "Where it is now" table yet, or when a page still links a tracker for something that has come down.
+# A pull request that changes these scripts runs them too, but only prints: it saves nothing and opens no issue.
 # To redo it by hand: Actions > Orbit elements > Run workflow.
 name: Orbit elements
 
@@ -12,9 +15,16 @@ on:
   schedule:
     - cron: "23 5 * * *" # once a day; CelesTrak asks for no more than once every two hours
   workflow_dispatch:
+  pull_request:
+    paths:
+      - .site/automation/elements.mjs
+      - .site/automation/watch-satellites.mjs
+      - .site/automation/lib.mjs
+      - .github/workflows/orbit-elements.yml
 
 permissions:
   contents: write # to update the release
+  issues: write # to open the watcher's issues
 
 concurrency:
   group: orbit-elements
@@ -35,6 +45,7 @@ jobs:
         run: node .site/automation/elements.mjs "$RUNNER_TEMP/elements.json"
 
       - name: Save them on the release
+        if: github.event_name != 'pull_request'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -44,3 +55,10 @@ jobs:
               --notes "The orbit data of the Satellite tracker, for the website's build. Made once a day by .github/workflows/orbit-elements.yml. Please don't delete it: without it, the tracker uses the older copy in the repo."
           fi
           gh release upload orbit-elements "$RUNNER_TEMP/elements.json" --repo "$GITHUB_REPOSITORY" --clobber
+
+      - name: Look for new and re-entered satellites
+        if: success() || failure()
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          DRY_RUN: ${{ github.event_name == 'pull_request' && '1' || '' }}
+        run: node .site/automation/watch-satellites.mjs . "$RUNNER_TEMP/elements.json"

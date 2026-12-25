@@ -82,7 +82,11 @@ if (process.argv[2] === "--check") {
   }
   const payloads = all.filter((o) => kind(o) === "payload")
   const orbit = (o) => `${o.Perigee} x ${o.Apogee} km \\| ${(+o.Inc).toFixed(2)}°`
-  console.log(`\n| **Achieved Orbit${payloads.length > 1 ? "s" : ""}** | ${payloads.length > 1 ? payloads.map((o) => `**${o.Name}**: ${orbit(o)}`).join("<br>") : payloads.map(orbit).join("")} |`)
+  // GCAT lists a new object days before it gives its first orbit: until then the numbers are all zero
+  const measured = (o) => +o.Apogee > 0 && o.ODate && o.ODate !== "-"
+  if (!payloads.every(measured)) console.log(`\nGCAT has no first orbit yet for ${payloads.filter((o) => !measured(o)).map((o) => o.Name).join(", ")}. Leave the "Achieved Orbit" row out for now: the weekly check adds it. The table below can go in today.`)
+  else
+    console.log(`\n| **Achieved Orbit${payloads.length > 1 ? "s" : ""}** | ${payloads.length > 1 ? payloads.map((o) => `**${o.Name}**: ${orbit(o)}`).join("<br>") : payloads.map(orbit).join("")} |`)
   console.log(`\n## Where it is now\n\n| Object | Catalog number | Live position |\n| --- | --- | --- |`)
   for (const o of all.filter((o) => ["payload", "kick stage"].includes(kind(o)) && /^\d+$/.test(o.Satcat))) {
     // either catalog may be the first to record a re-entry

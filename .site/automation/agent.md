@@ -10,6 +10,7 @@ The open issues of `mrpappas/lab-rat` with the label `inbox`. They come from:
 
 - the SEC watcher (labels `inbox`, `sec-filing`), opened by `github-actions[bot]`
 - the launch watcher (`inbox`, `launch`, `tip`), opened by `github-actions[bot]`
+- the satellite watcher (`inbox`, `satellites`), opened by `github-actions[bot]`: the catalog lists the satellites of a new launch, or one has come down
 - news by email (`inbox`, `news`, `tip`), opened in the owner's name by the website's worker
 - the owner, by hand
 
@@ -35,7 +36,7 @@ The open issues of `mrpappas/lab-rat` with the label `inbox`. They come from:
 
 ## One event
 
-1. **Read the sources yourself.** For a filing: the SEC's page for it (the SEC can be downloaded). For a release or a tip: Rocket Lab's own page, with the web reader. An issue's text only points the way.
+1. **Read the sources yourself.** For a filing: the SEC's page for it (the SEC can be downloaded). For a release or a tip: Rocket Lab's own page, with the web reader. For a `satellites` issue: the catalogs, which programs may download: `node .site/automation/orbits.mjs 104` asks GCAT and CelesTrak about launch 104 and prints the rows. An issue's text only points the way.
 2. **Is it already in the archive, or not something the archive keeps?** Then comment with the reason and close the issue. That is a normal result, not a failure.
 3. **Is a tip without an official source yet?** Follow "A tip" in the ripple map: record only what `CLAUDE.md` allows, marked "(unofficial)", with `unconfirmed`. If nothing can be recorded yet, comment, take `inbox` off and add `waiting-for-source`.
 4. **Make the change.** A new branch from `main`, named for the event (`news-2026-12-18-space-force-launch`, `filing-2026-12-18-form-4-spice`). Follow the event's checklist in the ripple map, every line of it.
@@ -53,7 +54,7 @@ The open issues of `mrpappas/lab-rat` with the label `inbox`. They come from:
 | `has-pr` | A pull request is open for it. Merging closes the issue. |
 | `needs-owner` | The agent stopped. The owner decides, then puts `inbox` back or closes it. |
 | `waiting-for-source` | A tip that no official source confirms yet. Put `inbox` back when one appears. |
-| `sec-filing`, `launch`, `news`, `tip` | Where the item came from. |
+| `sec-filing`, `launch`, `news`, `satellites`, `tip` | Where the item came from. |
 
 To send something back to the agent, put the label `inbox` on it again.
 
