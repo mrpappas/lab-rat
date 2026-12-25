@@ -1263,55 +1263,81 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
 }
 
 /* ---------- satellite tracker (built by scripts/tracker.ts, drawn by scripts/orbits/client.ts) ---------- */
-/* the marks: a circle for Iridium, a diamond for a satellite Rocket Lab launched, a square for another mission, a ring for a kick stage */
+/* the marks: a circle for Iridium at its mission altitude, a hollow square for Iridium off it, a diamond for a satellite
+   Rocket Lab launched, a square for another mission, a ring for a kick stage */
 .trk i[class^="tk-"] { flex: none; display: inline-block; box-sizing: border-box; width: 11px; height: 11px; }
 .trk .tk-iridium { border-radius: 50%; background: var(--trk-iridium); }
+.trk .tk-spare { border: 2.5px solid var(--trk-spare); }
 .trk .tk-launched { border-radius: 1px; background: var(--trk-launched); transform: rotate(45deg) scale(0.86); }
 .trk .tk-other { border-radius: 1px; background: var(--trk-other); }
 .trk .tk-kick { border-radius: 50%; border: 2.5px solid var(--trk-kick); }
 .trk-lede { max-width: 46rem; margin: 0; font-size: 1.15rem; }
 .trk .f-chips { margin: 1.2rem 0 0.9rem; button { display: inline-flex; align-items: center; gap: 0.45rem; } }
-.trk-show [aria-pressed="true"] i { outline: 2px solid var(--light); outline-offset: 1px; }
-.trk-dash { display: grid; grid-template-columns: minmax(0, 1fr) 19.5rem; grid-auto-rows: 35rem; gap: 12px; margin: 0 0 0.3rem; }
-.trk-stage { position: relative; overflow: hidden; border-radius: 8px; background: var(--trk-back); user-select: none; -webkit-user-select: none;
+/* on the page the marks sit on white or on the section color, so they get a dark ring to stay readable */
+.trk-show i[class^="tk-"] { box-shadow: 0 0 0 2px var(--trk-back); }
+/* the console: off-black in both modes, with small capitals for labels and even-width numbers */
+.trk-dash { display: grid; grid-template-columns: minmax(0, 1fr) 20rem; grid-auto-rows: 37rem; gap: 2px; margin: 0 0 0.3rem; border-radius: 8px; overflow: hidden; background: var(--trk-line); color: var(--trk-text); font-variant-numeric: tabular-nums; }
+.trk-stage { position: relative; overflow: hidden; background: var(--trk-back); user-select: none; -webkit-user-select: none;
   canvas { position: absolute; inset: 0; width: 100%; height: 100%; touch-action: pan-y; cursor: grab; }
   &.dragging canvas { cursor: grabbing; }
+  /* the corners of a viewfinder */
+  &::before, &::after { content: ""; position: absolute; width: 18px; height: 18px; border: 2px solid var(--trk-limb); pointer-events: none; }
+  &::before { left: 10px; top: 10px; border-right: 0; border-bottom: 0; }
+  &::after { right: 10px; bottom: 10px; border-left: 0; border-top: 0; }
 }
-.trk-wait { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 2rem; max-width: none; text-align: center; color: var(--gray); }
-.trk.live .trk-wait, .trk:not(.live) :is(.trk-clock, .trk-zoom) { display: none; }
-.trk-clock { position: absolute; left: 14px; top: 12px; display: grid; margin: 0; line-height: 1.25; pointer-events: none;
-  b { font-size: 1.1rem; font-weight: 700; font-variant-numeric: tabular-nums; }
-  span { color: var(--gray); font-size: 0.88rem; }
+.trk-wait { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; padding: 2rem; max-width: none; text-align: center; color: var(--trk-dim); }
+.trk.live .trk-wait, .trk:not(.live) :is(.trk-stats, .trk-zoom) { display: none; }
+.trk-stats { position: absolute; left: 0; right: 0; top: 0; display: flex; flex-wrap: wrap; gap: 0.3rem 1.6rem; margin: 0; padding: 18px 40px 0 24px; pointer-events: none;
+  div { display: grid; gap: 0.1rem; }
+  dt { color: var(--trk-dim); font-size: 0.68rem; font-weight: 620; letter-spacing: 0.14em; text-transform: uppercase; }
+  dd { margin: 0; font-size: 1.15rem; font-weight: 700; line-height: 1.15; }
+  .trk-mode { display: inline-flex; align-items: center; gap: 0.4rem; }
+  .trk-mode::before { content: ""; width: 8px; height: 8px; border-radius: 50%; background: var(--trk-iridium); animation: trk-pulse 1.6s infinite; }
+  .trk-mode.sim { color: var(--trk-spare); &::before { background: var(--trk-spare); } }
 }
-.trk-zoom { position: absolute; right: 12px; bottom: 12px; display: flex; gap: 6px;
-  button { width: 44px; height: 44px; border: 1px solid var(--lightgray); border-radius: 5px; background: var(--light); color: var(--dark); font: inherit; font-size: 1.3rem; line-height: 1; cursor: pointer; &:hover { border-color: currentColor; } }
+@keyframes trk-pulse { 50% { opacity: 0.25; } }
+@media (prefers-reduced-motion: reduce) { .trk-stats .trk-mode::before { animation: none; } }
+.trk-zoom { position: absolute; left: 14px; bottom: 14px; display: flex; gap: 6px;
+  button { width: 44px; height: 44px; border: 1px solid var(--trk-line); border-radius: 4px; background: var(--trk-back); color: var(--trk-text); font: inherit; font-size: 1.3rem; line-height: 1; cursor: pointer; &:hover { border-color: var(--trk-limb); } }
 }
-.trk-panel { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 14px; border-radius: 8px; background: var(--tile); }
-.trk-info { flex: none; min-height: 5.5rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--lightgray);
-  img { float: right; width: 64px; height: 64px; margin: 0 0 0.3rem 0.6rem; }
-  h3 { margin: 0; font-size: 1.2rem; line-height: 1.25; }
+.trk-panel { display: flex; flex-direction: column; min-height: 0; overflow-y: auto; padding: 14px; background: var(--trk-back); scrollbar-color: var(--trk-line) transparent;
+  h4 { margin: 0 0 0.5rem; color: var(--trk-limb); font-size: 0.72rem; font-weight: 620; letter-spacing: 0.16em; text-transform: uppercase; }
+}
+.trk-info { flex: none; min-height: 5.5rem; padding-bottom: 0.9rem; border-bottom: 1px solid var(--trk-line);
+  img { float: right; width: 60px; height: 60px; margin: 0 0 0.3rem 0.6rem; }
+  h3 { margin: 0; color: var(--trk-text); font-size: 1.25rem; line-height: 1.2; }
   p { margin: 0.25rem 0 0; font-size: 0.93rem; line-height: 1.4; }
-  .trk-hint, .trk-what { color: var(--gray); }
-  dl { clear: both; display: grid; grid-template-columns: auto 1fr; gap: 0.15rem 0.8rem; margin: 0.7rem 0 0.5rem; font-size: 0.95rem; }
-  dt { color: var(--gray); }
-  dd { margin: 0; text-align: right; font-weight: 620; font-variant-numeric: tabular-nums; }
+  .trk-hint, .trk-what { color: var(--trk-dim); }
+  a, a.internal { color: var(--trk-limb); background: none; text-decoration: underline; text-underline-offset: 0.18em; }
+  dl { clear: both; display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 0.2rem 0.8rem; margin: 0.7rem 0 0.5rem; }
+  dt { color: var(--trk-dim); font-size: 0.68rem; font-weight: 620; letter-spacing: 0.14em; text-transform: uppercase; }
+  dd { margin: 0; text-align: right; font-size: 0.98rem; font-weight: 620; }
+  dd.big { color: var(--trk-limb); font-size: 1.12rem; font-weight: 700; }
 }
-.trk-find { display: grid; gap: 0.2rem; margin-top: 0.9rem; font-size: 0.94rem; font-weight: 620; color: var(--dark);
-  input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 0.7rem; border: 1px solid var(--lightgray); border-radius: 5px; background: var(--light); color: var(--dark); font: inherit; font-size: 1rem; font-weight: 500; }
+.trk-find { display: grid; gap: 0.3rem; margin-top: 0.9rem; color: var(--trk-limb); font-size: 0.72rem; font-weight: 620; letter-spacing: 0.16em; text-transform: uppercase;
+  input { box-sizing: border-box; width: 100%; min-height: 44px; padding: 0 0.7rem; border: 1px solid var(--trk-line); border-radius: 4px; background: var(--trk-field); color: var(--trk-text); font: inherit; font-size: 1rem; font-weight: 500; letter-spacing: 0; text-transform: none; &::placeholder { color: var(--trk-dim); } }
 }
-.trk-count { margin: 0.5rem 0 0.3rem; color: var(--gray); font-size: 0.9rem; }
-.trk-list { flex: 1; min-height: 8rem; overflow-y: auto; margin: 0; padding: 0; list-style: none;
+.trk-count { margin: 0.5rem 0 0.3rem; color: var(--trk-dim); font-size: 0.86rem; }
+.trk-list { flex: 1; min-height: 8rem; overflow-y: auto; margin: 0; padding: 0; list-style: none; scrollbar-color: var(--trk-line) transparent;
   li { margin: 0; } li[hidden] { display: none; }
-  button { display: grid; grid-template-columns: 11px minmax(0, 1fr); align-items: center; gap: 0 0.55rem; width: 100%; min-height: 44px; padding: 0.3rem 0.45rem; border: 0; border-radius: 4px; background: none; color: var(--dark); font: inherit; line-height: 1.3; text-align: left; cursor: pointer; }
-  button:hover, li.on button { background: var(--light); }
-  li.on button { box-shadow: inset 3px 0 0 var(--accent); }
+  button { display: grid; grid-template-columns: 11px minmax(0, 1fr); align-items: center; gap: 0 0.55rem; width: 100%; min-height: 44px; padding: 0.3rem 0.45rem; border: 0; border-radius: 3px; background: none; color: var(--trk-text); font: inherit; line-height: 1.3; text-align: left; cursor: pointer; }
+  button:hover, li.on button { background: var(--trk-field); }
+  li.on button { box-shadow: inset 3px 0 0 var(--trk-limb); }
   b { font-weight: 620; }
-  span { grid-column: 2; color: var(--gray); font-size: 0.86rem; }
+  span { grid-column: 2; color: var(--trk-dim); font-size: 0.84rem; }
+  li.off span { color: var(--trk-spare); }
 }
 .trk-tools { display: flex; flex-wrap: wrap; gap: 0 2rem; .f-chips { margin: 0.6rem 0 0.3rem; } }
+.trk-far { margin: 0.6rem 0 1.4rem; border-top: 1px solid var(--lightgray);
+  > div { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr) minmax(0, 1.4fr); gap: 0.2rem 1rem; margin: 0; padding: 0.55rem 0; border-bottom: 1px solid var(--lightgray); }
+  b { font-weight: 620; }
+  span { color: var(--gray); }
+}
+@include small("(max-width: 700px)") { .trk-far > div { grid-template-columns: minmax(0, 1fr); } }
 .trk-key { max-width: none; margin: 0.6rem 0 0; color: var(--gray); font-size: 0.93rem; }
 @include small("(max-width: 900px)") {
   .trk-dash { grid-template-columns: minmax(0, 1fr); grid-auto-rows: auto; }
-  .trk-stage { aspect-ratio: 1; max-height: 78vh; }
+  .trk-stage { aspect-ratio: 4 / 5; max-height: 80vh; }
+  .trk-stats { gap: 0.3rem 1rem; padding: 14px 34px 0 18px; dd { font-size: 1rem; } }
   .trk-list { flex: none; max-height: 19rem; }
 }

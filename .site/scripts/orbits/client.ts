@@ -10,7 +10,7 @@ import { gstime, propagate } from "../../node_modules/satellite.js/dist/propagat
 import type { SatRec } from "../../node_modules/satellite.js/dist/propagation/SatRec.js"
 import { eciToGeodetic } from "../../node_modules/satellite.js/dist/transforms.js"
 
-type Meta = { id: string; name: string; cospar: string; group: string; from: string; url: string; no?: string; date?: string; customer?: string; e: Record<string, any> }
+type Meta = { id: string; name: string; cospar: string; group: string; from: string; url: string; no?: string; date?: string; customer?: string; ops?: boolean; plane?: number; e: Record<string, any> }
 type Place = { name: string; short: string; lat: number; lon: number; place: string; planned: boolean; url: string }
 type Sat = Meta & { rec: SatRec; period: number; inc: number; lat: number; lon: number; alt: number; vel: number; ok: boolean; sx: number; sy: number; shown: boolean; li: HTMLElement | null }
 
@@ -30,7 +30,8 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   const cv = stage.querySelector("canvas")!
   const ctx = cv.getContext("2d")!
   const info = box.querySelector<HTMLElement>(".trk-info")!
-  const clock = box.querySelector<HTMLElement>(".trk-clock")!
+  const statsBox = box.querySelector<HTMLElement>(".trk-stats")!
+  const stat = (k: string) => box.querySelector<HTMLElement>(`.trk-stats [data-s="${k}"]`)!
   const words = box.querySelector<HTMLInputElement>(".trk-find input")!
   const shownCount = box.querySelector<HTMLElement>(".trk-count span")!
   const hint = info.innerHTML
@@ -56,7 +57,12 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
 
   // ---------- what the reader has chosen ----------
   const on = new Set<string>(["iridium"])
-  const opts = { cover: false, names: false }
+  const calm = matchMedia("(prefers-reduced-motion: reduce)").matches
+  const opts = { cover: false, names: false, planes: true, spin: !calm }
+  for (const b of box.querySelectorAll<HTMLElement>("[data-opt]")) b.setAttribute("aria-pressed", String(opts[b.dataset.opt as keyof typeof opts]))
+  /** The rings the Iridium planes follow, worked out every few seconds: one satellite at mission altitude stands for its plane. */
+  let rings: { at: number; pts: number[][] }[] = []
+  let ringsAt = -1e12
   let chosen: Sat | null = null
   let place: Place | null = null
   let lon0 = -75 * D2R
@@ -76,7 +82,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   let C: Record<string, string> = {}
   const readColors = () => {
     const css = getComputedStyle(box)
-    for (const k of ["sea", "land", "grid", "limb", "iridium", "launched", "other", "kick", "site", "pick", "text", "dim", "back"]) C[k] = css.getPropertyValue(`--trk-${k}`).trim() || "#888"
+    for (const k of ["sea", "land", "coast", "grid", "limb", "iridium", "spare", "launched", "other", "kick", "site", "pick", "sun", "text", "dim", "back"]) C[k] = css.getPropertyValue(`--trk-${k}`).trim() || "#888"
   }
   readColors()
 
@@ -111,11 +117,11 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     return [c * Math.cos(lon), c * Math.sin(lon), Math.sin(lat)]
   }
   const pg = (lat: number, lon: number, rr: number) => pv(...vec(lat, lon), rr)
-  const stroke = (pts: [number, number, number, boolean][]) => {
+  const stroke = (pts: [number, number, number, boolean][], high = false) => {
     ctx.beginPath()
     let pen = false
     for (const p of pts) {
-      if (p[2] > 0) {
+      if (high ? !p[3] : p[2] > 0) {
         pen ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1])
         pen = true
       } else pen = false
@@ -141,6 +147,14 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     }
     return out
   }
+  /** Where the sun is overhead, for the line between day and night. Good to a fraction of a degree. */
+  const sunOver = (ms: number, gmst: number) => {
+    const n = ms / 864e5 + 2440587.5 - 2451545
+    const g = (357.528 + 0.9856003 * n) * D2R
+    const lam = (280.46 + 0.9856474 * n + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * D2R
+    const e = (23.439 - 4e-7 * n) * D2R
+    return { lat: Math.asin(Math.sin(e) * Math.sin(lam)), lon: wrap(Math.atan2(Math.cos(e) * Math.sin(lam), Math.cos(lam)) - gmst) }
+  }
   const footprint = (alt: number) => Math.acos((RE / (RE + alt)) * Math.cos(MASK)) - MASK
 
   const locate = (rec: SatRec, date: Date, gmst: number) => {
@@ -162,7 +176,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     }
     shownCount.textContent = String(k)
   }
-  const row = (label: string, id: string) => `<dt>${label}</dt><dd data-f="${id}"></dd>`
+  const row = (label: string, id: string, big = false) => `<dt>${label}</dt><dd data-f="${id}"${big ? ' class="big"' : ""}></dd>`
   const showInfo = () => {
     for (const [, li] of items) li.classList.toggle("on", !!chosen && li.dataset.id === chosen.id)
     if (place) {
@@ -176,11 +190,11 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     const s = chosen
     const what =
       s.group === "iridium"
-        ? `Part of the <a class="internal" href="${esc(s.url)}">Iridium</a> constellation`
+        ? `<a class="internal" href="${esc(s.url)}">Iridium</a> constellation${s.plane ? `, plane ${s.plane}` : ""}. ${s.ops ? "At mission altitude." : "Off mission altitude: a spare, or being moved."}`
         : s.no
           ? `${s.group === "kick" ? "Electron kick stage from" : "Launched on"} <a class="internal" href="${esc(s.url)}">${esc(s.from)}</a>${s.date ? `, ${day(s.date)}` : ""}${s.customer && s.group !== "kick" ? `, for ${esc(s.customer)}` : ""}`
           : `From the mission <a class="internal" href="${esc(s.url)}">${esc(s.from)}</a>`
-    info.innerHTML = `${s.no ? `<img src="/assets/patches/${esc(s.no)}.webp" alt="" width="64" height="64">` : ""}<h3>${esc(s.name)}</h3><p class="trk-what">${what}</p><dl>${row("Latitude", "lat")}${row("Longitude", "lon")}${row("Altitude", "alt")}${row("Speed", "vel")}${row("One orbit", "per")}${row("Inclination", "inc")}${row("Catalog number", "id")}</dl><p class="trk-links"><a href="https://www.n2yo.com/?s=${esc(s.id)}">Track on N2YO</a></p>`
+    info.innerHTML = `${s.no ? `<img src="/assets/patches/${esc(s.no)}.webp" alt="" width="64" height="64">` : ""}<h3>${esc(s.name)}</h3><p class="trk-what">${what}</p><dl>${row("Latitude", "lat", true)}${row("Longitude", "lon", true)}${row("Altitude", "alt", true)}${row("Speed", "vel", true)}${row("One orbit", "per")}${row("Inclination", "inc")}${row("Catalog number", "id")}</dl><p class="trk-links"><a href="https://www.n2yo.com/?s=${esc(s.id)}">Track on N2YO</a></p>`
     set("per", `${s.period.toFixed(1)} min`)
     set("inc", `${s.inc.toFixed(2)}°`)
     set("id", `${s.id} (${s.cospar})`)
@@ -297,12 +311,18 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
 
   // ---------- one picture ----------
   const mark = (s: Sat, x: number, y: number, far: boolean) => {
-    const col = C[s.group]
+    const spare = s.group === "iridium" && s.ops === false
+    const col = spare ? C.spare : C[s.group]
     ctx.fillStyle = col
     ctx.strokeStyle = col
     ctx.lineWidth = 1.5
     ctx.globalAlpha = far ? 0.45 : 1
     ctx.beginPath()
+    if (spare) {
+      ctx.strokeRect(x - 3.5, y - 3.5, 7, 7)
+      ctx.globalAlpha = 1
+      return
+    }
     if (s.group === "iridium") ctx.arc(x, y, 3.6, 0, TAU)
     else if (s.group === "launched") {
       ctx.moveTo(x, y - 5)
@@ -349,9 +369,12 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
       if (g) Object.assign(s, g)
     }
 
+    if (opts.spin && !dragging) lon0 = wrap(lon0 + dt * 0.00002)
     cx = W / 2
-    cy = H / 2
-    Rp = Math.min(W, H) * 0.41 * zoom
+    // the globe sits under the readouts at the top
+    const top = statsBox.offsetHeight
+    cy = top + (H - top) / 2
+    Rp = Math.min(W, H - top) * 0.4 * zoom
     cl = Math.cos(lon0)
     sl = Math.sin(lon0)
     cp = Math.cos(lat0)
@@ -401,12 +424,52 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
       }
       ctx.closePath()
       ctx.fill()
+      ctx.strokeStyle = C.coast
+      ctx.lineWidth = 1
+      ctx.stroke()
     }
+    // the line between day and night
+    const sun = sunOver(simMs, gmst)
+    ctx.strokeStyle = C.sun
+    ctx.globalAlpha = 0.55
+    ctx.setLineDash([2, 6])
+    stroke(circle(sun.lat, sun.lon, Math.PI / 2, 120))
+    ctx.setLineDash([])
+    ctx.globalAlpha = 1
     ctx.strokeStyle = C.limb
     ctx.lineWidth = 1.5
     ctx.beginPath()
     ctx.arc(cx, cy, Rp, 0, TAU)
     ctx.stroke()
+    if (on.has("iridium")) {
+      // Iridium's mission altitude, as a dotted ring, and the six planes its satellites travel along
+      ctx.lineWidth = 1
+      ctx.strokeStyle = C.iridium
+      ctx.globalAlpha = 0.3
+      ctx.setLineDash([1, 5])
+      ctx.beginPath()
+      ctx.arc(cx, cy, Rp * (1 + 780 / RE), 0, TAU)
+      ctx.stroke()
+      ctx.setLineDash([])
+      if (opts.planes) {
+        if (Math.abs(simMs - ringsAt) > 4000) {
+          ringsAt = simMs
+          const leads = new Map<number, Sat>()
+          for (const x of sats) if (x.group === "iridium" && x.ops && x.plane && !leads.has(x.plane)) leads.set(x.plane, x)
+          rings = [...leads.values()].map((lead) => {
+            const pts: number[][] = []
+            for (let k = 0; k <= 90; k++) {
+              // every point is turned by the same angle, so the ring keeps its shape in space
+              const g = locate(lead.rec, new Date(simMs + (k / 90) * lead.period * 6e4), gmst)
+              if (g) pts.push([g.lat, g.lon, g.alt])
+            }
+            return { at: gmst, pts }
+          })
+        }
+        for (const r of rings) stroke(r.pts.map((q) => pg(q[0], q[1] - (gmst - r.at), 1 + q[2] / RE)), true)
+      }
+      ctx.globalAlpha = 1
+    }
 
     // launch sites: a pin with its short name. Sites that share a spot share a label
     const drawn: { x: number; y: number; names: string[]; planned: boolean }[] = []
@@ -481,17 +544,50 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
         ctx.stroke()
         ctx.setLineDash([])
       }
-      ctx.lineWidth = 2
+      // a target mark of four arcs, and a line out to the name
+      const x = chosen.sx, y = chosen.sy
+      const r = 13 + (calm ? 0 : 2 * Math.sin(now / 300))
+      ctx.lineWidth = 1.5
+      for (let q = 0; q < 4; q++) {
+        ctx.beginPath()
+        ctx.arc(x, y, r, (q * Math.PI) / 2 + 0.3, ((q + 1) * Math.PI) / 2 - 0.3)
+        ctx.stroke()
+      }
+      ctx.font = "700 13px Archivo, system-ui, sans-serif"
+      const wide = Math.max(120, ctx.measureText(chosen.name).width + 8)
+      const right = x < W - wide - 50
+      const ex = x + (right ? 30 : -30), ey = y - 28
+      ctx.lineWidth = 1
       ctx.beginPath()
-      ctx.arc(chosen.sx, chosen.sy, 11, 0, TAU)
+      ctx.moveTo(x + (right ? 10 : -10), y - 10)
+      ctx.lineTo(ex, ey)
+      ctx.lineTo(ex + (right ? wide : -wide), ey)
       ctx.stroke()
-      label(chosen.name, chosen.sx + 6, chosen.sy, C.text, true)
+      ctx.textBaseline = "middle"
+      ctx.textAlign = right ? "left" : "right"
+      const tx = ex + (right ? 6 : -6)
+      ctx.lineJoin = "round"
+      ctx.lineWidth = 3
+      ctx.strokeStyle = C.back
+      ctx.strokeText(chosen.name, tx, ey - 10)
+      ctx.fillStyle = C.text
+      ctx.fillText(chosen.name, tx, ey - 10)
+      ctx.font = "500 11px Archivo, system-ui, sans-serif"
+      const sub = `${thousands(chosen.alt)} km · ${chosen.vel.toFixed(2)} km/s`
+      ctx.strokeText(sub, tx, ey + 9)
+      ctx.fillStyle = C.dim
+      ctx.fillText(sub, tx, ey + 9)
+      ctx.textAlign = "left"
     }
 
     if (now - textAt > 250) {
       textAt = now
-      clock.firstElementChild!.textContent = date.toISOString().slice(11, 19) + " UTC"
-      clock.lastElementChild!.textContent = warp === 1 ? "Live" : `${date.toISOString().slice(0, 10)}, time sped up`
+      stat("utc").textContent = date.toISOString().slice(11, 19)
+      stat("shown").textContent = String(sats.filter(visible).length)
+      const mode = stat("mode")
+      const words = warp === 1 ? "Live" : `${warp === 60 ? "1 min" : "10 min"} a second`
+      if (mode.textContent !== words) mode.textContent = words
+      mode.classList.toggle("sim", warp !== 1)
       numbers()
     }
   }

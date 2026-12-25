@@ -38,7 +38,10 @@ const GROUPS = [
   ["kick", "Kick stages", "Electron kick stages still in orbit"],
 ] as const
 type Group = (typeof GROUPS)[number][0]
-type Sat = { id: string; name: string; cospar: string; group: Group; from: string; url: string; no?: string; date?: string; customer?: string; e?: Record<string, any> }
+/** `ops` and `plane` are for Iridium only: whether it is at the mission altitude, and which of the six orbital planes it is in. */
+type Sat = { id: string; name: string; cospar: string; group: Group; from: string; url: string; no?: string; date?: string; customer?: string; ops?: boolean; plane?: number; e?: Record<string, any> }
+/** Orbits a day at Iridium's mission altitude of about 780 km. A satellite within 0.03 of it is counted as "at mission altitude". */
+const MISSION_ORBITS = 14.3422
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
 const plain = (s: string) => s.replace(/\[\[([^\]]+)\]\]/g, (_, l) => l.split("|").pop()!.split("#")[0]).replace(/\[([^\]]+)\]\([^)]*\)/g, "$1").replace(/\*\*/g, "").trim()
@@ -95,10 +98,19 @@ export async function createTracker(pages: Page[], site: Site) {
     else sats.push({ ...s, id: m[1], name: kick ? `Kick stage, ${s.from}` : plain(row[0]), cospar: m[2], group: kick && kickIsOwn ? "kick" : s.no ? "launched" : "other", e })
     return true
   }
+  // spacecraft that left Earth orbit (CAPSTONE, ESCAPADE): they can't be on the globe, so the page lists them with the tracker their own page gives
+  const far: { id: string; name: string; from: string; url: string; where: string }[] = []
+  const addFar = (row: string[], from: string, url: string) => {
+    const id = row[1].match(/^(\d{5,6}) /)?.[1]
+    if (!id || far.some((f) => f.id === id) || !/eyes\.nasa\.gov|beyond Earth orbit|left Earth orbit/i.test(row[2])) return
+    const link = row[2].match(/\[([^\]]+)\]\((https?:[^)\s]+)\)/)
+    far.push({ id, name: plain(row[0]), from, url, where: link ? `<a href="${esc(link[2])}">${esc(link[1])}</a>` : esc(plain(row[2]).replace(/^No public tracker[:.]\s*(\w)/i, (_, c) => `No public tracker: ${c.toLowerCase()}`).replace(/\.$/, "")) })
+  }
   for (const l of site.launches.filter((l) => l.flown)) {
     const rows = rowsOf(l.p.body)
     if (rows.length) tally.launches++
     for (const row of rows) {
+      addFar(row, l.name, site.url(l.p.dest))
       const many = +(row[0].match(/\((\d+) satellites\)/)?.[1] ?? 1)
       const kick = /kick stage/i.test(row[0])
       if (!kick) tally.catalogued += many
@@ -110,14 +122,37 @@ export async function createTracker(pages: Page[], site: Site) {
   }
   // ---------- spacecraft on other rockets, from the mission pages ----------
   for (const p of pages.filter((p) => p.src.startsWith("Missions/")).sort((a, b) => a.src.localeCompare(b.src)))
-    for (const row of rowsOf(p.body)) add(row, { from: String(p.data.title ?? path.basename(p.src, ".md")).trim(), url: site.url(p.dest) })
+    for (const row of rowsOf(p.body)) {
+      const from = String(p.data.title ?? path.basename(p.src, ".md")).trim()
+      add(row, { from, url: site.url(p.dest) })
+      addFar(row, from, site.url(p.dest))
+    }
   if (without.length) console.warn(`Satellite tracker: no orbital elements yet for ${without.join(", ")}. They are left off. Run automation/elements.mjs, or check whether they have re-entered (automation/orbits.mjs --check).`)
 
   // ---------- Iridium ----------
   const iridiumPage = pages.find((p) => p.src === "Organization/Subsidiaries/Iridium.md")
+  // Which are at the mission altitude, and which plane each is in. Rocket Lab does not publish which satellites are spares,
+  // so the page only says what the orbit shows: at the mission altitude, or off it.
+  const atAltitude = (e: Record<string, any>) => Math.abs(+e.MEAN_MOTION - MISSION_ORBITS) < 0.03
+  const node = (e: Record<string, any>) => +e.RA_OF_ASC_NODE // where the orbit crosses the equator, in degrees: the same for a whole plane
+  const shell = elements.iridium.filter(atAltitude).sort((a, b) => node(a) - node(b))
+  let start = 0
+  let widest = 0
+  shell.forEach((e, i) => {
+    const gap = (node(e) - node(shell[(i + shell.length - 1) % shell.length]) + 360) % 360
+    if (gap > widest) [widest, start] = [gap, i]
+  })
+  const planes: number[] = [] // the node of the first satellite of each plane
+  const planeOf = new Map<string, number>()
+  ;[...shell.slice(start), ...shell.slice(0, start)].forEach((e, i, row) => {
+    if (!i || (node(e) - node(row[i - 1]) + 360) % 360 > 10) planes.push(node(e))
+    planeOf.set(String(e.NORAD_CAT_ID), planes.length)
+  })
+  const nearestPlane = (e: Record<string, any>) => planes.reduce((best, c, i) => (Math.abs(((node(e) - c + 540) % 360) - 180) < Math.abs(((node(e) - planes[best - 1] + 540) % 360) - 180) ? i + 1 : best), 1)
   const iridium: Sat[] = elements.iridium
-    .map((e) => ({ id: String(e.NORAD_CAT_ID), name: String(e.OBJECT_NAME).replace(/^IRIDIUM\b/, "Iridium"), cospar: String(e.OBJECT_ID), group: "iridium" as Group, from: "Iridium", url: iridiumPage ? site.url(iridiumPage.dest) : "", e }))
-    .sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }))
+    .map((e) => ({ id: String(e.NORAD_CAT_ID), name: String(e.OBJECT_NAME).replace(/^IRIDIUM\b/, "Iridium"), cospar: String(e.OBJECT_ID), group: "iridium" as Group, from: "Iridium", url: iridiumPage ? site.url(iridiumPage.dest) : "", ops: atAltitude(e), plane: planeOf.get(String(e.NORAD_CAT_ID)) ?? (planes.length ? nearestPlane(e) : undefined), e }))
+    .sort((a, b) => (a.plane ?? 0) - (b.plane ?? 0) || a.name.localeCompare(b.name, "en", { numeric: true }))
+  const inService = iridium.filter((s) => s.ops).length
   const all = [...iridium, ...sats.sort((a, b) => (b.date ?? "").localeCompare(a.date ?? "") || a.name.localeCompare(b.name, "en", { numeric: true }))]
   const count = (g: Group) => all.filter((s) => s.group === g).length
 
@@ -134,7 +169,7 @@ export async function createTracker(pages: Page[], site: Site) {
 
   // ---------- the page ----------
   const item = (s: Sat) =>
-    `<li data-id="${s.id}" data-g="${s.group}"><button type="button"><i class="tk-${s.group}"></i><b>${esc(s.name)}</b><span>${esc(s.group === "iridium" ? "Iridium constellation" : s.date ? `${s.from}, ${day(s.date)}` : s.from)}</span></button></li>`
+    `<li data-id="${s.id}" data-g="${s.group}"${s.ops === false ? ' class="off"' : ""}><button type="button"><i class="tk-${s.ops === false ? "spare" : s.group}"></i><b>${esc(s.name)}</b><span>${esc(s.group === "iridium" ? `${s.plane ? `Plane ${s.plane}` : "Iridium"}${s.ops ? "" : ", off mission altitude"}` : s.date ? `${s.from}, ${day(s.date)}` : s.from)}</span></button></li>`
   function build(p: Page, data: Record<string, any>) {
     data.title = "Satellite tracker"
     data.description = "A live globe of the Iridium constellation and every satellite Rocket Lab has launched that is still in orbit."
@@ -147,8 +182,9 @@ export async function createTracker(pages: Page[], site: Site) {
 <p class="trk-lede">${esc(lede)}</p>
 <div class="f-chips trk-show" role="group" aria-label="Satellites to show">${chips}</div>
 <div class="trk-dash">
-<div class="trk-stage"><canvas aria-label="A globe with the satellites at their positions right now"></canvas><p class="trk-wait">The live globe opens on the page itself, and needs JavaScript. Every satellite is in the list.</p><p class="trk-clock" aria-live="off"><b></b><span></span></p><div class="trk-zoom"><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></div></div>
+<div class="trk-stage"><canvas aria-label="A globe with the satellites at their positions right now"></canvas><p class="trk-wait">The live globe opens on the page itself, and needs JavaScript. Every satellite is in the list.</p><dl class="trk-stats"><div><dt>Shown</dt><dd data-s="shown"></dd></div><div><dt>Iridium at mission altitude</dt><dd>${inService} of ${iridium.length}</dd></div><div><dt>Planes</dt><dd>${planes.length}</dd></div><div><dt>UTC</dt><dd data-s="utc"></dd></div><div><dt>Clock</dt><dd class="trk-mode" data-s="mode">Live</dd></div></dl><div class="trk-zoom"><button type="button" data-zoom="out" aria-label="Zoom out">−</button><button type="button" data-zoom="in" aria-label="Zoom in">+</button></div></div>
 <div class="trk-panel">
+<h4>Target</h4>
 <div class="trk-info" aria-live="polite"><p class="trk-hint">Pick a satellite on the globe or in the list to see where it is.</p></div>
 <label class="trk-find">Find a satellite<input type="search" id="trk-words" placeholder="Name, launch or number" autocomplete="off"></label>
 <p class="trk-count"><span>${all.length}</span> shown</p>
@@ -156,17 +192,20 @@ export async function createTracker(pages: Page[], site: Site) {
 </div>
 </div>
 <div class="trk-tools">
-<div class="f-chips" role="group" aria-label="Also draw"><button type="button" data-opt="cover" aria-pressed="false" title="The patch of ground each Iridium satellite can reach">Iridium coverage</button><button type="button" data-opt="names" aria-pressed="false">Names</button></div>
+<div class="f-chips" role="group" aria-label="Also draw"><button type="button" data-opt="cover" aria-pressed="false" title="The patch of ground each Iridium satellite can reach">Iridium coverage</button><button type="button" data-opt="planes" aria-pressed="true" title="The six rings the Iridium satellites travel along">Iridium planes</button><button type="button" data-opt="names" aria-pressed="false">Names</button><button type="button" data-opt="spin" aria-pressed="false">Rotate</button></div>
 <div class="f-chips trk-time" role="group" aria-label="Speed of time"><button type="button" data-warp="1" aria-pressed="true">Live</button><button type="button" data-warp="60" aria-pressed="false">1 minute a second</button><button type="button" data-warp="600" aria-pressed="false">10 minutes a second</button></div>
 </div>
-<p class="trk-key">Drag the globe to turn it. A circle is an Iridium satellite, a diamond a satellite launched by Rocket Lab, a square a spacecraft from another mission, a small ring a kick stage, and a pin a launch site (${siteLinks}).</p>
+<p class="trk-key">Drag the globe to turn it. A circle is an Iridium satellite at its mission altitude, a hollow square an Iridium satellite off it, a diamond a satellite launched by Rocket Lab, a square a spacecraft from another mission, a small ring a kick stage, and a pin a launch site (${siteLinks}). The dashed line divides day from night.</p>
 <h2 id="what-is-shown">What is shown</h2>
 <p>${[
-      `All ${count("iridium")} satellites of the <a class="internal" href="${esc(iridiumPage ? site.url(iridiumPage.dest) : "")}">Iridium</a> constellation, spares included.`,
-      `${n(tally.catalogued)} satellites have been catalogued from ${tally.launches} Electron launches: ${count("launched")} are still in orbit and shown here, ${n(tally.down)} have re-entered${tally.hidden ? `, and ${tally.hidden} have no public orbit data (classified payloads, and spacecraft that left Earth orbit)` : ""}.`,
+      `All ${count("iridium")} satellites of the <a class="internal" href="${esc(iridiumPage ? site.url(iridiumPage.dest) : "")}">Iridium</a> constellation. ${inService} are at the mission altitude of about 780 km, in ${planes.length} planes. The other ${iridium.length - inService} are off it: spares kept in a lower orbit, or satellites being moved. Which is which is worked out from each orbit, not published by Rocket Lab.`,
+      `${n(tally.catalogued)} satellites have been catalogued from ${tally.launches} Electron launches: ${count("launched")} are still in orbit and shown here, ${n(tally.down)} have re-entered${tally.hidden ? `, and ${tally.hidden} have no public orbit data (classified payloads, and spacecraft that left Earth orbit, listed below)` : ""}.`,
       count("kick") ? `${count("kick")} kick stages are still in orbit.` : "",
       count("other") ? `${count("other")} more spacecraft come from the mission pages: built or supplied by Rocket Lab and launched on other rockets.` : "",
     ].filter(Boolean).join(" ")}</p>
+${far.length ? `<h2 id="beyond-earth-orbit">Beyond Earth orbit</h2>
+<p>These spacecraft have left Earth orbit, so they can't be on the globe. Where one has a public tracker, it is linked.</p>
+<div class="trk-far">${far.map((f) => `<div><b>${esc(f.name)}</b><span><a class="internal" href="${esc(f.url)}">${esc(f.from)}</a></span><span>${f.where}</span></div>`).join("")}</div>` : ""}
 <p class="f-fresh">Positions are worked out in your browser from each satellite's orbital elements (SGP4), so they are estimates: usually within a few kilometres, less exact for a satellite that is manoeuvring or about to re-enter. Elements: <a href="https://celestrak.org">CelesTrak</a>, downloaded ${fetched}. Which satellites, and their catalog numbers: the launch and mission pages, from <a href="https://planet4589.org/space/gcat/">GCAT</a> (Jonathan McDowell). Coastlines: Natural Earth.</p>
 </div>
 `
@@ -178,7 +217,7 @@ export async function createTracker(pages: Page[], site: Site) {
     fs.writeFileSync(path.join(dir, "tracker.json"), JSON.stringify({ fetched: elements.fetched, sats: all, sites }))
     fs.copyFileSync(path.join(here, "land.json"), path.join(dir, "land.json"))
     buildSync({ entryPoints: [path.join(here, "client.ts")], outfile: path.join(dir, "tracker.js"), bundle: true, minify: true, format: "iife", target: "es2020", logLevel: "warning" })
-    console.log(`Satellite tracker: ${all.length} satellites (${GROUPS.map(([g, name]) => `${count(g)} ${name}`).join(", ")}), ${sites.length} launch sites, elements from ${elements.fetched.slice(0, 10)}`)
+    console.log(`Satellite tracker: ${all.length} satellites (${GROUPS.map(([g, name]) => `${count(g)} ${name}`).join(", ")}; ${inService} Iridium at mission altitude in ${planes.length} planes), ${sites.length} launch sites, elements from ${elements.fetched.slice(0, 10)}`)
   }
 
   return { applies: (p: Page) => p === note, build, write }
