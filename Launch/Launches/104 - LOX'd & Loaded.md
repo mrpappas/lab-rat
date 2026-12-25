@@ -53,6 +53,16 @@ x1 [[LOXSAT#LOXSAT-1]]
 
 ![[LOXSAT#LOXSAT-1]]
 
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| LOXSAT | 101778 (2026-293A) | [Track on N2YO](https://www.n2yo.com/?s=101778) |
+
+Everything catalogued from this launch: [2026-293 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-293)
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked against [CelesTrak](https://celestrak.org), 2026-12-25.
+
 ## Launch Video
 
 ![](https://www.youtube.com/watch?v=XXhtGLsOodw)

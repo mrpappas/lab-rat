@@ -16,7 +16,7 @@ launched: 2026-12-23
 launch: "[[104 - LOX'd & Loaded]]"
 launch_vehicle: "[[Electron]]"
 launch_site: "[[Launch Complex 1]]"
-last_checked: 2026-12-23
+last_checked: 2026-12-25
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> LOXSAT
 ## Summary
@@ -60,6 +60,14 @@ NASA's description of 2026-12-18 adds that the tank is wrapped in multilayer ins
 The unofficial numbers come from an [Eta Space slide shared on X](https://x.com/rocketrepreneur/status/1857159161240551856/photo/2). Neither company gives them on its website.
 
 ![[Pasted image 20250816131604.jpg|350]]
+
+## Where it is now
+
+| Object | Catalog number | Live position |
+| --- | --- | --- |
+| LOXSAT | 101778 (2026-293A) | [Track on N2YO](https://www.n2yo.com/?s=101778) |
+
+Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked against [CelesTrak](https://celestrak.org), 2026-12-25.
 
 ## Objectives
 
