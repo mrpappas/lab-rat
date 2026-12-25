@@ -16,6 +16,7 @@ const REPO = "mrpappas/lab-rat"
 const WATCHERS = [
   { file: "watch-sec.yml", name: "SEC watcher", every: "15 minutes", quietHours: 3 },
   { file: "watch-launches.yml", name: "Launch watcher", every: "hour", quietHours: 5 },
+  { file: "orbit-elements.yml", name: "Satellite watcher and orbit data", every: "day", quietHours: 30 },
 ]
 /** Dates somebody has to act on. Add a line when a new one comes up. */
 const REMINDERS = [{ date: "2027-03-18", what: "The GitHub token of the email worker runs out. Make a new one and replace the GITHUB_TOKEN secret in Cloudflare (steps in .site/automation/news-by-email.md). Until then, alerts reach the owner's inbox but open no issues." }]
