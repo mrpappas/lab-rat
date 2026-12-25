@@ -130,3 +130,31 @@
   --ns-ghost: #3a3a40; /* a part whose status is not confirmed */
   --ns-on-band: #fff; --ns-on-band-dim: #b9b9c1; /* text on the banner, which is off-black in both modes */
 }
+
+/* The Satellite tracker (scripts/tracker.ts): its globe, and one color for each kind of satellite.
+   Each kind also has its own shape (circle, diamond, square, ring) and is named in words.
+   The drawing reads these names in the reader's browser (scripts/orbits/client.ts), so each must end in a plain color. */
+:root {
+  --trk-sea: var(--map-sea);
+  --trk-land: var(--map-land);
+  --trk-grid: #d6d9de;
+  --trk-limb: #8f949d;
+  --trk-iridium: var(--a-missions);
+  --trk-launched: var(--a-launch);
+  --trk-other: var(--a-news);
+  --trk-kick: #5a5a62;
+  --trk-site: #101012; /* launch sites, the chosen satellite and its name */
+  --trk-pick: #101012;
+  --trk-text: #101012;
+  --trk-dim: #5a5a62;
+  --trk-back: var(--tile); /* behind the globe, and around the names drawn on it */
+}
+:root[saved-theme="dark"] {
+  --trk-grid: #2c2e35;
+  --trk-limb: #6c707a;
+  --trk-kick: #b1b1b9;
+  --trk-site: #ffffff;
+  --trk-pick: #ffffff;
+  --trk-text: #ffffff;
+  --trk-dim: #b1b1b9;
+}

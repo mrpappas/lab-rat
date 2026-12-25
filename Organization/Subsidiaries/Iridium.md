@@ -15,6 +15,8 @@ shares_note: "0.4 shares for each Iridium share"
 
 Iridium Communications runs a network of satellites in low Earth orbit that carries voice calls, data and timing signals anywhere on Earth. Ships, aircraft, governments and remote workers use it. When Rocket Lab bought it in December 2026, it had 66 linked satellites and more than 2.62 million active subscribers. Its revenue in 2025 was $871.7 million.
 
+Where each of its satellites is right now: [[Satellite Tracker]].
+
 ## Acquisition
 
 Rocket Lab agreed on June 28, 2026 to buy Iridium for $54 a share in cash and stock, a deal worth about $8.0 billion including debt. The purchase was completed on December 17, 2026. Each Iridium share became $27.00 in cash and 0.4 Rocket Lab shares, and $1.775 billion of Iridium's term loans stay in place.

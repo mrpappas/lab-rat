@@ -1,0 +1,46 @@
+# Keeps the Satellite tracker's orbit data fresh.
+#
+# Once a day this downloads the orbital elements of the Iridium constellation and of every satellite the launch and
+# mission pages link to a tracker (.site/automation/elements.mjs, from CelesTrak), and saves them as one file,
+# elements.json, on the GitHub release "orbit-elements". The website's build downloads that file (.site/scripts/tracker.ts)
+# and uses it when it is newer than the copy in the repo. Nothing is added to the vault or to main.
+# The website picks the new file up the next time it is built, which is whenever main changes.
+# To redo it by hand: Actions > Orbit elements > Run workflow.
+name: Orbit elements
+
+on:
+  schedule:
+    - cron: "23 5 * * *" # once a day; CelesTrak asks for no more than once every two hours
+  workflow_dispatch:
+
+permissions:
+  contents: write # to update the release
+
+concurrency:
+  group: orbit-elements
+  cancel-in-progress: true
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Download the elements
+        run: node .site/automation/elements.mjs "$RUNNER_TEMP/elements.json"
+
+      - name: Save them on the release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if ! gh release view orbit-elements --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            gh release create orbit-elements --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --prerelease --latest=false \
+              --title "Orbit elements (kept up to date automatically)" \
+              --notes "The orbit data of the Satellite tracker, for the website's build. Made once a day by .github/workflows/orbit-elements.yml. Please don't delete it: without it, the tracker uses the older copy in the repo."
+          fi
+          gh release upload orbit-elements "$RUNNER_TEMP/elements.json" --repo "$GITHUB_REPOSITORY" --clobber

@@ -25,6 +25,7 @@ import { createMissions } from "./missions"
 import { createContracts } from "./contracts"
 import { createCapital } from "./capital"
 import { createOverview } from "./overview"
+import { createTracker } from "./tracker"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
@@ -499,6 +500,8 @@ const missions = createMissions(pages, {
 const contracts = createContracts(pages, { url: newUrl, launches, shares, key: firstPath })
 const capital = createCapital(pages, { url: newUrl })
 const overview = createOverview(pages, { url: newUrl, launches })
+// the Satellite tracker: a live globe of the Iridium constellation and of what Rocket Lab has launched, from the launch and mission pages
+const tracker = await createTracker(pages, { url: newUrl, launches })
 const thumbs = new Map<string, string>() // file in assets/hardware -> image in the vault
 const hardware = createHardware(pages, {
   url: newUrl,
@@ -567,7 +570,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || buildStatus.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || buildStatus.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) || tracker.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -590,6 +593,8 @@ for (const p of pages) {
   }
   // the Company overview is drawn from the rest of the archive
   else if (overview.applies(p)) body = overview.build(p, data)
+  // the Satellite tracker is drawn from the launch, mission and location pages
+  else if (tracker.applies(p)) body = tracker.build(p, data)
   // Acquisitions gets its charts from the pages of the companies, and the raises that paid for them
   else if (p.src === "Acquisitions.md") body = lists.acquisitions(capital.acquisitions(body))
   // a raise page ends with "In the archive" too; the list does not
@@ -765,6 +770,8 @@ for (const [file, img] of thumbs) {
   }
   fs.copyFileSync(cached, path.join(out, "assets/hardware", file))
 }
+// what the Satellite tracker downloads when it is opened: the satellites, the coastlines of its globe and its program
+tracker.write(path.join(out, "assets/orbits"))
 // the coastlines for the maps on the Locations pages: drawn once by scripts/map/make-map.mjs, and copied as they are
 fs.mkdirSync(path.join(out, "assets/map"), { recursive: true })
 fs.copyFileSync(path.resolve("scripts/map/land.svg"), path.join(out, "assets/map/land.svg"))

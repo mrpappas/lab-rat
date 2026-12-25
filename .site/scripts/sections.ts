@@ -16,6 +16,7 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^launch\/launches\/./, "launches", "launches", "Launch"],
   [/^launch\/launches-|^launch\/upcoming-launches$|^launches$/, "launches", undefined, "List"],
   [/^launch\/./, "company", "resources", "Explainer"], // Orbits, NASA risk classes
+  [/^satellite-tracker$/, "missions", undefined, "List"], // the live globe: Iridium, and what Rocket Lab has launched
   [/^missions\/(?!index$)./, "missions", "missions/", "Mission"],
   [/^missions(\/|$)/, "missions", undefined, "List"],
   [/^hardware\/launch-vehicles\/neutron-build-status$/, "hardware", "hardware/launch-vehicles/neutron", "Build status"], // under Neutron, not beside it
@@ -70,7 +71,14 @@ export const MENU: Record<Exclude<Section, "home">, { name: string; href: string
       ["launch/launches-trailing", "Last 12 months", "A running total"],
     ],
   },
-  missions: { name: "Missions", href: "missions/", lists: [] },
+  missions: {
+    name: "Missions",
+    href: "missions/",
+    lists: [
+      ["missions/", "All missions", "Spacecraft, programs and proposals"],
+      ["satellite-tracker", "Satellite tracker", "Where the satellites are right now"],
+    ],
+  },
   hardware: {
     name: "Hardware",
     href: "hardware/",
@@ -135,6 +143,7 @@ export const TITLES: Record<string, string> = {
   "financial/": "Investors",
   "financial/capital-raises/": "Capital raises",
   resources: "Explainers",
+  "satellite-tracker": "Satellite tracker",
   "launch/launches-by-year": "Launches by year",
   "launch/launches-by-quarter": "Launches by quarter",
   "launch/launches-trailing": "Launches in the last 12 months",
@@ -145,7 +154,7 @@ export const TITLES: Record<string, string> = {
 /** "missions/index" -> "missions/" */
 export const addressOf = (slug: string) => slug.toLowerCase().replace(/(^|\/)index$/, "$1")
 const listName = (address: string) => {
-  for (const m of Object.values(MENU)) for (const [to, name] of m.lists) if (to === address) return name === "All launches" || name === "All hardware" ? m.name : name
+  for (const m of Object.values(MENU)) for (const [to, name] of m.lists) if (to === address) return name === "All launches" || name === "All hardware" || name === "All missions" ? m.name : name
   return TITLES[address] ?? ({ "interviews/": "Interviews", "missions/": "Missions", "news/": "News", "misc/mynaric-news-archive/": "Mynaric news archive" } as Record<string, string>)[address] ?? ""
 }
 
