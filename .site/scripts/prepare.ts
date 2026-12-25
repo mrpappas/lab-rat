@@ -619,6 +619,8 @@ for (const p of pages) {
   // a contract page ends with "In the archive" too; its launches are already there as boxes
   else if (contracts.applies(p)) body = contracts.isList(p) ? contracts.build(p, body, data) : lists.grow(p, contracts.build(p, body, data), false, ["Launches"])
   else body = lists.grow(p, body)
+  // beside each satellite's tracker link, a link that opens the Satellite tracker with that satellite chosen
+  if (!tracker.applies(p)) body = tracker.link(body)
   // pages without a real date would otherwise show the build date
   if (!/^(\d{4}-|[A-Z][a-z]+ \d)/.test(String(data.date ?? ""))) data.cssclasses = [...list(data.cssclasses), "undated"]
   // keep dates in tables on one line
