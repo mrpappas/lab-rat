@@ -40,6 +40,18 @@ const GROUPS = [
 type Group = (typeof GROUPS)[number][0]
 /** `ops` and `plane` are for Iridium only: whether it is at the mission altitude, and which of the six orbital planes it is in. */
 type Sat = { id: string; name: string; cospar: string; group: Group; from: string; url: string; no?: string; date?: string; customer?: string; ops?: boolean; plane?: number; e?: Record<string, any> }
+/**
+ * Where the ground stations on the Iridium page are drawn: [latitude, longitude] of the town, to two decimals.
+ * Iridium does not publish the sites' coordinates, and the tracker's page says so. "Svalbard" is placed at Longyearbyen.
+ */
+const TOWNS: Record<string, [number, number]> = {
+  "Tempe, Arizona": [33.43, -111.94],
+  "Chandler, Arizona": [33.31, -111.84],
+  "Fairbanks, Alaska": [64.84, -147.72],
+  "Svalbard, Norway": [78.22, 15.63],
+  "Punta Arenas, Chile": [-53.16, -70.91],
+  "Izhevsk, Russia": [56.85, 53.21],
+}
 /** Orbits a day at Iridium's mission altitude of about 780 km. A satellite within 0.03 of it is counted as "at mission altitude". */
 const MISSION_ORBITS = 14.3422
 
@@ -181,6 +193,19 @@ export async function createTracker(pages: Page[], site: Site) {
     .filter((s): s is NonNullable<typeof s> => !!s)
     .sort((a, b) => a.name.localeCompare(b.name, "en", { numeric: true }))
 
+  // ---------- Iridium's ground stations ----------
+  // The list is the "Ground segment" table of the Iridium page: every row that is a gateway or a teleport.
+  // Iridium publishes no coordinates, so each is placed at its town (TOWNS). A new row without a town there is named in the build log.
+  const groundTable = iridiumPage?.body.match(/^### Ground segment\s*\n([\s\S]*?)(?=^#{2,3} |(?![\s\S]))/m)?.[1] ?? ""
+  const ground: { name: string; short: string; lat: number; lon: number; role: string; url: string; planned: false; ground: true }[] = []
+  for (const line of groundTable.split("\n").filter((l) => l.trim().startsWith("|")).slice(2)) {
+    const [name, role] = line.split("|").slice(1, -1).map((c) => plain(c))
+    if (!name || !/gateway|teleport/i.test(role ?? "") || ground.some((g) => g.name === name)) continue
+    const at = TOWNS[name]
+    if (!at) console.warn(`Satellite tracker: the ground station "${name}" on the Iridium page has no place in TOWNS (scripts/tracker.ts), so it is left off the globe.`)
+    else ground.push({ name, short: name.split(",")[0], lat: at[0], lon: at[1], role, url: iridiumPage ? `${site.url(iridiumPage.dest)}#ground-segment` : "", planned: false, ground: true })
+  }
+
   // ---------- the page ----------
   const item = (s: Sat) =>
     `<li data-id="${s.id}" data-g="${s.group}"${s.ops === false ? ' class="off"' : ""}><button type="button"><i class="tk-${s.ops === false ? "spare" : s.group}"></i><b>${esc(s.name)}</b><span>${esc(s.group === "iridium" ? `${s.plane ? `Plane ${s.plane}` : "Iridium"}${s.ops ? "" : ", off mission altitude"}` : s.date ? `${s.from}, ${day(s.date)}` : s.from)}</span></button></li>`
@@ -206,17 +231,18 @@ export async function createTracker(pages: Page[], site: Site) {
 </div>
 </div>
 <div class="trk-tools">
-<div class="f-chips" role="group" aria-label="Also draw"><button type="button" data-opt="cover" aria-pressed="false" title="The patch of ground each Iridium satellite can reach">Iridium coverage</button><button type="button" data-opt="planes" aria-pressed="true" title="The six rings the Iridium satellites travel along">Iridium planes</button><button type="button" data-opt="names" aria-pressed="false">Names</button><button type="button" data-opt="spin" aria-pressed="false">Rotate</button></div>
+<div class="f-chips" role="group" aria-label="Also draw"><button type="button" data-opt="cover" aria-pressed="false" title="The patch of ground each Iridium satellite can reach">Iridium coverage</button><button type="button" data-opt="planes" aria-pressed="true" title="The six rings the Iridium satellites travel along">Iridium planes</button>${ground.length ? `<button type="button" data-opt="ground" aria-pressed="false" title="Iridium's gateways and teleports, with a line to each satellite above their horizon">Ground links</button>` : ""}<button type="button" data-opt="names" aria-pressed="false">Names</button><button type="button" data-opt="spin" aria-pressed="false">Rotate</button></div>
 <div class="f-chips trk-time" role="group" aria-label="Speed of time"><button type="button" data-warp="1" aria-pressed="true">Live</button><button type="button" data-warp="60" aria-pressed="false">1 minute a second</button><button type="button" data-warp="600" aria-pressed="false">10 minutes a second</button></div>
 </div>
-<p class="trk-key">Drag the globe to turn it. A circle is an Iridium satellite at its mission altitude, a hollow square an Iridium satellite off it, a diamond a satellite launched by Rocket Lab, a square a spacecraft from another mission, a small ring a kick stage, and a pin a launch site (${siteLinks}). The dashed line divides day from night.</p>
+<p class="trk-key">Drag the globe to turn it. A circle is an Iridium satellite at its mission altitude, a hollow square an Iridium satellite off it, a diamond a satellite launched by Rocket Lab, a square a spacecraft from another mission, a small ring a kick stage, and a pin a launch site (${siteLinks}). The dashed line divides day from night.${ground.length ? ' With "Ground links" on, a triangle is an Iridium ground station, joined to every Iridium satellite it can see.' : ""}</p>
 <h2 id="what-is-shown">What is shown</h2>
-<p>${[
+${[
       `All ${count("iridium")} satellites of the <a class="internal" href="${esc(iridiumPage ? site.url(iridiumPage.dest) : "")}">Iridium</a> constellation. ${inService} are at the mission altitude of about 780 km, in ${planes.length} planes. The other ${iridium.length - inService} are off it: spares kept in a lower orbit, or satellites being moved. Which is which is worked out from each orbit, not published by Rocket Lab.`,
       `${n(tally.catalogued)} satellites have been catalogued from ${tally.launches} Electron launches: ${count("launched")} are still in orbit and shown here, ${n(tally.down)} have re-entered (listed below)${tally.hidden ? `, and ${tally.hidden} have no public orbit data (classified payloads, and spacecraft that left Earth orbit, listed below)` : ""}.`,
       count("kick") ? `${count("kick")} kick stages are still in orbit.` : "",
+      ground.length ? `"Ground links" adds the ${ground.length} gateways and teleports that <a class="internal" href="${esc(ground[0].url)}">Iridium's annual report lists</a> (${ground.map((g) => esc(g.short)).join(", ")}), each drawn at its town because their coordinates are not published. A line joins a station to every Iridium satellite at mission altitude that is more than 8° above its horizon. Which satellite a station is working with at a given moment is not published, so the lines show what is in view, not live traffic. The U.S. government's own gateway is not in that list and is not shown.` : "",
       count("other") ? `${count("other")} more spacecraft come from the mission pages: built or supplied by Rocket Lab and launched on other rockets.` : "",
-    ].filter(Boolean).join(" ")}</p>
+    ].filter(Boolean).map((line) => `<p>${line}</p>`).join("\n")}
 ${far.length ? `<h2 id="beyond-earth-orbit">Beyond Earth orbit</h2>
 <p>These spacecraft have left Earth orbit, so they can't be on the globe. Where one has a public tracker, it is linked.</p>
 <div class="trk-far">${far.map((f) => `<div><b>${esc(f.name)}</b><span><a class="internal" href="${esc(f.url)}">${esc(f.from)}</a></span><span>${f.where}</span></div>`).join("")}</div>` : ""}
@@ -234,10 +260,10 @@ ${down.length ? `<h2 id="re-entered">Re-entered</h2>
   /** Writes what the page downloads when it is opened: the satellites with their elements, the coastlines and the program that draws the globe. */
   function write(dir: string) {
     fs.mkdirSync(dir, { recursive: true })
-    fs.writeFileSync(path.join(dir, "tracker.json"), JSON.stringify({ fetched: elements.fetched, sats: all, sites }))
+    fs.writeFileSync(path.join(dir, "tracker.json"), JSON.stringify({ fetched: elements.fetched, sats: all, sites, ground }))
     fs.copyFileSync(path.join(here, "land.json"), path.join(dir, "land.json"))
     buildSync({ entryPoints: [path.join(here, "client.ts")], outfile: path.join(dir, "tracker.js"), bundle: true, minify: true, format: "iife", target: "es2020", logLevel: "warning" })
-    console.log(`Satellite tracker: ${all.length} satellites (${GROUPS.map(([g, name]) => `${count(g)} ${name}`).join(", ")}; ${inService} Iridium at mission altitude in ${planes.length} planes), ${sites.length} launch sites, elements from ${elements.fetched.slice(0, 10)}`)
+    console.log(`Satellite tracker: ${all.length} satellites (${GROUPS.map(([g, name]) => `${count(g)} ${name}`).join(", ")}; ${inService} Iridium at mission altitude in ${planes.length} planes), ${sites.length} launch sites, ${ground.length} Iridium ground stations, elements from ${elements.fetched.slice(0, 10)}`)
   }
 
   /**
