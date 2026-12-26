@@ -11,7 +11,7 @@ import type { SatRec } from "../../node_modules/satellite.js/dist/propagation/Sa
 import { eciToGeodetic } from "../../node_modules/satellite.js/dist/transforms.js"
 
 type Meta = { id: string; name: string; cospar: string; group: string; from: string; url: string; no?: string; date?: string; customer?: string; ops?: boolean; plane?: number; e: Record<string, any> }
-type Place = { name: string; short: string; lat: number; lon: number; place: string; planned: boolean; url: string }
+type Place = { name: string; short: string; lat: number; lon: number; place?: string; planned: boolean; url: string; ground?: boolean; role?: string }
 type Sat = Meta & { rec: SatRec; period: number; inc: number; lat: number; lon: number; alt: number; vel: number; ok: boolean; sx: number; sy: number; shown: boolean; li: HTMLElement | null }
 
 const D2R = Math.PI / 180
@@ -37,7 +37,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   const hint = info.innerHTML
 
   const [data, land] = await Promise.all([
-    fetch("/assets/orbits/tracker.json").then((r) => r.json()) as Promise<{ fetched: string; sats: Meta[]; sites: Place[] }>,
+    fetch("/assets/orbits/tracker.json").then((r) => r.json()) as Promise<{ fetched: string; sats: Meta[]; sites: Place[]; ground?: Place[] }>,
     fetch("/assets/orbits/land.json").then((r) => r.json()).catch(() => []) as Promise<number[][]>,
   ])
   if (stopped.now) return
@@ -58,7 +58,10 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   // ---------- what the reader has chosen ----------
   const on = new Set<string>(["iridium"])
   const calm = matchMedia("(prefers-reduced-motion: reduce)").matches
-  const opts = { cover: false, names: false, planes: true, spin: !calm }
+  const opts = { cover: false, names: false, planes: true, spin: !calm, ground: false }
+  const stations = data.ground ?? []
+  /** How many Iridium satellites each ground station can see now, for the panel. */
+  const inView = new Map<Place, number>()
   for (const b of box.querySelectorAll<HTMLElement>("[data-opt]")) b.setAttribute("aria-pressed", String(opts[b.dataset.opt as keyof typeof opts]))
   /** The rings the Iridium planes follow, worked out every few seconds: one satellite at mission altitude stands for its plane. */
   let rings: { at: number; pts: number[][] }[] = []
@@ -82,7 +85,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   let C: Record<string, string> = {}
   const readColors = () => {
     const css = getComputedStyle(box)
-    for (const k of ["sea", "land", "coast", "grid", "limb", "iridium", "spare", "launched", "other", "kick", "site", "pick", "sun", "text", "dim", "back"]) C[k] = css.getPropertyValue(`--trk-${k}`).trim() || "#888"
+    for (const k of ["sea", "land", "coast", "grid", "limb", "iridium", "spare", "launched", "other", "kick", "site", "pick", "sun", "ground", "text", "dim", "back"]) C[k] = css.getPropertyValue(`--trk-${k}`).trim() || "#888"
   }
   readColors()
 
@@ -180,7 +183,10 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
   const showInfo = () => {
     for (const [, li] of items) li.classList.toggle("on", !!chosen && li.dataset.id === chosen.id)
     if (place) {
-      info.innerHTML = `<h3>${esc(place.name)}</h3><p class="trk-what">${place.planned ? "Planned launch site" : "Launch site"}${place.place ? `, ${esc(place.place)}` : ""}</p><p class="trk-links"><a class="internal" href="${esc(place.url)}">Open its page</a></p>`
+      info.innerHTML = place.ground
+        ? `<h3>${esc(place.name)}</h3><p class="trk-what">Iridium ground station. ${esc(place.role)}.</p><dl><div class="wide"><dt>Iridium satellites in view</dt><dd class="big" data-f="inview"></dd></div></dl><p class="trk-links"><a class="internal" href="${esc(place.url)}">Iridium's ground segment</a></p>`
+        : `<h3>${esc(place.name)}</h3><p class="trk-what">${place.planned ? "Planned launch site" : "Launch site"}${place.place ? `, ${esc(place.place)}` : ""}</p><p class="trk-links"><a class="internal" href="${esc(place.url)}">Open its page</a></p>`
+      numbers()
       return
     }
     if (!chosen) {
@@ -205,6 +211,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
     if (el && el.textContent !== text) el.textContent = text
   }
   const numbers = () => {
+    if (place?.ground) return set("inview", String(inView.get(place) ?? 0))
     if (!chosen || place) return
     if (!chosen.ok) return set("lat", "No position")
     const deg = (v: number, pos: string, neg: string) => `${Math.abs(v).toFixed(2)}° ${v >= 0 ? pos : neg}`
@@ -302,7 +309,7 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
       }
     }
     if (best) return pick(best)
-    for (const p of data.sites) {
+    for (const p of [...data.sites, ...(opts.ground ? stations : [])]) {
       const q = pg(p.lat * D2R, p.lon * D2R, 1)
       if (q[2] > 0 && (q[0] - mx) ** 2 + (q[1] - my) ** 2 < 16 * 16) return pick(null, p)
     }
@@ -506,6 +513,55 @@ async function tracker(box: HTMLElement, stopped: { now: boolean }) {
       ctx.fill()
       ctx.stroke()
       label(d.names.join(" · "), d.x + 2, d.y - 12, C.text, true)
+    }
+
+    // Iridium's ground stations, each joined to the satellites above its horizon. What is in view, not live traffic
+    if (opts.ground) {
+      const marks: { x: number; y: number; names: string[] }[] = []
+      const least = Math.sin(MASK)
+      for (const g of stations) {
+        const [gx, gy, gz] = vec(g.lat * D2R, g.lon * D2R)
+        const q = pv(gx, gy, gz, 1)
+        let seen = 0
+        ctx.strokeStyle = C.ground
+        ctx.lineWidth = 1
+        ctx.globalAlpha = 0.75
+        if (on.has("iridium"))
+          for (const s of sats) {
+            if (s.group !== "iridium" || !s.ops || !s.ok) continue
+            const rr = 1 + s.alt / RE
+            const [sx, sy, sz] = vec(s.lat, s.lon)
+            const dx = sx * rr - gx, dy = sy * rr - gy, dz = sz * rr - gz
+            // the satellite's height above the station's horizon
+            if ((dx * gx + dy * gy + dz * gz) / Math.hypot(dx, dy, dz) < least) continue
+            seen++
+            const p = pv(sx, sy, sz, rr)
+            if (q[2] <= 0 || p[3]) continue
+            ctx.beginPath()
+            ctx.moveTo(q[0], q[1])
+            ctx.lineTo(p[0], p[1])
+            ctx.stroke()
+          }
+        ctx.globalAlpha = 1
+        inView.set(g, seen)
+        if (q[2] <= 0) continue
+        const same = marks.find((m) => Math.hypot(m.x - q[0], m.y - q[1]) < 10)
+        if (same) same.names.push(g.short)
+        else marks.push({ x: q[0], y: q[1], names: [g.short] })
+      }
+      for (const m of marks) {
+        ctx.fillStyle = C.ground
+        ctx.strokeStyle = C.back
+        ctx.lineWidth = 1.5
+        ctx.beginPath()
+        ctx.moveTo(m.x, m.y - 6)
+        ctx.lineTo(m.x + 5.5, m.y + 4.5)
+        ctx.lineTo(m.x - 5.5, m.y + 4.5)
+        ctx.closePath()
+        ctx.fill()
+        ctx.stroke()
+        label(m.names.join(" · "), m.x + 2, m.y, C.ground, true)
+      }
     }
 
     if (opts.cover && on.has("iridium")) {
