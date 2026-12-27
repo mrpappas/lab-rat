@@ -32,6 +32,9 @@ function start(box: HTMLElement) {
     history.replaceState(history.state, "", location.pathname + location.search + hash)
   }
 
+  /** A ready-made change counts as on when each of its sliders is at its value. */
+  const isOn = (i: number) => Object.entries(PRESETS[i][2]).every(([k, v]) => Math.abs(up[k as keyof Up] - (v as number)) < 1e-9)
+
   const draw = () => {
     const out = render(b, up, orbit)
     part("drawing").innerHTML = out.drawing
@@ -49,9 +52,10 @@ function start(box: HTMLElement) {
     }
     for (const chip of box.querySelectorAll<HTMLElement>("[data-orbit]")) chip.setAttribute("aria-pressed", String(chip.dataset.orbit === orbit))
     for (const chip of box.querySelectorAll<HTMLElement>("[data-preset]")) {
-      const set = { ...NONE, ...PRESETS[+chip.dataset.preset!][2] }
-      chip.setAttribute("aria-pressed", String(KEYS.every((k) => Math.abs(set[k] - up[k]) < 1e-9)))
+      chip.setAttribute("aria-pressed", String(isOn(+chip.dataset.preset!)))
     }
+    const reset = box.querySelector<HTMLButtonElement>("[data-reset]")
+    if (reset) reset.disabled = KEYS.every((k) => !up[k])
     toAddress()
   }
 
@@ -63,10 +67,16 @@ function start(box: HTMLElement) {
     draw()
   }
   const onClick = (e: Event) => {
-    const chip = (e.target as HTMLElement).closest<HTMLElement>("[data-orbit], [data-preset], [data-copy]")
+    const chip = (e.target as HTMLElement).closest<HTMLElement>("[data-orbit], [data-preset], [data-reset], [data-copy]")
     if (!chip) return
     if (chip.dataset.orbit) orbit = chip.dataset.orbit as Orbit
-    else if (chip.dataset.preset) Object.assign(up, NONE, PRESETS[+chip.dataset.preset][2])
+    else if (chip.dataset.reset) Object.assign(up, NONE)
+    else if (chip.dataset.preset) {
+      // a switch: on sets its sliders, off puts those sliders back to the baseline. The others stay where they are
+      const set = PRESETS[+chip.dataset.preset][2] as Partial<Up>
+      const off = isOn(+chip.dataset.preset)
+      for (const k of Object.keys(set) as (keyof Up)[]) up[k] = off ? 0 : set[k]!
+    }
     else {
       navigator.clipboard?.writeText(location.href).then(
         () => { chip.textContent = "Link copied"; setTimeout(() => (chip.textContent = "Copy link to this configuration"), 2000) },

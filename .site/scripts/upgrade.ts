@@ -3,7 +3,7 @@
  * that could give Electron more payload, a side view that grows with the tanks, and the numbers that result.
  * Also the banner on the Electron page that leads to it.
  *
- * It is a what-if model of our own, and the page says so at the top: Rocket Lab has announced no such upgrade.
+ * The numbers are our own estimates, and the box at the top says so: Rocket Lab has published no configuration for an upgrade.
  *
  * In the vault the note stays a plain note. The website reads it like this:
  * - "## Summary": the paragraph in the box at the top
@@ -59,6 +59,9 @@ export const ROWS: Record<string, number> = {
   "Second stage gravity loss": 0.08,
   "Engine mass per thrust": 0.3,
 }
+
+/** The sliders as they are laid out, three to a row: tanks and specific impulse, thrust and engine mass, then the other masses. */
+const GRID = ["s1Stretch", "s2Stretch", "isp", "thrust1", "thrust2", "engine", "structure", "battery", "kick"]
 
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]!)
 const plain = (v: unknown) =>
@@ -127,7 +130,7 @@ export function createUpgrade(pages: Page[], site: Site) {
 
   const slider = ([key, name, hint]: (typeof SLIDERS)[number][1][number]) => {
     const [, least, most, step] = LIMITS.find(([k]) => k === key)!
-    return `<label class="eu-slider"><span class="eu-s-top"><b>${esc(name)}</b><output data-out="${key}">${esc(said(base, key, 0))}</output></span><input type="range" data-key="${key}" min="${least}" max="${most}" step="${step}" value="0" disabled><small>${esc(hint)}</small></label>`
+    return `<label class="eu-slider" title="${esc(hint)}"><b>${esc(name)}</b><output data-out="${key}">${esc(said(base, key, 0))}</output><input type="range" data-key="${key}" min="${least}" max="${most}" step="${step}" value="0" disabled></label>`
   }
 
   function build(p: Page, data: Record<string, any>) {
@@ -142,24 +145,22 @@ export function createUpgrade(pages: Page[], site: Site) {
     // one block of HTML: a blank line inside it would end it
     const widget = `<div class="eu" data-base="${esc(JSON.stringify(base))}">
 <p class="eu-wait">The sliders need JavaScript. Without it this page shows the baseline vehicle.</p>
-<div class="f-chips eu-presets" role="group" aria-label="Preset configurations">${PRESETS.map(([name, what], i) => `<button type="button" data-preset="${i}" aria-pressed="${i === 0}" title="${esc(what)}">${esc(name)}</button>`).join("")}</div>
-<div class="eu-stage"><div data-part="drawing">${today.drawing}</div><p class="eu-key"><span><i class="k-add"></i>Tank added</span><span><i class="k-cell"></i>Battery packs, length proportional to mass</span><span>Both vehicles to the same scale. A simplified side view of our own, not Rocket Lab artwork.</span></p></div>
-<div class="eu-work">
-<div class="eu-controls">
-${SLIDERS.map(([group, sliders]) => `<fieldset><legend>${esc(group)}</legend>${sliders.map(slider).join("")}</fieldset>`).join("\n")}
-<div class="f-chips eu-orbits" role="group" aria-label="Orbit">${(Object.keys(ORBIT) as (keyof typeof ORBIT)[]).map((o) => `<button type="button" data-orbit="${o}" aria-pressed="${o === "leo"}">${esc(ORBIT[o])}</button>`).join("")}<button type="button" class="eu-copy" data-copy="1">Copy link to this configuration</button></div>
+<div class="eu-bar">
+<div class="f-chips eu-presets" role="group" aria-label="Ready-made changes, which can be combined">${PRESETS.map(([name, what], i) => `<button type="button" data-preset="${i}" aria-pressed="false" title="${esc(what)}">${esc(name)}</button>`).join("")}<button type="button" class="eu-reset" data-reset="1" disabled>Reset</button></div>
+<div class="f-chips eu-orbits" role="group" aria-label="Orbit">${(Object.keys(ORBIT) as (keyof typeof ORBIT)[]).map((o) => `<button type="button" data-orbit="${o}" aria-pressed="${o === "leo"}">${esc(ORBIT[o])}</button>`).join("")}</div>
 </div>
-<div class="eu-side">
+<div class="eu-stage"><div data-part="drawing">${today.drawing}</div><p class="eu-key"><span><i class="k-add"></i>Tank added</span><span><i class="k-cell"></i>Battery packs, length proportional to mass</span><span>To scale. A simplified side view of our own.</span></p></div>
 <div data-part="tiles">${today.tiles}</div>
-<div data-part="goals">${today.goals}</div>
+<div class="eu-controls" role="group" aria-label="Parameters">
+${GRID.map((key) => slider(SLIDERS.flatMap(([, sliders]) => sliders).find(([k]) => k === key)!)).join("\n")}
+</div>
+<div class="eu-after"><div data-part="goals">${today.goals}</div><button type="button" class="eu-copy" data-copy="1">Copy link to this configuration</button></div>
 <div data-part="notes" aria-live="polite">${today.notes}</div>
-<h3 class="eu-h">Mass and performance breakdown</h3>
-<div class="eu-results"><div data-part="table">${today.table}</div><p class="f-fresh">Rows in bold differ from the baseline. All values are outputs of the model described below.</p></div>
-</div>
-</div>
+<details class="eu-more"><summary>What each parameter changes</summary><dl>${SLIDERS.flatMap(([, sliders]) => sliders).map(([, name, hint]) => `<dt>${esc(name)}</dt><dd>${esc(hint)}</dd>`).join("")}</dl></details>
+<details class="eu-more"><summary>Mass and performance breakdown</summary><div class="eu-results"><div data-part="table">${today.table}</div><p class="f-fresh">Rows in bold differ from the baseline. All values are outputs of the model described below.</p></div></details>
 </div>`.replace(/\n\s*\n/g, "\n")
     return [
-      `<div class="filed-by"><p>${rocket ? `<a class="internal" href="${esc(site.url(rocket.dest))}">Electron</a> · ` : ""}${esc(["Our own model, not a Rocket Lab plan", day && `Checked ${day}`].filter(Boolean).join(" · "))}</p></div>`,
+      `<div class="filed-by"><p>${rocket ? `<a class="internal" href="${esc(site.url(rocket.dest))}">Electron</a> · ` : ""}${esc(["Our own estimates", day && `Checked ${day}`].filter(Boolean).join(" · "))}</p></div>`,
       `<p class="lede">${esc(plain(p.data.headline))}</p>`,
       summary ? `<div class="eu-gate">\n\n${site.clean(p, summary)}\n\n</div>` : "",
       widget,
@@ -182,7 +183,7 @@ ${SLIDERS.map(([group, sliders]) => `<fieldset><legend>${esc(group)}</legend>${s
   function banner(body: string) {
     if (!note) return body
     const mini = `<svg class="eu-mini" viewBox="0 0 150 56" aria-hidden="true"><path class="g" d="M6 8h92q10 0 14 6q-4 6-14 6H6z"/><path class="r" d="M6 36h112q10 0 14 6q-4 6-14 6H6z"/><path class="a" d="M52 36h20v12H52z"/></svg>`
-    const html = `<div class="ns-banner-box"><a class="ns-banner eu-banner" data-no-popover="true" href="${esc(site.url(note.dest))}">${mini}<span class="ns-b-text"><small>Upgrade simulator</small><b>Payload against tank stretch, thrust, Isp and dry mass</b><span class="ns-b-note">A parametric model of our own. Rocket Lab has announced no such upgrade.</span></span><span class="ns-b-go">Open the simulator<i aria-hidden="true">→</i></span></a></div>`
+    const html = `<div class="ns-banner-box"><a class="ns-banner eu-banner" data-no-popover="true" href="${esc(site.url(note.dest))}">${mini}<span class="ns-b-text"><small>Upgrade simulator</small><b>Payload against tank stretch, thrust, Isp and dry mass</b><span class="ns-b-note">A parametric model calibrated to the published payload. The estimates are our own.</span></span><span class="ns-b-go">Open the simulator<i aria-hidden="true">→</i></span></a></div>`
     const at = body.search(/^## Kick Stage\s*$/m)
     if (at < 0) console.warn('Electron upgrade simulator: the Electron page has no "## Kick Stage" heading, so the banner that leads to the simulator is left off.')
     return at < 0 ? body : `${body.slice(0, at)}${html}\n\n${body.slice(at)}`

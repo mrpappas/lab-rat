@@ -1281,15 +1281,17 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
 }
 
 /* ---------- Electron upgrade simulator (built by scripts/upgrade.ts, drawn by scripts/upgrade/view.ts) ---------- */
+/* On a computer everything that moves is on one screen, in this order: the switches, the drawing, the four numbers and the nine sliders
+   three to a row. Nothing sticks and nothing needs scrolling (the owner asked for this on 2026-12-27). */
 .eu-gate { margin: 1.1rem 0 1.4rem; padding: 0.7rem 1rem; background: var(--tile); border-left: 4px solid var(--fill); p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; } }
-.eu { margin: 1.2rem 0 2.2rem; font-variant-numeric: tabular-nums; }
-.eu-wait { margin: 0 0 0.8rem; color: var(--gray); }
+.eu { display: grid; gap: 10px; margin: 1.2rem 0 2.2rem; font-variant-numeric: tabular-nums; }
+.eu-wait { margin: 0; color: var(--gray); }
 .eu.live .eu-wait { display: none; }
-.eu .eu-presets { margin: 0 0 1.1rem; }
-/* the drawing stays in view, under the menu (60px), while the sliders and the numbers move under it */
-.eu-stage { position: sticky; top: 60px; z-index: 2; container: eu-stage / inline-size; margin-bottom: 1.2rem; padding: 0.9rem 0.9rem 0.6rem; border-radius: 6px; background: var(--eu-stage); box-shadow: 0 8px 12px -10px var(--gray); }
-.eu-work { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2rem; align-items: start; }
-.eu-side { display: grid; gap: 10px; min-width: 0; }
+.eu-bar { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 1rem;
+  .f-chips { margin: 0; gap: 6px; button { min-height: 38px; padding: 0.2rem 0.65rem; font-size: 0.92rem; } }
+  .eu-reset { border-style: dashed; &:disabled { opacity: 0.45; cursor: default; border-color: var(--lightgray); } }
+}
+.eu-stage { container: eu-stage / inline-size; padding: 0.7rem 0.9rem 0.5rem; border-radius: 6px; background: var(--eu-stage); }
 .eu-draw { display: block; width: 100%; height: auto; font-family: inherit;
   &.narrow { display: none; }
   text { fill: var(--dark); font-size: 1em; font-weight: 500; }
@@ -1305,17 +1307,28 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
   .eu-nozzles.changed path { fill: var(--eu-add); }
   .eu-bracket, .eu-rule { fill: none; stroke: var(--gray); stroke-width: 1; }
 }
-.eu-key { display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; max-width: none; margin: 0.5rem 0 0; color: var(--gray); font-size: 0.86rem; line-height: 1.45;
+.eu-key { display: flex; flex-wrap: wrap; gap: 0.1rem 1.2rem; max-width: none; margin: 0.3rem 0 0; color: var(--gray); font-size: 0.84rem; line-height: 1.45;
   span { display: inline-flex; align-items: center; gap: 0.4rem; }
   i { flex: none; width: 12px; height: 12px; border-radius: 2px; }
   .k-add { background: var(--eu-add); }
   .k-cell { background: var(--eu-cell); }
 }
-.eu .o-tiles.tiles { grid-template-columns: repeat(2, minmax(0, 1fr));
-  .tile-num { background: var(--tile); .num { font-size: 1.9rem; white-space: nowrap; } }
+.eu .o-tiles.tiles {
+  .tile-num { padding: 0.6rem 0.9rem 0.65rem; background: var(--tile); .num { font-size: 1.7rem; white-space: nowrap; } .was { font-size: 0.86rem; } }
   .tile-num.eu-main { background: var(--fill); .top, .num, .was { color: var(--ink); } }
   .tile-num.eu-warn { background: var(--eu-warn-tint); .num { color: var(--eu-warn); } }
   .tile-num.eu-bad { background: var(--eu-bad-tint); .num { color: var(--eu-bad); } }
+}
+.eu-controls { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px 10px; }
+.eu-slider { display: grid; grid-template-columns: minmax(0, 1fr); padding: 0.4rem 0.7rem 0; border-radius: 6px; background: var(--tile);
+  b { font-size: 0.95rem; font-weight: 650; line-height: 1.3; }
+  output { color: var(--gray); font-size: 0.86rem; line-height: 1.3; }
+  &.on output { color: var(--accent); font-weight: 650; }
+  input { width: 100%; height: 30px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+  input:disabled { cursor: default; }
+}
+.eu-after { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px 1.5rem; margin-top: 0.3rem;
+  .eu-copy { min-height: 36px; padding: 0.2rem 0.8rem; border: 1px dashed var(--lightgray); border-radius: 5px; background: none; color: var(--darkgray); font: inherit; font-size: 0.92rem; font-weight: 600; cursor: pointer; &:hover { border-color: currentColor; } }
 }
 .eu-goals { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: none; margin: 0; font-size: 0.94rem;
   > span { color: var(--gray); font-size: 0.78rem; font-weight: 650; letter-spacing: 0.1em; text-transform: uppercase; }
@@ -1328,22 +1341,13 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
   li { margin: 0; padding: 0.55rem 0.8rem; border-left: 4px solid var(--eu-warn); background: var(--eu-warn-tint); font-size: 0.93rem; line-height: 1.45; }
   li.bad { border-color: var(--eu-bad); background: var(--eu-bad-tint); }
 }
-.eu-controls {
-  fieldset { min-width: 0; margin: 0 0 1.2rem; padding: 0; border: 0; }
-  legend { padding: 0; color: var(--accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
-  .eu-orbits { margin: 0; }
-  .eu-copy { border-style: dashed; }
+.eu-more { border-top: 1px solid var(--lightgray); padding-top: 0.5rem;
+  summary { min-height: 36px; display: flex; align-items: center; gap: 0.5rem; font-weight: 650; cursor: pointer; &::before { content: "+"; display: inline-grid; place-items: center; width: 1.2rem; color: var(--accent); font-size: 1.2rem; } &::-webkit-details-marker { display: none; } }
+  &[open] summary::before { content: "−"; }
+  dl { display: grid; grid-template-columns: minmax(0, 13rem) minmax(0, 1fr); gap: 0.35rem 1.2rem; margin: 0.4rem 0 0.6rem; font-size: 0.93rem; line-height: 1.45; }
+  dt { font-weight: 650; }
+  dd { margin: 0; color: var(--darkgray); }
 }
-.eu-slider { display: grid; gap: 0.1rem; padding: 0.55rem 0 0.7rem; border-bottom: 1px solid var(--lightgray);
-  .eu-s-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 0.8rem; }
-  b { font-weight: 650; }
-  output { color: var(--gray); font-size: 0.9rem; }
-  &.on output { color: var(--accent); font-weight: 650; }
-  input { width: 100%; height: 44px; margin: 0; accent-color: var(--accent); cursor: pointer; }
-  input:disabled { cursor: default; }
-  small { color: var(--gray); font-size: 0.86rem; line-height: 1.4; }
-}
-.eu-h { margin: 1.4rem 0 0; }
 .eu-table { width: 100%; margin: 0; border-collapse: collapse; font-size: 0.95rem;
   th, td { padding: 0.35rem 0.6rem; border-bottom: 1px solid var(--lightgray); text-align: right; font-weight: 450; }
   th:first-child { text-align: left; }
@@ -1364,16 +1368,16 @@ article a.ns-banner.eu-banner .eu-mini { width: 150px; height: auto;
   .eu-draw.narrow { display: block; }
 }
 @include small("(max-width: 900px)") {
-  /* one column: the numbers, then the sliders, then the table */
-  .eu-work { display: flex; flex-direction: column; gap: 10px; }
-  .eu-side { display: contents; }
-  .eu-controls { order: 1; margin-top: 0.6rem; }
-  .eu-h, .eu-results { order: 2; }
-  .eu-stage { padding: 0.6rem 0.6rem 0.4rem; .eu-key { display: none; } }
+  .eu-controls { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   article a.ns-banner.eu-banner .eu-mini { width: 96px; }
 }
 @include small("(max-width: 700px)") {
-  .eu .o-tiles.tiles .tile-num .num { font-size: 1.45rem; }
+  /* a phone can't show it all at once: the sliders are one column, and the small drawing stays in view under the menu (60px) while they move */
+  .eu-controls { grid-template-columns: minmax(0, 1fr); }
+  .eu-slider input { height: 40px; }
+  .eu-stage { position: sticky; top: 60px; z-index: 2; padding: 0.5rem 0.6rem 0.3rem; box-shadow: 0 6px 10px -8px var(--gray); .eu-key { display: none; } }
+  .eu .o-tiles.tiles .tile-num .num { font-size: 1.4rem; }
+  .eu-more dl { grid-template-columns: minmax(0, 1fr); gap: 0.1rem; dd { margin-bottom: 0.5rem; } }
   .eu-table { font-size: 0.88rem; th, td { padding: 0.35rem 0.3rem; } }
 }
 

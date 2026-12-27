@@ -25,8 +25,8 @@ const S1_CUT = 6.7 // a stretch is drawn as a new barrel here, between the two t
 const S2_CUT = 1.2 // and this far up the second stage
 
 type Frame = { width: number; k: number; x0: number; font: number; top: number; gap: number; narrow: boolean }
-const WIDE: Frame = { width: 1000, k: 40, x0: 40, font: 17, top: 40, gap: 112, narrow: false }
-const NARROW: Frame = { width: 520, k: 21.5, x0: 20, font: 17, top: 36, gap: 92, narrow: true }
+const WIDE: Frame = { width: 1000, k: 40, x0: 40, font: 17, top: 28, gap: 102, narrow: false }
+const NARROW: Frame = { width: 520, k: 21.5, x0: 20, font: 17, top: 26, gap: 84, narrow: true }
 
 /** One rocket, lying on its side with the engines on the left. `ghost` is today's Electron: an outline only. */
 function rocket(b: Base, r: Result, base: Result, fr: Frame, yc: number, ghost: boolean, sheen = "") {
@@ -90,7 +90,7 @@ function draw(b: Base, r: Result, base: Result, orbit: Orbit, fr: Frame) {
     })
     .join("")
   // a ruler along the bottom
-  const ry = by + 22 + fr.font * 1.6
+  const ry = by + 14 + fr.font * 1.4
   const last = Math.ceil(Math.max(r.height, b.height))
   let ruler = `<path class="eu-rule" d="M${X(0)} ${ry}H${X(last).toFixed(1)}"/>`
   for (let at = 0; at <= last; at++) {
@@ -100,13 +100,13 @@ function draw(b: Base, r: Result, base: Result, orbit: Orbit, fr: Frame) {
   }
   const height = ry + 16 + fr.font
   // the name of each rocket sits above it, clear of the "+1.6 m" over a new barrel
-  const head = (y: number, name: string, what: string, twr = "") => `<text class="eu-name" x="${fr.x0}" y="${(y - R - (fr.narrow ? 24 : 28)).toFixed(1)}">${esc(name)}<tspan class="eu-dim" dx="10">${esc(what)}</tspan>${twr && !fr.narrow ? `<tspan class="eu-dim" dx="10">${esc(twr)}</tspan>` : ""}</text>`
+  const head = (y: number, name: string, what: string, twr = "", lift = fr.narrow ? 24 : 28) => `<text class="eu-name" x="${fr.x0}" y="${(y - R - lift).toFixed(1)}">${esc(name)}<tspan class="eu-dim" dx="10">${esc(what)}</tspan>${twr ? `<tspan class="eu-dim" dx="10">${esc(twr)}</tspan>` : ""}</text>`
   const said = `Two side views to the same scale. Baseline Electron: ${m1(b.height)}, ${kg(base.payload)} to ${ORBIT[orbit]}. Modified: ${m1(r.height)}, ${kg(r.payload)}.`
   return `<svg class="eu-draw ${fr.narrow ? "narrow" : "wide"}" viewBox="0 0 ${fr.width} ${height.toFixed(0)}" role="img" aria-label="${esc(said)}" style="font-size:${fr.font}px">
 <defs><linearGradient id="eu-sheen-${fr.narrow ? "n" : "w"}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--ns-body-1)"/><stop offset="0.3" stop-color="var(--ns-body-2)"/><stop offset="0.62" stop-color="var(--ns-body-3)"/><stop offset="1" stop-color="var(--ns-body-4)"/></linearGradient></defs>
-${head(y1, "Baseline", `${m1(b.height)} · ${kg(base.payload)} to ${ORBIT[orbit]}`)}
+${head(y1, "Baseline", `${m1(b.height)} · ${kg(base.payload)} to ${ORBIT[orbit]}`, "", 9)}
 ${rocket(b, base, base, fr, y1, true)}
-${head(y2, "Modified", `${m1(r.height)} · ${kg(r.payload)} to ${ORBIT[orbit]}`, `· lift-off T/W ${r.twr.toFixed(2)}`)}
+${head(y2, "Modified", `${m1(r.height)} · ${kg(r.payload)} to ${ORBIT[orbit]}`, `· ${fr.narrow ? "" : "lift-off "}T/W ${r.twr.toFixed(2)}`)}
 ${rocket(b, r, base, fr, y2, false, `eu-sheen-${fr.narrow ? "n" : "w"}`)}
 ${brackets}
 ${ruler}
@@ -122,13 +122,13 @@ const signed = (x: number, digits = 0) => (Math.abs(x) < 0.5 * 10 ** -digits ? "
 
 export function tiles(b: Base, r: Result, base: Result, orbit: Orbit) {
   const more = r.payload - base.payload
-  const gain = Math.abs(more) < 0.5 ? "Baseline" : `${signed(more)} kg (${signed((more / base.payload) * 100)}%) against ${kg(base.payload)}`
+  const gain = Math.abs(more) < 0.5 ? "Baseline" : `${signed(more)} kg (${signed((more / base.payload) * 100)}%)`
   const twr = r.twr < 1.15 ? "bad" : r.twr < 1.25 ? "warn" : ""
   return `<div class="tiles o-tiles hw-tiles n4">${[
     tile(`Payload to ${ORBIT[orbit]}`, kg(r.payload), gain, "eu-main"),
     tile("Lift-off mass", kg(r.liftoff), `Baseline ${kg(base.liftoff)}`),
     tile("Lift-off T/W", r.twr.toFixed(2), `Baseline ${base.twr.toFixed(2)}${twr ? `. ${twr === "bad" ? "Below 1.15" : "Below 1.25"}` : ""}`, twr && `eu-${twr}`),
-    tile("Height", m1(r.height), `Baseline ${m1(base.height)}, fineness ratio ${(r.height / b.diameter).toFixed(1)}`),
+    tile("Height", m1(r.height), `Baseline ${m1(base.height)} · L/D ${(r.height / b.diameter).toFixed(1)}`),
   ].join("")}</div>`
 }
 
@@ -144,7 +144,7 @@ export function goals(r: Result, base: Result) {
 
 export function notes(b: Base, r: Result) {
   const all = warnings(b, r)
-  return all.length ? `<ul class="eu-notes">${all.map((w) => `<li class="${w.bad ? "bad" : "warn"}"><b>${w.bad ? "Outside the model’s range." : "Caution."}</b> ${esc(w.text)}</li>`).join("")}</ul>` : ""
+  return all.length ? `<ul class="eu-notes">${all.map((w) => `<li class="${w.bad ? "bad" : "warn"}"><b>${w.bad ? "Outside the model’s range." : "Note."}</b> ${esc(w.text)}</li>`).join("")}</ul>` : ""
 }
 
 export function table(b: Base, r: Result, base: Result, orbit: Orbit) {
@@ -228,30 +228,32 @@ export function said(b: Base, key: keyof Up, v: number): string {
   switch (key) {
     case "s1Stretch":
     case "s2Stretch":
-      return `+${v.toFixed(key === "s1Stretch" ? 1 : 2)} m, +${n(v * b.propPerM)} kg of propellant`
+      return `+${v.toFixed(key === "s1Stretch" ? 1 : 2)} m · +${n(v * b.propPerM)} kg`
     case "thrust1":
-      return `+${v}%, ${f(b.thrust1 * (1 + v / 100))} kN at lift-off`
+      return `+${v}% · ${f(b.thrust1 * (1 + v / 100))} kN`
     case "thrust2":
-      return `+${v}%, ${f(b.thrust2 * (1 + v / 100))} kN`
+      return `+${v}% · ${f(b.thrust2 * (1 + v / 100))} kN`
     case "isp":
       return `+${v} s`
     case "engine":
-      return `−${v}%, ${f(b.engineMass * (1 - v / 100))} kg each`
+      return `−${v}% · ${f(b.engineMass * (1 - v / 100))} kg each`
     case "structure":
       return `−${v}%`
     case "battery":
       return `+${v}%`
     case "kick":
-      return `−${v} kg, ${n(b.kick - v)} kg left`
+      return `−${v} kg · ${n(b.kick - v)} kg`
   }
 }
 
-/** Ready-made sets of changes: [name, what it tries, the slider positions]. */
+/**
+ * Ready-made changes: [name, what it sets, the slider positions]. Each one is a switch, and they can be combined,
+ * so no two of them may set the same slider. Switching one off puts its sliders back to the baseline.
+ */
 export const PRESETS: [string, string, Partial<Up>][] = [
-  ["Baseline", "All parameters at today’s values", {}],
-  ["Tank stretch", "Stage 1 +1.6 m, stage 2 +0.4 m, no other change", { s1Stretch: 1.6, s2Stretch: 0.4 }],
-  ["Mass reduction", "Engines −10%, structure −5%, kick stage −5 kg, Isp +2 s, no stretch", { engine: 10, structure: 5, kick: 5, isp: 2 }],
-  ["Battery +30%", "Battery specific energy +30%, no other change", { battery: 30 }],
-  ["Stretch and uprate", "The tank stretch with +10% thrust on both stages", { s1Stretch: 1.6, s2Stretch: 0.4, thrust1: 10, thrust2: 10 }],
-  ["Combined", "A larger stretch with +15% thrust, Isp +3 s and the mass reductions", { s1Stretch: 2.4, s2Stretch: 0.6, thrust1: 15, thrust2: 15, isp: 3, engine: 10, structure: 5, battery: 30, kick: 5 }],
+  ["Tank stretch", "Stage 1 +1.6 m, stage 2 +0.4 m", { s1Stretch: 1.6, s2Stretch: 0.4 }],
+  ["Thrust +10%", "Both stages", { thrust1: 10, thrust2: 10 }],
+  ["Isp +3 s", "Both stages", { isp: 3 }],
+  ["Mass reduction", "Engines −10%, structure −5%, kick stage −5 kg", { engine: 10, structure: 5, kick: 5 }],
+  ["Battery +30%", "Battery specific energy +30%", { battery: 30 }],
 ]
