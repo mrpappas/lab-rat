@@ -20,7 +20,7 @@ Rocket Lab said it brought BlackSky's Electron launches since 2019, flown and st
 ## Rocket Lab's part
 
 - Rocket Lab's release does not name the launch site. Every BlackSky launch so far has flown from [[Launch Complex 1]] in New Zealand.
-- Three BlackSky launches have flown since this order: [[083 - Insight At Speed Is A Friend Indeed]], [[095 - Happily Ever Faster]] and [[102 - Insight In Shining Armor]]. Rocket Lab does not say which belong to this contract and which to the [[BlackSky Five Launch Contract 2023|2023 block buy]].
+- Three BlackSky launches have flown since this order: [[083 - Insight At Speed Is A Friend Indeed]], [[095 - Happily Ever Faster]] and [[102 - Insight In Shining Armor]]. Rocket Lab does not say which belong to this contract and which to the [[BlackSky Five Launch Contract 2023|2023 block buy]]. A fourth, [[105 - The Fast And The Curious]], flew on 2026-12-27 for a customer Rocket Lab did not name; launch trackers list it as BlackSky's, and BlackSky has not confirmed it.
 
 ## Timeline
 

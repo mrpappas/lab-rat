@@ -22,7 +22,7 @@ When it was signed, the launches were expected to begin in 2024. The first flew 
 
 - Rocket Lab launches from [[Launch Complex 1]] in New Zealand.
 - The three launches of 2025 are in the table below.
-- BlackSky ordered four more launches in February 2026: see [[BlackSky Four Launch Contract 2026]]. Three BlackSky launches have flown since then: [[083 - Insight At Speed Is A Friend Indeed]], [[095 - Happily Ever Faster]] and [[102 - Insight In Shining Armor]]. Rocket Lab does not say which belong to this deal and which to the new one, so it is not confirmed whether this one is complete. Rocket Lab also did not name the customer of the third; it is thought to be BlackSky.
+- BlackSky ordered four more launches in February 2026: see [[BlackSky Four Launch Contract 2026]]. Three BlackSky launches have flown since then: [[083 - Insight At Speed Is A Friend Indeed]], [[095 - Happily Ever Faster]] and [[102 - Insight In Shining Armor]]. Rocket Lab does not say which belong to this deal and which to the new one, so it is not confirmed whether this one is complete. Rocket Lab also did not name the customer of the third; it is thought to be BlackSky. The same holds for a fourth launch, [[105 - The Fast And The Curious]], on 2026-12-27: Rocket Lab called its customer confidential, and launch trackers list it as BlackSky's.
 
 ## Timeline
 

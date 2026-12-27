@@ -1,0 +1,70 @@
+---
+tags:
+ - launch
+ - electron
+mission_name: The Fast And The Curious
+launch_date: 2026-12-27 13:56
+outcome: "✅"
+customer: "[[BlackSky]]"
+location: "[[Launch Complex 1]]"
+vehicle: "[[Electron]]"
+orbit_type: "[[Orbits#LEO]]"
+target_orbit: 470 km
+payload_mass: 138 kg
+recovery: No Attempt Made
+headline: "Electron carried one Earth-imaging satellite to a 470 km orbit for a customer that Rocket Lab did not name, thought to be BlackSky."
+unconfirmed: ["customer", "payload_mass"]
+---
+[[Home|🏠]]  <span style="color: LightSlateGray">></span> <span class="no-hover">[[Launches]]</span>  <span style="color: LightSlateGray">></span> 105 - The Fast And The Curious
+
+>[!success] Mission Success
+
+"The Fast And The Curious" was a dedicated Electron launch from [[Launch Complex 1]] in New Zealand, carrying a single Earth-imaging satellite for a customer that Rocket Lab did not name. Rocket Lab did not announce the launch until after it had flown.
+
+Electron lifted off at 2:56 a.m. New Zealand time on December 28, 2026, which is 2026-12-27 13:56 UTC, and deployed the satellite to a 470 km low Earth orbit, according to [Rocket Lab's post on X](https://x.com/RocketLab/status/2137203489872994586) about 75 minutes later. [Launch Library](https://spacelaunchnow.app/launch/electron-blacksky-gen-3-7/) recorded the same liftoff time before that post. Rocket Lab has not named the launch pad, the orbit's inclination or the mass of the satellite, and its post does not mention booster recovery.
+
+It was Rocket Lab's 26th launch of 2026, with no failures, and its 105th launch overall. Rocket Lab called the 26 launches a new annual record.
+
+The launch had been expected for five days. A navigation warning for the South Pacific first pointed to December 26, and airspace notices then moved it to no earlier than December 27 at 12:15 UTC; Electron lifted off 1 hour 41 minutes into that window. Until Rocket Lab gave its name, this page was called "BlackSky Gen-3 7", the name the launch trackers use.
+
+>[!info] The customer and the payload mass are not from Rocket Lab
+>Rocket Lab listed the customer as confidential. [Space Launch Now](https://spacelaunchnow.app/launch/electron-blacksky-gen-3-7/) and [Next Spaceflight](https://nextspaceflight.com/launches/) list the launch as the seventh BlackSky Gen-3 satellite, and Space Launch Now says that identity is uncertain and rests on where the rocket's drop zones were. [Cosmic Penguin reported on X](https://x.com/Cosmic_Penguin/status/2135208201893064957) on 2026-12-22 that they were close to those of [[095 - Happily Ever Faster]], a launch for [[BlackSky]]. BlackSky has not announced it. Rocket Lab also did not name the customer of [[095 - Happily Ever Faster]] or [[102 - Insight In Shining Armor]] when they flew.
+>
+>The 138 kg is assumed from those two launches, which each carried one BlackSky Gen-3 satellite. It will be replaced with Rocket Lab's or BlackSky's figure once there is one.
+
+| **Mission Name** | The Fast And The Curious   |
+| ---------------- | -------------------------- |
+| **Launch Date**  | 2026-12-27 13:56 UTC       |
+| **Outcome**      | ✅ Success                  |
+| **Customer**     | [[BlackSky]] (unofficial)  |
+| **Location**     | [[Launch Complex 1]]       |
+| **Vehicle**      | [[Electron]]               |
+| **Orbit Type**   | [[Orbits#LEO]]             |
+| **Target Orbit** | 470 km                     |
+| **Payload Mass** | 138 kg (unofficial)        |
+| **Recovery**     | No Attempt Made            |
+| **Mission Link** | None                       |
+| **Press Kit**    | No Press Kit               |
+
+<!-- Mission Patch Here -->
+
+## Payload
+
+x1 [[BlackSky#BlackSky Gen-3]]
+
+Rocket Lab says only that it was a single Earth-imaging satellite. Launch trackers identify it as the seventh BlackSky Gen-3; neither Rocket Lab nor BlackSky has said so.
+
+![[BlackSky#BlackSky Gen-3]]
+
+## Launch Video
+
+No official launch video: Rocket Lab did not broadcast the launch.
+
+## News
+
+```dataview
+table published as "Published"
+from "News"
+where contains(mission, [[]])
+sort published desc
+```

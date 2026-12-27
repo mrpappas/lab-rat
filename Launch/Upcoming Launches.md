@@ -4,15 +4,15 @@ Launches Rocket Lab has announced but not flown yet, copied from its list of upc
 
 | Mission | Customer | Rocket | Launch site | Date | Source | Checked |
 | --- | --- | --- | --- | --- | --- | --- |
-| [[Aspera]] | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/aspera/) | 2026-12-23 |
-| TSIS-2 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/tsis-2/) | 2026-12-23 |
-| HASTE | [[Lockheed Martin]] | [[HASTE]] | [[Launch Complex 2]] | NET February 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-5/) | 2026-12-23 |
-| PolSIR 1 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET June 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/polsir-1/) | 2026-12-23 |
-| PolSIR 2 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET June 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/polsir-2/) | 2026-12-23 |
-| Geospace Dynamics Constellation | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | TBC | [Rocket Lab](https://rocketlabcorp.com/missions/launches/gdc-sword/) | 2026-12-23 |
-| HASTE | [[Anduril]] | [[HASTE]] | [[Launch Complex 2]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-anduril/) | 2026-12-23 |
-| HASTE | [[MACH-TB]] | [[HASTE]] | Undisclosed | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-machtb2/) | 2026-12-23 |
-| RSLP | [[U.S. Space Force]] | [[HASTE]] | [[Launch Complex 4]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/rslp/) | 2026-12-23 |
+| [[Aspera]] | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/aspera/) | 2026-12-27 |
+| TSIS-2 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/tsis-2/) | 2026-12-27 |
+| HASTE | [[Lockheed Martin]] | [[HASTE]] | [[Launch Complex 2]] | NET February 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-5/) | 2026-12-27 |
+| PolSIR 1 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET June 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/polsir-1/) | 2026-12-27 |
+| PolSIR 2 | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | NET June 2027 | [Rocket Lab](https://rocketlabcorp.com/missions/launches/polsir-2/) | 2026-12-27 |
+| Geospace Dynamics Constellation | [[NASA]] | [[Electron]] | [[Launch Complex 1]] | TBC | [Rocket Lab](https://rocketlabcorp.com/missions/launches/gdc-sword/) | 2026-12-27 |
+| HASTE | [[Anduril]] | [[HASTE]] | [[Launch Complex 2]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-anduril/) | 2026-12-27 |
+| HASTE | [[MACH-TB]] | [[HASTE]] | Undisclosed | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/haste-machtb2/) | 2026-12-27 |
+| RSLP | [[U.S. Space Force]] | [[HASTE]] | [[Launch Complex 4]] | Undisclosed | [Rocket Lab](https://rocketlabcorp.com/missions/launches/rslp/) | 2026-12-27 |
 
 ## How to keep this table
 

@@ -403,6 +403,7 @@ const MOVED_HERE: Record<string, string> = {
   "Organization/Partners/Geost.md": "Organization/Subsidiaries/Geost.md",
   "Organization/Partners/Mynaric.md": "Organization/Subsidiaries/Mynaric.md",
   "Organization/Partners/Iridium.md": "Organization/Subsidiaries/Iridium.md",
+  "Launch/Launches/105 - BlackSky Gen-3 7.md": "Launch/Launches/105 - The Fast And The Curious.md",
 }
 /** A page's first address in the vault, from MOVED_HERE. Its short link is worked out from it, so renaming a page keeps the link. */
 const RENAMED = Object.entries(MOVED_HERE)
