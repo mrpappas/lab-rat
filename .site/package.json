@@ -13,8 +13,8 @@
   },
   "scripts": {
     "quartz": "./quartz/bootstrap-cli.mjs",
-    "check": "tsx scripts/check.ts .. && tsx worker/mail.check.ts",
-    "site": "(tsx scripts/check.ts .. --report || echo \"The checker could not run.\") && tsx scripts/prepare.ts .. && node ./quartz/bootstrap-cli.mjs build -o public && tsx scripts/external-links.ts public && tsx scripts/redirects.ts public",
+    "check": "tsx scripts/check.ts .. && tsx worker/mail.check.ts && tsx scripts/share-versions.check.ts",
+    "site": "(tsx scripts/check.ts .. --report || echo \"The checker could not run.\") && tsx scripts/prepare.ts .. && node ./quartz/bootstrap-cli.mjs build -o public && tsx scripts/external-links.ts public && tsx scripts/share-versions.ts public && tsx scripts/redirects.ts public",
     "install-plugins": "npx tsx ./quartz/plugins/loader/install-plugins.ts"
   },
   "engines": {

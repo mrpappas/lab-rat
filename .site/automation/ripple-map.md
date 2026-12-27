@@ -25,6 +25,7 @@ Never edit these by hand for an event. They are built from the properties of the
 - On a location page: the launch count and "Launches from here".
 - On a rocket's page: its launch numbers.
 - "In the archive" at the end of hardware, mission, location, contract and company pages.
+- Every share picture (launch pages, the launch charts, Last 12 months, the flight record, the site's own picture) and the link that shares it. The build redraws a picture whose numbers changed and gives it a new version mark, so a link shared after the merge shows the new picture (`.site/scripts/share-versions.ts`).
 
 So the job is to get the **properties and links** of the new page right. `customer`, `mission`, `insider`, `partner`, `contract` and `location` on a news page are what make it appear everywhere else.
 
