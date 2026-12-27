@@ -1,6 +1,6 @@
 ---
 title: Electron upgrade simulator
-headline: "A parametric performance model of Electron: tank stretch, thrust, specific impulse, dry mass and battery specific energy against payload to LEO and SSO. Our own estimate. Rocket Lab has announced no such upgrade."
+headline: "A parametric performance model of Electron: tank stretch, thrust, specific impulse, dry mass and battery specific energy against payload to LEO and SSO. Rocket Lab has a Mass to Orbit project to raise Electron's payload capacity and has published no configuration for it, so the numbers here are our own estimates."
 last_checked: 2026-12-27
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> [[Electron]] <span style="color: LightSlateGray">></span> Upgrade simulator
@@ -11,7 +11,7 @@ It has a slider for each parameter, a side view of [[Electron]] to scale that le
 
 ## Summary
 
-This is our own model, not a Rocket Lab plan: Rocket Lab has announced no stretched or uprated Electron. It is a two-stage rocket-equation model calibrated to the published payload, with a linear gravity-loss correction and no trajectory simulation. Treat its outputs as accurate to roughly ±15% of the payload change. What Rocket Lab has changed on Electron, and what it has said, is under "What Rocket Lab has changed so far".
+Electron has been upgraded in blocks before: a stage 2 tank stretch in 2018, a first stage block upgrade in 2019, and a battery upgrade in 2020 that took the LEO payload from 225 kg to 300 kg. In 2026 Rocket Lab was recruiting for a "Mass to Orbit" project aimed at increasing Electron's payload capacity. It has published no configuration or performance figures for it, so this page estimates what each candidate change would yield. The model is a two-stage rocket-equation model calibrated to the published payload, with a linear gravity-loss correction: treat its outputs as accurate to roughly ±15% of the payload change. The sources are under "What Rocket Lab has changed so far".
 
 ## Starting numbers
 
@@ -82,10 +82,11 @@ The battery masses may be underestimated. In August 2020 Rocket Lab raised the L
 ## What Rocket Lab has changed so far
 
 - **January 2018, stage 2 tank stretch.** The second Electron flew with stretched stage 2 propellant tanks for a longer burn. Rocket Lab's Shaun O'Donnell called it "really just a tank stretch", with no change to the engines. [Spaceflight Now, December 7, 2017](https://spaceflightnow.com/2017/12/07/rocket-lab-pushes-back-second-electron-launch-by-one-day/)
+- **December 2019, first stage block upgrade.** The tenth Electron flew a first stage with guidance and navigation hardware, S-band telemetry and flight computers for a guided re-entry, which Rocket Lab called a block upgrade. [[Next Generation Electron Booster on the Pad  for Rocket Lab’s 10th Mission|Release of November 5, 2019]]
 - **August 2020, batteries.** Payload to LEO rose from 225 kg to 300 kg, and to a 500 km SSO from 150 kg to 200 kg, mainly through advances in the pump batteries. [[Rocket Lab Increases Electron Payload Capacity, Enabling Interplanetary Missions and Reusability|Release of August 4, 2020]]
 - **Thrust.** Rocket Lab's page gives 190 kN at lift-off and 224 kN at peak. Wikipedia's article still carries an earlier 162 kN for the first stage. The archive has no Rocket Lab source for when the figure changed.
 - **HASTE.** The suborbital [[HASTE]] carries up to 700 kg on the same airframe and engines. [[Peter Beck]] has said 700 kg needs no change to the vehicle and that the structural limit is about 1,500 kg in theory ([[Dave G Investing Q1 2026 Interview#How Much HASTE Can Carry (2:48)|Dave G interview, 4:05]]).
-- **2026, "Mass to Orbit" project.** A Rocket Lab listing for a mechanical development intern on the Electron team in Auckland describes the role as part of "our Mass to Orbit project, aimed at increasing payload capacity and optimizing propulsion performance for the Electron launch vehicle", through weight reduction and engine performance on [[Rutherford]] and the stage 3 propulsion system. It names no tank stretch and no payload target. [Rocket Lab careers](https://job-boards.greenhouse.io/rocketlab/jobs/7821134003), read on 2026-12-27; a copy on another job board is dated August 17, 2026.
+- **2026, "Mass to Orbit" project.** A Rocket Lab listing for a mechanical development intern on the Electron team in Auckland describes the role as part of "our Mass to Orbit project, aimed at increasing payload capacity and optimizing propulsion performance for the Electron launch vehicle", through weight reduction and engine performance on [[Rutherford]] and the stage 3 propulsion system. The listing does not describe the configuration or give a payload target. [Rocket Lab careers](https://job-boards.greenhouse.io/rocketlab/jobs/7821134003), read on 2026-12-27; a copy on another job board is dated August 17, 2026.
 
 ## Sources
 
