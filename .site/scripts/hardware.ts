@@ -36,8 +36,8 @@ type Site = {
   intro: Record<string, string>
 }
 
-/** Pages built elsewhere: Spacecraft.md is an old list, and the Neutron build status has its own script (build-status.ts). */
-const LEFT_OUT = new Set(["Hardware/Spacecraft/Spacecraft.md", "Hardware/Launch Vehicles/Neutron Build Status.md"])
+/** Pages built elsewhere: Spacecraft.md is an old list, and the Neutron build status and the Electron upgrade simulator have their own scripts (build-status.ts, upgrade.ts). */
+const LEFT_OUT = new Set(["Hardware/Spacecraft/Spacecraft.md", "Hardware/Launch Vehicles/Neutron Build Status.md", "Hardware/Launch Vehicles/Electron Upgrade Simulator.md"])
 const LIST = "Hardware.md"
 /** What one thing of each folder is called, in the line under the title. */
 const KIND: Record<string, string> = {

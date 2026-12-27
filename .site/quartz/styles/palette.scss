@@ -131,6 +131,21 @@
   --ns-on-band: #fff; --ns-on-band-dim: #b9b9c1; /* text on the banner, which is off-black in both modes */
 }
 
+/* The Electron upgrade simulator (scripts/upgrade.ts). The carbon body uses the sheen of the Neutron drawing (--ns-body-1 to -4),
+   so it is off-black in both modes. What was added is copper and the battery packs are brass; both are also named in words under the drawing. */
+:root {
+  --eu-stage: var(--ns-stage); /* behind the drawing */
+  --eu-edge: #4a4a52; /* the outline of the body, so it stands out on a dark page */
+  --eu-seam: #6c6c74; /* where the stages and the engine bay meet */
+  --eu-nozzle: #6c6c74;
+  --eu-add: var(--c-hardware); /* tank added */
+  --eu-cell: var(--c-interviews); /* battery packs */
+  --eu-ghost: color-mix(in srgb, var(--gray) 12%, transparent); /* today's Electron, an outline */
+  --eu-warn: var(--a-interviews); --eu-warn-tint: color-mix(in srgb, var(--c-interviews) 24%, var(--light));
+  --eu-bad: var(--lost); --eu-bad-tint: var(--lost-tint);
+  --eu-done: var(--won); --eu-done-tint: var(--won-tint);
+}
+
 /* The Satellite tracker (scripts/tracker.ts). Its globe and the panel beside it are a console: off-black in both modes,
    like the title band, so these colors are the same in light and dark. One color for each kind of satellite; each kind
    also has its own shape (circle, hollow square, diamond, square, ring) and is named in words.
