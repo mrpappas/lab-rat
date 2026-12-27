@@ -1280,6 +1280,103 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
   article a.ns-banner { grid-template-columns: auto minmax(0, 1fr); gap: 1rem; padding: 0.9rem 1rem; .ns-draw.mini { height: 108px; } b { font-size: 1.15rem; } .ns-b-go { grid-column: 1 / -1; justify-content: center; } }
 }
 
+/* ---------- Electron upgrade simulator (built by scripts/upgrade.ts, drawn by scripts/upgrade/view.ts) ---------- */
+.eu-gate { margin: 1.1rem 0 1.4rem; padding: 0.7rem 1rem; background: var(--tile); border-left: 4px solid var(--fill); p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; } }
+.eu { margin: 1.2rem 0 2.2rem; font-variant-numeric: tabular-nums; }
+.eu-wait { margin: 0 0 0.8rem; color: var(--gray); }
+.eu.live .eu-wait { display: none; }
+.eu .eu-presets { margin: 0 0 1.1rem; }
+/* the drawing stays in view, under the menu (60px), while the sliders and the numbers move under it */
+.eu-stage { position: sticky; top: 60px; z-index: 2; container: eu-stage / inline-size; margin-bottom: 1.2rem; padding: 0.9rem 0.9rem 0.6rem; border-radius: 6px; background: var(--eu-stage); box-shadow: 0 8px 12px -10px var(--gray); }
+.eu-work { display: grid; grid-template-columns: minmax(0, 20rem) minmax(0, 1fr); gap: 2rem; align-items: start; }
+.eu-side { display: grid; gap: 10px; min-width: 0; }
+.eu-draw { display: block; width: 100%; height: auto; font-family: inherit;
+  &.narrow { display: none; }
+  text { fill: var(--dark); font-size: 1em; font-weight: 500; }
+  .eu-name { font-weight: 700; }
+  .eu-dim { fill: var(--gray); font-weight: 450; }
+  .eu-plus { fill: var(--accent); font-weight: 700; }
+  .eu-ghost path { fill: var(--eu-ghost); stroke: var(--gray); stroke-width: 1.5; stroke-dasharray: 5 4; }
+  .eu-hull { stroke: var(--eu-edge); stroke-width: 1; }
+  .eu-seam { stroke: var(--eu-seam); stroke-width: 1.2; }
+  .eu-add { fill: var(--eu-add); }
+  .eu-cell { fill: var(--eu-cell); }
+  .eu-nozzles path { fill: var(--eu-nozzle); stroke: var(--eu-edge); stroke-width: 0.6; }
+  .eu-nozzles.changed path { fill: var(--eu-add); }
+  .eu-bracket, .eu-rule { fill: none; stroke: var(--gray); stroke-width: 1; }
+}
+.eu-key { display: flex; flex-wrap: wrap; gap: 0.2rem 1.2rem; max-width: none; margin: 0.5rem 0 0; color: var(--gray); font-size: 0.86rem; line-height: 1.45;
+  span { display: inline-flex; align-items: center; gap: 0.4rem; }
+  i { flex: none; width: 12px; height: 12px; border-radius: 2px; }
+  .k-add { background: var(--eu-add); }
+  .k-cell { background: var(--eu-cell); }
+}
+.eu .o-tiles.tiles { grid-template-columns: repeat(2, minmax(0, 1fr));
+  .tile-num { background: var(--tile); .num { font-size: 1.9rem; white-space: nowrap; } }
+  .tile-num.eu-main { background: var(--fill); .top, .num, .was { color: var(--ink); } }
+  .tile-num.eu-warn { background: var(--eu-warn-tint); .num { color: var(--eu-warn); } }
+  .tile-num.eu-bad { background: var(--eu-bad-tint); .num { color: var(--eu-bad); } }
+}
+.eu-goals { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: none; margin: 0; font-size: 0.94rem;
+  > span { color: var(--gray); font-size: 0.78rem; font-weight: 650; letter-spacing: 0.1em; text-transform: uppercase; }
+  b { display: inline-flex; align-items: center; gap: 0.35rem; padding: 0.25rem 0.7rem; border: 1px solid var(--lightgray); border-radius: 999px; color: var(--gray); font-weight: 600; }
+  i { display: inline-grid; place-items: center; width: 14px; height: 14px; border: 1.5px solid currentColor; border-radius: 50%; font-size: 0.62rem; font-style: normal; line-height: 1; }
+  small { font-size: inherit; font-weight: 450; }
+  b.done { border-color: transparent; background: var(--eu-done-tint); color: var(--eu-done); i { border-color: transparent; font-size: 0.9rem; } }
+}
+.eu-notes { display: grid; gap: 6px; margin: 0; padding: 0; list-style: none;
+  li { margin: 0; padding: 0.55rem 0.8rem; border-left: 4px solid var(--eu-warn); background: var(--eu-warn-tint); font-size: 0.93rem; line-height: 1.45; }
+  li.bad { border-color: var(--eu-bad); background: var(--eu-bad-tint); }
+}
+.eu-controls {
+  fieldset { min-width: 0; margin: 0 0 1.2rem; padding: 0; border: 0; }
+  legend { padding: 0; color: var(--accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  .eu-orbits { margin: 0; }
+  .eu-copy { border-style: dashed; }
+}
+.eu-slider { display: grid; gap: 0.1rem; padding: 0.55rem 0 0.7rem; border-bottom: 1px solid var(--lightgray);
+  .eu-s-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 0.8rem; }
+  b { font-weight: 650; }
+  output { color: var(--gray); font-size: 0.9rem; }
+  &.on output { color: var(--accent); font-weight: 650; }
+  input { width: 100%; height: 44px; margin: 0; accent-color: var(--accent); cursor: pointer; }
+  input:disabled { cursor: default; }
+  small { color: var(--gray); font-size: 0.86rem; line-height: 1.4; }
+}
+.eu-h { margin: 1.4rem 0 0; }
+.eu-table { width: 100%; margin: 0; border-collapse: collapse; font-size: 0.95rem;
+  th, td { padding: 0.35rem 0.6rem; border-bottom: 1px solid var(--lightgray); text-align: right; font-weight: 450; }
+  th:first-child { text-align: left; }
+  thead th { color: var(--gray); font-size: 0.8rem; font-weight: 650; letter-spacing: 0.06em; text-transform: uppercase; }
+  .eu-group th { padding-top: 1rem; color: var(--accent); font-size: 0.78rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }
+  tr.changed :is(th, td) { font-weight: 700; }
+  tr.changed td:last-child { color: var(--accent); }
+}
+/* the banner on the Electron page that leads to the simulator: the Neutron banner, with two small rockets */
+article a.ns-banner.eu-banner .eu-mini { width: 150px; height: auto;
+  .g { fill: none; stroke: var(--ns-on-band-dim); stroke-width: 1.2; stroke-dasharray: 4 3; }
+  .r { fill: var(--ns-body-2); stroke: var(--ns-on-band-dim); stroke-width: 1; }
+  .a { fill: var(--eu-add); }
+}
+/* a narrow stage gets the drawing with larger writing: on a phone, and in a link preview */
+@container eu-stage (max-width: 640px) {
+  .eu-draw.wide { display: none; }
+  .eu-draw.narrow { display: block; }
+}
+@include small("(max-width: 900px)") {
+  /* one column: the numbers, then the sliders, then the table */
+  .eu-work { display: flex; flex-direction: column; gap: 10px; }
+  .eu-side { display: contents; }
+  .eu-controls { order: 1; margin-top: 0.6rem; }
+  .eu-h, .eu-results { order: 2; }
+  .eu-stage { padding: 0.6rem 0.6rem 0.4rem; .eu-key { display: none; } }
+  article a.ns-banner.eu-banner .eu-mini { width: 96px; }
+}
+@include small("(max-width: 700px)") {
+  .eu .o-tiles.tiles .tile-num .num { font-size: 1.45rem; }
+  .eu-table { font-size: 0.88rem; th, td { padding: 0.35rem 0.3rem; } }
+}
+
 /* ---------- satellite tracker (built by scripts/tracker.ts, drawn by scripts/orbits/client.ts) ---------- */
 /* the marks: a circle for Iridium at its mission altitude, a hollow square for Iridium off it, a diamond for a satellite
    Rocket Lab launched, a square for another mission, a ring for a kick stage */

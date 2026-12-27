@@ -17,6 +17,7 @@ import path from "node:path"
 import YAML from "yaml"
 import { UPCOMING, readUpcoming } from "./upcoming"
 import { BUILD_STATUS, NOT_CONFIRMED, STEPS, readStatus } from "./build-status"
+import { UPGRADE, readStart } from "./upgrade"
 
 const args = process.argv.slice(2)
 const vault = path.resolve(args.find((a) => !a.startsWith("--")) ?? "..")
@@ -236,6 +237,23 @@ for (const l of launches) for (const t of targets(l.p.data.contract)) if (!pageO
 for (const p of inFolder("Missions")) {
   for (const t of targets(p.data.contract)) if (!pageOf(t)?.src.startsWith(CONTRACTS + "/")) problem(p.src, `\`contract\` links to "${t}", and there is no contract page with that name.`)
   if (String(p.data.contract ?? "").trim().toLowerCase() === nameOf(p.src).toLowerCase()) problem(p.src, "`contract` repeats the page's own name. Leave it empty: the mission page is the contract's home.")
+}
+
+// ---------- Electron upgrade simulator ----------
+// the model starts from the table in its note: every row must be there, and the published ones must agree with the Electron page
+const upgradeNote = pages.find((p) => p.src === UPGRADE)
+if (upgradeNote) {
+  const { base, missing } = readStart(upgradeNote.body)
+  for (const name of missing) problem(UPGRADE, `"Starting numbers" has no row named "${name}" with a number in its value. The simulator needs it.`)
+  if (base.s1Structure <= 0 || base.s2Structure <= 0) problem(UPGRADE, "The engines and batteries weigh more than a stage's dry mass. Check the rows of \"Starting numbers\".")
+  const specs = new Map<string, number>()
+  for (const line of (pages.find((p) => p.src === "Hardware/Launch Vehicles/Electron.md")?.body.match(/^## Specifications\s*\n([\s\S]*?)(?=^#{2,3} )/m)?.[1] ?? "").split("\n")) {
+    const cells = line.split("|").slice(1, -1).map((c) => c.trim())
+    const number = cells[1]?.match(/\d[\d,]*(?:\.\d+)?/)?.[0]
+    if (cells[0] && number) specs.set(cells[0], +number.replace(/,/g, ""))
+  }
+  const same: [string, number, string][] = [["Height", base.height, "Height"], ["Diameter", base.diameter, "Diameter"], ["Payload to LEO", base.leo, "Payload to LEO"], ["Payload to 500 km SSO", base.sso, "Payload to 500 km SSO"], ["Lift-off thrust", base.thrust1, "First Stage Thrust"], ["Second stage thrust", base.thrust2, "Second Stage Thrust"]]
+  for (const [mine, value, theirs] of same) if (specs.has(theirs) && specs.get(theirs) !== value) look(UPGRADE, `"${mine}" is ${value} in "Starting numbers", and Electron.md gives ${specs.get(theirs)} for "${theirs}". If Electron changed, change the simulator's row too.`)
 }
 
 // ---------- Neutron build status ----------

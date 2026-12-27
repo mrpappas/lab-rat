@@ -26,6 +26,7 @@ import { createContracts } from "./contracts"
 import { createCapital } from "./capital"
 import { createOverview } from "./overview"
 import { createTracker } from "./tracker"
+import { createUpgrade } from "./upgrade"
 import { INTRO, createLists } from "./lists"
 import { searchFiles } from "./search"
 import { REPLACED, TAGS, forwardOf, listTitle } from "./sections"
@@ -521,6 +522,8 @@ const hardware = createHardware(pages, {
 const hardwarePictures = new Map(hardware.pictures().map(([p, img]) => [p.src, img]))
 // the Neutron build status page, and the banner that leads to it from the Neutron page
 const buildStatus = createBuildStatus(pages, { url: newUrl, shares, clean: (p, body) => clean({ ...p, body }) })
+// the Electron upgrade simulator, and the banner that leads to it from the Electron page
+const upgrade = createUpgrade(pages, { url: newUrl, clean: (p, body) => clean({ ...p, body }) })
 const placePictures = new Map<string, string>() // file in assets/locations -> image in the vault
 const locations = createLocations(pages, {
   url: newUrl,
@@ -572,7 +575,7 @@ for (const p of pages) {
     redirects.push("/Home / 301")
     continue
   }
-  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || buildStatus.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) || tracker.applies(p) ? "" : clean(p)
+  let body = organization.applies(p) || launchLists.applies(p) || lists.applies(p) || hardware.applies(p) || buildStatus.applies(p) || upgrade.applies(p) || locations.applies(p) || capital.isList(p) || overview.applies(p) || tracker.applies(p) ? "" : clean(p)
   const data = { ...p.data }
   data.title = String(data.title ?? path.basename(p.src, ".md")).trim()
   if (p.src.startsWith("Launch/Launches/")) {
@@ -603,10 +606,14 @@ for (const p of pages) {
   else if (capital.applies(p)) body = capital.isList(p) ? capital.build(p, body, data) : lists.grow(p, capital.build(p, body, data))
   // the Neutron build status page is drawn from its note: a part-by-part drawing, with the history of each part
   else if (buildStatus.applies(p)) body = buildStatus.build(p, data)
+  // the Electron upgrade simulator is drawn from the numbers in its note
+  else if (upgrade.applies(p)) body = upgrade.build(p, data)
   else if (hardware.applies(p)) {
     body = hardware.build(p, data)
     // the Neutron page gets a banner that leads to its build status
     if (buildStatus.isRocket(p)) body = buildStatus.banner(body)
+    // the Electron page gets one that leads to the upgrade simulator
+    if (upgrade.isRocket(p)) body = upgrade.banner(body)
     // every hardware page ends with "In the archive": the launches, news and filings that link to it
     // a rocket's page already shows its launches as patches
     if (p.src !== "Hardware.md") body = lists.grow(p, body, true, p.src.startsWith("Hardware/Launch Vehicles/") ? ["Launches"] : [])
@@ -776,6 +783,8 @@ for (const [file, img] of thumbs) {
 }
 // what the Satellite tracker downloads when it is opened: the satellites, the coastlines of its globe and its program
 tracker.write(path.join(out, "assets/orbits"))
+// the program of the Electron upgrade simulator, downloaded when that page is opened
+upgrade.write(path.join(out, "assets/upgrade"))
 // the coastlines for the maps on the Locations pages: drawn once by scripts/map/make-map.mjs, and copied as they are
 fs.mkdirSync(path.join(out, "assets/map"), { recursive: true })
 fs.copyFileSync(path.resolve("scripts/map/land.svg"), path.join(out, "assets/map/land.svg"))

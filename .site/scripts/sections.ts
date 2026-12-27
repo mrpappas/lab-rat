@@ -20,6 +20,7 @@ const RULES: [RegExp, Section, string | undefined, string][] = [
   [/^missions\/(?!index$)./, "missions", "missions/", "Mission"],
   [/^missions(\/|$)/, "missions", undefined, "List"],
   [/^hardware\/launch-vehicles\/neutron-build-status$/, "hardware", "hardware/launch-vehicles/neutron", "Build status"], // under Neutron, not beside it
+  [/^hardware\/launch-vehicles\/electron-upgrade-simulator$/, "hardware", "hardware/launch-vehicles/electron", "Simulator"], // under Electron: a what-if model of our own
   [/^hardware\/[^/]+\/./, "hardware", "hardware/", "Hardware"],
   [/^hardware\/(?!index$)[^/]+$/, "company", "resources", "Explainer"],
   [/^hardware(\/|$)/, "hardware", undefined, "List"],
