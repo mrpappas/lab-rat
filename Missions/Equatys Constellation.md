@@ -12,7 +12,7 @@ hardware:
   - "[[Intermission]]"
 contract_value: "$591 million"
 announced: 2026-12-14
-last_checked: 2026-12-18
+last_checked: 2026-12-28
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> Equatys Constellation
 ## Summary

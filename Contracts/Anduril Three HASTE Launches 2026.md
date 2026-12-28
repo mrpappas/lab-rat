@@ -8,7 +8,7 @@ awarded: 2026-05-07
 vehicle:
   - "[[HASTE]]"
 launches: 3
-last_checked: 2026-12-18
+last_checked: 2026-12-28
 ---
 [[Home|🏠]]  <span style="color: LightSlateGray">></span>  <span class="no-hover">[[Contracts]]</span>  <span style="color: LightSlateGray">></span>  Anduril Three HASTE Launches 2026
 

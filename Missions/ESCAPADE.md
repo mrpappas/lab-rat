@@ -14,7 +14,7 @@ announced: 2021-06-15
 launched: 2025-11-13
 launch_vehicle: "New Glenn ([[Blue Origin]])"
 launch_site: "Launch Complex 36, Cape Canaveral"
-last_checked: 2026-12-18
+last_checked: 2026-12-28
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> ESCAPADE
 ## Summary
