@@ -1283,7 +1283,11 @@ article a.ns-banner { display: grid; grid-template-columns: auto minmax(0, 1fr) 
 /* ---------- Electron upgrade simulator (built by scripts/upgrade.ts, drawn by scripts/upgrade/view.ts) ---------- */
 /* On a computer everything that moves is on one screen, in this order: the switches, the drawing, the four numbers and the nine sliders
    three to a row. Nothing sticks and nothing needs scrolling (the owner asked for this on 2026-12-27). */
-.eu-gate { margin: 1.1rem 0 1.4rem; padding: 0.7rem 1rem; background: var(--tile); border-left: 4px solid var(--fill); p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; } }
+.eu-gate { margin: 1.1rem 0 1.4rem; padding: 0.7rem 1rem; background: var(--tile); border-left: 4px solid var(--fill);
+  p { max-width: none; margin: 0; font-size: 1rem; line-height: 1.5; }
+  /* on a computer it is always open and has no heading. On a phone it is a row to tap: see below */
+  summary { display: none; }
+}
 .eu { display: grid; gap: 10px; margin: 1.2rem 0 2.2rem; font-variant-numeric: tabular-nums; }
 .eu-wait { margin: 0; color: var(--gray); }
 .eu.live .eu-wait { display: none; }
@@ -1372,6 +1376,14 @@ article a.ns-banner.eu-banner .eu-mini { width: 150px; height: auto;
   article a.ns-banner.eu-banner .eu-mini { width: 96px; }
 }
 @include small("(max-width: 700px)") {
+  /* the box that explains the model is one row to tap, so the switches and the drawing are on the first screen */
+  .eu-gate { margin: 0.8rem 0 0.9rem; padding: 0 0.9rem;
+    summary { display: flex; align-items: center; gap: 0.5rem; min-height: 44px; font-weight: 650; cursor: pointer; &::before { content: "+"; display: inline-grid; place-items: center; width: 1.1rem; color: var(--accent); font-size: 1.2rem; } &::-webkit-details-marker { display: none; } }
+    &[open] summary::before { content: "−"; }
+    p { padding-bottom: 0.8rem; font-size: 0.95rem; }
+  }
+  .upgrade p.lede { font-size: 1.02rem; line-height: 1.45; }
+  .eu { margin-top: 0.6rem; }
   /* a phone can't show it all at once: the sliders are one column, and the small drawing stays in view under the menu (60px) while they move */
   .eu-controls { grid-template-columns: minmax(0, 1fr); }
   .eu-slider input { height: 40px; }

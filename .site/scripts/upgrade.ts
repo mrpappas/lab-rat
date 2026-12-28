@@ -6,7 +6,7 @@
  * The numbers are our own estimates, and the box at the top says so: Rocket Lab has published no configuration for an upgrade.
  *
  * In the vault the note stays a plain note. The website reads it like this:
- * - "## Summary": the paragraph in the box at the top
+ * - "## Summary": the paragraph in the box at the top ("About this model", which starts folded on a phone)
  * - "## Starting numbers": a table of `Quantity | Value | Source`. The first number in each value is what the model starts from,
  *   so a figure corrected in the note is corrected in the simulator. The names in the first column are the ones in ROWS below
  * - every other section is shown under the simulator as it is written
@@ -162,7 +162,8 @@ ${GRID.map((key) => slider(SLIDERS.flatMap(([, sliders]) => sliders).find(([k]) 
     return [
       `<div class="filed-by"><p>${rocket ? `<a class="internal" href="${esc(site.url(rocket.dest))}">Electron</a> · ` : ""}${esc(["Our own estimates", day && `Checked ${day}`].filter(Boolean).join(" · "))}</p></div>`,
       `<p class="lede">${esc(plain(p.data.headline))}</p>`,
-      summary ? `<div class="eu-gate">\n\n${site.clean(p, summary)}\n\n</div>` : "",
+      // folded on a phone by upgradeScript, so the simulator starts on the first screen; open everywhere else, and without JavaScript
+      summary ? `<details class="eu-gate" open><summary>About this model</summary>\n\n${site.clean(p, summary)}\n\n</details>` : "",
       widget,
       ...sections.filter(([name]) => !/^summary$/i.test(name)).map(([name, text]) => `## ${name}\n\n${site.clean(p, text)}`),
     ]
@@ -196,6 +197,9 @@ ${GRID.map((key) => slider(SLIDERS.flatMap(([, sliders]) => sliders).find(([k]) 
 export const upgradeScript = `document.addEventListener("nav", () => {
   const box = document.querySelector("article .eu")
   if (!box) return
+  // on a phone the box that explains the model starts folded, so the simulator is on the first screen
+  const about = document.querySelector("article details.eu-gate")
+  if (about && matchMedia("(max-width: 700px)").matches) about.open = false
   const start = () => { const stop = window.rklbUpgrade?.(box); if (stop) window.addCleanup(stop) }
   if (window.rklbUpgrade) return start()
   const s = Object.assign(document.createElement("script"), { src: "/assets/upgrade/simulator.js", onload: start })

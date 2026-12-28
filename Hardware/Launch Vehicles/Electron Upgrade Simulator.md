@@ -1,6 +1,6 @@
 ---
 title: Electron upgrade simulator
-headline: "A parametric performance model of Electron: tank stretch, thrust, specific impulse, dry mass and battery specific energy against payload to LEO and SSO. Rocket Lab has a Mass to Orbit project to raise Electron's payload capacity and has published no configuration for it, so the numbers here are our own estimates."
+headline: "A parametric performance model of Electron: tank stretch, thrust, specific impulse, dry mass and battery specific energy against payload to LEO and SSO."
 last_checked: 2026-12-27
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Hardware]] <span style="color: LightSlateGray">></span> [[Electron]] <span style="color: LightSlateGray">></span> Upgrade simulator
