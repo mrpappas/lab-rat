@@ -54,11 +54,11 @@ x1 [[BlackSky#BlackSky Gen-3]]
 | Object | Catalog number | Live position |
 | --- | --- | --- |
 | BlackSky Global-37 (Gen-3) | 101678 (2026-285A) | [Track on N2YO](https://www.n2yo.com/?s=101678) |
-| Electron kick stage | 101680 (2026-285C) | [Track on N2YO](https://www.n2yo.com/?s=101680) |
+| Electron kick stage | 101680 (2026-285C) | Re-entered 2026-12-29 |
 
 Everything catalogued from this launch: [2026-285 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-285)
 
-Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-22.
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), re-entries checked against [CelesTrak](https://celestrak.org), 2026-12-31.
 
 ## Launch Video
 
