@@ -16,7 +16,7 @@ announced: 2022-06-09
 launched: 2025-09-24
 launch_vehicle: "Falcon 9 (SpaceX)"
 launch_site: "Launch Complex 39A, Kennedy Space Center"
-last_checked: 2026-12-18
+last_checked: 2026-12-28
 ---
 [[Home|🏠]] <span style="color: LightSlateGray">></span> [[Missions]] <span style="color: LightSlateGray">></span> GLIDE
 ## Summary

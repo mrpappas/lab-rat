@@ -40,6 +40,7 @@ The target had moved four times in the days before: [Eta Space](https://etaspace
 | **Vehicle**      | [[Electron]]                                        |
 | **Orbit Type**   | [[Orbits#LEO]]                                      |
 | **Target Orbit** | 450 km \| 40°                                       |
+| **Achieved Orbit** | 444 x 458 km \| 40.00° |
 | **Payload Mass** | 140 kg (unofficial)                                 |
 | **Recovery**     | No Attempt Made                                     |
 | **Mission Link** | https://rocketlabcorp.com/missions/launches/loxsat/ |
@@ -61,7 +62,7 @@ x1 [[LOXSAT#LOXSAT-1]]
 
 Everything catalogued from this launch: [2026-293 on CelesTrak](https://celestrak.org/satcat/table-satcat.php?INTDES=2026-293)
 
-Catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked against [CelesTrak](https://celestrak.org), 2026-12-25.
+Orbits and catalog numbers: [GCAT](https://planet4589.org/space/gcat/) (Jonathan McDowell), checked against [CelesTrak](https://celestrak.org), 2026-12-28.
 
 ## Launch Video
 
